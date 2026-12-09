@@ -11,3 +11,4 @@ __pycache__/
 */shorts/*.mp4
 */music/*.mp3
 */music/*.wav
+.pytest_cache/
