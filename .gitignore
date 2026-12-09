@@ -1,0 +1,13 @@
+.env
+secrets/*
+!secrets/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+# Heavy media stays out of git (keep in cloud storage / Drive)
+*/videos/*/audio/
+*/videos/*/assets/
+*/videos/*/render/
+*/shorts/*.mp4
+*/music/*.mp3
+*/music/*.wav

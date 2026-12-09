@@ -1,0 +1,29 @@
+id: business-money-docs
+name: TBD
+handle: TBD
+language: en
+niche: Business and money documentaries - how fortunes were made and lost, each ending in a personal-finance takeaway
+format:
+  long_form: {target_minutes: [10, 15], per_week: 3}
+  shorts:    {per_long_video: 3, max_seconds: 59}
+audience: Men and women 22-45 in US/UK/CA who want to build wealth
+pillars: [company_collapses, comeback_stories, wild_deals, billionaire_origins, scams_and_bubbles, diaspora_money]
+voice:
+  provider: elevenlabs
+  voice_id: TBD
+style:
+  tone: tense, fast, story-first; numbers on screen; no hype or guaranteed-returns claims
+  visuals_priority: [pexels, wikimedia_commons, ai_image]
+  music_mood: dark cinematic pulse, minimal
+  captions: {font: shared/fonts/default.ttf, max_words_per_line: 6}
+fact_check:
+  required: true
+  min_sources: 3
+monetization:
+  affiliate_slots: [description_top, pinned_comment, end_screen_mention]
+  disclaimer: "Not financial advice. Some links are affiliate links; I may earn a commission at no cost to you."
+upload:
+  default_privacy: private
+  category_id: 27
+  publish_times_utc: ["15:00"]
+  altered_content_disclosure: auto

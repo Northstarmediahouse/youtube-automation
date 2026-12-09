@@ -1,0 +1,18 @@
+# Roadmap to Jan 10
+
+| Dates | Build | Your part | Status |
+|---|---|---|---|
+| Dec 9-10 | Folder structure, configs, `.env` template, CLI, tests | Create GitHub repo; create both channels (Brand Accounts) | Build done; waiting on repo |
+| Dec 11 | `research.py` | Google Cloud project + OAuth; apply for API audit | |
+| Dec 12-13 | `script.py` + fact-check pass | Approve 10 launch topics | |
+| Dec 14 | `voice.py` | Pick 2 voices from samples | |
+| Dec 15-17 | `visuals.py` | - | |
+| Dec 18-20 | `assemble.py` + Shorts cutter | Review first test render | |
+| Dec 21-22 | `thumbnail.py`, `upload.py` | - | |
+| Dec 23 | End-to-end test, private upload | Notes | |
+| Dec 24-26 | Buffer; brand kit | Pick names | |
+| Dec 27-29 | 10 launch scripts | Review scripts | |
+| Dec 30-Jan 3 | Render 10 long + 30 Shorts | Spot-check | |
+| Jan 4-5 | Thumbnails, metadata, 30-day calendar | Approve thumbnails | |
+| Jan 6-8 | Schedule uploads; QA | Upload channel art | |
+| Jan 9-10 | Buffer; first video live | | |

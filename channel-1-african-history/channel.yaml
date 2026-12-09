@@ -1,0 +1,26 @@
+id: african-history
+name: TBD            # chosen in brand-kit step (Dec 24-26)
+handle: TBD
+language: en
+niche: African history, music, food origins, traditions, folklore, heroes, mythology
+format:
+  long_form: {target_minutes: [8, 15], per_week: 3}
+  shorts:    {per_long_video: 3, max_seconds: 59}
+audience: Diaspora and history fans in US/UK/CA/NG/GH/ZA/KE, ages 18-44
+pillars: [empires_and_kingdoms, heroes_and_rulers, folklore_and_myth, food_origins, music_and_instruments, traditions]
+voice:
+  provider: elevenlabs
+  voice_id: TBD      # locked on Dec 14; never change after launch
+style:
+  tone: warm, cinematic documentary; respectful; no exoticising
+  visuals_priority: [wikimedia_commons, pexels, ai_image]
+  music_mood: ambient, percussive, West/East African instrumentation
+  captions: {font: shared/fonts/default.ttf, max_words_per_line: 6}
+fact_check:
+  required: true
+  min_sources: 3     # cite in description; prefer academic/museum sources
+upload:
+  default_privacy: private
+  category_id: 27    # Education
+  publish_times_utc: ["17:00"]
+  altered_content_disclosure: auto   # true when AI imagery depicts realistic people/events
