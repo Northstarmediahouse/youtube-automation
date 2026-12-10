@@ -6,7 +6,7 @@
 | Dec 11 | `research.py` | Google Cloud project + OAuth; apply for API audit | Built (Dec 10); not run live yet: needs keys |
 | Dec 12-13 | `script.py` + fact-check pass | Approve 10 launch topics | Built (Dec 10); not run live yet: needs keys |
 | Dec 14 | `voice.py` | Pick 2 voices from samples | Built (Dec 10); not run live yet: needs ElevenLabs key |
-| Dec 15-17 | `visuals.py` | - | |
+| Dec 15-17 | `visuals.py` | - | Built (Dec 10); not run live yet |
 | Dec 18-20 | `assemble.py` + Shorts cutter | Review first test render | |
 | Dec 21-22 | `thumbnail.py`, `upload.py` | - | |
 | Dec 23 | End-to-end test, private upload | Notes | |

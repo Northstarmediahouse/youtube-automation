@@ -20,6 +20,8 @@ style:
   tone: calm, confident, story-driven; measured narrator, never hype; numbers on screen; no hype or guaranteed-returns claims
   visuals_priority: [pexels, wikimedia_commons, ai_image]
   music_mood: warm minimal piano and soft ambient pads, understated
+  ai_image_style: "Cinematic minimal editorial illustration, deep navy and warm gold palette, soft light, no text, no logos, no recognisable real people"
+  ai_image_model: gpt-image-1
   captions: {font: shared/fonts/default.ttf, max_words_per_line: 6}
 fact_check:
   required: true

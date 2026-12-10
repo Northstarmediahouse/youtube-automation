@@ -20,6 +20,8 @@ style:
   tone: warm, cinematic documentary; respectful; no exoticising
   visuals_priority: [wikimedia_commons, pexels, ai_image]
   music_mood: ambient, percussive, West/East African instrumentation
+  ai_image_style: "Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects"
+  ai_image_model: gpt-image-1
   captions: {font: shared/fonts/default.ttf, max_words_per_line: 6}
 fact_check:
   required: true

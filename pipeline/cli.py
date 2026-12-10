@@ -8,6 +8,7 @@
   pick <channel> <n> [<n> ...]   turn ideas from the latest research into video folders
   script <channel> <NNN> [--minutes M] [--no-factcheck] [--force]   write + fact-check a script
   voice <channel> <NNN> [--provider openai]   voice the approved script.md
+  visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   voices                         list ElevenLabs voices on your account
   voice-samples <channel> <voice_id> [...]    same passage in each voice, to compare
 """
@@ -137,6 +138,15 @@ def cmd_voice_samples(a):
         print(f"Saved {p}")
 
 
+def cmd_visuals(a):
+    from .stages import visuals
+    ch = load_channel(a.channel)
+    d = video.find_video(ch, a.number)
+    r = visuals.run(ch, d)
+    print(f"{d.name}: {r['shots']} shots, {r['ai_made']} AI images made, "
+          f"{r['missing']} missing, {r['errors']} source errors -> see assets/REVIEW.md")
+
+
 def cmd_pick(a):
     from .stages import research
     for d in research.pick(load_channel(a.channel), a.numbers):
@@ -167,6 +177,8 @@ def main():
                     help="override the channel voice (whole video only; never mixed)")
     vo.set_defaults(fn=cmd_voice)
     sub.add_parser("voices").set_defaults(fn=cmd_voices)
+    vi = sub.add_parser("visuals"); vi.add_argument("channel"); vi.add_argument("number")
+    vi.set_defaults(fn=cmd_visuals)
     vs = sub.add_parser("voice-samples"); vs.add_argument("channel"); vs.add_argument("voice_ids", nargs="+")
     vs.set_defaults(fn=cmd_voice_samples)
     a = p.parse_args()
