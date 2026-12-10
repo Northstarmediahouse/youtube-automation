@@ -20,9 +20,14 @@ class Quota:
 
 
 def _get(path: str, **params) -> dict:
-    # Key goes in a header (not the URL) so it never shows up in logs.
+    # Key goes in a header (not the URL) so it never shows up in logs. In the cloud
+    # environment the key can be a Network secret: the proxy fills in this header.
+    key = env("YOUTUBE_API_KEY", required=False) or "filled-in-by-network-secret"
     r = requests.get(f"{BASE}/{path}", params=params,
-                     headers={"X-goog-api-key": env("YOUTUBE_API_KEY")}, timeout=30)
+                     headers={"X-goog-api-key": key}, timeout=30)
+    if r.status_code in (400, 403) and "API key" in r.text:
+        raise RuntimeError("YouTube API key missing or invalid. Set YOUTUBE_API_KEY "
+                           "(or a Network secret for www.googleapis.com, header X-goog-api-key).")
     if r.status_code == 403 and "quota" in r.text.lower():
         raise RuntimeError("YouTube API daily quota used up. Try again after midnight Pacific.")
     r.raise_for_status()

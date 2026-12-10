@@ -83,7 +83,7 @@ def cmd_research(a):
     try:
         out, ideas, quota = research.run(load_channel(a.channel), count=a.count,
                                          use_youtube=not a.no_youtube)
-    except LLMError as e:
+    except (LLMError, RuntimeError) as e:
         raise SystemExit(f"Research failed: {e}")
     print(f"{len(ideas)} ideas -> {out / 'ideas.md'}  (YouTube quota used: {quota} units)")
     for n, i in enumerate(ideas[:10], 1):
