@@ -10,6 +10,7 @@ from __future__ import annotations
 import base64
 import html
 import re
+import time
 
 import requests
 
@@ -38,8 +39,18 @@ def licence_ok(short_name: str) -> bool:
     return s.startswith(("public domain", "pd", "cc0", "cc by", "cc-by", "attribution"))
 
 
+def _polite_get(url: str, **kw) -> requests.Response:
+    """GET that waits and retries when a free service says 'too many requests' (429)."""
+    for wait in (2, 6, 15, None):
+        r = requests.get(url, headers=UA, timeout=kw.pop("timeout", 60), **kw)
+        if r.status_code != 429 or wait is None:
+            return r
+        time.sleep(float(r.headers.get("retry-after") or wait))
+    return r
+
+
 def commons_search(query: str, limit: int = 12, min_width: int = 1000) -> list[dict]:
-    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+    r = _polite_get("https://commons.wikimedia.org/w/api.php", timeout=30, params={
         "action": "query", "format": "json", "generator": "search",
         "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": limit,
         "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1920,
@@ -119,6 +130,6 @@ def ai_image(prompt: str, model: str = "gpt-image-1") -> bytes:
 
 
 def download(url: str) -> bytes:
-    r = requests.get(url, headers=UA, timeout=120)
+    r = _polite_get(url, timeout=120)
     r.raise_for_status()
     return r.content
