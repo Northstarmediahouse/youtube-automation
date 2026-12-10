@@ -6,6 +6,7 @@
   approve <channel> <NNN> <name> mark a script human-reviewed (unlocks voicing)
   research <channel> [--count N] [--no-youtube]   find outliers, rank new ideas
   pick <channel> <n> [<n> ...]   turn ideas from the latest research into video folders
+  script <channel> <NNN> [--minutes M] [--no-factcheck] [--force]   write + fact-check a script
 """
 from __future__ import annotations
 
@@ -65,13 +66,16 @@ def cmd_list(a):
 
 def cmd_approve(a):
     ch = load_channel(a.channel)
-    match = [d for d in video.list_videos(ch) if d.name.startswith(f"{int(a.number):03d}-")]
-    if not match:
-        raise SystemExit("No such video")
-    d = match[0]
+    d = video.find_video(ch, a.number)
     if not (d / "script.md").exists():
         raise SystemExit("No script.md to approve yet")
     m = video.read_meta(d)
+    need = ch.cfg.get("fact_check", {}).get("min_sources", 0)
+    if len(m.get("sources") or []) < need:
+        print(f"WARNING: only {len(m.get('sources') or [])} supported sources (channel wants {need}). "
+              "Add sources to video.yaml before publishing.")
+    if isinstance(m.get("factcheck"), dict) and m["factcheck"].get("contested"):
+        print(f"NOTE: {m['factcheck']['contested']} contested claims. See factcheck.md.")
     m.update(status="approved", reviewed_by=a.reviewer)
     video.write_meta(d, m)
     print(f"Approved {d.name} (reviewed by {a.reviewer})")
@@ -88,6 +92,20 @@ def cmd_research(a):
     print(f"{len(ideas)} ideas -> {out / 'ideas.md'}  (YouTube quota used: {quota} units)")
     for n, i in enumerate(ideas[:10], 1):
         print(f"  {n:>2}. [{i['score']}] {i['titles'][0]}")
+
+
+def cmd_script(a):
+    from .stages import script
+    from .llm import LLMError
+    ch = load_channel(a.channel)
+    d = video.find_video(ch, a.number)
+    try:
+        m = script.run(ch, d, minutes=a.minutes, check=not a.no_factcheck, force=a.force)
+    except LLMError as e:
+        raise SystemExit(f"Script failed: {e}")
+    print(f"Wrote {d.name}/script.md: {m['words']} words, about {m['est_minutes']} min")
+    print(f"Fact-check: {m['factcheck']}")
+    print(f"Next: review and edit script.md, then: python -m pipeline approve {ch.id} {a.number} <your-name>")
 
 
 def cmd_pick(a):
@@ -110,6 +128,11 @@ def main():
     r.set_defaults(fn=cmd_research)
     pk = sub.add_parser("pick"); pk.add_argument("channel"); pk.add_argument("numbers", type=int, nargs="+")
     pk.set_defaults(fn=cmd_pick)
+    sc = sub.add_parser("script"); sc.add_argument("channel"); sc.add_argument("number")
+    sc.add_argument("--minutes", type=float)
+    sc.add_argument("--no-factcheck", action="store_true")
+    sc.add_argument("--force", action="store_true", help="rewrite an approved script (clears approval)")
+    sc.set_defaults(fn=cmd_script)
     a = p.parse_args()
     a.fn(a)
 

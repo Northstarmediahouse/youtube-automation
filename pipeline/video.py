@@ -56,6 +56,13 @@ def create_video(ch: Channel, topic: str) -> Path:
     return d
 
 
+def find_video(ch: Channel, number) -> Path:
+    match = [d for d in list_videos(ch) if d.name.startswith(f"{int(number):03d}-")]
+    if not match:
+        raise SystemExit(f"No video {number} in {ch.id}. See: python -m pipeline list {ch.id}")
+    return match[0]
+
+
 def read_meta(d: Path) -> dict:
     return yaml.safe_load((d / "video.yaml").read_text())
 

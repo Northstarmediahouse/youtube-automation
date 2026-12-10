@@ -2,9 +2,9 @@
 
 | Dates | Build | Your part | Status |
 |---|---|---|---|
-| Dec 9-10 | Folder structure, configs, `.env` template, CLI, tests | Create GitHub repo; create both channels (Brand Accounts) | Build done; waiting on repo |
-| Dec 11 | `research.py` | Google Cloud project + OAuth; apply for API audit | |
-| Dec 12-13 | `script.py` + fact-check pass | Approve 10 launch topics | |
+| Dec 9-10 | Folder structure, configs, `.env` template, CLI, tests | Create GitHub repo; create both channels (Brand Accounts) | Done |
+| Dec 11 | `research.py` | Google Cloud project + OAuth; apply for API audit | Built (Dec 10); not run live yet: needs keys |
+| Dec 12-13 | `script.py` + fact-check pass | Approve 10 launch topics | Built (Dec 10); not run live yet: needs keys |
 | Dec 14 | `voice.py` | Pick 2 voices from samples | |
 | Dec 15-17 | `visuals.py` | - | |
 | Dec 18-20 | `assemble.py` + Shorts cutter | Review first test render | |
