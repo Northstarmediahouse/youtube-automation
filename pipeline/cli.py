@@ -7,6 +7,9 @@
   research <channel> [--count N] [--no-youtube]   find outliers, rank new ideas
   pick <channel> <n> [<n> ...]   turn ideas from the latest research into video folders
   script <channel> <NNN> [--minutes M] [--no-factcheck] [--force]   write + fact-check a script
+  voice <channel> <NNN> [--provider openai]   voice the approved script.md
+  voices                         list ElevenLabs voices on your account
+  voice-samples <channel> <voice_id> [...]    same passage in each voice, to compare
 """
 from __future__ import annotations
 
@@ -108,6 +111,32 @@ def cmd_script(a):
     print(f"Next: review and edit script.md, then: python -m pipeline approve {ch.id} {a.number} <your-name>")
 
 
+def cmd_voice(a):
+    from .stages import voice
+    from .tts import TTSError
+    ch = load_channel(a.channel)
+    d = video.find_video(ch, a.number)
+    try:
+        r = voice.run(ch, d, provider=a.provider)
+    except (TTSError, RuntimeError) as e:
+        raise SystemExit(f"Voice failed: {e}")
+    print(f"Voiced {d.name}: {r['duration'] / 60:.1f} min + {r['shorts']} Shorts "
+          f"({r['chars_billed']:,} new characters billed; unchanged paragraphs reused)")
+
+
+def cmd_voices(a):
+    from . import tts
+    for v in tts.list_elevenlabs_voices():
+        labels = ", ".join(f"{k}: {x}" for k, x in v["labels"].items())
+        print(f"{v['voice_id']}  {v['name']:<24} {labels}")
+
+
+def cmd_voice_samples(a):
+    from .stages import voice
+    for p in voice.samples(load_channel(a.channel), a.voice_ids):
+        print(f"Saved {p}")
+
+
 def cmd_pick(a):
     from .stages import research
     for d in research.pick(load_channel(a.channel), a.numbers):
@@ -133,6 +162,13 @@ def main():
     sc.add_argument("--no-factcheck", action="store_true")
     sc.add_argument("--force", action="store_true", help="rewrite an approved script (clears approval)")
     sc.set_defaults(fn=cmd_script)
+    vo = sub.add_parser("voice"); vo.add_argument("channel"); vo.add_argument("number")
+    vo.add_argument("--provider", choices=["elevenlabs", "openai"],
+                    help="override the channel voice (whole video only; never mixed)")
+    vo.set_defaults(fn=cmd_voice)
+    sub.add_parser("voices").set_defaults(fn=cmd_voices)
+    vs = sub.add_parser("voice-samples"); vs.add_argument("channel"); vs.add_argument("voice_ids", nargs="+")
+    vs.set_defaults(fn=cmd_voice_samples)
     a = p.parse_args()
     a.fn(a)
 

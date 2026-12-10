@@ -11,6 +11,11 @@ pillars: [empires_and_kingdoms, heroes_and_rulers, folklore_and_myth, food_origi
 voice:
   provider: elevenlabs
   voice_id: TBD      # locked on Dec 14; never change after launch
+  model: eleven_multilingual_v2
+  settings: {stability: 0.5, similarity_boost: 0.75, style: 0.0, use_speaker_boost: true}
+  backup: {provider: openai, voice: onyx}   # used only with --provider openai
+  pause_between_paragraphs: 0.35
+  pause_between_sections: 0.8
 style:
   tone: warm, cinematic documentary; respectful; no exoticising
   visuals_priority: [wikimedia_commons, pexels, ai_image]
