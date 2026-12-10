@@ -67,7 +67,7 @@ def write_srt(caps: list[dict], path: Path) -> None:
 
 
 def write_ass(caps: list[dict], path: Path, w: int, h: int, font: str, accent: str, vertical: bool) -> None:
-    size = 78 if vertical else 58
+    size = 84 if vertical else 64
     margin_v = int(h * (0.30 if vertical else 0.07))
     a = accent.lstrip("#")
     accent_bgr = f"&H00{a[4:6]}{a[2:4]}{a[0:2]}"
