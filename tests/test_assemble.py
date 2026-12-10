@@ -1,0 +1,92 @@
+import json
+import subprocess
+
+import pytest
+
+from pipeline import audio, captions, config, video
+from pipeline.stages import assemble as asm
+
+
+def ff(*args):
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *args], check=True)
+
+
+def probe(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height",
+                        "-of", "json", str(path)], capture_output=True, text=True, check=True)
+    return json.loads(r.stdout)["streams"]
+
+
+def test_frame_spans_cover_whole_track():
+    shots = [{"start": 0.2}, {"start": 3.0}, {"start": 3.5}]
+    spans = asm.frame_spans(shots, 6.0)
+    assert spans == [90, 15, 75] and sum(spans) == 180
+
+
+def test_caption_lines_break_on_sentences_and_length():
+    w = lambda t, s: {"word": t, "start": s, "end": s + 0.2}
+    words = [w("In", 0), w("1324,", .3), w("a", .6), w("king", .9), w("left.", 1.2),
+             w("He", 1.6), w("carried", 1.9), w("so", 2.2), w("much", 2.5), w("gold", 2.8), w("that", 3.1), w("cities", 3.4)]
+    caps = captions.lines(words, max_words=4)
+    assert [c["text"] for c in caps] == ["In 1324, a king", "left.", "He carried so much", "gold that cities"]
+
+
+@pytest.fixture
+def ready(tmp_path, monkeypatch):
+    ch = config.load_channel("business-money-docs")
+    ch.cfg = json.loads(json.dumps(ch.cfg))
+    ch.cfg["style"]["render_preset"] = "ultrafast"
+    ch.dir = tmp_path
+    for sub in ("videos", "music"):
+        (tmp_path / sub).mkdir()
+    d = video.create_video(ch, "Nokia")
+    a, au = d / "assets", d / "audio"
+    ff("-f", "lavfi", "-i", "testsrc=s=800x1200", "-frames:v", "1", str(a / "tall.jpg"))
+    ff("-f", "lavfi", "-i", "testsrc2=s=1600x900", "-frames:v", "1", str(a / "wide.jpg"))
+    ff("-f", "lavfi", "-i", "testsrc=s=1280x720:r=25", "-t", "1", str(a / "clip.mp4"))
+    ff("-f", "lavfi", "-i", "sine=f=300:r=44100", "-t", "4", "-ac", "1", str(au / "narration.wav"))
+    ff("-f", "lavfi", "-i", "sine=f=400:r=44100", "-t", "2", "-ac", "1", str(au / "short_1.wav"))
+    ff("-f", "lavfi", "-i", "sine=f=500:r=44100", "-t", "3", str(tmp_path / "music" / "bed.mp3"))
+    asset = lambda f, t: {"file": f, "media_type": t, "id": f}
+    long = [
+        {"kind": "archival", "query": "q1", "on_screen": "2007", "start": 0, "end": 1, "asset": asset("tall.jpg", "image")},
+        {"kind": "stock", "query": "q2", "on_screen": "", "start": 1, "end": 2.5, "asset": asset("clip.mp4", "video")},
+        {"kind": "text", "query": "$250 billion", "on_screen": "$250 billion", "start": 2.5, "end": 3.2,
+         "asset": {"source": "none", "media_type": "text", "id": "t", "file": None}},
+        {"kind": "ai", "query": "q4", "on_screen": "", "start": 3.2, "end": 4, "asset": asset("wide.jpg", "image")},
+    ]
+    (a / "shots.json").write_text(json.dumps({"long": long, "shorts": [[
+        {"kind": "archival", "query": "q1", "on_screen": "", "start": 0, "end": 2, "asset": asset("wide.jpg", "image")}]]}))
+    beat = lambda s, t, st, en: {"section": s, "text": t, "start": st, "end": en, "visuals": []}
+    (au / "timeline.json").write_text(json.dumps({"beats": [
+        beat("HOOK", "In 2007 Nokia sold half the phones on Earth.", 0, 2),
+        beat("ACT 1", "Then Apple arrived.", 2.3, 4)],
+        "shorts": [{"title": "S1", "file": "short_1.wav", "timeline": [beat("S1", "Nokia fell.", 0, 2)]}]}))
+    m = video.read_meta(d); m.update(status="visuals", reviewed_by="me"); video.write_meta(d, m)
+    monkeypatch.setattr(captions, "transcribe", lambda path, hint="": [
+        {"word": "In", "start": 0.1, "end": 0.3}, {"word": "2007", "start": 0.3, "end": 0.8},
+        {"word": "Nokia.", "start": 0.8, "end": 1.4}])
+    return ch, d
+
+
+def test_full_render(ready):
+    ch, d = ready
+    r = asm.run(ch, d)
+    final, short = d / "render" / "final.mp4", d / "render" / "short_1.mp4"
+    s = probe(final)
+    assert {"codec_type": "video", "width": 1920, "height": 1080} in s
+    assert any(x["codec_type"] == "audio" for x in s)
+    assert audio.duration(final) == pytest.approx(4 + asm.TAIL, abs=0.15)
+    assert {"codec_type": "video", "width": 1080, "height": 1920} in probe(short)
+    assert r["music"] == "bed.mp3" and len(r["shorts"]) == 1
+    assert "2007" in (d / "render" / "final.srt").read_text()
+    ch_ = json.loads((d / "render" / "chapters.json").read_text())
+    assert [c["start"] for c in ch_] == [0.0, 2.3]
+    assert video.read_meta(d)["status"] == "rendered"
+
+
+def test_refuses_before_visuals(ready):
+    ch, d = ready
+    m = video.read_meta(d); m["status"] = "voiced"; video.write_meta(d, m)
+    with pytest.raises(SystemExit):
+        asm.run(ch, d)

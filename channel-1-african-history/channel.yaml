@@ -22,7 +22,11 @@ style:
   music_mood: ambient, percussive, West/East African instrumentation
   ai_image_style: "Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects"
   ai_image_model: gpt-image-1
-  captions: {font: shared/fonts/default.ttf, max_words_per_line: 6}
+  captions: {font: Inter, font_file: Inter-Bold.otf, max_words_per_line: 6}
+  title_font_file: DejaVuSerif-Bold.ttf   # big on-screen numbers and text cards
+  colors: {background: "#2E1C10", accent: "#E0A43A", text: "#FFFFFF"}
+  music_volume: 0.22        # under the voice; ducks further while the narrator speaks
+  render_preset: medium     # x264 speed/quality; 'veryfast' for quick drafts
 fact_check:
   required: true
   min_sources: 3     # cite in description; prefer academic/museum sources

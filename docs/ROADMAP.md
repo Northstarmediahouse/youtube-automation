@@ -7,7 +7,7 @@
 | Dec 12-13 | `script.py` + fact-check pass | Approve 10 launch topics | Built (Dec 10); not run live yet: needs keys |
 | Dec 14 | `voice.py` | Pick 2 voices from samples | Built (Dec 10); not run live yet: needs ElevenLabs key |
 | Dec 15-17 | `visuals.py` | - | Built (Dec 10); Commons tested live; Pexels + AI images need keys |
-| Dec 18-20 | `assemble.py` + Shorts cutter | Review first test render | |
+| Dec 18-20 | `assemble.py` + Shorts cutter | Review first test render | Built (Dec 10); test renders pass |
 | Dec 21-22 | `thumbnail.py`, `upload.py` | - | |
 | Dec 23 | End-to-end test, private upload | Notes | |
 | Dec 24-26 | Buffer; brand kit | Pick names | |

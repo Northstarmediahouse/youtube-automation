@@ -9,6 +9,7 @@
   script <channel> <NNN> [--minutes M] [--no-factcheck] [--force]   write + fact-check a script
   voice <channel> <NNN> [--provider openai]   voice the approved script.md
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
+  assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
   voices                         list ElevenLabs voices on your account
   voice-samples <channel> <voice_id> [...]    same passage in each voice, to compare
 """
@@ -147,6 +148,15 @@ def cmd_visuals(a):
           f"{r['missing']} missing, {r['errors']} source errors -> see assets/REVIEW.md")
 
 
+def cmd_assemble(a):
+    from .stages import assemble
+    ch = load_channel(a.channel)
+    d = video.find_video(ch, a.number)
+    r = assemble.run(ch, d, shorts=not a.no_shorts)
+    print(f"{d.name}: final.mp4 {r['long']['seconds'] / 60:.1f} min, {len(r['shorts'])} Shorts, "
+          f"music: {r['music'] or 'none'} -> see render/REPORT.md")
+
+
 def cmd_pick(a):
     from .stages import research
     for d in research.pick(load_channel(a.channel), a.numbers):
@@ -177,6 +187,9 @@ def main():
                     help="override the channel voice (whole video only; never mixed)")
     vo.set_defaults(fn=cmd_voice)
     sub.add_parser("voices").set_defaults(fn=cmd_voices)
+    asm = sub.add_parser("assemble"); asm.add_argument("channel"); asm.add_argument("number")
+    asm.add_argument("--no-shorts", action="store_true")
+    asm.set_defaults(fn=cmd_assemble)
     vi = sub.add_parser("visuals"); vi.add_argument("channel"); vi.add_argument("number")
     vi.set_defaults(fn=cmd_visuals)
     vs = sub.add_parser("voice-samples"); vs.add_argument("channel"); vs.add_argument("voice_ids", nargs="+")

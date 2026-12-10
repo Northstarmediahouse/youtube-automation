@@ -1,5 +1,217 @@
-"""Stage: assemble. Built per the roadmap (see docs/ROADMAP.md)."""
+"""Stage: assemble. Builds the finished long video and the Shorts with FFmpeg.
+
+For each shot from assets/shots.json:
+  image -> fitted over a blurred copy of itself (nothing important gets cropped), with a slow
+           zoom or pan (4 moves, rotated so it never feels repetitive)
+  video -> cropped to fill the frame, looped if too short
+  text  -> a brand-colour card with the number or quote
+  missing -> a plain brand-colour card (listed in the report)
+On-screen text from the script is drawn near the top of the shot.
+Then: captions from Whisper are burned in, music is mixed under the voice (it ducks while
+the narrator speaks), and loudness is set to -14 LUFS (YouTube's level).
+
+Writes render/final.mp4, render/captions.srt, render/short_N.mp4 (+ .srt),
+render/chapters.json and render/REPORT.md.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from .. import audio, captions, video
+from ..config import ROOT, Channel
+
+FPS = 30
+TAIL = 1.5            # seconds of picture after the last word
+FONTS = ROOT / "shared" / "fonts"
+MOVES = [
+    ("1+0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # slow zoom in
+    ("1.12-0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),       # slow zoom out
+    ("1.12", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),                # pan left to right
+    ("1.12", "(iw-iw/zoom)*(1-on/{n})", "ih/2-(ih/zoom/2)"),            # pan right to left
+]
 
 
-def run(channel, video_dir=None, **kwargs):
-    raise NotImplementedError("Stage 'assemble' is scheduled in docs/ROADMAP.md")
+class Style:
+    def __init__(self, ch: Channel, vertical: bool):
+        st = ch.cfg["style"]
+        self.w, self.h = (1080, 1920) if vertical else (1920, 1080)
+        self.vertical = vertical
+        self.bg = st.get("colors", {}).get("background", "#111111")
+        self.accent = st.get("colors", {}).get("accent", "#FFCC00")
+        self.title_font = FONTS / st.get("title_font_file", "Inter-Bold.otf")
+        cap = st.get("captions", {})
+        self.cap_font = cap.get("font", "Inter")
+        self.max_words = cap.get("max_words_per_line", 6) - (2 if vertical else 0)
+        self.music_volume = st.get("music_volume", 0.22)
+        self.preset = st.get("render_preset", "medium")
+
+
+def frame_spans(shots: list[dict], total: float) -> list[int]:
+    """Frames per shot: each shot runs until the next one starts (pauses are covered)."""
+    starts = [0.0] + [s["start"] for s in shots[1:]] + [total]
+    marks = [round(t * FPS) for t in starts]
+    return [max(1, b - a) for a, b in zip(marks, marks[1:])]
+
+
+def _drawtext(text_file: Path, font: Path, size: int, color: str, y: str, box: bool, fade: bool) -> str:
+    s = (f"drawtext=fontfile={font}:textfile={text_file}:fontsize={size}:fontcolor={color}"
+         f":x=(w-text_w)/2:y={y}:line_spacing=12")
+    if box:
+        s += ":box=1:boxcolor=black@0.45:boxborderw=28"
+    if fade:
+        s += ":alpha='if(lt(t,0.3),0,min(1,(t-0.3)/0.4))'"
+    return s
+
+
+def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, out: Path) -> Path:
+    a = shot.get("asset") or {}
+    kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
+    caption = (shot.get("on_screen") or "").strip()
+    move = MOVES[idx % len(MOVES)]
+    key = hashlib.sha256(json.dumps([kind, a.get("file"), caption, n_frames, idx % 4, sty.w, sty.h,
+                                     sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
+    seg = out / f"{key}.mp4"
+    if seg.exists():
+        return seg
+    txt = out / f"{key}.txt"
+    W, H = sty.w, sty.h
+    enc = ["-frames:v", str(n_frames), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
+           "-crf", "16", "-pix_fmt", "yuv420p", "-an", "-threads", "2", str(seg)]
+
+    if kind in ("text", "missing"):
+        words = caption or (shot["query"] if kind == "text" else "")
+        txt.write_text(words)
+        vf = f"format=yuv420p"
+        if words:
+            vf = _drawtext(txt, sty.title_font, int(H * (0.07 if sty.vertical else 0.1)),
+                           sty.accent, "(h-text_h)/2", box=False, fade=False) + "," + vf
+        audio.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                   f"color=c={sty.bg}:s={W}x{H}:r={FPS}", "-vf", vf, *enc])
+        return seg
+
+    overlay = ""
+    if caption:
+        txt.write_text(caption)
+        overlay = "," + _drawtext(txt, sty.title_font, int(H * (0.045 if sty.vertical else 0.06)),
+                                  "white", "h*0.12", box=True, fade=True)
+    src = assets / a["file"]
+    if kind == "video":
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+              f"setsar=1{overlay},format=yuv420p")
+        audio.run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(src), "-vf", vf, *enc])
+        return seg
+
+    W2, H2 = W * 2, H * 2          # work at 2x so the slow zoom stays smooth
+    z, x, y = (e.format(n=n_frames) for e in move)
+    fc = (f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},"
+          f"boxblur=40:4,eq=brightness=-0.10[bg];"
+          f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=decrease[fg];"
+          f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
+          f"zoompan=z='{z}':x='{x}':y='{y}':d={n_frames}:s={W}x{H}:fps={FPS}{overlay},format=yuv420p[v]")
+    audio.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-filter_complex", fc, "-map", "[v]", *enc])
+    return seg
+
+
+def render_track(shots: list[dict], total: float, sty: Style, assets: Path, work: Path) -> Path:
+    work.mkdir(parents=True, exist_ok=True)
+    spans = frame_spans(shots, total)
+    workers = max(1, (os.cpu_count() or 2) // 2)
+    with ThreadPoolExecutor(workers) as pool:
+        segs = list(pool.map(lambda i: render_shot(shots[i], spans[i], i, sty, assets, work),
+                             range(len(shots))))
+    silent = work / f"silent_{sty.w}x{sty.h}.mp4"
+    audio.concat_wavs(segs, silent)          # same concat-demuxer copy works for video segments
+    return silent
+
+
+def pick_music(ch: Channel, number: int) -> Path | None:
+    tracks = sorted(p for p in (ch.dir / "music").glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a"))
+    return tracks[(number - 1) % len(tracks)] if tracks else None
+
+
+def final_mix(silent: Path, voice: Path, music: Path | None, ass: Path, total: float,
+              sty: Style, out: Path) -> None:
+    inputs = ["-i", str(silent), "-i", str(voice)]
+    T = f"{total:.3f}"
+    if music:
+        inputs += ["-stream_loop", "-1", "-i", str(music)]
+        af = (f"[1:a]apad,atrim=0:{T},asplit=2[vo][sc];"
+              f"[2:a]atrim=0:{T},volume={sty.music_volume},afade=t=in:d=2,"
+              f"afade=t=out:st={max(total - 3, 0):.3f}:d=3[m];"
+              f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=350[md];"
+              f"[vo][md]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    else:
+        af = f"[1:a]apad,atrim=0:{T},loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+    vf = f"[0:v]subtitles=filename={ass}:fontsdir={FONTS}[v]"
+    audio.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", f"{vf};{af}",
+               "-map", "[v]", "-map", "[a]", "-t", T, "-c:v", "libx264", "-preset", sty.preset,
+               "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+               "-movflags", "+faststart", str(out)])
+
+
+def build(ch: Channel, shots: list[dict], voice: Path, texts: list[str], music: Path | None,
+          vertical: bool, assets: Path, render: Path, name: str) -> dict:
+    sty = Style(ch, vertical)
+    total = audio.duration(voice) + TAIL
+    silent = render_track(shots, total, sty, assets, render / "_segments")
+    words = captions.transcribe(voice, captions.names_hint(texts))
+    caps = captions.lines(words, sty.max_words)
+    captions.write_srt(caps, render / f"{name}.srt")
+    ass = render / f"{name}.ass"
+    captions.write_ass(caps, ass, sty.w, sty.h, sty.cap_font, sty.accent, vertical)
+    out = render / f"{name}.mp4"
+    final_mix(silent, voice, music, ass, total, sty, out)
+    return {"file": out.name, "seconds": round(audio.duration(out), 1), "captions": len(caps)}
+
+
+def chapters(beats: list[dict]) -> list[dict]:
+    out, seen = [], set()
+    for b in beats:
+        if b["section"] not in seen:
+            seen.add(b["section"])
+            out.append({"start": 0.0 if not out else b["start"], "section": b["section"],
+                        "first_line": b["text"][:120]})
+    return out
+
+
+def run(channel: Channel, video_dir: Path, shorts: bool = True, **_):
+    meta = video.read_meta(video_dir)
+    shots_path = video_dir / "assets" / "shots.json"
+    if meta["status"] not in ("visuals", "rendered", "thumbnail", "scheduled") or not shots_path.exists():
+        raise SystemExit(f"{video_dir.name}: visuals are not complete yet (status '{meta['status']}'). "
+                         "Run the visuals stage and fix anything in assets/REVIEW.md first.")
+    shots = json.loads(shots_path.read_text())
+    tl = json.loads((video_dir / "audio" / "timeline.json").read_text())
+    assets, render = video_dir / "assets", video_dir / "render"
+    render.mkdir(exist_ok=True)
+    number = int(video_dir.name.split("-")[0])
+    music = pick_music(channel, number)
+
+    report = {"long": build(channel, shots["long"], video_dir / "audio" / "narration.wav",
+                            [b["text"] for b in tl["beats"]], music, False, assets, render, "final"),
+              "shorts": [], "music": music.name if music else None}
+    (render / "chapters.json").write_text(json.dumps(chapters(tl["beats"]), indent=2, ensure_ascii=False))
+    if shorts:
+        for n, (sh_shots, sh) in enumerate(zip(shots["shorts"], tl.get("shorts", [])), 1):
+            r = build(channel, sh_shots, video_dir / "audio" / sh["file"],
+                      [b["text"] for b in sh["timeline"]], music, True, assets, render, f"short_{n}")
+            r["title"] = sh["title"]
+            report["shorts"].append(r)
+
+    lines = [f"# Render report: {video_dir.name}", "",
+             f"- Long video: {report['long']['file']}, {report['long']['seconds'] / 60:.1f} min, "
+             f"{report['long']['captions']} caption lines",
+             f"- Music: {report['music'] or 'NONE (add tracks to the channel music/ folder)'}"]
+    for s in report["shorts"]:
+        warn = "  <-- over 60 s" if s["seconds"] > 60 else ""
+        lines.append(f"- {s['file']}: {s['seconds']} s, \"{s['title']}\"{warn}")
+    missing = sum(1 for s in shots["long"] if not (s.get("asset") or {}).get("file") and s["kind"] != "text")
+    if missing:
+        lines.append(f"- {missing} shots had no picture and show a plain card")
+    (render / "REPORT.md").write_text("\n".join(lines) + "\n")
+    video.set_status(video_dir, "rendered", render=report)
+    return report

@@ -1,0 +1,2 @@
+- Inter (Inter-Bold.otf, Inter-SemiBold.otf): SIL Open Font License 1.1, https://rsms.me/inter/
+- DejaVu Serif Bold: Bitstream Vera / DejaVu free licence, https://dejavu-fonts.github.io/License.html

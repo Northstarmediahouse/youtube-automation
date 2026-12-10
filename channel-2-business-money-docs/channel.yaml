@@ -22,7 +22,11 @@ style:
   music_mood: warm minimal piano and soft ambient pads, understated
   ai_image_style: "Cinematic minimal editorial illustration, deep navy and warm gold palette, soft light, no text, no logos, no recognisable real people"
   ai_image_model: gpt-image-1
-  captions: {font: shared/fonts/default.ttf, max_words_per_line: 6}
+  captions: {font: Inter, font_file: Inter-Bold.otf, max_words_per_line: 6}
+  title_font_file: Inter-Bold.otf   # big on-screen numbers and text cards
+  colors: {background: "#12304D", accent: "#C9A45C", text: "#FFFFFF"}
+  music_volume: 0.22        # under the voice; ducks further while the narrator speaks
+  render_preset: medium     # x264 speed/quality; 'veryfast' for quick drafts
 fact_check:
   required: true
   min_sources: 3
