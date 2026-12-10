@@ -4,6 +4,8 @@
   new <channel> "<topic>"        create a video folder
   list [channel]                 show every video and its status
   approve <channel> <NNN> <name> mark a script human-reviewed (unlocks voicing)
+  research <channel> [--count N] [--no-youtube]   find outliers, rank new ideas
+  pick <channel> <n> [<n> ...]   turn ideas from the latest research into video folders
 """
 from __future__ import annotations
 
@@ -75,6 +77,25 @@ def cmd_approve(a):
     print(f"Approved {d.name} (reviewed by {a.reviewer})")
 
 
+def cmd_research(a):
+    from .stages import research
+    from .llm import LLMError
+    try:
+        out, ideas, quota = research.run(load_channel(a.channel), count=a.count,
+                                         use_youtube=not a.no_youtube)
+    except LLMError as e:
+        raise SystemExit(f"Research failed: {e}")
+    print(f"{len(ideas)} ideas -> {out / 'ideas.md'}  (YouTube quota used: {quota} units)")
+    for n, i in enumerate(ideas[:10], 1):
+        print(f"  {n:>2}. [{i['score']}] {i['titles'][0]}")
+
+
+def cmd_pick(a):
+    from .stages import research
+    for d in research.pick(load_channel(a.channel), a.numbers):
+        print(f"Created {d.name}")
+
+
 def main():
     p = argparse.ArgumentParser(prog="pipeline")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -83,6 +104,12 @@ def main():
     l = sub.add_parser("list"); l.add_argument("channel", nargs="?"); l.set_defaults(fn=cmd_list)
     ap = sub.add_parser("approve"); ap.add_argument("channel"); ap.add_argument("number"); ap.add_argument("reviewer")
     ap.set_defaults(fn=cmd_approve)
+    r = sub.add_parser("research"); r.add_argument("channel")
+    r.add_argument("--count", type=int, default=30)
+    r.add_argument("--no-youtube", action="store_true", help="skip live YouTube data (no quota used)")
+    r.set_defaults(fn=cmd_research)
+    pk = sub.add_parser("pick"); pk.add_argument("channel"); pk.add_argument("numbers", type=int, nargs="+")
+    pk.set_defaults(fn=cmd_pick)
     a = p.parse_args()
     a.fn(a)
 

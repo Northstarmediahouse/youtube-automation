@@ -24,3 +24,13 @@ upload:
   category_id: 27    # Education
   publish_times_utc: ["17:00"]
   altered_content_disclosure: auto   # true when AI imagery depicts realistic people/events
+research:
+  # Searched on YouTube for outlier videos (each search costs 100 quota units).
+  seed_queries:
+    - african empire history documentary
+    - african king queen story
+    - african mythology folklore explained
+    - origin of african food dish history
+    - african traditional music instrument history
+    - forgotten african history
+  min_video_minutes: 6

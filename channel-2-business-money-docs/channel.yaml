@@ -27,3 +27,12 @@ upload:
   category_id: 27
   publish_times_utc: ["15:00"]
   altered_content_disclosure: auto
+research:
+  seed_queries:
+    - how company went bankrupt documentary
+    - rise and fall of company
+    - how billionaire made money story
+    - biggest financial scam story
+    - company comeback story business
+    - business documentary money mistakes
+  min_video_minutes: 6
