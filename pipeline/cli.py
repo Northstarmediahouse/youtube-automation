@@ -10,6 +10,7 @@
   voice <channel> <NNN> [--provider openai]   voice the approved script.md
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
+  thumbnail <channel> <NNN> [--text "..." x3] [--from-video]   3 thumbnail versions (A/B/C)
   voices                         list ElevenLabs voices on your account
   voice-samples <channel> <voice_id> [...]    same passage in each voice, to compare
 """
@@ -157,6 +158,22 @@ def cmd_assemble(a):
           f"music: {r['music'] or 'none'} -> see render/REPORT.md")
 
 
+def cmd_thumbnail(a):
+    from .stages import thumbnail
+    from .llm import LLMError
+    ch = load_channel(a.channel)
+    d = video.find_video(ch, a.number)
+    try:
+        r = thumbnail.run(ch, d, texts=a.text, from_video=a.from_video)
+    except LLMError as e:
+        raise SystemExit(f"Thumbnail text failed: {e}. Pass your own with --text \"...\"")
+    for k, t in r["thumbnails"].items():
+        print(f"  {k}: {t['text']}  -> {t['file']}")
+    for e in r["errors"]:
+        print(f"  note: {e}")
+    print(f"Compare at phone size: {d.name}/thumbnails/preview.jpg")
+
+
 def cmd_pick(a):
     from .stages import research
     for d in research.pick(load_channel(a.channel), a.numbers):
@@ -187,6 +204,10 @@ def main():
                     help="override the channel voice (whole video only; never mixed)")
     vo.set_defaults(fn=cmd_voice)
     sub.add_parser("voices").set_defaults(fn=cmd_voices)
+    th = sub.add_parser("thumbnail"); th.add_argument("channel"); th.add_argument("number")
+    th.add_argument("--text", action="append", help="your own thumbnail text (repeat up to 3 times)")
+    th.add_argument("--from-video", action="store_true", help="use a picture from the video, not AI")
+    th.set_defaults(fn=cmd_thumbnail)
     asm = sub.add_parser("assemble"); asm.add_argument("channel"); asm.add_argument("number")
     asm.add_argument("--no-shorts", action="store_true")
     asm.set_defaults(fn=cmd_assemble)
