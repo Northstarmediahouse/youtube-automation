@@ -13,6 +13,6 @@
 | Dec 24-26 | Buffer; brand kit | Pick names | |
 | Dec 27-29 | 10 launch scripts | Review scripts | |
 | Dec 30-Jan 3 | Render 10 long + 30 Shorts | Spot-check | |
-| Jan 4-5 | Thumbnails, metadata, 30-day calendar | Approve thumbnails | |
+| Jan 4-5 | Thumbnails, metadata, 30-day calendar | Approve thumbnails | Calendar built (Dec 11): docs/CALENDAR.md, 28 video folders created |
 | Jan 6-8 | Schedule uploads; QA | Upload channel art | |
 | Jan 9-10 | Buffer; first video live | | |

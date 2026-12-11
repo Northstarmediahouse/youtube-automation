@@ -196,3 +196,16 @@ def test_private_test_upload_before_audit(ready):
     assert yt.calls[1] == ("thumb", "vid1")
     m = video.read_meta(d)
     assert m["status"] == "thumbnail" and m["upload"]["thumbnail"] == "B.jpg"
+
+
+def test_uses_planned_short_dates(ready):
+    ch, d = ready
+    day = lambda n: f"{future(n)}T15:00:00Z"
+    m = video.read_meta(d)
+    m.update(publish_at=day(10), shorts_publish_at=[day(12), day(15), day(16)])
+    video.write_meta(d, m)
+    ch.cfg["upload"]["api_audited"] = True
+    yt = FakeYT("@quietwealthnsmh")
+    up.run(ch, d, yt=yt)
+    times = [c[2]["status"].get("publishAt") for c in yt.calls if c[0] == "video"]
+    assert times == [day(10), day(12), day(15)]

@@ -1,0 +1,110 @@
+# Chronicles of MotherLand: first 30 days (Jan 10 - Feb 8, 2027)
+# Launch day: 2 videos. Then Monday, Wednesday, Friday at 17:00 UTC.
+# Edit freely, then: python -m pipeline calendar        (rewrites docs/CALENDAR.md)
+#                    python -m pipeline calendar --create african-history   (makes the video folders)
+# These are planned topics, not facts: every script still goes through research, fact-check
+# and your review. accuracy notes flag what the fact-check must settle.
+videos:
+  - date: 2027-01-10
+    launch: true
+    pillar: heroes_and_rulers
+    title: "The Richest Man Who Ever Lived Crashed an Economy"
+    topic: "Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo"
+    angle: "One journey, so much gold that Cairo's gold market was still down years later"
+    hook: "In 1324, a king walked into Cairo with so much gold that the city's money stopped making sense."
+    accuracy: "'Richest ever' cannot be measured: say 'often called'. Cairo gold effect is from al-Umari; give his account as the source."
+  - date: 2027-01-10
+    launch: true
+    pillar: empires_and_kingdoms
+    title: "The Stone City They Said Africans Couldn't Build"
+    topic: "Great Zimbabwe, who built it, and how colonial Rhodesia denied its African origins"
+    angle: "A medieval African city, and a century-long cover-up of who built it"
+    hook: "For decades, a government made it a crime of silence to say who built this city."
+    accuracy: "Check the Rhodesian censorship claims and Caton-Thompson's 1929 findings; avoid overstating 'crime'."
+  - date: 2027-01-13
+    launch: true
+    pillar: heroes_and_rulers
+    title: "The Queen Who Outplayed Portugal for 40 Years"
+    topic: "Queen Nzinga of Ndongo and Matamba and her diplomacy and wars against Portugal"
+    angle: "A ruler who used diplomacy, alliances and war to hold off an empire for decades"
+    hook: "When the Portuguese offered her no chair, she sat on a servant's back, and the talks began on her terms."
+    accuracy: "The chair story is from later accounts; present it as the famous story. Check reign dates."
+  - date: 2027-01-15
+    launch: true
+    pillar: food_origins
+    title: "The Lost Empire Behind Jollof Rice"
+    topic: "The origins of jollof rice in the Wolof (Jolof) Empire of Senegal and how it spread across West Africa"
+    angle: "Everyone argues over whose jollof is best; almost nobody knows the empire it is named after"
+    hook: "Nigeria and Ghana argue about it every year. But jollof's real home is an empire most people have never heard of."
+    accuracy: "Link to thieboudienne and the Jolof Empire; rice and tomato arrived at different times, check dates."
+  - date: 2027-01-18
+    launch: true
+    pillar: folklore_and_myth
+    title: "How a Spider Became Africa's Greatest Trickster"
+    topic: "Anansi the spider in Akan folklore and how his stories crossed the Atlantic to the Caribbean and the Americas"
+    angle: "A trickster who carried a people's stories through slavery and survived"
+    hook: "He owns every story in the world. He stole them from the sky god himself."
+    accuracy: "Name the Akan/Asante origin; Caribbean names (Anansi, Nancy, Aunt Nancy) need sources."
+  - date: 2027-01-20
+    pillar: empires_and_kingdoms
+    title: "When Kush Ruled Egypt"
+    topic: "The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa)"
+    angle: "The African kingdom south of Egypt that conquered it and ruled as pharaohs"
+    hook: "Around 730 BC, an army from the south marched up the Nile and took the throne of Egypt."
+    accuracy: "Dates for Piye's conquest vary by source; give a range."
+  - date: 2027-01-22
+    pillar: music_and_instruments
+    title: "The Drum That Could Talk"
+    topic: "The West African talking drum and how it imitates tonal languages to carry messages"
+    angle: "Not rhythm: speech. How a drum copies the tones of Yoruba and Akan"
+    hook: "Long before telephones, a village could hear a message from miles away, spoken by a drum."
+    accuracy: "Explain tonal languages simply; check distance claims."
+  - date: 2027-01-25
+    pillar: heroes_and_rulers
+    title: "The Queen Mother Who Went to War for the Golden Stool"
+    topic: "Yaa Asantewaa and the 1900 War of the Golden Stool against the British"
+    angle: "When the British governor demanded to sit on the Golden Stool, a queen mother raised an army"
+    hook: "In 1900, a British governor asked to sit on a stool. It started a war."
+    accuracy: "Quote of her speech is from oral tradition; say so."
+  - date: 2027-01-27
+    pillar: traditions
+    title: "The Librarians Who Smuggled Timbuktu's Manuscripts to Safety"
+    topic: "Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts from occupied Timbuktu"
+    angle: "Centuries of African scholarship, saved by librarians with footlockers and courage"
+    hook: "In 2012, armed men took Timbuktu. Librarians began moving hundreds of thousands of manuscripts out, in secret."
+    accuracy: "Counts of manuscripts vary (about 350,000+ claimed); give the source of any number."
+  - date: 2027-01-29
+    pillar: traditions
+    title: "The Churches Carved Down Into Solid Rock"
+    topic: "The rock-hewn churches of Lalibela, Ethiopia, and King Lalibela's 'New Jerusalem'"
+    angle: "Eleven churches cut downward out of a single rock, still in use 800 years later"
+    hook: "These churches weren't built. They were carved, downward, out of the ground."
+    accuracy: "Construction dates and 'built by angels' legend: present legend as legend."
+  - date: 2027-02-01
+    pillar: empires_and_kingdoms
+    title: "The Benin Bronzes: Taken in 1897, Fought Over Today"
+    topic: "The Kingdom of Benin's bronze and brass art, the 1897 British punitive expedition, and the return debate"
+    angle: "Masterpieces of a royal court, their removal, and the slow fight to bring them home (Black History Month opener)"
+    hook: "In 1897, British soldiers carried away thousands of works of art. Some are only now going home."
+    accuracy: "Benin City is in Nigeria, not the Republic of Benin; returns status changes often, check latest."
+  - date: 2027-02-03
+    pillar: folklore_and_myth
+    title: "The Lion Prince Who Founded the Mali Empire"
+    topic: "The Epic of Sundiata Keita as told by griots, and the founding of the Mali Empire"
+    angle: "A boy who could not walk becomes the founder of an empire, and griots kept his story for 800 years"
+    hook: "He couldn't walk until he was seven. He grew up to found one of the greatest empires on Earth."
+    accuracy: "Epic versus history: separate what griots tell from what historians can date."
+  - date: 2027-02-05
+    pillar: food_origins
+    title: "Coffee's African Origin Story: Legend vs Evidence"
+    topic: "The Ethiopian origins of coffee, the Kaldi goat-herder legend, and what historians can actually show"
+    angle: "The goats story is everywhere. The evidence tells a different, better story"
+    hook: "Every coffee shop tells the story of the dancing goats. It's probably not true."
+    accuracy: "Kaldi legend first appears centuries later (1671 text); Yemen Sufi evidence for early drinking."
+  - date: 2027-02-08
+    pillar: empires_and_kingdoms
+    title: "Aksum: The African Empire That Minted Its Own Gold"
+    topic: "The Kingdom of Aksum: trade, giant stelae, gold coinage and early Christianity"
+    angle: "An African trading superpower that a 3rd-century writer ranked among the four great kingdoms of the world"
+    hook: "A Persian prophet once listed the four great powers of the world. One of them was in Africa."
+    accuracy: "The 'four kingdoms' list is attributed to Mani; cite carefully."

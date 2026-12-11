@@ -457,6 +457,9 @@ def run(channel: Channel, video_dir: Path, when: str | None = None, private: boo
         raise SystemExit(f"Publish time {iso(publish_at)} is in the past or under 15 minutes away.")
     shorts_data = data.get("shorts", []) if shorts else []
     when_iso, short_times = schedule(channel, publish_at, len(shorts_data))
+    planned = meta.get("shorts_publish_at") or []
+    if publish_at and not when and planned:                # dates from the calendar plan
+        short_times = (planned + short_times[len(planned):])[:len(shorts_data)]
     (video_dir / "upload" / "STUDIO.md").write_text(
         studio_md(channel, meta, video_dir, data, when_iso, short_times))
     problems = check_text(data)

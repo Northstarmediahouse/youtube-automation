@@ -15,6 +15,8 @@
                                  video + Shorts + thumbnail + captions to YouTube (resumable);
                                  always writes upload/STUDIO.md for uploading by hand
   youtube-login <channel> [--no-browser]   sign in to the channel (run on your own computer)
+  calendar [--create <channel>|all]   30-day plan: progress + deadlines, writes docs/CALENDAR.md;
+                                 --create makes video folders (with publish dates) from the plan
   voices                         list ElevenLabs voices on your account
   voice-samples <channel> <voice_id> [...]    same passage in each voice, to compare
 """
@@ -223,6 +225,25 @@ def cmd_youtube_login(a):
     print(f"Cloud sessions: put that file's contents in the {upload.token_env(ch)} environment variable.")
 
 
+def cmd_calendar(a):
+    from datetime import date
+    from . import plan
+    chans = all_channels()
+    if a.create:
+        for ch in (chans if a.create == "all" else [load_channel(a.create)]):
+            for d in plan.create(ch):
+                print(f"Created {ch.id}/{d.name}")
+    print(f"Wrote {plan.write_doc(chans).relative_to(plan.ROOT)}")
+    today = date.today()
+    for ch in chans:
+        print(f"[{ch.cfg.get('name')}]")
+        for r in plan.status_rows(ch, today):
+            i = r["item"]
+            nxt = f"next: {r['next'][0]} by {r['next'][1]:%b %d}" if r["next"] else "done"
+            flag = "  <-- LATE" if r["late"] else ""
+            print(f"  {i['date']:%a %b %d}  {i['title'][:48]:<48} {r['status']:<11} {nxt}{flag}")
+
+
 def cmd_pick(a):
     from .stages import research
     for d in research.pick(load_channel(a.channel), a.numbers):
@@ -276,6 +297,9 @@ def main():
     yl = sub.add_parser("youtube-login"); yl.add_argument("channel")
     yl.add_argument("--no-browser", action="store_true", help="print the sign-in link instead of opening it")
     yl.set_defaults(fn=cmd_youtube_login)
+    cal = sub.add_parser("calendar")
+    cal.add_argument("--create", metavar="CHANNEL", help="make video folders from the plan (or 'all')")
+    cal.set_defaults(fn=cmd_calendar)
     a = p.parse_args()
     a.fn(a)
 

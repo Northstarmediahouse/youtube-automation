@@ -1,0 +1,111 @@
+# Quiet Wealth: first 30 days (Jan 10 - Feb 8, 2027)
+# Launch day: 2 videos. Then Tuesday, Thursday, Saturday at 15:00 UTC
+# (the other days from Chronicles, so the shared YouTube quota covers one package a day).
+# Edit freely, then: python -m pipeline calendar        (rewrites docs/CALENDAR.md)
+#                    python -m pipeline calendar --create business-money-docs
+# Planned topics, not facts: every script goes through research, fact-check and your review.
+# Every video ends with a calm personal-finance takeaway; never advice to buy anything.
+videos:
+  - date: 2027-01-10
+    launch: true
+    pillar: company_collapses
+    title: "How Nokia Lost the Phone Market It Owned"
+    topic: "Nokia's fall from world's largest phone maker after the iPhone and Android"
+    angle: "They saw the smartphone coming. Here's why seeing it wasn't enough"
+    hook: "In 2007, one in every two smartphones sold on Earth was a Nokia. Six years later, it sold the phone business."
+    accuracy: "Market share figures vary by year and source (phones vs smartphones); cite each one."
+  - date: 2027-01-10
+    launch: true
+    pillar: comeback_stories
+    title: "How LEGO Came Back From the Edge of Bankruptcy"
+    topic: "LEGO's 2003-2004 crisis and turnaround under Jorgen Vig Knudstorp"
+    angle: "The toy company that nearly drowned in its own ideas, and saved itself by doing less"
+    hook: "In 2003, the world's favourite toy company was losing money on almost everything it made."
+    accuracy: "Loss figures and the 'months from bankruptcy' claim need sources."
+  - date: 2027-01-12
+    launch: true
+    pillar: wild_deals
+    title: "Blockbuster Could Have Bought Netflix for $50 Million"
+    topic: "The 2000 meeting where Netflix offered itself to Blockbuster, and what happened next"
+    angle: "The meeting both sides remember, and why saying no made sense at the time"
+    hook: "In 2000, two founders flew to Dallas to sell their company for $50 million. They were laughed out of the room."
+    accuracy: "The 'laughed' detail comes from Netflix founders' accounts; attribute it."
+  - date: 2027-01-14
+    launch: true
+    pillar: scams_and_bubbles
+    title: "Even Isaac Newton Lost a Fortune in This Bubble"
+    topic: "The South Sea Bubble of 1720 and Isaac Newton's losses"
+    angle: "The smartest man in England, the hottest stock in London, and the oldest lesson in investing"
+    hook: "He worked out the laws of gravity. He could not work out when to sell."
+    accuracy: "Newton's loss (often 20,000 pounds) and the 'madness of people' quote are traditionally attributed; say so."
+  - date: 2027-01-16
+    launch: true
+    pillar: diaspora_money
+    title: "How M-Pesa Put a Bank in Every Pocket in Kenya"
+    topic: "M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending money"
+    angle: "A phone-credit transfer service that became the bank for millions who never had one"
+    hook: "In 2007, most Kenyans didn't have a bank account. Within a few years, most of them had something better."
+    accuracy: "Adoption and poverty-reduction figures: cite the study (Suri and Jack, 2016)."
+  - date: 2027-01-19
+    pillar: company_collapses
+    title: "Kodak Invented the Digital Camera. Then It Killed Them."
+    topic: "Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy"
+    angle: "They built the future in their own lab and protected the past instead"
+    hook: "In 1975, a Kodak engineer built the first digital camera. His bosses asked him not to talk about it."
+    accuracy: "Steve Sasson's account of management reaction: attribute it."
+  - date: 2027-01-21
+    pillar: billionaire_origins
+    title: "How Aliko Dangote Built Africa's Biggest Fortune"
+    topic: "Aliko Dangote's path from trading commodities to cement, sugar and a refinery"
+    angle: "Not luck: a decades-long bet on making things Nigeria used to import"
+    hook: "He started by trading cement. Then he decided to make it instead."
+    accuracy: "Net worth changes; use 'one of' and date any figure. Avoid unproven allegations."
+  - date: 2027-01-23
+    pillar: scams_and_bubbles
+    title: "How Enron Hid Billions in Plain Sight"
+    topic: "Enron's accounting fraud, special purpose entities and 2001 collapse"
+    angle: "America's 'most innovative company' and the accounting tricks behind it"
+    hook: "Fortune called it America's most innovative company six years in a row. It was hiding billions in debt."
+    accuracy: "Stick to court findings and convictions; name people only as the record does."
+  - date: 2027-01-26
+    pillar: comeback_stories
+    title: "From Bankruptcy to $4 Billion: The Marvel Comeback"
+    topic: "Marvel's 1996 bankruptcy, selling film rights, making its own films, and the 2009 Disney deal"
+    angle: "A comic company that sold its best characters to survive, then bet on the ones it had left"
+    hook: "In 1996, Marvel was bankrupt. Thirteen years later, Disney paid four billion dollars for it."
+    accuracy: "Check the 2005 film-financing deal and the 4 billion figure."
+  - date: 2027-01-28
+    pillar: company_collapses
+    title: "It Wasn't Amazon That Killed Toys R Us"
+    topic: "The 2005 leveraged buyout of Toys R Us and how debt led to its 2017-2018 bankruptcy"
+    angle: "The debt it was loaded with mattered more than online shopping"
+    hook: "When Toys R Us closed, everyone blamed Amazon. The bigger problem was a loan."
+    accuracy: "Annual interest figure (about 400 million) needs a source; Amazon deal history too."
+  - date: 2027-01-30
+    pillar: scams_and_bubbles
+    title: "Tulip Mania: The Bubble That Wasn't What You Heard"
+    topic: "Dutch tulip mania of 1636-1637 and what modern historians found about it"
+    angle: "The most famous bubble in history may be mostly myth, and that's the lesson"
+    hook: "A single tulip bulb for the price of a house. That's the story. The records say something else."
+    accuracy: "Use Anne Goldgar's research; separate pamphlet legends from archival evidence."
+  - date: 2027-02-02
+    pillar: wild_deals
+    title: "Warren Buffett's $200 Billion Mistake"
+    topic: "Buffett buying control of Berkshire Hathaway textile mill out of spite in the 1960s, and his own estimate of the cost"
+    angle: "The greatest investor alive calls the name of his company his worst decision"
+    hook: "Warren Buffett once bought a company because its boss annoyed him. He says it cost him two hundred billion dollars."
+    accuracy: "The 200 billion estimate is Buffett's own (2010 CNBC); attribute it."
+  - date: 2027-02-04
+    pillar: billionaire_origins
+    title: "How Sara Blakely Turned $5,000 Into Spanx"
+    topic: "Sara Blakely's founding of Spanx with her savings and no outside investors"
+    angle: "No investors, no business degree, and keeping 100 percent for 12 years"
+    hook: "She sold fax machines door to door. Then she cut the feet off her tights."
+    accuracy: "Check savings amount, the timeline and the 2021 Blackstone deal."
+  - date: 2027-02-06
+    pillar: diaspora_money
+    title: "Susu: The Savings Circle That Built Immigrant Wealth"
+    topic: "Rotating savings clubs (susu, esusu, tontine, partner hand) from West Africa and the Caribbean to the diaspora"
+    angle: "A savings system older than banks that still funds homes and businesses"
+    hook: "No bank, no interest, no paperwork. Just ten friends and a promise."
+    accuracy: "Names and origins of each tradition need sources; note the risks honestly."
