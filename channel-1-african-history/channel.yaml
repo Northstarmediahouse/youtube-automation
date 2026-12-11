@@ -35,6 +35,8 @@ upload:
   category_id: 27    # Education
   publish_times_utc: ["17:00"]
   altered_content_disclosure: auto   # true when AI imagery depicts realistic people/events
+  shorts_offsets_hours: [24, 48, 72]   # each Short goes out this long after the long video
+  api_audited: false   # true once YouTube's API audit passes (until then API uploads stay private)
 research:
   # Searched on YouTube for outlier videos (each search costs 100 quota units).
   seed_queries:

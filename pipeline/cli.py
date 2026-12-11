@@ -11,6 +11,10 @@
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
   thumbnail <channel> <NNN> [--text "..." x3] [--from-video]   3 thumbnail versions (A/B/C)
+  upload <channel> <NNN> [--at WHEN] [--private] [--prepare-only] [--refresh-text] [--thumb B]
+                                 video + Shorts + thumbnail + captions to YouTube (resumable);
+                                 always writes upload/STUDIO.md for uploading by hand
+  youtube-login <channel> [--no-browser]   sign in to the channel (run on your own computer)
   voices                         list ElevenLabs voices on your account
   voice-samples <channel> <voice_id> [...]    same passage in each voice, to compare
 """
@@ -43,7 +47,13 @@ def cmd_doctor(_):
         have = bool(env(key, required=False))
         print(f"  {'OK ' if have else '-- '} {key:<20} needed for: {', '.join(stages)}")
     cs = client_secret_path()
-    print(f"  {'OK ' if cs.exists() else '-- '} {'OAuth client':<20} needed for: upload ({cs.name})")
+    print(f"  {'OK ' if cs.exists() else '-- '} {'OAuth client':<20} needed for: youtube-login ({cs.name})")
+    from .stages import upload
+    for ch in all_channels():
+        signed = bool(env(upload.token_env(ch), required=False)) or upload.token_path(ch).exists()
+        audited = ch.cfg.get("upload", {}).get("api_audited")
+        print(f"  {'OK ' if signed else '-- '} {'YouTube sign-in':<20} {ch.id}"
+              f"{'' if audited else ' (API audit pending: launch uploads by hand via STUDIO.md)'}")
 
     print("Channels")
     for ch in all_channels():
@@ -174,6 +184,45 @@ def cmd_thumbnail(a):
     print(f"Compare at phone size: {d.name}/thumbnails/preview.jpg")
 
 
+def cmd_upload(a):
+    from .stages import upload
+    ch = load_channel(a.channel)
+    d = video.find_video(ch, a.number)
+    r = upload.run(ch, d, when=a.at, private=a.private, prepare_only=a.prepare_only,
+                   refresh_text=a.refresh_text, thumb=a.thumb, captions=not a.no_captions,
+                   shorts=not a.no_shorts)
+    for e in r["errors"]:
+        print(f"  note: {e}")
+    for p in r["problems"]:
+        print(f"  FIX: {p}")
+    print(f"Text: {d.name}/upload/youtube.yaml (edit freely)  |  By hand: {d.name}/upload/STUDIO.md")
+    print(f"Publish: {r['publish_at'] or 'private, not scheduled'}")
+    if r["problems"]:
+        raise SystemExit("Fix the lines marked FIX in youtube.yaml, then run upload again.")
+    if a.prepare_only:
+        return
+    m = video.read_meta(d)
+    up = m.get("upload") or {}
+    for f in r["uploaded"]:
+        print(f"  uploaded {f}")
+    if up.get("video_id"):
+        print(f"  Studio: https://studio.youtube.com/video/{up['video_id']}/edit")
+    for s in up.get("shorts", []):
+        print(f"  Short {s['file']}: https://studio.youtube.com/video/{s['video_id']}/edit  ({s['publish_at']})")
+    print(f"YouTube quota used this run: about {r['quota_used']} of 10,000 units/day (shared by both channels)")
+    if r["stopped"]:
+        raise SystemExit(r["stopped"])
+    print("Check in Studio: Test & compare thumbnails B and C, end screen, Shorts 'Related video'.")
+
+
+def cmd_youtube_login(a):
+    from .stages import upload
+    ch = load_channel(a.channel)
+    handle = upload.login(ch, open_browser=not a.no_browser)
+    print(f"Signed in as {handle}. Token saved to secrets/youtube_token_{ch.id}.json (keep it private).")
+    print(f"Cloud sessions: put that file's contents in the {upload.token_env(ch)} environment variable.")
+
+
 def cmd_pick(a):
     from .stages import research
     for d in research.pick(load_channel(a.channel), a.numbers):
@@ -215,6 +264,18 @@ def main():
     vi.set_defaults(fn=cmd_visuals)
     vs = sub.add_parser("voice-samples"); vs.add_argument("channel"); vs.add_argument("voice_ids", nargs="+")
     vs.set_defaults(fn=cmd_voice_samples)
+    up = sub.add_parser("upload"); up.add_argument("channel"); up.add_argument("number")
+    up.add_argument("--at", help="publish time, UTC: 2027-01-05 (channel's usual time) or '2027-01-05 17:00'")
+    up.add_argument("--private", action="store_true", help="upload private, no schedule (test)")
+    up.add_argument("--prepare-only", action="store_true", help="write youtube.yaml + STUDIO.md, upload nothing")
+    up.add_argument("--refresh-text", action="store_true", help="write youtube.yaml again (loses edits)")
+    up.add_argument("--thumb", choices=["A", "B", "C", "a", "b", "c"], help="thumbnail to set (default A)")
+    up.add_argument("--no-captions", action="store_true")
+    up.add_argument("--no-shorts", action="store_true")
+    up.set_defaults(fn=cmd_upload)
+    yl = sub.add_parser("youtube-login"); yl.add_argument("channel")
+    yl.add_argument("--no-browser", action="store_true", help="print the sign-in link instead of opening it")
+    yl.set_defaults(fn=cmd_youtube_login)
     a = p.parse_args()
     a.fn(a)
 
