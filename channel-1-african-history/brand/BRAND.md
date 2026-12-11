@@ -5,7 +5,9 @@ Colours: deep earth brown #2E1C10 · gold #E0A43A · parchment cream #F3E6CC
 Fonts: DejaVu Serif Bold (titles), Inter Bold (captions)
 
 ## Tagline (banner and channel header)
-Africa's stories, told the way they deserve.
+African Stories, Told The Way They Deserve.
+
+(As on the live banner, Dec 11. Use this wording everywhere.)
 
 Alternates:
 - The history they didn't teach you, told with respect.
@@ -73,4 +75,5 @@ Talking drum:
 
 - Profile picture: `logo/sankofa_profile_1024.png` (Sankofa bird, brown filled to the edges so YouTube's circle crop shows no white rim). `logo/sankofa_original.png` is the file as supplied.
 - Secondary mark: the "CM" monogram with mud-cloth border, for the video watermark and end screens (file still to be added here).
-- Banner: `banner_2560x1440.jpg` (Dec 11). Sankofa logo, "CHRONICLES OF / MOTHERLAND" in Cinzel (SIL Open Font License), tagline, Mon/Wed/Fri schedule, faint mud-cloth-style pattern outside the safe area. All text sits inside YouTube's 1546x423 safe area.
+- Live banner (Dec 11): your own design with the Sankofa logo, "Chronicles of MotherLand", the CM monogram and the tagline above.
+- Spare banner: `banner_2560x1440.jpg` (Dec 11, not in use; has the older tagline wording). Sankofa logo, "CHRONICLES OF / MOTHERLAND" in Cinzel (SIL Open Font License), tagline, Mon/Wed/Fri schedule, faint mud-cloth-style pattern outside the safe area. All text sits inside YouTube's 1546x423 safe area.
