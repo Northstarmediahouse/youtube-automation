@@ -3,6 +3,10 @@
     "scrcpy": {
       "command": "npx",
       "args": ["-y", "scrcpy-mcp@0.6.0"]
+    },
+    "manymotions-ai-video-editor": {
+      "type": "http",
+      "url": "https://manymotions.com/api/grok/ai-video-editor/mcp"
     }
   }
 }
