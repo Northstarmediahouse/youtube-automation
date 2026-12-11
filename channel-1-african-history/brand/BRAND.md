@@ -68,3 +68,8 @@ Talking drum:
   darker band across the centre for text, no text
   Overlay (centre): "CHRONICLES OF MOTHERLAND" in DejaVu Serif Bold, cream; tagline below in gold;
   "New documentaries Mon · Wed · Fri" small, right side.
+
+## Chosen logo (Dec 11)
+
+- Profile picture: `logo/sankofa_profile_1024.png` (Sankofa bird, brown filled to the edges so YouTube's circle crop shows no white rim). `logo/sankofa_original.png` is the file as supplied.
+- Secondary mark: the "CM" monogram with mud-cloth border, for the video watermark and end screens (file still to be added here).
