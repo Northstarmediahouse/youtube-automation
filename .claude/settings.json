@@ -5,9 +5,16 @@
         "source": "github",
         "repo": "iksnerd/adb-mcp"
       }
+    },
+    "videodb-skills": {
+      "source": {
+        "source": "github",
+        "repo": "video-db/skills"
+      }
     }
   },
   "enabledPlugins": {
-    "adb-mcp@adb-mcp": true
+    "adb-mcp@adb-mcp": true,
+    "videodb@videodb-skills": true
   }
 }
