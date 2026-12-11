@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "adb-mcp": {
+      "source": {
+        "source": "github",
+        "repo": "iksnerd/adb-mcp"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "adb-mcp@adb-mcp": true
+  }
+}
