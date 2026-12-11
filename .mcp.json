@@ -2,11 +2,18 @@
   "mcpServers": {
     "scrcpy": {
       "command": "npx",
-      "args": ["-y", "scrcpy-mcp@0.6.0"]
+      "args": [
+        "-y",
+        "scrcpy-mcp@0.6.0"
+      ]
     },
     "manymotions-ai-video-editor": {
       "type": "http",
       "url": "https://manymotions.com/api/grok/ai-video-editor/mcp"
+    },
+    "riverside": {
+      "type": "http",
+      "url": "https://mcp.riverside.com/mcp"
     }
   }
 }
