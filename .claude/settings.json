@@ -11,10 +11,17 @@
         "source": "github",
         "repo": "video-db/skills"
       }
+    },
+    "mosaic-skills": {
+      "source": {
+        "source": "github",
+        "repo": "mosaic-ai-labs/skills"
+      }
     }
   },
   "enabledPlugins": {
     "adb-mcp@adb-mcp": true,
-    "videodb@videodb-skills": true
+    "videodb@videodb-skills": true,
+    "mosaic-video-editor@mosaic-skills": true
   }
 }
