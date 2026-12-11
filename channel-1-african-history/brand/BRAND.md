@@ -73,3 +73,4 @@ Talking drum:
 
 - Profile picture: `logo/sankofa_profile_1024.png` (Sankofa bird, brown filled to the edges so YouTube's circle crop shows no white rim). `logo/sankofa_original.png` is the file as supplied.
 - Secondary mark: the "CM" monogram with mud-cloth border, for the video watermark and end screens (file still to be added here).
+- Banner: `banner_2560x1440.jpg` (Dec 11). Sankofa logo, "CHRONICLES OF / MOTHERLAND" in Cinzel (SIL Open Font License), tagline, Mon/Wed/Fri schedule, faint mud-cloth-style pattern outside the safe area. All text sits inside YouTube's 1546x423 safe area.
