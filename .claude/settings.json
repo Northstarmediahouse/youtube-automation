@@ -23,12 +23,33 @@
         "source": "github",
         "repo": "megascenes-app/claude-plugins"
       }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
+    },
+    "gsap-skills": {
+      "source": {
+        "source": "github",
+        "repo": "greensock/gsap-skills"
+      }
+    },
+    "mcp-for-blender": {
+      "source": {
+        "source": "github",
+        "repo": "ahujasid/blender-mcp"
+      }
     }
   },
   "enabledPlugins": {
     "adb-mcp@adb-mcp": true,
     "videodb@videodb-skills": true,
     "mosaic-video-editor@mosaic-skills": true,
-    "video-merger@megascenes": true
+    "video-merger@megascenes": true,
+    "hyperframes@hyperframes": true,
+    "gsap-skills@gsap-skills": true,
+    "mcp-for-blender@mcp-for-blender": true
   }
 }
