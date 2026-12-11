@@ -17,11 +17,18 @@
         "source": "github",
         "repo": "mosaic-ai-labs/skills"
       }
+    },
+    "megascenes": {
+      "source": {
+        "source": "github",
+        "repo": "megascenes-app/claude-plugins"
+      }
     }
   },
   "enabledPlugins": {
     "adb-mcp@adb-mcp": true,
     "videodb@videodb-skills": true,
-    "mosaic-video-editor@mosaic-skills": true
+    "mosaic-video-editor@mosaic-skills": true,
+    "video-merger@megascenes": true
   }
 }
