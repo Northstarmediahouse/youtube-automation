@@ -20,11 +20,11 @@ style:
   tone: calm, confident, story-driven; measured narrator, never hype; numbers on screen; no hype or guaranteed-returns claims
   visuals_priority: [pexels, wikimedia_commons, ai_image]
   music_mood: warm minimal piano and soft ambient pads, understated
-  ai_image_style: "Cinematic minimal editorial illustration, deep navy and warm gold palette, soft light, no text, no logos, no recognisable real people"
+  ai_image_style: "Cinematic minimal editorial illustration, black and warm gold palette, dark backgrounds, soft light, no text, no logos, no recognisable real people"
   ai_image_model: gpt-image-1
   captions: {font: Inter, font_file: Inter-Bold.otf, max_words_per_line: 6}
   title_font_file: Inter-Bold.otf   # big on-screen numbers and text cards
-  colors: {background: "#12304D", accent: "#C9A45C", text: "#FFFFFF"}
+  colors: {background: "#0D0D0C", accent: "#E5B969", text: "#FFFFFF"}
   music_volume: 0.22        # under the voice; ducks further while the narrator speaks
   render_preset: medium     # x264 speed/quality; 'veryfast' for quick drafts
 fact_check:
