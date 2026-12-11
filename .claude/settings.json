@@ -41,6 +41,12 @@
         "source": "github",
         "repo": "ahujasid/blender-mcp"
       }
+    },
+    "aries-spring": {
+      "source": {
+        "source": "github",
+        "repo": "Aries-Spring/motion-reel"
+      }
     }
   },
   "enabledPlugins": {
@@ -50,6 +56,7 @@
     "video-merger@megascenes": true,
     "hyperframes@hyperframes": true,
     "gsap-skills@gsap-skills": true,
-    "mcp-for-blender@mcp-for-blender": true
+    "mcp-for-blender@mcp-for-blender": true,
+    "motion-reel@aries-spring": true
   }
 }
