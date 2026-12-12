@@ -16,3 +16,11 @@ __pycache__/
 */music/*.mp3
 */music/*.wav
 .pytest_cache/
+
+# Other projects: big media files stay out of git (keep backups in cloud storage)
+backyard-orbiters/media/*
+!backyard-orbiters/media/.gitkeep
+mosaic-moments/media/*
+!mosaic-moments/media/.gitkeep
+big-chocolate-papi/media/*
+!big-chocolate-papi/media/.gitkeep
