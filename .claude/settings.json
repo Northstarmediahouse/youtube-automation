@@ -57,6 +57,7 @@
     "hyperframes@hyperframes": true,
     "gsap-skills@gsap-skills": true,
     "mcp-for-blender@mcp-for-blender": true,
-    "motion-reel@aries-spring": true
+    "motion-reel@aries-spring": true,
+    "motion-reel-voice@aries-spring": true
   }
 }
