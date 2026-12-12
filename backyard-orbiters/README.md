@@ -11,7 +11,8 @@
 | Format (videos, Shorts/Reels, series, posts, images...) | Animated episodes, Season One. Episode length and animation style TBD |
 | Platforms (YouTube, Instagram, TikTok...) | YouTube |
 | Handle(s) | TBD |
-| Who is it for? | Kids (exact age range TBD) |
+| Who is it for? | Kids aged 4-8 |
+| Main characters | Kids (names, number and personalities TBD) |
 | How often do you publish? | TBD |
 | Monthly budget for tools | TBD |
 | Current status | Not started |
