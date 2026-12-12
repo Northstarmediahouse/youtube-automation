@@ -8,6 +8,10 @@ __pycache__/
 */videos/*/audio/
 */videos/*/assets/
 */videos/*/render/
+# Hand-made clips: the video files stay out, clips.csv (licence record) and CLIPS_TODO.md stay in
+*/videos/*/clips/*.mp4
+*/videos/*/clips/*.mov
+*/videos/*/clips/*.webm
 */shorts/*.mp4
 */music/*.mp3
 */music/*.wav

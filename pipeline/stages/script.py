@@ -19,7 +19,7 @@ WPM = 145  # narration speed used to size scripts
 VISUAL = {
     "type": "object",
     "properties": {
-        "kind": {"type": "string", "enum": ["archival", "stock", "ai", "map", "text"]},
+        "kind": {"type": "string", "enum": ["archival", "stock", "ai", "clip", "map", "text"]},
         "query": {"type": "string"},
         "on_screen": {"type": "string"},
     },
@@ -100,7 +100,9 @@ Rules for every beat:
 - visuals: 1-3 cues per beat. kind = archival (real historical images, maps, artefacts,
   photos: query is what to search on Wikimedia Commons), stock (modern footage: query for
   Pexels), ai (a scene no real image exists for: query is an image prompt, no real living
-  people's faces), map (a place to show), text (a number or quote shown big).
+  people's faces), clip (a moving scene no camera filmed, made by hand in a video tool: use
+  for at most 3 key moments per video; query is a video prompt, no real living people's
+  faces), map (a place to show), text (a number or quote shown big).
   on_screen is a short caption (max 6 words) or "" for none.
 Also write 3 Shorts (each 110-140 words, 45-55 seconds), each a self-contained moment from
 the story with its own 1-sentence hook and a last line that points to the full video.
