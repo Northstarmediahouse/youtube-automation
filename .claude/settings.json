@@ -53,6 +53,12 @@
         "source": "github",
         "repo": "fonthound/fonthound-ai"
       }
+    },
+    "contentskills": {
+      "source": {
+        "source": "github",
+        "repo": "blotato/contentskills"
+      }
     }
   },
   "enabledPlugins": {
@@ -65,6 +71,7 @@
     "mcp-for-blender@mcp-for-blender": true,
     "motion-reel@aries-spring": true,
     "motion-reel-voice@aries-spring": true,
-    "fonthound@fonthound": true
+    "fonthound@fonthound": true,
+    "contentskills@contentskills": true
   }
 }
