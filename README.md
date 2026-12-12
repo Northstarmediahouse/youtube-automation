@@ -6,6 +6,16 @@
 | `channel-2-business-money-docs/` | Business & money documentaries | Long-form, 10-15 min, plus 3 Shorts each |
 | `pipeline/` | Shared engine for both channels | Python 3.11+ |
 
+## Other projects
+These have their own folders but are not part of the video pipeline yet. Each folder's
+README holds a short project brief to fill in.
+
+| Folder | Project |
+|---|---|
+| `backyard-orbiters/` | Backyard Orbiters (Season One) |
+| `mosaic-moments/` | Mosaic Moments |
+| `big-chocolate-papi/` | @Big_Chocolate_Papi (social and content brand) |
+
 Launch deadline: **Jan 10, 11:59 PM**. Plan: `docs/ROADMAP.md`.
 
 ## Quick start
