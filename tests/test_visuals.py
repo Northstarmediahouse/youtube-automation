@@ -71,7 +71,8 @@ def test_run_dedupes_logs_licences_and_falls_back(voiced, monkeypatch):
     assert shots["shorts"][0][0]["asset"]["id"] == "id1"
     assert shots["long"][2]["asset"]["source"] == "ai"    # stock failed -> AI
     assert shots["long"][2]["asset"]["fell_back_to_ai"]
-    assert r == {"shots": 4, "missing": 0, "ai_made": 1, "errors": 2}
+    assert r == {"shots": 4, "missing": 0, "ai_made": 1, "errors": 2,
+                 "clips_used": 0, "clip_todo": 1, "clip_problems": 0}
     rows = list(csv.DictReader(open(d / "assets" / "licences.csv")))
     assert {row["file"] for row in rows} == {s["asset"]["file"] for s in shots["long"]}
     assert "via Wikimedia Commons" in (d / "assets" / "credits.txt").read_text()
@@ -101,3 +102,117 @@ def test_missing_shot_keeps_status(voiced, monkeypatch):
     assert r["missing"] == 4
     assert video.read_meta(d)["status"] == "voiced"
     assert "Missing" in (d / "assets" / "REVIEW.md").read_text()
+
+
+def add_clip(d, query, kind="stock", row=None, data=b"clip"):
+    """Save a hand-made clip under the name CLIPS_TODO.md gives, with its clips.csv row."""
+    clips = d / "clips"
+    clips.mkdir(exist_ok=True)
+    name = vi.clip_name(query, vi.shot_key(kind, query))
+    (clips / name).write_bytes(data)
+    full = {"file": name, "tool": "Google Flow", "plan": "Free", "commercial_use": "yes",
+            "made_on": "2026-12-12", "prompt": "camels crossing dunes at dusk", "notes": ""}
+    if row is not None:
+        full.update(row)
+    sheet = clips / "clips.csv"
+    new = not sheet.exists()
+    with open(sheet, "a", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=vi.CLIP_COLUMNS)
+        if new:
+            w.writeheader()
+        w.writerow(full)
+    return name
+
+
+def no_stock(monkeypatch):
+    monkeypatch.setattr(sources, "pexels_videos", lambda q, **k: [])
+    monkeypatch.setattr(sources, "pexels_photos", lambda q, **k: [])
+    monkeypatch.setattr(sources, "ai_image", lambda p, m="": b"ai")
+
+
+def test_todo_lists_ai_stills_and_creates_sheet(voiced, monkeypatch):
+    ch, d = voiced
+    no_stock(monkeypatch)
+    r = vi.run(ch, d)
+    assert r["clip_todo"] == 1
+    todo = (d / "clips" / "CLIPS_TODO.md").read_text()
+    assert vi.clip_name("desert caravan", vi.shot_key("stock", "desert caravan")) in todo
+    assert "desert caravan" in todo and "commercial_use" in todo
+    assert (d / "clips" / "clips.csv").read_text().strip() == ",".join(vi.CLIP_COLUMNS)
+
+
+def test_hand_clip_replaces_ai_still_and_is_logged(voiced, monkeypatch):
+    ch, d = voiced
+    no_stock(monkeypatch)
+    vi.run(ch, d)                                         # first run: AI still for the stock cue
+    name = add_clip(d, "desert caravan")
+    m = video.read_meta(d); m["status"] = "voiced"; video.write_meta(d, m)
+    r = vi.run(ch, d)
+    shot = json.loads((d / "assets" / "shots.json").read_text())["long"][2]
+    a = shot["asset"]
+    assert a["source"] == "hand_clip" and a["media_type"] == "video" and not a["fell_back_to_ai"]
+    assert (d / "assets" / a["file"]).read_bytes() == b"clip"
+    assert r["clips_used"] == 1 and r["clip_todo"] == 0
+    row = next(x for x in csv.DictReader(open(d / "assets" / "licences.csv")) if x["file"] == a["file"])
+    assert "Google Flow" in row["licence"] and "Free plan" in row["licence"]
+    assert video.read_meta(d)["ai_imagery_realistic"] is True
+    assert name not in (d / "clips" / "CLIPS_TODO.md").read_text()
+
+
+@pytest.mark.parametrize("row,problem", [
+    ({"commercial_use": "no"}, "commercial_use"),
+    ({"tool": ""}, "fill in tool"),
+])
+def test_clip_without_paperwork_is_not_used(voiced, monkeypatch, row, problem):
+    ch, d = voiced
+    no_stock(monkeypatch)
+    add_clip(d, "desert caravan", row=row)
+    r = vi.run(ch, d)
+    shot = json.loads((d / "assets" / "shots.json").read_text())["long"][2]
+    assert shot["asset"]["source"] == "ai"
+    assert r["clips_used"] == 0 and r["clip_problems"] == 1
+    assert problem in (d / "assets" / "REVIEW.md").read_text()
+    assert problem in (d / "clips" / "CLIPS_TODO.md").read_text()
+
+
+def test_clip_without_row_or_code_is_flagged(voiced, monkeypatch):
+    ch, d = voiced
+    no_stock(monkeypatch)
+    (d / "clips").mkdir()
+    (d / "clips" / "my-clip.mp4").write_bytes(b"x")
+    (d / "clips" / ("caravan-" + vi.shot_key("stock", "desert caravan") + ".mp4")).write_bytes(b"x")
+    r = vi.run(ch, d)
+    todo = (d / "clips" / "CLIPS_TODO.md").read_text()
+    assert r["clip_problems"] == 2 and r["clips_used"] == 0
+    assert "does not end in a shot code" in todo and "no row in clips.csv" in todo
+
+
+def test_removing_clip_row_stops_using_cached_clip(voiced, monkeypatch):
+    ch, d = voiced
+    no_stock(monkeypatch)
+    add_clip(d, "desert caravan")
+    assert vi.run(ch, d)["clips_used"] == 1
+    (d / "clips" / "clips.csv").write_text(",".join(vi.CLIP_COLUMNS) + "\n")
+    m = video.read_meta(d); m["status"] = "voiced"; video.write_meta(d, m)
+    r = vi.run(ch, d)
+    shot = json.loads((d / "assets" / "shots.json").read_text())["long"][2]
+    assert shot["asset"]["source"] == "ai" and r["clips_used"] == 0
+
+
+def test_clip_cue_falls_back_to_ai_until_made(voiced, monkeypatch):
+    ch, d = voiced
+    no_stock(monkeypatch)
+    tl = json.loads((d / "audio" / "timeline.json").read_text())
+    tl["beats"][1]["visuals"] = [{"kind": "clip", "query": "Mansa Musa's caravan crossing the Sahara",
+                                  "on_screen": ""}]
+    (d / "audio" / "timeline.json").write_text(json.dumps(tl))
+    vi.run(ch, d)
+    shots = json.loads((d / "assets" / "shots.json").read_text())["long"]
+    assert shots[2]["asset"]["source"] == "ai" and shots[2]["asset"]["fell_back_to_ai"]
+    todo = (d / "clips" / "CLIPS_TODO.md").read_text()
+    assert "(clip cue)" in todo and "Sahara" in todo
+    add_clip(d, "Mansa Musa's caravan crossing the Sahara", kind="clip")
+    m = video.read_meta(d); m["status"] = "voiced"; video.write_meta(d, m)
+    vi.run(ch, d)
+    shots = json.loads((d / "assets" / "shots.json").read_text())["long"]
+    assert shots[2]["asset"]["source"] == "hand_clip"

@@ -30,9 +30,19 @@ See `docs/COMPLIANCE.md` for the reason.
 | research | Topic mining, outliers, titles + hooks | ANTHROPIC, YOUTUBE |
 | script | Retention-structured script + sources | ANTHROPIC |
 | voice | Locked ElevenLabs voice per channel | ELEVENLABS (OPENAI backup) |
-| visuals | Wikimedia Commons / Pexels / AI images + licence log | PEXELS, OPENAI |
+| visuals | Wikimedia Commons / Pexels / AI images / hand-made clips + licence log | PEXELS, OPENAI |
 | assemble | FFmpeg: motion, music ducking, captions, -14 LUFS, Shorts | - |
 | thumbnail | AI art + text overlay | OPENAI |
 | upload | Metadata, chapters, schedule, AI-content disclosure | OAuth client |
 
-Heavy media (audio, assets, renders) is git-ignored; keep backups in cloud storage.
+## Hand-made AI clips (Google Flow and other free tools)
+Free web tools such as Google Flow (about 5 Veo clips a day on the free plan) have no API, so
+clips are made by hand. After the visuals stage, open `videos/NNN-*/clips/CLIPS_TODO.md`:
+it lists the shots worth a clip, the exact file name to save each as, and a prompt. Save the
+clip in that `clips/` folder, add its row to `clips/clips.csv` (tool, plan, date, prompt, and
+`commercial_use = yes` once you have checked the tool's terms allow monetised use on your
+plan), then run the visuals stage again. A clip without a complete row is not used. Clips are
+logged in `licences.csv` and turn on the AI-content disclosure at upload. Scripts can also ask
+for a clip with `> VISUAL: clip | prompt`; until you make it, that shot uses an AI image.
+
+Heavy media (audio, assets, renders, clip files) is git-ignored; keep backups in cloud storage.

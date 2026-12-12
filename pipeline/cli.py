@@ -159,6 +159,8 @@ def cmd_visuals(a):
     r = visuals.run(ch, d)
     print(f"{d.name}: {r['shots']} shots, {r['ai_made']} AI images made, "
           f"{r['missing']} missing, {r['errors']} source errors -> see assets/REVIEW.md")
+    print(f"  hand-made clips: {r['clips_used']} used, {r['clip_todo']} shots worth one, "
+          f"{r['clip_problems']} not usable yet -> see clips/CLIPS_TODO.md")
 
 
 def cmd_assemble(a):
