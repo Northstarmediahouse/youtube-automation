@@ -1,0 +1,769 @@
+[
+ {
+  "n": 1,
+  "a": 0,
+  "b": 5,
+  "slot": 5,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot01.mp4",
+  "trim": 0.0,
+  "avail": 5.144,
+  "lines": [
+   {
+    "c": "sebastian",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/sebastian_shot01.wav",
+    "off": 0.6,
+    "d": 3.14
+   }
+  ],
+  "dur": 5.0,
+  "fixed": true,
+  "start": 0
+ },
+ {
+  "n": 2,
+  "a": 5,
+  "b": 9,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot02.mp4",
+  "trim": 0.0,
+  "avail": 4.7628,
+  "lines": [],
+  "dur": 4.75,
+  "fixed": false,
+  "start": 5.0
+ },
+ {
+  "n": 3,
+  "a": 9,
+  "b": 13,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot03.mp4",
+  "trim": 0.0,
+  "avail": 4.321800360000001,
+  "lines": [],
+  "dur": 4.333333333333333,
+  "fixed": false,
+  "start": 9.75
+ },
+ {
+  "n": 4,
+  "a": 13,
+  "b": 16,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot04.mp4",
+  "trim": 0.0,
+  "avail": 4.7952,
+  "lines": [],
+  "dur": 4.708333333333333,
+  "fixed": false,
+  "start": 14.083333333333332
+ },
+ {
+  "n": 5,
+  "a": 16,
+  "b": 21,
+  "slot": 5,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls05.mp4",
+  "trim": 0.2,
+  "avail": 4.801667,
+  "lines": [
+   {
+    "c": "chol",
+    "path": "/home/user/adiang/episode1_audio/lines/chol_shot05.wav",
+    "off": 0.09999999999999998,
+    "d": 4.02
+   }
+  ],
+  "dur": 4.375,
+  "fixed": true,
+  "start": 18.791666666666664
+ },
+ {
+  "n": 6,
+  "a": 21,
+  "b": 25,
+  "slot": 4,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls06.mp4",
+  "trim": 0.2,
+  "avail": 3.801667,
+  "lines": [
+   {
+    "c": "maria",
+    "path": "/home/user/adiang/episode1_audio/lines/maria_shot06.wav",
+    "off": 0.09999999999999998,
+    "d": 4.78
+   }
+  ],
+  "dur": 3.7916666666666665,
+  "fixed": true,
+  "start": 23.166666666666664
+ },
+ {
+  "n": 7,
+  "a": 25,
+  "b": 27,
+  "slot": 2,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot07.mp4",
+  "trim": 0.0,
+  "avail": 4.321800360000001,
+  "lines": [],
+  "dur": 2.0,
+  "fixed": true,
+  "start": 26.958333333333332
+ },
+ {
+  "n": 8,
+  "a": 27,
+  "b": 30,
+  "slot": 3,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls08.mp4",
+  "trim": 0.2,
+  "avail": 2.8016669999999997,
+  "lines": [
+   {
+    "c": "chol",
+    "path": "/home/user/adiang/episode1_audio/lines/chol_shot08.wav",
+    "off": 0.09999999999999998,
+    "d": 2.44
+   }
+  ],
+  "dur": 2.7916666666666665,
+  "fixed": true,
+  "start": 28.958333333333332
+ },
+ {
+  "n": 9,
+  "a": 30,
+  "b": 35,
+  "slot": 5,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot09.mp4",
+  "trim": 0.0,
+  "avail": 5.5555200000000005,
+  "lines": [],
+  "dur": 5.541666666666667,
+  "fixed": false,
+  "start": 31.75
+ },
+ {
+  "n": 10,
+  "a": 35,
+  "b": 39,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot10.mp4",
+  "trim": 0.0,
+  "avail": 4.44,
+  "lines": [
+   {
+    "c": "kamau",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/kamau_shot10.wav",
+    "off": 0.1,
+    "d": 1.95
+   }
+  ],
+  "dur": 2.2916666666666665,
+  "fixed": true,
+  "start": 37.291666666666664
+ },
+ {
+  "n": 11,
+  "a": 39,
+  "b": 42,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot11.mp4",
+  "trim": 0.0,
+  "avail": 4.44,
+  "lines": [
+   {
+    "c": "anyiel",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/anyiel_shot11.wav",
+    "off": 0.1,
+    "d": 2.72
+   }
+  ],
+  "dur": 3.0833333333333335,
+  "fixed": true,
+  "start": 39.58333333333333
+ },
+ {
+  "n": 12,
+  "a": 42,
+  "b": 47,
+  "slot": 5,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot12.mp4",
+  "trim": 0.0,
+  "avail": 5.5555200000000005,
+  "lines": [],
+  "dur": 5.541666666666667,
+  "fixed": false,
+  "start": 42.666666666666664
+ },
+ {
+  "n": 13,
+  "a": 47,
+  "b": 53,
+  "slot": 6,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls13.mp4",
+  "trim": 0.2,
+  "avail": 5.801667,
+  "lines": [
+   {
+    "c": "maria",
+    "path": "/home/user/adiang/episode1_audio/lines/maria_shot13.wav",
+    "off": 0.09999999999999998,
+    "d": 5.39
+   }
+  ],
+  "dur": 5.75,
+  "fixed": true,
+  "start": 48.20833333333333
+ },
+ {
+  "n": 14,
+  "a": 53,
+  "b": 57,
+  "slot": 4,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls14.mp4",
+  "trim": 0.2,
+  "avail": 3.801667,
+  "lines": [
+   {
+    "c": "chol",
+    "path": "/home/user/adiang/episode1_audio/lines/chol_shot14.wav",
+    "off": 0.09999999999999998,
+    "d": 2.8
+   }
+  ],
+  "dur": 3.1666666666666665,
+  "fixed": true,
+  "start": 53.95833333333333
+ },
+ {
+  "n": 15,
+  "a": 57,
+  "b": 62,
+  "slot": 5,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot15.mp4",
+  "trim": 0.0,
+  "avail": 5.5555200000000005,
+  "lines": [],
+  "dur": 5.541666666666667,
+  "fixed": false,
+  "start": 57.12499999999999
+ },
+ {
+  "n": 16,
+  "a": 62,
+  "b": 65,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot16.mp4",
+  "trim": 0.0,
+  "avail": 4.44,
+  "lines": [
+   {
+    "c": "kamau",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/kamau_shot16.wav",
+    "off": 0.1,
+    "d": 0.69
+   }
+  ],
+  "dur": 1.25,
+  "fixed": true,
+  "start": 62.66666666666666
+ },
+ {
+  "n": 17,
+  "a": 65,
+  "b": 68,
+  "slot": 3,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls17.mp4",
+  "trim": 0.2,
+  "avail": 2.8016669999999997,
+  "lines": [
+   {
+    "c": "anyiel",
+    "path": "/home/user/adiang/episode1_audio/lines/anyiel_shot17.wav",
+    "off": 0.09999999999999998,
+    "d": 2.47
+   }
+  ],
+  "dur": 2.7916666666666665,
+  "fixed": true,
+  "start": 63.91666666666666
+ },
+ {
+  "n": 18,
+  "a": 68,
+  "b": 72,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot18.mp4",
+  "trim": 0.0,
+  "avail": 4.44,
+  "lines": [
+   {
+    "c": "chol",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/chol_shot18.wav",
+    "off": 0.1,
+    "d": 2.17
+   }
+  ],
+  "dur": 2.5,
+  "fixed": true,
+  "start": 66.70833333333333
+ },
+ {
+  "n": 19,
+  "a": 72,
+  "b": 75,
+  "slot": 3,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls19.mp4",
+  "trim": 0.2,
+  "avail": 2.8016669999999997,
+  "lines": [
+   {
+    "c": "sebastian",
+    "path": "/home/user/adiang/episode1_audio/lines/sebastian_shot19.wav",
+    "off": 0.09999999999999998,
+    "d": 2.24
+   }
+  ],
+  "dur": 2.5833333333333335,
+  "fixed": true,
+  "start": 69.20833333333333
+ },
+ {
+  "n": 20,
+  "a": 75,
+  "b": 79,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot20.mp4",
+  "trim": 0.0,
+  "avail": 4.7952,
+  "lines": [],
+  "dur": 4.791666666666667,
+  "fixed": false,
+  "start": 71.79166666666666
+ },
+ {
+  "n": 21,
+  "a": 79,
+  "b": 82,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot21.mp4",
+  "trim": 0.0,
+  "avail": 4.7628,
+  "lines": [],
+  "dur": 4.708333333333333,
+  "fixed": false,
+  "start": 76.58333333333333
+ },
+ {
+  "n": 22,
+  "a": 82,
+  "b": 86,
+  "slot": 4,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls22.mp4",
+  "trim": 0.2,
+  "avail": 3.801667,
+  "lines": [
+   {
+    "c": "chol",
+    "path": "/home/user/adiang/episode1_audio/lines/chol_shot22.wav",
+    "off": 0.09999999999999998,
+    "d": 3.54
+   }
+  ],
+  "dur": 3.7916666666666665,
+  "fixed": true,
+  "start": 81.29166666666666
+ },
+ {
+  "n": 23,
+  "a": 86,
+  "b": 89,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot23.mp4",
+  "trim": 0.0,
+  "avail": 4.7952,
+  "lines": [],
+  "dur": 4.708333333333333,
+  "fixed": false,
+  "start": 85.08333333333333
+ },
+ {
+  "n": 24,
+  "a": 89,
+  "b": 92,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot24.mp4",
+  "trim": 0.0,
+  "avail": 4.7628,
+  "lines": [],
+  "dur": 4.708333333333333,
+  "fixed": false,
+  "start": 89.79166666666666
+ },
+ {
+  "n": 25,
+  "a": 92,
+  "b": 95,
+  "slot": 3,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls25.mp4",
+  "trim": 0.2,
+  "avail": 2.8016669999999997,
+  "lines": [
+   {
+    "c": "kamau",
+    "path": "/home/user/adiang/episode1_audio/lines/kamau_shot25.wav",
+    "off": 0.09999999999999998,
+    "d": 1.74
+   }
+  ],
+  "dur": 2.0833333333333335,
+  "fixed": true,
+  "start": 94.49999999999999
+ },
+ {
+  "n": 26,
+  "a": 95,
+  "b": 98,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot26.mp4",
+  "trim": 0.0,
+  "avail": 4.44,
+  "lines": [
+   {
+    "c": "anyiel",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/anyiel_shot26.wav",
+    "off": 0.1,
+    "d": 1.39
+   }
+  ],
+  "dur": 1.75,
+  "fixed": true,
+  "start": 96.58333333333331
+ },
+ {
+  "n": 27,
+  "a": 98,
+  "b": 101,
+  "slot": 3,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls27.mp4",
+  "trim": 0.2,
+  "avail": 2.8016669999999997,
+  "lines": [
+   {
+    "c": "maria",
+    "path": "/home/user/adiang/episode1_audio/lines/maria_shot27.wav",
+    "off": 0.09999999999999998,
+    "d": 1.88
+   }
+  ],
+  "dur": 2.25,
+  "fixed": true,
+  "start": 98.33333333333331
+ },
+ {
+  "n": 28,
+  "a": 101,
+  "b": 105,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot28.mp4",
+  "trim": 0.0,
+  "avail": 4.321800360000001,
+  "lines": [],
+  "dur": 4.333333333333333,
+  "fixed": false,
+  "start": 100.58333333333331
+ },
+ {
+  "n": 29,
+  "a": 105,
+  "b": 108,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot29.mp4",
+  "trim": 0.0,
+  "avail": 4.7952,
+  "lines": [],
+  "dur": 4.708333333333333,
+  "fixed": false,
+  "start": 104.91666666666664
+ },
+ {
+  "n": 30,
+  "a": 108,
+  "b": 112,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot30.mp4",
+  "trim": 0.0,
+  "avail": 4.7952,
+  "lines": [],
+  "dur": 4.791666666666667,
+  "fixed": false,
+  "start": 109.62499999999997
+ },
+ {
+  "n": 31,
+  "a": 112,
+  "b": 114,
+  "slot": 2,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot31.mp4",
+  "trim": 0.0,
+  "avail": 4.7628,
+  "lines": [],
+  "dur": 2.0,
+  "fixed": true,
+  "start": 114.41666666666664
+ },
+ {
+  "n": 32,
+  "a": 114,
+  "b": 116,
+  "slot": 2,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot32.mp4",
+  "trim": 0.0,
+  "avail": 4.7952,
+  "lines": [],
+  "dur": 2.25,
+  "fixed": true,
+  "start": 116.41666666666664
+ },
+ {
+  "n": 33,
+  "a": 116,
+  "b": 120,
+  "slot": 4,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls33.mp4",
+  "trim": 0.2,
+  "avail": 3.801667,
+  "lines": [
+   {
+    "c": "anyiel",
+    "path": "/home/user/adiang/episode1_audio/lines/anyiel_shot33.wav",
+    "off": 0.09999999999999998,
+    "d": 1.99
+   }
+  ],
+  "dur": 2.3333333333333335,
+  "fixed": true,
+  "start": 118.66666666666664
+ },
+ {
+  "n": 34,
+  "a": 120,
+  "b": 125,
+  "slot": 5,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot34.mp4",
+  "trim": 0.0,
+  "avail": 5.5555200000000005,
+  "lines": [],
+  "dur": 5.541666666666667,
+  "fixed": false,
+  "start": 120.99999999999997
+ },
+ {
+  "n": 35,
+  "a": 125,
+  "b": 129,
+  "slot": 4,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot35.mp4",
+  "trim": 0.0,
+  "avail": 4.7952,
+  "lines": [],
+  "dur": 4.791666666666667,
+  "fixed": false,
+  "start": 126.54166666666664
+ },
+ {
+  "n": 36,
+  "a": 129,
+  "b": 135,
+  "slot": 6,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls36.mp4",
+  "trim": 0.2,
+  "avail": 5.801667,
+  "lines": [
+   {
+    "c": "chol",
+    "path": "/home/user/adiang/episode1_audio/lines/chol_shot36.wav",
+    "off": 0.09999999999999998,
+    "d": 2.54
+   }
+  ],
+  "dur": 2.875,
+  "fixed": true,
+  "start": 131.33333333333331
+ },
+ {
+  "n": 37,
+  "a": 135,
+  "b": 137,
+  "slot": 2,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls37.mp4",
+  "trim": 0.05,
+  "avail": 1.9516669999999998,
+  "lines": [
+   {
+    "c": "anyiel",
+    "path": "/home/user/adiang/episode1_audio/lines/anyiel_shot37.wav",
+    "off": 0.09999999999999999,
+    "d": 1.3
+   }
+  ],
+  "dur": 1.6666666666666667,
+  "fixed": true,
+  "start": 134.20833333333331
+ },
+ {
+  "n": 38,
+  "a": 137,
+  "b": 140,
+  "slot": 3,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls38.mp4",
+  "trim": 0.2,
+  "avail": 2.8016669999999997,
+  "lines": [
+   {
+    "c": "kamau",
+    "path": "/home/user/adiang/episode1_audio/lines/kamau_shot38.wav",
+    "off": 0.09999999999999998,
+    "d": 1.98
+   }
+  ],
+  "dur": 2.3333333333333335,
+  "fixed": true,
+  "start": 135.87499999999997
+ },
+ {
+  "n": 39,
+  "a": 140,
+  "b": 143,
+  "slot": 3,
+  "lip": true,
+  "src": "/home/user/adiang/episode1_clips/lipsync/ls39.mp4",
+  "trim": 0.2,
+  "avail": 2.8016669999999997,
+  "lines": [
+   {
+    "c": "maria",
+    "path": "/home/user/adiang/episode1_audio/lines/maria_shot39.wav",
+    "off": 0.09999999999999998,
+    "d": 1.85
+   }
+  ],
+  "dur": 2.2083333333333335,
+  "fixed": true,
+  "start": 138.20833333333331
+ },
+ {
+  "n": 40,
+  "a": 143,
+  "b": 145,
+  "slot": 2,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot40.mp4",
+  "trim": 0.0,
+  "avail": 4.44,
+  "lines": [
+   {
+    "c": "chol",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/chol_shot40.wav",
+    "off": 0.1,
+    "d": 2.49
+   },
+   {
+    "c": "maria",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/maria_shot40.wav",
+    "off": 0.1,
+    "d": 2.77
+   },
+   {
+    "c": "kamau",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/kamau_shot40.wav",
+    "off": 0.1,
+    "d": 2.51
+   },
+   {
+    "c": "anyiel",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/anyiel_shot40.wav",
+    "off": 0.1,
+    "d": 2.7
+   }
+  ],
+  "dur": 3.0,
+  "fixed": true,
+  "start": 140.41666666666666
+ },
+ {
+  "n": 41,
+  "a": 145,
+  "b": 147,
+  "slot": 2,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot41.mp4",
+  "trim": 0.0,
+  "avail": 4.44,
+  "lines": [
+   {
+    "c": "sebastian",
+    "path": "/home/user/adiang/episode1_audio/lines_tight/sebastian_shot41.wav",
+    "off": 0.1,
+    "d": 1.43
+   }
+  ],
+  "dur": 1.7916666666666667,
+  "fixed": true,
+  "start": 143.41666666666666
+ },
+ {
+  "n": 42,
+  "a": 147,
+  "b": 150,
+  "slot": 3,
+  "lip": false,
+  "src": "/home/user/adiang/episode1_clips/shot42.mp4",
+  "trim": 0.0,
+  "avail": 7.7952,
+  "lines": [],
+  "dur": 4.791666666666667,
+  "fixed": false,
+  "start": 145.20833333333331
+ }
+]

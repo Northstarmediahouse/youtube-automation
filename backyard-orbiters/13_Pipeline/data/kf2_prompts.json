@@ -1,0 +1,992 @@
+{
+"1": {
+"size": "1K",
+"prompt": "Close-up of a large plain brown corrugated cardboard appliance box, about as tall as Kamau's shoulders, top flaps open, no cuts standing on the patio, sunlight on its flaps, filling most of the frame; no people visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"2": {
+"size": "1K",
+"prompt": "Wide shot of the family gathered happily around the patio table under the covered patio. Maria spreads out a sheet of blue butcher paper with a simple crayon rocket drawing: a rectangle body, a triangle top and a circle window on the table; Chol sets a roll of silver duct tape beside a large plain brown corrugated cardboard appliance box, about as tall as Kamau's shoulders, top flaps open, no cuts, which stands on the patio floor beside the table (not on the table); Kamau stands in full view at the near end of the table beside Chol, tall and lanky in his navy hoodie, his head reaching Chol's shoulder, clearly much taller than Anyiel; Anyiel, wearing her pink star helmet, leans in curiously; Sebastian stands by Maria holding a red-and-white toy rocket with a blue window and red fins. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Kamau's green BMX and Anyiel's pink three-wheeled scooter are parked by the fence in the background; Kamau's navy helmet with a gold star rests on the patio bench. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"3": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot of Maria standing beside a large plain brown corrugated cardboard appliance box, about as tall as Kamau's shoulders, top flaps open, no cuts on the patio, patting its side with one hand, curious and playful, looking toward the kids, face clearly visible, mouth relaxed. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"4": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot of Chol on the patio giving a big thumbs-up toward the kids off-screen, happy smile, face clearly visible and toward camera. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"5": {
+"size": "1K",
+"prompt": "Close-up: Maria stands behind the patio table facing the camera and proudly holds up the blue butcher-paper blueprint from @blueprint in front of her chest with both hands, the same crayon rocket drawing (rectangle body, triangle top, circle window) facing the camera; her proud smiling face above it, lavender rolled sleeves and black watch visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "blueprint",
+"url": "TASK:ce4f7d56-4374-49aa-8bed-5e459d5bc6bd"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"6": {
+"size": "1K",
+"prompt": "Overhead top-down shot of a sheet of blue butcher paper with a simple crayon rocket drawing: a rectangle body, a triangle top and a circle window lying flat on a wooden patio table; Maria's hand (lavender rolled sleeve, black watch) traces the triangle with a finger and Kamau's hand (navy hoodie sleeve) follows the circle window with his finger. Only hands and sleeves visible. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+}
+]
+},
+"7": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Close-up of Anyiel, happy and sparkly-eyed, holding up a sheet of large gold and silver star stickers next to her face, facing the camera. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"8": {
+"size": "1K",
+"prompt": "Medium shot along a low wooden workbench holding two cardboard tubes, a flat triangular cardboard panel, a paper plate, silver tape strips and a round blue seat cushion, with a shallow cardboard tray underneath holding a soft orange foam ball, set at the edge of the patio by the sunflowers; Ocean and Tiko sit beside the bench watching curiously. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"9": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium close-up from the chest up of Chol on the lawn, determined and playful, hands together mid-clap, facing the camera, a large plain brown corrugated cardboard appliance box, about as tall as Kamau's shoulders, top flaps open, no cuts beside him. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"10": {
+"size": "1K",
+"prompt": "Medium two-shot of Kamau and Anyiel side by side on the lawn pumping their fists in the air, excited, both faces visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"11": {
+"size": "1K",
+"prompt": "Wide shot on the lawn: the cardboard starship under construction exactly as in @uc: same tall brown box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, one round window in the upper front and a low hinged square door hatch in the front bottom already cut, rear wide open; NO nose panel yet, with no boosters yet. Maria steadies the box with both hands, happy. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Kamau's green BMX and Anyiel's pink three-wheeled scooter are parked by the fence in the background; Kamau's navy helmet with a gold star rests on the patio bench. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+}
+]
+},
+"12": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot: Kamau, determined, presses a cardboard tube booster against the right side of the cardboard starship under construction exactly as in @uc: same tall brown box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, one round window in the upper front and a low hinged square door hatch in the front bottom already cut, rear wide open; NO nose panel yet and wraps a strip of silver duct tape around it; a matching tube booster is already taped to the left side. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "uc",
+"url": "TASK:09223185-224d-4233-9767-8f522dc96691"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"13": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium close-up: Kamau looks up toward his dad off-screen, a little worried, face clearly visible; beside him the top of a cardboard tube booster droops away from the side of the cardboard starship under construction exactly as in @uc: same tall brown box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, one round window in the upper front and a low hinged square door hatch in the front bottom already cut, rear wide open; NO nose panel yet where a tape strip has loosened. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "uc",
+"url": "TASK:09223185-224d-4233-9767-8f522dc96691"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"14": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium two-shot: Chol kneels beside Kamau next to the cardboard starship under construction exactly as in @uc: same tall brown box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, one round window in the upper front and a low hinged square door hatch in the front bottom already cut, rear wide open; NO nose panel yet, calm and reassuring, looking at Kamau and talking; Kamau holds a drooping cardboard tube booster against the box. Chol's face clearly visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "uc",
+"url": "TASK:09223185-224d-4233-9767-8f522dc96691"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"15": {
+"size": "1K",
+"prompt": "Close-up on hands at the side of the upright cardboard starship box from @uc, which stands upright on its base on the grass: a cardboard tube booster stands vertically against the box's side wall; Kamau's hands (navy hoodie sleeves) hold the tube in place while Chol's hands (rolled navy denim sleeves, black watch) press a fresh strip of silver duct tape over it. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "uc",
+"url": "TASK:09223185-224d-4233-9767-8f522dc96691"
+}
+]
+},
+"16": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium two-shot: Kamau and Chol give a cardboard tube booster a gentle wiggle check on the cardboard starship under construction exactly as in @uc: same tall brown box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, one round window in the upper front and a low hinged square door hatch in the front bottom already cut, rear wide open; NO nose panel yet with two boosters taped on; it holds firm; Kamau grins proudly, facing camera. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "uc",
+"url": "TASK:09223185-224d-4233-9767-8f522dc96691"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"17": {
+"size": "1K",
+"prompt": "Medium shot at a low wooden workbench holding two cardboard tubes, a flat triangular cardboard panel, a paper plate, silver tape strips and a round blue seat cushion, with a shallow cardboard tray underneath holding a soft orange foam ball by the sunflowers: Anyiel, happy and focused, presses big gold and silver star stickers onto the flat triangular cardboard nose panel lying on the bench. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"18": {
+"size": "1K",
+"prompt": "Medium shot from a slightly low angle: Chol lifts the triangular cardboard nose panel, covered in big gold and silver star stickers, and fits it onto the top of the cardboard starship box, which has a round window, a front hatch and two tube boosters with silver tape bands, as in @ship. Happy. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"19": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot of Maria standing beside the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, the ship seen from the FRONT so its closed front face with the round window and the hinged hatch door faces the camera, as in @ship; Maria is pointing toward the round window, curious and encouraging, looking at the camera, face clearly visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"20": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Close-up of Anyiel beside the front of the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, happy and proud, pointing at its round window, face clearly visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"21": {
+"size": "1K",
+"prompt": "Medium shot at the open rear of the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside: Maria helps Anyiel step in through the open rear, holding her hand. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"22": {
+"size": "1K",
+"prompt": "Medium shot at the front hatch of the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside: Maria guides Sebastian onto the round blue seat cushion just inside the open hatch; he sets a red-and-white toy rocket with a blue window and red fins beside the cushion. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"23": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Close-up from outside the cardboard starship: Anyiel's laughing, delighted face peeks out through the round circle window cut in the brown corrugated cardboard, her pink star helmet visible; the window rim fills the frame edges. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+}
+]
+},
+"24": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Close-up of Sebastian sitting on a round blue seat cushion just inside the open front hatch of the cardboard starship, giggling, gripping a paper-plate steering wheel on a small cardboard dashboard with both hands, facing camera; a red-and-white toy rocket with a blue window and red fins lies beside the cushion. Characters (must match their sheets exactly): @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+}
+]
+},
+"25": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot on the lawn: Chol picks up a soft orange foam ball from a shallow cardboard tray, smiling and talking, face clearly visible; Ocean and Tiko perk up beside him, ears up, alert. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"26": {
+"size": "1K",
+"prompt": "Wide shot of the open lawn: Chol makes a gentle underhand toss of a soft orange foam ball across the lawn, away from the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, which stands to one side; Ocean and Tiko crouch ready beside him. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"27": {
+"size": "1K",
+"prompt": "Low tracking shot at dog height: Ocean and Tiko run happily across the green lawn side by side in separate lanes, chasing a soft orange foam ball rolling ahead. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"28": {
+"size": "1K",
+"prompt": "Low close-up at ball level on the grass: Tiko reaches a soft orange foam ball first and stops it gently with one front paw. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"29": {
+"size": "1K",
+"prompt": "Close-up of Ocean on the grass gently picking up a soft orange foam ball in his mouth, calm and proud. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"30": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Close-up from outside the cardboard starship: Anyiel calls out happily through the round circle window cut in the brown corrugated cardboard, mouth open mid-word, her pink star helmet visible, looking toward the lawn. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+}
+]
+},
+"31": {
+"size": "1K",
+"prompt": "Low tracking shot: Ocean trots back across the lawn carrying a soft orange foam ball in his mouth, Tiko trotting alongside. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"32": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot: Kamau stands beside the front hatch of the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, happy, pointing at the ground just outside the hatch, face clearly visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"33": {
+"size": "1K",
+"prompt": "Medium-wide shot: Ocean slows as he reaches the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, an orange foam ball in his mouth, Tiko keeping pace; Maria waits near the ship smiling. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"34": {
+"size": "1K",
+"prompt": "Low close-up on the grass just outside the open front hatch of the cardboard starship from @ship: Ocean sets a soft orange foam ball down and nudges it with his nose; Tiko sits proudly beside him, tails wagging. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+}
+]
+},
+"35": {
+"size": "1K",
+"prompt": "Close-up on the front of the cardboard starship from @ship: Anyiel looks out of the round window above and Sebastian peeks out of the open hatch below, both watching the pups with curious anticipation. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+}
+]
+},
+"36": {
+"size": "1K",
+"prompt": "Low two-shot of Ocean and Tiko on the grass looking up toward the kids, tails wagging, a soft orange foam ball on the grass in front of them. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"37": {
+"size": "1K",
+"prompt": "Medium two-shot: Ocean and Tiko side by side on the grass, both mid-bark with mouths open, happy and proud. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"38": {
+"size": "1K",
+"prompt": "Close-up of Sebastian on the round blue seat cushion inside the cardboard starship, lifting both hands off the paper-plate steering wheel in happy surprise, facing camera. Characters (must match their sheets exactly): @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+}
+]
+},
+"39": {
+"size": "1K",
+"prompt": "Medium-wide shot of the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside: Anyiel cheers through the round window, Sebastian claps at the open hatch, Maria smiles at the open rear, Chol steps toward a soft orange foam ball on the grass. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"40": {
+"size": "1K",
+"prompt": "Medium shot: Chol sets a soft orange foam ball into a shallow cardboard tray beside the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside; the family takes their places around the ship, happy. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"41": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot of Maria standing at the open rear of the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, happy and proud, looking over the ship and toward the crew, face clearly visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"42": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot of Kamau standing beside a cardboard-tube booster with silver tape bands on the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, determined, patting the booster, face clearly visible to camera. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"43": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Close-up from outside the cardboard starship: Anyiel, laughing, gives a thumbs-up through the round circle window cut in the brown corrugated cardboard, her pink star helmet visible. Characters (must match their sheets exactly): @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+}
+]
+},
+"44": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium close-up of Chol beside the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside, happy, looking straight into the camera, inviting the viewer, face clearly visible. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"45": {
+"size": "1K",
+"prompt": "Wide group shot around the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside: Chol, Maria and Kamau stand beside the ship, Anyiel looks out of the round window and Sebastian sits at the open hatch; Chol, Maria, Kamau and Anyiel each hold up three fingers to count down, energetic. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Kamau's green BMX and Anyiel's pink three-wheeled scooter are parked by the fence in the background; Kamau's navy helmet with a gold star rests on the patio bench. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"46": {
+"size": "1K",
+"prompt": "Wide shot: the family sways together around the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside as if engines are starting, laughing; Chol makes a rocket-rumble face; the box stays firmly planted on its base. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"47": {
+"size": "2K",
+"prompt": "Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Close-up of Sebastian giggling and bouncing on the round blue seat cushion inside the cardboard starship, hands up, paper-plate steering wheel in front of him, facing camera. Characters (must match their sheets exactly): @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "shipback",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/751f3e57-24bf-440b-a28e-850f0a1cda0a.jpg?_jwt=REDACTED"
+}
+]
+},
+"48": {
+"size": "1K",
+"prompt": "Medium-wide group shot beside the boosters of the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside: Kamau high-fives Chol while Maria, Anyiel and Sebastian cheer, all laughing. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+},
+"49": {
+"size": "1K",
+"prompt": "Wide end frame: the whole family and both pups smiling around the finished S.S. Star Explorer cardboard starship exactly as in @ship (front) and @shipback (rear): tall brown corrugated box body about as tall as Kamau's shoulders on a flat square cardboard base on the grass, flat triangular cardboard nose on top with big gold and silver star stickers, one round window in the upper front, low hinged square door hatch at the front bottom, two cardboard-tube boosters, one on each side, each held by two silver duct-tape bands, rear wide open with a paper-plate steering wheel on a small cardboard dashboard and a round blue seat cushion inside on the lawn, warm late-morning light. Setting: the same sunny Houston backyard as @setting, morning: brick ranch house with a covered patio, open green lawn, trampoline on the left, big live oak with a tire swing on the right, sunflower beds, wooden fence. The patio concrete is clean, no chalk drawings. Kamau's green BMX and Anyiel's pink three-wheeled scooter are parked by the fence in the background; Kamau's navy helmet with a gold star rests on the patio bench. Scale: Kamau is the tallest child, a lanky 10-year-old almost as tall as Maria; Anyiel is a small 4-year-old; Sebastian is the only toddler. Exactly one of each family member, nobody else. Characters (must match their sheets exactly): @chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch. @maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch. @kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet. @anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers. @sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print. @ocean Ocean: male. Stocky, fluffy gray schnauzer-like pup with a fuller silver-white beard and eyebrows and dark folded ears. Navy collar with a round gold paw-print tag. Clearly bigger than Tiko. @tiko Tiko: female. Smaller, leaner, lighter silver-gray pup with a shaggy muzzle and legs and dark folded ears. Pink collar with a round gold paw-print tag. Stylized 3D animated feature-film look, soft rounded shapes, big expressive eyes, warm sunny lighting, vibrant saturated colors. Not photorealistic. No text, no lettering, no other people.",
+"refs": [
+{
+"tag": "chol",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/f56fc207-3562-43da-9d9f-d23ec5abfa6f.webp?_jwt=REDACTED"
+},
+{
+"tag": "maria",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/163760c1-5f2d-4cfb-9b6e-4fbfd6ed71a8.webp?_jwt=REDACTED"
+},
+{
+"tag": "kamau",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/9721cde5-bdd2-4f87-a1e9-6f2d109e2af1.webp?_jwt=REDACTED"
+},
+{
+"tag": "anyiel",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/ba6a62dd-db89-403f-a4dc-f29af7d45205.webp?_jwt=REDACTED"
+},
+{
+"tag": "sebastian",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/986f3b8c-668d-435a-bab1-7cee58d59dbc.webp?_jwt=REDACTED"
+},
+{
+"tag": "ocean",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/fd5d19f5-36b9-4189-b077-aafe4ee38946.webp?_jwt=REDACTED"
+},
+{
+"tag": "tiko",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/edfe512f-316e-451e-9c54-59421a42c54c.webp?_jwt=REDACTED"
+},
+{
+"tag": "ship",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/731fff39-9603-4830-a2c7-740cabe84849.jpg?_jwt=REDACTED"
+},
+{
+"tag": "setting",
+"url": "https://d2jqrm6oza8nb6.cloudfront.net/datasets/361afe4b-f57a-4fb1-a38c-5706d061d770.png?_jwt=REDACTED"
+}
+]
+}
+}

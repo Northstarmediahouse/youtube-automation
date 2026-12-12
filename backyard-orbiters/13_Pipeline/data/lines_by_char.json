@@ -1,0 +1,128 @@
+{
+ "SEBASTIAN": [
+  [
+   1,
+   "Wocket! Zoom-zoom!"
+  ],
+  [
+   19,
+   "Round-round!"
+  ],
+  [
+   41,
+   "Zoom-zoom!"
+  ]
+ ],
+ "CHOL": [
+  [
+   5,
+   "Can we go around the Sun without leaving our backyard?"
+  ],
+  [
+   8,
+   "Star Explorers, report for launch!"
+  ],
+  [
+   14,
+   "Let's be planets! Follow the chalk path."
+  ],
+  [
+   18,
+   "Can you trace our orbit with your finger?"
+  ],
+  [
+   22,
+   "Ready, space pups? Fetch our pretend asteroid!"
+  ],
+  [
+   36,
+   "What do we call a path around the Sun?"
+  ],
+  [
+   40,
+   "Star Explorers, blast off!"
+  ]
+ ],
+ "MARIA": [
+  [
+   6,
+   "Let's pretend! Here's our Sun, and here's a path around it."
+  ],
+  [
+   13,
+   "Planets travel around the Sun. The path they follow is called an orbit."
+  ],
+  [
+   27,
+   "That's it! Follow Ocean!"
+  ],
+  [
+   39,
+   "Ready for our next adventure?"
+  ],
+  [
+   40,
+   "Star Explorers, blast off!"
+  ]
+ ],
+ "KAMAU": [
+  [
+   10,
+   "Kamau reporting! Where are we going?"
+  ],
+  [
+   16,
+   "I'm Earth!"
+  ],
+  [
+   25,
+   "Tiko, it bounced behind you!"
+  ],
+  [
+   38,
+   "Earth follows an orbit around the Sun!"
+  ],
+  [
+   40,
+   "Star Explorers, blast off!"
+  ]
+ ],
+ "ANYIEL": [
+  [
+   11,
+   "Around the sparkly Sun!"
+  ],
+  [
+   17,
+   "I'm a pretend pink planet!"
+  ],
+  [
+   26,
+   "Ocean found it!"
+  ],
+  [
+   33,
+   "Mission complete!"
+  ],
+  [
+   37,
+   "An orbit!"
+  ],
+  [
+   40,
+   "Star Explorers, blast off!"
+  ]
+ ],
+ "OCEAN": [
+  [
+   31,
+   "Woof!"
+  ]
+ ],
+ "TIKO": [
+  [
+   31,
+   "Woof!"
+  ]
+ ]
+}
