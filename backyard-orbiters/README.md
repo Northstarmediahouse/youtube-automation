@@ -1,20 +1,28 @@
 # Backyard Orbiters (Season One)
 
-> **Project brief: not filled in yet.** Answer the questions below (or tell Claude the answers)
+> **Project brief: partly filled in.** Answer the remaining TBD rows (or tell Claude the answers)
 > so every session starts with the same picture of this project.
 
 ## The brief
 
 | Question | Answer |
 |---|---|
-| What is it, in one sentence? | TBD |
-| Format (videos, Shorts/Reels, series, posts, images...) | TBD |
-| Platforms (YouTube, Instagram, TikTok...) | TBD |
+| What is it, in one sentence? | A kids' animated space series |
+| Format (videos, Shorts/Reels, series, posts, images...) | Animated episodes, Season One. Episode length and animation style TBD |
+| Platforms (YouTube, Instagram, TikTok...) | YouTube |
 | Handle(s) | TBD |
-| Who is it for? | TBD |
+| Who is it for? | Kids (exact age range TBD) |
 | How often do you publish? | TBD |
 | Monthly budget for tools | TBD |
 | Current status | Not started |
+
+## Made for Kids rules (YouTube)
+
+Videos aimed at children must be marked **Made for Kids** when uploading. YouTube then turns
+off comments, personalised ads and some features such as notifications and the mini-player,
+so earnings per view are usually lower. Plan the budget with that in mind. Mass-produced or
+low-effort AI videos for kids are also more likely to be demonetised, so each episode needs a
+real story and consistent characters.
 
 ## Folders
 
