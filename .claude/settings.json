@@ -47,6 +47,12 @@
         "source": "github",
         "repo": "Aries-Spring/motion-reel"
       }
+    },
+    "fonthound": {
+      "source": {
+        "source": "github",
+        "repo": "fonthound/fonthound-ai"
+      }
     }
   },
   "enabledPlugins": {
@@ -58,6 +64,7 @@
     "gsap-skills@gsap-skills": true,
     "mcp-for-blender@mcp-for-blender": true,
     "motion-reel@aries-spring": true,
-    "motion-reel-voice@aries-spring": true
+    "motion-reel-voice@aries-spring": true,
+    "fonthound@fonthound": true
   }
 }
