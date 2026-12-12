@@ -1,15 +1,19 @@
 topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened
   next
-status: idea
+status: scripted
 created: '2026-12-11'
-title: Blockbuster Could Have Bought Netflix for $50 Million
+title: The $50 Million Deal Blockbuster Laughed Off
 title_options:
 - Blockbuster Could Have Bought Netflix for $50 Million
 hook: In 2000, two founders flew to Dallas to sell their company for $50 million.
   They were laughed out of the room.
 publish_at: '2027-01-12T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html
+- https://www.nbcnews.com/id/wbna39332696
+- https://m.washingtontimes.com/news/2010/sep/23/blockbuster-files-bankruptcy-protection/
+- https://www.nbcsandiego.com/news/business/money-report/netflix-didnt-kill-blockbuster-how-netflix-almost-lost-the-movie-rental-wars/2493680/?amp=1
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The meeting both sides remember, and why saying no made sense at the time
@@ -26,3 +30,10 @@ shorts_publish_at:
 planned_for: '2027-01-12'
 planned_title: Blockbuster Could Have Bought Netflix for $50 Million
 launch: true
+factcheck:
+  supported: 6
+  contested: 3
+  unsupported: 0
+  incorrect: 0
+words: 1449
+est_minutes: 10.0

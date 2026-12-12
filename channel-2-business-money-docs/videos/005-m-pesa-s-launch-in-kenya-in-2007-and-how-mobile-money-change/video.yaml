@@ -1,15 +1,23 @@
 topic: M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending
   money
-status: idea
+status: scripted
 created: '2026-12-11'
-title: How M-Pesa Put a Bank in Every Pocket in Kenya
+title: How a Text Message Became Kenya's Bank
 title_options:
 - How M-Pesa Put a Bank in Every Pocket in Kenya
 hook: In 2007, most Kenyans didn't have a bank account. Within a few years, most of
   them had something better.
 publish_at: '2027-01-16T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun
+- https://www.pmi.org/learning/library/top-50-projects-m-pesa-11761
+- https://www.pmi.org/learning/library/bank-global-telecommunications-public-funding-2627
+- https://files.ifi.uzh.ch/hilty/t/Literature_by_RQs/RQ%20304/2007_Hughes_Lonie_M-PESA-%20Mobile%20Money%20for%20the%20Unbanked%20Turning%20Cellphones%20into%2024-Hour%20Tellers%20in%20Kenya.pdf
+- https://computerhistory.org/blog/the-other-internet-part-ii-cambridge-to-kenya/
+- https://nation.africa/kenya/business/treasury-gives-m-pesa-a-clean-bill-of-health--577478
+- https://www.brookings.edu/2014/10/29/mobile-wars-and-political-barriers-to-entry-safaricom-vs-equity-bank/
+- https://new.afi-global.org/wp-content/uploads/publications/afi_casestudy_mpesa_en.pdf
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A phone-credit transfer service that became the bank for millions who never
@@ -28,3 +36,10 @@ shorts_publish_at:
 planned_for: '2027-01-16'
 planned_title: How M-Pesa Put a Bank in Every Pocket in Kenya
 launch: true
+factcheck:
+  supported: 5
+  contested: 3
+  unsupported: 0
+  incorrect: 0
+words: 1447
+est_minutes: 10.0

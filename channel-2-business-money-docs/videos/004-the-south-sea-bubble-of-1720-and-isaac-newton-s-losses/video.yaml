@@ -1,13 +1,18 @@
 topic: The South Sea Bubble of 1720 and Isaac Newton's losses
-status: idea
+status: scripted
 created: '2026-12-11'
-title: Even Isaac Newton Lost a Fortune in This Bubble
+title: Isaac Newton and the Bubble He Couldn't Calculate
 title_options:
 - Even Isaac Newton Lost a Fortune in This Bubble
 hook: He worked out the laws of gravity. He could not work out when to sell.
 publish_at: '2027-01-14T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble
+- https://www.bloomberg.com/view/articles/2013-04-05/how-the-south-sea-bubble-created-u-k-s-modern-monarchy
+- https://Www.Wikipedia.org/wiki/South_Sea_Bubble
+- https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720
+- https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The smartest man in England, the hottest stock in London, and the oldest lesson
@@ -26,3 +31,10 @@ shorts_publish_at:
 planned_for: '2027-01-14'
 planned_title: Even Isaac Newton Lost a Fortune in This Bubble
 launch: true
+factcheck:
+  supported: 4
+  contested: 4
+  unsupported: 0
+  incorrect: 0
+words: 1452
+est_minutes: 10.0

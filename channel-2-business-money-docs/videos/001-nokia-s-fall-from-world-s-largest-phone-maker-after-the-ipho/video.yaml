@@ -1,5 +1,5 @@
 topic: Nokia's fall from world's largest phone maker after the iPhone and Android
-status: idea
+status: scripted
 created: '2026-12-11'
 title: How Nokia Lost the Phone Market It Owned
 title_options:
@@ -8,7 +8,19 @@ hook: In 2007, one in every two smartphones sold on Earth was a Nokia. Six years
   it sold the phone business.
 publish_at: '2027-01-10T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://www.sec.gov/Archives/edgar/data/0000924613/000095012308003172/u54931e20vf.htm
+- https://www.computerworld.com/article/1563633/2007-was-a-blockbuster-year-for-mobile-phones.html
+- https://www.rte.ie/news/business/2008/0124/98684-nokia-business
+- https://archive.shine.cn/business/it/Microsoft-buys-Nokia-phone-unit-for-US72b/shdaily.shtml
+- https://spectrum.ieee.org/tech-talk/consumer-electronics/gadgets/microsofts-nokia-deal-faces-skepticism-from-smartphone-analysts
+- https://en.wikipedia.org/wiki/Nokia
+- https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did
+- https://en.wikipedia.org/wiki/Stephen_Elop
+- https://en.wikipedia.org/wiki/Microsoft_Mobile
+- https://en.wikipedia.org/wiki/Nokia_1100
+- https://en.wikipedia.org/wiki/Nokia_N95
+- https://en.wikipedia.org/wiki/Ovi_(Nokia)
 ai_imagery_realistic: false
 reviewed_by: null
 angle: They saw the smartphone coming. Here's why seeing it wasn't enough
@@ -25,3 +37,10 @@ shorts_publish_at:
 planned_for: '2027-01-10'
 planned_title: How Nokia Lost the Phone Market It Owned
 launch: true
+factcheck:
+  supported: 12
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1454
+est_minutes: 10.0
