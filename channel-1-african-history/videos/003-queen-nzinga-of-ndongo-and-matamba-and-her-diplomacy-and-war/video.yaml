@@ -1,5 +1,5 @@
 topic: Queen Nzinga of Ndongo and Matamba and her diplomacy and wars against Portugal
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Queen Who Outplayed Portugal for 40 Years
 title_options:
@@ -8,7 +8,13 @@ hook: When the Portuguese offered her no chair, she sat on a servant's back, and
   talks began on her terms.
 publish_at: '2027-01-13T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://blackpast.org/gah/queen-nzinga-1583-1663
+- https://sahistory.org.za/people/njinga-ana-de-sousa
+- https://en.wikipedia.org/wiki/Kingdom_of_Ndongo
+- https://en.wikipedia.org/wiki/Luanda
+- https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
+- https://www.historyhit.com/queen-nzinga-a-trailblazing-african-female-leader/
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A ruler who used diplomacy, alliances and war to hold off an empire for decades
@@ -25,3 +31,10 @@ shorts_publish_at:
 planned_for: '2027-01-13'
 planned_title: The Queen Who Outplayed Portugal for 40 Years
 launch: true
+factcheck:
+  supported: 11
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1157
+est_minutes: 8.0

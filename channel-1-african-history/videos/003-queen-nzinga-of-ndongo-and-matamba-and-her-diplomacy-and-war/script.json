@@ -1,0 +1,487 @@
+{
+  "title": "The Queen Who Outplayed Portugal for 40 Years",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1622, an African envoy walked into a meeting with the Portuguese governor of Luanda. There was one chair in the room, and it was his. For her, there was only a mat on the floor. What she did next has been told for four hundred years.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "a dim 17th-century colonial audience hall, a single ornate chair facing a mat on the floor, shafts of light through high windows, cinematic, no people",
+              "on_screen": "Luanda, 1622"
+            },
+            {
+              "kind": "archival",
+              "query": "Queen Nzinga engraving",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Her name was Nzinga. She would become queen of Ndongo and Matamba, in what is now Angola, and for the next forty years she fought, negotiated, converted, allied and outlasted one of the most powerful empires in the world. This is how she did it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Nzinga of Ndongo and Matamba",
+              "on_screen": "Queen Nzinga"
+            },
+            {
+              "kind": "map",
+              "query": "Ndongo and Matamba kingdoms Angola 17th century",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Nzinga was born around 1583 into the royal family of Ndongo, a kingdom of the Mbundu people, inland from the Atlantic coast of west-central Africa. Its kings carried the title Ngola. That title is where the Portuguese name Angola comes from.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Kingdom of Ndongo map",
+              "on_screen": "Kingdom of Ndongo"
+            },
+            {
+              "kind": "text",
+              "query": "Ngola = king",
+              "on_screen": "Where \"Angola\" comes from"
+            }
+          ]
+        },
+        {
+          "narration": "Nzinga's world was already at war when she was born. In 1576, the Portuguese had founded a fortified town on the coast, Luanda. They came for silver, which they never found, and stayed for something far worse. Luanda became one of the busiest ports of the Atlantic slave trade. Over the following centuries, millions of people would be taken from this region in chains, many of them to Brazil.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Luanda 17th century engraving",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Atlantic slave trade routes Angola Brazil",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Founded 1576",
+              "on_screen": "Luanda"
+            }
+          ]
+        },
+        {
+          "narration": "To feed that trade, the Portuguese pushed inland, raiding and fighting the kingdom of Ndongo. They hired bands of fierce mercenary warriors called the Imbangala. By the early 1620s, Ndongo had lost land, towns and many thousands of its people. Its king, Nzinga's brother, Ngola Mbande, needed peace. He needed someone who could negotiate it.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a 17th-century Central African royal court in a palisaded town, advisors gathered around a king, warm firelight, painterly, historically grounded, no text",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A kingdom under attack",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "He chose his sister. Nzinga travelled to Luanda in 1622 at the head of a delegation, dressed, the accounts say, in fine cloth and jewels, with attendants around her. She arrived as the representative of a king, and she meant to be treated as one.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "an African noblewoman in rich 17th-century Mbundu dress with attendants arriving at a coastal colonial town, dignified, painterly, face partly turned away",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Luanda fortress",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then came the chair. In the story, told in later European accounts, the governor, João Correia de Sousa, sat in the only chair, and a mat was placed on the floor for her: the place for a subject, not an equal. Nzinga did not sit on it. She signalled to one of her attendants, who knelt on all fours. She sat on his back, at eye level with the governor, and the talks began.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Nzinga negotiation Portuguese governor engraving",
+              "on_screen": "The famous meeting"
+            },
+            {
+              "kind": "text",
+              "query": "Eye level with the governor",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Whether every detail is true, we can't be sure. But the story survived because it captures who she was. She understood that in diplomacy, how you are seen is part of what you win.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A story told for 400 years",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And she won. She argued that Ndongo was a sovereign kingdom, not a defeated one. The Portuguese agreed to withdraw a fort and to treat Ndongo as an ally. While in Luanda, she was baptised as a Christian, taking the name Ana de Sousa, with the governor's family as godparents. It was faith, and it was also strategy: a Christian queen was harder for a Christian empire to call a savage.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "17th century baptism Luanda church",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Baptised: Ana de Sousa",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The Portuguese did not keep their promises. And within two years, Nzinga would no longer be the envoy. She would be the queen.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "storm clouds gathering over a coastal fort, dusk, painterly",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "In 1624, her brother died. How he died is uncertain. Some sources suggest illness or suicide, while others accuse Nzinga of poisoning him. What is clear is that Nzinga took power, and many people refused to accept her.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "1624: Nzinga takes power",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Queen Nzinga portrait",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Some Mbundu nobles said a woman could not rule. The Portuguese seized the moment. They backed a rival, Hari a Kiluanji, and crowned him king of Ndongo instead. Then they attacked. In 1626, Nzinga was driven from her capital.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a royal palisade town in flames at night, figures fleeing into forest, painterly, 17th century Central Africa, no gore",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1626: forced from her capital",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Most rulers would have been finished. Nzinga did something unexpected. She moved east, and she made allies of the very people who had been Portugal's weapon: the Imbangala warriors. She adopted their customs, built their loyalty, and turned them into her army.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "17th-century Central African warriors with shields and spears in a forest clearing gathered around a queen, painterly, dramatic light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "She recruited Portugal's mercenaries",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "With them, around 1631, she conquered the neighbouring kingdom of Matamba and made it her base. Matamba became a refuge. Nzinga welcomed people who had escaped Portuguese slavery and soldiers who deserted the Portuguese side. Her kingdom grew stronger with every person the empire lost.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Matamba kingdom Angola",
+              "on_screen": "Matamba, c. 1631"
+            },
+            {
+              "kind": "text",
+              "query": "A refuge for the escaped",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But she needed something no African kingdom had yet managed: a European ally against Portugal. In 1641, one arrived by sea.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dutch West India Company ships 17th century",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "That year, the Dutch, Portugal's rivals, captured Luanda. Nzinga made an alliance with them at once. Together, they fought the Portuguese across the interior, and in the mid-1640s her armies won major battles. For a moment, it looked as if Portugal might be pushed out of Angola altogether.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dutch capture of Luanda 1641",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1641: the Dutch take Luanda",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then, in 1648, a fleet from Brazil retook Luanda, and the Dutch left. Nzinga was on her own again. She was now in her sixties, and she had been fighting for almost twenty-five years.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Salvador Correia de Sa recapture of Luanda 1648",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1648: the Dutch are gone",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Some of the most remarkable evidence of her from these years is in her own words. Letters she dictated to Portuguese officials and to the Church still survive in archives. In them, she argues, bargains, flatters and threatens, sometimes in the same letter. They show a ruler who knew exactly what each reader wanted to hear, and exactly what she was willing to give.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "17th century Portuguese manuscript letter",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Her letters still survive",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So she changed weapons once more: from war back to diplomacy. Over years of letters and talks, she negotiated with the Portuguese and with the Church. In 1656, she signed a peace treaty. Matamba kept its independence, and her sister, who had been held captive by the Portuguese for years, came home.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "17th century treaty document",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1656: peace, on her terms",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In her last years, she rebuilt her kingdom in peace. She welcomed Capuchin missionaries, built churches, and set rules for the succession, hoping to make sure that her sister, and not a Portuguese puppet, would rule after her. She had spent her life fighting for a seat at the table. Now she was arranging who would sit there after she was gone.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "an elderly African queen in rich robes seated in a royal court with advisors and a small church in the background, 17th century Matamba, dignified, painterly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Planning for after her",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Remember the chair? The envoy who refused to sit on the floor in 1622 died in 1663, at around eighty years old, still a reigning queen. She had dealt with Portugal for more than forty years. She never surrendered her kingdom, and she never accepted the place they offered her on the floor.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "c. 1583 to 1663",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Queen Nzinga engraving",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She was not a saint. She made hard and sometimes brutal choices, and like other rulers of her time and place she took part in the trade in captives. Historians argue about how to judge her. But almost no one argues about her skill.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Hard choices, in a brutal century",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Today, Nzinga is a national hero in Angola. A statue of her stands in Luanda, the city where she once sat on a man's back to meet a governor at eye level. Streets and schools carry her name.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Queen Nzinga statue Luanda",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Luanda skyline today",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Her story is a lesson in power that still holds: when you are offered the floor, find another way to sit at the table. And when one strategy fails, have another one ready. Nzinga used diplomacy, faith, alliances and war, each when it worked best. That is why she lasted.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "When one way fails, find another",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next, a dish half of West Africa argues about, and the lost empire it is named after. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The human chair",
+      "beats": [
+        {
+          "narration": "There was only one chair in the room, so she made her own. In 1622, Nzinga of Ndongo, in what is now Angola, came to Luanda to negotiate peace with the Portuguese governor. In the famous story, the governor sat in the only chair, and a mat was laid on the floor for her, the place for a subject. Nzinga signalled to an attendant, who knelt on all fours, and she sat on his back, at eye level with the governor. Then she negotiated as an equal, and won a treaty. The story comes from later accounts, but it has lasted four hundred years for a reason. Her full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Nzinga negotiation Portuguese governor engraving",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Eye level with the governor",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Luanda Angola",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "She hired the enemy's army",
+      "beats": [
+        {
+          "narration": "When the Portuguese drove her out of her capital, she recruited their mercenaries. In 1626, Queen Nzinga of Ndongo lost her capital to a Portuguese-backed rival. Portugal had been using bands of fierce warriors called the Imbangala to raid her kingdom. Nzinga went to them, adopted their customs, and won their loyalty. With them as her army, she conquered the neighbouring kingdom of Matamba and made it her base, a refuge for people escaping Portuguese slavery. Every person who escaped to her was one less person Portugal could sell. She went on to fight and negotiate with Portugal for decades, and never surrendered. How she did it is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "17th-century Central African warriors with shields gathered around a queen in a forest clearing, painterly",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Matamba kingdom",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Portugal's weapon became hers",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The queen's last move",
+      "beats": [
+        {
+          "narration": "At over seventy, after decades of war, Queen Nzinga won her last battle with a pen. In 1648, her allies, the Dutch, were driven out of Luanda, and she was left alone against Portugal. So, once again, she switched from war to diplomacy. Through years of letters and talks with Portuguese officials and the Church, she negotiated peace. In 1656, a treaty kept her kingdom of Matamba free and independent, and brought her sister home from Portuguese captivity. She had fought for more than thirty years to get there. Nzinga died in 1663, still a reigning queen. The full story of the woman who outplayed an empire is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "17th century treaty document",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1656: peace on her terms",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Queen Nzinga statue Luanda",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Nzinga born around 1583, died 1663",
+    "Angola's name derives from the royal title Ngola",
+    "Portuguese founded Luanda in 1576; major slave-trade port",
+    "1622 Luanda negotiation with Governor Joao Correia de Sousa; servant-as-chair story",
+    "Baptised in Luanda as Ana de Sousa",
+    "Brother Ngola Mbande died 1624; cause uncertain (illness, suicide or poison alleged)",
+    "Portuguese backed rival Hari a Kiluanji; Nzinga driven from capital 1626",
+    "Allied with Imbangala; conquered Matamba around 1631; welcomed escaped enslaved people",
+    "Dutch captured Luanda 1641; Portuguese-Brazilian fleet retook it 1648",
+    "1656 peace treaty; sister returned from captivity",
+    "Nzinga took part in the trade in captives",
+    "Statue of Nzinga in Luanda; national hero",
+    "Nzinga's dictated letters survive; she welcomed Capuchin missionaries in her last years"
+  ]
+}

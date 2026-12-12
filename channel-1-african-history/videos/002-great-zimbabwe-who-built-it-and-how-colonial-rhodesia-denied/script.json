@@ -1,0 +1,498 @@
+{
+  "title": "The Stone City They Said Africans Couldn't Build",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In southern Africa stands a city of stone. Its walls rise as high as a four-storey building, curved and smooth, fitted together without a drop of mortar. For more than a hundred years, outsiders told the world that Africans could not have built it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe Great Enclosure wall",
+              "on_screen": ""
+            },
+            {
+              "kind": "clip",
+              "query": "slow drone-style shot gliding along a towering curved dry-stone wall in green hills at sunrise, mist, cinematic, no people",
+              "on_screen": "Great Zimbabwe"
+            }
+          ]
+        },
+        {
+          "narration": "They credited the Queen of Sheba, the Phoenicians, lost travellers from the north. Anyone but the people who lived there. And in the 1970s, a government pressured archaeologists and guides to stay vague about who the builders were. This is the story of Great Zimbabwe, and of the long fight over the truth.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "\"Anyone but Africans\"",
+              "on_screen": "A century of denial"
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe conical tower",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Great Zimbabwe lies near the modern town of Masvingo, in the country that now carries its name. Archaeologists date its stone building mainly to between the eleventh and fifteenth centuries. At its height, it was the capital of a powerful state on the high plateau between the Zambezi and Limpopo rivers.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Great Zimbabwe location Masvingo Zimbabwe",
+              "on_screen": "Masvingo, Zimbabwe"
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe aerial view",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The builders were the ancestors of the Shona people, who still live in the region today. The name is usually explained from Shona, as dzimba dza mabwe: houses of stone. The site covers hundreds of hectares. Estimates of how many people lived there at its peak vary widely, from several thousand to perhaps more than ten thousand.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "dzimba dza mabwe = houses of stone",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe Hill Complex",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Its wealth came from cattle and from trade. Gold and ivory from the plateau travelled to the Swahili ports on the Indian Ocean coast, places like Sofala and Kilwa. In return came glass beads, cloth and porcelain from as far away as Persia and China. Archaeologists have found Chinese ceramics at Great Zimbabwe, and even a coin minted at Kilwa, on the coast of what is now Tanzania.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Great Zimbabwe to Sofala and Kilwa trade routes",
+              "on_screen": "Indian Ocean trade"
+            },
+            {
+              "kind": "archival",
+              "query": "Chinese celadon Great Zimbabwe",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Kilwa coin",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Daily life was busy and skilled. Archaeologists have found the remains of gold working, copper and iron smelting, spindle whorls for spinning cotton, and huge numbers of cattle bones. The rulers controlled the herds and the gold, and the stone walls showed that power to everyone who saw them. Ordinary people lived in round houses of daga, a kind of earth plaster, packed around the stone walls.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe artefacts museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "a busy southern African town in the 14th century, round daga houses with thatched roofs around curved stone walls, cattle, people working metal, warm light, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Gold, cattle, cotton, iron",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Walk through it and you see why it amazed outsiders. The largest structure, called the Great Enclosure, is a ring of granite wall around two hundred and fifty metres long, rising in places to around eleven metres. The stones were split from the granite hills nearby, shaped, and laid in neat courses. No mortar holds them together. Just weight, and skill.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe Great Enclosure interior",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "About 250 m long. Up to about 11 m high.",
+              "on_screen": "The Great Enclosure"
+            },
+            {
+              "kind": "stock",
+              "query": "granite stone wall close up",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Inside stands a solid conical tower, about nine metres tall. Nobody knows for certain what it was for. A granary symbol, a sign of royal power, a religious marker: archaeologists have argued over all of them. Above the valley, on a granite hill, stands the Hill Complex, where many believe the kings lived.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe conical tower close",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe Hill Complex walls",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And on that hill, people found carved birds. Soapstone birds, perched on tall columns, unlike anything else in Africa. Those birds would end up at the centre of the fight over who built this place.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Zimbabwe Bird soapstone carving",
+              "on_screen": "The Zimbabwe Birds"
+            }
+          ]
+        },
+        {
+          "narration": "Eight of these birds were found. Each stands on top of a column more than a metre tall, and each is slightly different, part bird and part something else, with human-like feet in some of them. Many scholars think they stood for royal ancestors, watching over the kingdom. They are the most famous objects ever made at Great Zimbabwe.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Zimbabwe Bird column Great Zimbabwe",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Eight birds",
+              "on_screen": "Royal ancestors?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The first European to publicise the ruins was a German geologist, Karl Mauch, who reached them in 1871. He decided they must be a copy of King Solomon's temple, built for the Queen of Sheba. His evidence was thin. One claim was that a wooden beam smelled like cedar, so it must have come from Lebanon.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Karl Mauch",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1871: \"The Queen of Sheba's palace\"",
+              "on_screen": "Karl Mauch"
+            }
+          ]
+        },
+        {
+          "narration": "The idea caught on, because it suited the people arriving. In 1890, Cecil Rhodes's British South Africa Company moved into the region, which was soon named Rhodesia. A story that Africans had not built the greatest monument in the land helped justify taking it. Rhodes himself acquired one of the carved birds for his house in Cape Town.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Cecil Rhodes",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "British South Africa Company 1890s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then came the damage. Around 1902, a journalist named Richard Nicklin Hall was put in charge of the site. Looking for traces of ancient foreigners, he had metres of deposits dug out and thrown away: the layers of everyday African life that held the real evidence.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe early excavation 1900s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Evidence thrown away",
+              "on_screen": "c. 1902"
+            }
+          ]
+        },
+        {
+          "narration": "But the evidence that survived kept pointing one way. And the people who looked at it properly were about to say so.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe ruins old photograph",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "In 1905, the archaeologist David Randall-MacIver studied the site and concluded it was African and medieval. In 1929, Gertrude Caton-Thompson excavated with the newest methods and came to the same conclusion. The objects, the building styles and the dates all pointed to local African builders, centuries after the Queen of Sheba.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Gertrude Caton-Thompson",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1905 and 1929: African, medieval",
+              "on_screen": "The archaeologists agree"
+            }
+          ]
+        },
+        {
+          "narration": "Science had answered the question. Politics had not. In 1965, Rhodesia's white minority government declared independence from Britain to keep power. Great Zimbabwe had become a symbol for African nationalists, and the government did not like it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Rhodesia 1965 unilateral declaration of independence",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe ruins 1960s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Accounts from the period describe pressure on archaeologists and on official guidebooks to stay vague about who built the city, or to present the foreign theories as equally likely. Peter Garlake, the government's Inspector of Monuments, refused to go along. He left the post, and the country, around 1970. Several archaeologists followed him into exile or silence.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Peter Garlake archaeologist",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Archaeologists pushed out",
+              "on_screen": "Around 1970"
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, the people fighting for majority rule knew exactly who had built the city. Nationalist movements in the 1960s and 70s used its name for the free country they wanted. To them, Great Zimbabwe was proof of what Africans had built before colonial rule, and of what they could build again. The government's silence only made the symbol stronger.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Zimbabwe liberation movement 1970s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A ruin became a rallying cry",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "In 1980, the war for independence ended and a new nation was born. Its leaders chose its name from the stone city: Zimbabwe. On the new national flag, they placed one of the soapstone birds from the Hill Complex. Over the following years, most of the birds taken abroad were returned.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "flag of Zimbabwe",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Zimbabwe Bird national emblem",
+              "on_screen": "Zimbabwe, 1980"
+            }
+          ]
+        },
+        {
+          "narration": "The city outsiders said Africans couldn't build became the name and the symbol of an African nation. In 1986, Great Zimbabwe was listed as a UNESCO World Heritage Site.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "UNESCO World Heritage Site, 1986",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe panorama",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For many Shona people, it is also more than a monument. It is a sacred place, tied to the ancestors and to the spirit of the land. Ceremonies are still held near the site. The city never stopped mattering to the people whose ancestors built it. It was only the outsiders who had to be convinced.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Zimbabwe countryside granite hills",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Still a sacred place",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Great Zimbabwe was largely abandoned in the fifteenth century. Historians still debate why: worn-out land, a shift in the gold trade to the north, or both. Power moved on to other states, like Mutapa. The walls stayed.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Mutapa Kingdom 16th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe walls overgrown",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "What happened next is a reminder that history is not just what happened, but who gets to tell it. The evidence was there in 1905. It took until 1980 for the country the city stood in to tell the story honestly. You can visit today and walk between those walls. They are still standing, without mortar, after six hundred years.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "tourists walking ancient stone ruins",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Who gets to tell the story?",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next time: the queen who outplayed Portugal for forty years. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The cedar beam",
+      "beats": [
+        {
+          "narration": "In 1871, a German geologist decided a beam of wood proved Africans didn't build Great Zimbabwe. Karl Mauch reached the stone ruins in what is now Zimbabwe. He claimed they were a copy of King Solomon's temple, built for the Queen of Sheba. One of his reasons? A wooden beam that he said smelled like cedar, so it must have come from Lebanon. The idea spread, because it suited the colonists arriving in the region. Archaeologists later showed the city was built by the ancestors of the Shona people, between the eleventh and fifteenth centuries. Most of Mauch's other evidence was just as weak. The full story of the denial, and how it ended, is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Karl Mauch",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe Great Enclosure",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"It smelled like cedar\"",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "No mortar",
+      "beats": [
+        {
+          "narration": "These walls have stood for around six hundred years, and there is no mortar holding them together. This is the Great Enclosure at Great Zimbabwe, in southern Africa. Its granite wall runs for about two hundred and fifty metres and rises in places to around eleven metres. The builders split stone from the nearby hills, shaped it, and laid it in neat courses. Weight and precision did the rest. Inside stands a solid stone tower about nine metres tall, and archaeologists still argue about what it meant. For a century, outsiders claimed Africans couldn't have built this. The skill is still visible in every course of stone. Find out who said so, and why, on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe Great Enclosure wall",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "granite stone close up",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe conical tower",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The bird on the flag",
+      "beats": [
+        {
+          "narration": "The bird on Zimbabwe's flag was carved from soapstone, centuries ago, on a hilltop. Archaeologists found a set of eight of these birds at Great Zimbabwe, the stone city that was the capital of a powerful southern African state. In the colonial era, several were carried off. Cecil Rhodes himself acquired one for his house in Cape Town. When Zimbabwe became independent in 1980, the new nation took its name from the stone city and put the bird on its flag. Most of the birds taken abroad were later returned to Zimbabwe. The story of the city, and the people who tried to deny who built it, is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Zimbabwe Bird soapstone",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "flag of Zimbabwe",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Great Zimbabwe Hill Complex",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Great Zimbabwe stone building mainly 11th-15th centuries, by ancestors of the Shona",
+    "Great Enclosure wall about 250 m long, up to about 11 m high; conical tower about 9 m",
+    "Population estimates vary from several thousand to over ten thousand",
+    "Chinese ceramics and a Kilwa coin found at Great Zimbabwe",
+    "Karl Mauch reached the ruins in 1871 and linked them to Solomon/Sheba, citing a cedar-scented beam",
+    "Cecil Rhodes acquired a Zimbabwe Bird for his Cape Town house",
+    "Richard Nicklin Hall removed deposits around 1902",
+    "Randall-MacIver 1905 and Caton-Thompson 1929 concluded African, medieval origin",
+    "Rhodesian government pressured archaeologists/guidebooks in the 1970s; Garlake left around 1970",
+    "Zimbabwe took its name from the site in 1980; bird on the flag; most birds returned",
+    "UNESCO World Heritage listing 1986",
+    "Abandonment in the 15th century; causes debated",
+    "Eight soapstone birds found, on columns over a metre tall, often interpreted as royal ancestors",
+    "Gold working, iron/copper smelting, spindle whorls and cattle at the site"
+  ]
+}

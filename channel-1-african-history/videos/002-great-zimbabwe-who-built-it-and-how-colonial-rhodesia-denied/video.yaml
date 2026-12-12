@@ -1,6 +1,6 @@
 topic: Great Zimbabwe, who built it, and how colonial Rhodesia denied its African
   origins
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Stone City They Said Africans Couldn't Build
 title_options:
@@ -8,7 +8,12 @@ title_options:
 hook: For decades, a government made it a crime of silence to say who built this city.
 publish_at: '2027-01-10T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://whc.unesco.org/en/list/364/
+- https://en.wikipedia.org/wiki/Great_Zimbabwe
+- https://en.wikipedia.org/wiki/Karl_Mauch
+- https://en.wikipedia.org/wiki/Zimbabwe_Bird
+- https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A medieval African city, and a century-long cover-up of who built it
@@ -25,3 +30,10 @@ shorts_publish_at:
 planned_for: '2027-01-10'
 planned_title: The Stone City They Said Africans Couldn't Build
 launch: true
+factcheck:
+  supported: 11
+  contested: 3
+  unsupported: 0
+  incorrect: 0
+words: 1183
+est_minutes: 8.2

@@ -1,6 +1,6 @@
 topic: The origins of jollof rice in the Wolof (Jolof) Empire of Senegal and how it
   spread across West Africa
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Lost Empire Behind Jollof Rice
 title_options:
@@ -9,7 +9,14 @@ hook: Nigeria and Ghana argue about it every year. But jollof's real home is an 
   most people have never heard of.
 publish_at: '2027-01-15T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Jolof_Empire
+- https://www.worldhistory.org/Wolof_Empire/
+- https://en.wikipedia.org/wiki/Jollof_rice
+- https://en.wikipedia.org/wiki/Oryza_glaberrima
+- https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748
+- https://qz.com/africa/1689421/the-history-of-jollof-rice-in-west-africa-and-the-banter
+- https://whc.unesco.org/en/list/956/
 ai_imagery_realistic: false
 reviewed_by: null
 angle: Everyone argues over whose jollof is best; almost nobody knows the empire it
@@ -28,3 +35,10 @@ shorts_publish_at:
 planned_for: '2027-01-15'
 planned_title: The Lost Empire Behind Jollof Rice
 launch: true
+factcheck:
+  supported: 9
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1203
+est_minutes: 8.3

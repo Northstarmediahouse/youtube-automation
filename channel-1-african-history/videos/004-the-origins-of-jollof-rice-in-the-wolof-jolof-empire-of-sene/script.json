@@ -1,0 +1,490 @@
+{
+  "title": "The Lost Empire Behind Jollof Rice",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Every year, Nigerians and Ghanaians argue about it online like it's a football final. Whose jollof rice is the best? Whose is the original? Families have opinions. Chefs have opinions. Presidents have been asked.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "jollof rice pot close up steam",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nigeria vs Ghana",
+              "on_screen": "The Jollof Wars"
+            }
+          ]
+        },
+        {
+          "narration": "But the name itself tells you neither of them invented it. Jollof comes from Jolof, an empire that once ruled the land that is now Senegal and the Gambia. Most people eating the dish have never heard of it. So where did jollof really come from, and how did a one-pot rice from Senegal become the taste of all of West Africa?",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Jolof Empire Senegal Gambia 15th century",
+              "on_screen": "The Jolof Empire"
+            },
+            {
+              "kind": "text",
+              "query": "Jollof = Jolof",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Start with the empire. The Jolof Empire, also called the Wolof Empire, was a West African state of the Wolof people. It rose in the fourteenth century, between the Senegal and Gambia rivers, and lasted into the sixteenth century, when its coastal provinces broke away into separate kingdoms.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Wolof Empire map Senegal River Gambia River",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "14th to 16th century",
+              "on_screen": "The Wolof Empire"
+            }
+          ]
+        },
+        {
+          "narration": "Its origins are told in oral tradition. In one well-known version, a mysterious figure named Ndiadiane Ndiaye appeared from the waters of a lake, settled a quarrel between villagers, and became the first ruler, the Burba Jolof. Historians treat the story as legend. But the empire was real, and at its height, it was a federation of kingdoms bound to one overlord.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a legendary figure emerging from a misty lake at dawn before astonished villagers, Senegal savanna, painterly, mythic, no face detail",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ndiadiane Ndiaye, by oral tradition",
+              "on_screen": "The founding legend"
+            }
+          ]
+        },
+        {
+          "narration": "The empire's end came from within. Its richest province, Kayor, sat on the coast, where trade with the newly arrived Portuguese ships brought horses, weapons and wealth. In the mid-1500s, at the Battle of Danki, Kayor's ruler defeated the emperor and broke away. Other provinces followed. The empire shrank to a small inland kingdom. But its name had already outgrown it.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "West African cavalry battle on open savanna, 16th century, riders with spears and shields, dust and sunset, painterly, no gore",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mid-1500s: the Battle of Danki",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The Wolof are still Senegal's largest ethnic group, and Wolof is the language most Senegalese speak every day. So when people say jollof, they are using a name from one of the most important peoples in West African history.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Dakar street market people",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Wolof: Senegal's most spoken language",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "To understand the dish, you need to understand rice. Long before any European ship reached West Africa, people there were already farming rice. Not the Asian rice most of the world eats today, but African rice, a different species, domesticated along the inner delta of the Niger River around three thousand years ago.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Oryza glaberrima African rice",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "African rice: about 3,000 years old",
+              "on_screen": "Oryza glaberrima"
+            },
+            {
+              "kind": "stock",
+              "query": "rice paddy West Africa",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Rice farming spread along the rivers and coasts, from Mali to Senegal and down to Sierra Leone. Farmers there knew how to grow rice in floodplains, in mangrove swamps, and in the uplands. That knowledge was so valuable that, centuries later, slave traders sought out captives from rice-growing regions to work the rice plantations of the Americas.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "West African rice coast Senegal to Sierra Leone",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "rice plantation South Carolina historical",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So the rice part of jollof is deeply, anciently African. The red part is a much newer story. And it begins on the other side of the ocean.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The rice is ancient. The red is not.",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Look at a pot of jollof. Rice, cooked in a sauce of tomatoes, onions, peppers and oil. Here's the surprise: tomatoes and chilli peppers come from the Americas. They only reached Africa after Columbus, through the Atlantic trade, from the sixteenth century onward.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "tomatoes onions peppers chopping",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Columbian exchange tomatoes chillies Americas to Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Tomatoes and chillies: from the Americas",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That means the jollof we know cannot be as old as the Jolof Empire itself. The empire gave it a name and a home, but the dish took its modern form over the centuries after, as new ingredients arrived and cooks made them their own. Some food historians argue the recipe in its present shape is no older than the nineteenth century.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Named for an empire. Shaped over centuries.",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In Senegal, the ancestor of jollof is usually traced to a dish called ceebu jën, often spelled thieboudienne. The name means rice and fish in Wolof. It is fish, simmered with vegetables in a tomato sauce, with the rice cooked in that rich broth. It is Senegal's national dish.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "thieboudienne Senegal fish rice",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ceebu jën = rice and fish",
+              "on_screen": "Thieboudienne"
+            }
+          ]
+        },
+        {
+          "narration": "Tradition places its birth in the city of Saint-Louis, at the mouth of the Senegal River, and often credits a cook named Penda Mbaye. Historians who have looked into her say she has passed from history into legend. But in 2021, UNESCO added ceebu jën to its list of the Intangible Cultural Heritage of Humanity.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Saint-Louis Senegal historic city",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "UNESCO Intangible Cultural Heritage, 2021",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Saint-Louis itself is a place where food and history meet. It sits on a narrow island in the river mouth, and it was the first French settlement in West Africa, founded in the 1600s. For a long time it was the capital of French West Africa. Its markets drew fish from the Atlantic, vegetables from the river valley and goods from across the trading world, all the ingredients a dish like ceebu jën needs.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Saint-Louis Senegal Faidherbe bridge",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Senegal fishing boats pirogues",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But that brings up a strange question. Where did all the rice in Senegal's pots come from? Part of the answer is not a happy one.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a colonial-era port warehouse stacked with sacks of rice, French ships in the harbour, early 1900s, painterly",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "In the colonial era, France pushed farmers in Senegal to grow peanuts for export, to be pressed into oil in French factories. Fields that once grew food grew a cash crop instead. To feed people, the colonial trade imported cheap broken rice from French Indochina, in Southeast Asia: the grains that cracked during milling.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Senegal peanut harvest colonial era",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Peanuts out. Broken rice in.",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "French Indochina to Senegal rice trade",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Senegalese cooks did what great cooks always do. They turned it into something wonderful. To this day, many Senegalese prefer broken rice for ceebu jën, because it soaks up the sauce. A product of colonial economics became part of a national treasure.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "broken rice grains close up",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Senegalese family sharing food from one large bowl",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And in Senegal, how you eat it matters as much as what you eat. Ceebu jën is traditionally served on one large platter, and the family eats from it together, each person from the section in front of them. The best pieces of fish and vegetables are moved towards guests and elders. It is a meal about sharing, which is part of why UNESCO called it a culinary art, not just a recipe.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "One bowl. Everyone eats.",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "From Senegal, the idea of a one-pot rice cooked in a tomato sauce spread across West Africa, carried by traders, travellers and migration. Every place made it its own. In the Gambia, it is called benachin, Wolof for one pot. In Nigeria, cooks often use long-grain parboiled rice, thyme, curry powder and bay leaves. Many prize the smoky, slightly burnt rice at the bottom of a big party pot. In Ghana, many cooks prefer fragrant rice and serve it with the hot pepper sauce called shito. Sierra Leone, Liberia, Cameroon and others all have their own versions too.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nigerian party jollof rice",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Ghana jollof rice shito",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Benachin = one pot",
+              "on_screen": "The Gambia"
+            }
+          ]
+        },
+        {
+          "narration": "So when Nigeria and Ghana argue about who makes the best jollof, they are arguing about two branches of the same family tree. The trunk is in Senegal.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Two branches. One family tree.",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The name on every plate is a memory of an empire. Jolof rose six centuries ago between two rivers, and its name now travels in takeaway containers from Lagos to London to Houston.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Jolof Empire to the world",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "jollof rice served at a party",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The dish we eat is younger than the empire, shaped by African rice farmers, American tomatoes, colonial trade and generations of cooks. That's not a weakness in the story. It's the story.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "African rice. American tomatoes. West African genius.",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Food carries history better than most textbooks. In one pot of jollof there are three thousand years of African rice farming, the Atlantic exchange, the hard economics of colonialism, and the creativity of cooks who turned all of it into joy.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "cooking jollof rice in a big pot outdoors",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "History, in one pot",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So the next time the jollof debate starts, you can bring something new to the table. You don't have to pick a side. Just say: let's all thank Senegal.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Thank you, Senegal",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next, the spider who stole every story in the world from the sky god. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Jollof is named after an empire",
+      "beats": [
+        {
+          "narration": "The word jollof is actually the name of a lost African empire. The Jolof, or Wolof, Empire ruled the land between the Senegal and Gambia rivers from the fourteenth century into the sixteenth. It was a federation of kingdoms of the Wolof people, and Wolof is still the most widely spoken language in Senegal today. The famous one-pot rice dish is named after it, and its roots are usually traced to Senegal's national dish, ceebu jën, rice and fish. So when Nigeria and Ghana argue about whose jollof is best, neither one gets to claim the original. That honour really belongs to Senegal. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Jolof Empire Senegal Gambia",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "jollof rice pot",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Jollof = Jolof",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The tomato twist",
+      "beats": [
+        {
+          "narration": "Jollof rice can't be as old as the empire it's named after, and tomatoes are the reason. The Jolof Empire rose in Senegal in the fourteenth century. But tomatoes and chilli peppers, the heart of every jollof sauce, come from the Americas. They only reached West Africa through the Atlantic trade, from the sixteenth century onward. The rice, on the other hand, is ancient: African rice was being farmed along the Niger River around three thousand years ago. Jollof is a dish built from African rice, American tomatoes and centuries of West African cooking. It took centuries, and an ocean, to come together. How it all happened is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "tomatoes and peppers",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Oryza glaberrima African rice",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The rice is ancient. The red is new.",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Senegal loves broken rice",
+      "beats": [
+        {
+          "narration": "In Senegal, many cooks prefer broken rice, and there's a colonial story behind it. In the colonial era, France pushed Senegalese farmers to grow peanuts for export, for French oil factories. Food crops lost ground. To fill the gap, cheap broken rice, the grains that had cracked during milling, was shipped in from French Indochina. Senegalese cooks did not complain. They simply made it their own. Broken rice soaks up sauce beautifully, and it became the rice of choice for ceebu jën, the national dish that gave the world jollof, and many still prefer it today. The full journey of jollof, from empire to party pot, is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "broken rice close up",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Senegal peanut harvest colonial",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "thieboudienne Senegal",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Jollof is named after the Jolof/Wolof Empire, mid-14th to mid-16th century, between the Senegal and Gambia rivers",
+    "Founding legend of Ndiadiane Ndiaye emerging from a lake (oral tradition)",
+    "African rice (Oryza glaberrima) domesticated in the inner Niger delta about 3,000 years ago",
+    "Slave traders sought captives from rice-growing regions for American rice plantations",
+    "Tomatoes and chillies came from the Americas after 1500; modern recipe may date only to the 19th century",
+    "Ceebu jen (thieboudienne) traced to Saint-Louis; Penda Mbaye credit is legend",
+    "UNESCO inscribed ceebu jen as Intangible Cultural Heritage in 2021",
+    "Colonial peanut cropping and imports of broken rice from French Indochina shaped Senegalese rice eating",
+    "Gambian name benachin means one pot in Wolof",
+    "Kayor broke away after the Battle of Danki (mid-1500s, often dated 1549)",
+    "Saint-Louis: island settlement, first French settlement in West Africa (1659), long capital of French West Africa"
+  ]
+}

@@ -1,6 +1,6 @@
 topic: Anansi the spider in Akan folklore and how his stories crossed the Atlantic
   to the Caribbean and the Americas
-status: idea
+status: scripted
 created: '2026-12-11'
 title: How a Spider Became Africa's Greatest Trickster
 title_options:
@@ -8,7 +8,14 @@ title_options:
 hook: He owns every story in the world. He stole them from the sky god himself.
 publish_at: '2027-01-18T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Anansi
+- https://storymuseum.org.uk/1001-stories/anansi-and-the-collection-of-stories
+- https://exhibits.library.illinois.edu/s/rbml/page/a-story-a-story
+- https://en.wikipedia.org/wiki/Louise_Bennett-Coverley
+- https://en.wikipedia.org/wiki/A_Story,_a_Story
+- https://en.wikipedia.org/wiki/Gold_Coast_(region)
+- https://en.wikipedia.org/wiki/Akan_names
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A trickster who carried a people's stories through slavery and survived
@@ -25,3 +32,10 @@ shorts_publish_at:
 planned_for: '2027-01-18'
 planned_title: How a Spider Became Africa's Greatest Trickster
 launch: true
+factcheck:
+  supported: 10
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1166
+est_minutes: 8.0
