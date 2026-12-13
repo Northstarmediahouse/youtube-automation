@@ -1,7 +1,7 @@
 """Stage: visuals. Turns every '> VISUAL:' cue in the voiced timeline into a real file.
 
 Per cue kind, tried in order until one works:
-  any kind -> a hand-made clip in clips/ (see below), if you made one for that shot
+  any kind -> an AI clip in clips/ (see below), if you made one for that shot
   archival -> Wikimedia Commons -> AI image
   map      -> Wikimedia Commons ("map ...") -> AI map
   stock    -> Pexels video -> Pexels photo -> AI image
@@ -9,12 +9,12 @@ Per cue kind, tried in order until one works:
   clip     -> AI image until you make the clip by hand
   text     -> nothing to fetch (the assembly stage draws it)
 
-Hand-made clips (Google Flow, Vidu and other free web tools; none has an API):
-  clips/CLIPS_TODO.md  shots worth a clip, the file name to save each as, and a prompt
+AI clips are made outside the pipeline, with the tool in style.ai_clip (HappyWan in vidIQ):
+  clips/CLIPS_TODO.md  shots worth a clip, the file name, length, shape and prompt for each
   clips/clips.csv      one row per clip: tool, plan, date, prompt, and whether you checked
                        that the tool's terms allow commercial use on that plan. A clip with no
                        complete row, or without commercial_use = yes, is not used.
-  Hand-made clips count as AI imagery for the upload's AI-content disclosure.
+  AI clips count as AI imagery for the upload's AI-content disclosure.
 
 Writes in assets/:
   shots.json     every shot with start/end time, file and source (assembly reads this)
@@ -29,6 +29,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import math
 import re
 import shutil
 from pathlib import Path
@@ -52,7 +53,7 @@ def clip_name(query: str, key: str) -> str:
 
 
 def load_clips(clips: Path) -> tuple[dict[str, dict], list[str]]:
-    """Hand-made clips that are ready to use, by shot key, and the problems with the rest."""
+    """AI clips that are ready to use, by shot key, and the problems with the rest."""
     clips.mkdir(exist_ok=True)
     sheet = clips / "clips.csv"
     if not sheet.exists():
@@ -98,6 +99,7 @@ class Finder:
     def __init__(self, ch: Channel, assets: Path, clips: dict[str, dict] | None = None):
         self.style = ch.cfg["style"].get("ai_image_style", "")
         self.model = ch.cfg["style"].get("ai_image_model", "gpt-image-1")
+        self.clip_tool = ch.cfg["style"].get("ai_clip") or {}
         self.assets = assets
         self.used_ids: set[str] = set()
         self.by_key: dict[str, dict] = {}
@@ -207,8 +209,9 @@ def attach(shots: list[dict], finder: Finder) -> list[dict]:
 
 def write_clips_todo(clips: Path, long_shots: list[dict], shorts: list[list[dict]], finder: Finder,
                      problems: list[str]) -> int:
-    """List the shots worth a hand-made clip: 'clip' cues first, then shots that are AI stills."""
+    """List the shots worth an AI clip: 'clip' cues first, then shots that are AI stills."""
     todo, seen = [], set()
+    short_ids = {id(x) for sh in shorts for x in sh}
     for s in long_shots + [x for sh in shorts for x in sh]:
         a = s.get("asset") or {}
         key = shot_key(s["kind"], s["query"])
@@ -216,16 +219,21 @@ def write_clips_todo(clips: Path, long_shots: list[dict], shorts: list[list[dict
             continue
         if s["kind"] == "clip" or a.get("source") == "ai" or not a:
             seen.add(key)
-            todo.append((s["kind"] != "clip", s, key))
+            todo.append((s["kind"] != "clip", s, key, id(s) in short_ids))
     todo.sort(key=lambda t: t[0])
-    out = ["# Hand-made clips", "",
-           "Free web tools such as Google Flow (about 5 Veo clips a day on the free plan) can turn",
-           "these shots into moving footage. For each clip you make:", "",
-           "1. Paste the prompt into the tool and download the clip.",
+    ct = finder.clip_tool
+    tool = ct.get("tool") or "your video tool"
+    where = f"{tool} in {ct['service']}" if ct.get("service") else tool
+    settings = ", ".join(x for x in (f"model {ct['model']}" if ct.get("model") else "",
+                                     ct.get("resolution", "")) if x)
+    out = ["# AI clips", "",
+           f"Make these shots as moving footage with {where}" + (f" ({settings})." if settings else "."),
+           "Claude can make them for you through vidIQ, or you can make them yourself. For each clip:", "",
+           "1. Use the prompt, length and shape shown. The clip's own sound is removed at assembly.",
            "2. Save it in this folder with the exact file name shown.",
-           "3. Add a row to clips.csv: file, tool, plan, commercial_use, made_on (YYYY-MM-DD), prompt.",
+           f"3. Add a row to clips.csv: file, tool ({tool}), plan, commercial_use, made_on (YYYY-MM-DD), prompt.",
            "   Write commercial_use = yes only after checking that the tool's terms allow",
-           "   commercial use (monetised YouTube) on your plan. Free plans often do not.",
+           "   commercial use (monetised YouTube) on your plan.",
            "4. Run the visuals stage again. Shots without a clip keep their current picture.", ""]
     if problems:
         out += ["## Clips not used yet", ""] + [f"- {p}" for p in problems] + [""]
@@ -236,16 +244,31 @@ def write_clips_todo(clips: Path, long_shots: list[dict], shorts: list[list[dict
     if finder.clips_used:
         out += [f"Clips in use: {len(finder.clips_used)}", ""]
     if todo:
+        cues = [t for t in todo if not t[0]]
+        rate = ct.get("credits_per_10s")
+        if cues and rate:
+            secs = sum(clip_seconds(t[1]) for t in cues)
+            out += [f"The {len(cues)} clip cue(s) come to {secs} seconds, about {round(secs * rate / 10)} "
+                    f"{ct.get('service', '')} credits at {rate} per 10 seconds (check today's price "
+                    "before making them). AI-still shots below are optional.".replace("  ", " "), ""]
         out += ["## Shots worth a clip", ""]
-        for is_still, s, key in todo:
+        for is_still, s, key, in_short in todo:
             why = "AI still now" if is_still else "clip cue"
-            prompt = f"{s['query']}. {finder.style}".strip().rstrip(".") + ". Cinematic, 16:9, 8 seconds."
-            out += [f"### {s['start']:.1f}s ({why})", f"- Save as: `{clip_name(s['query'], key)}`",
-                    f"- Prompt: {prompt}", ""]
+            shape = "9:16" if in_short else "16:9"
+            secs = clip_seconds(s)
+            prompt = f"{s['query']}. {finder.style}".strip().rstrip(".") + f". Cinematic, {shape}, no text."
+            out += [f"### {s['start']:.1f}s ({why}{', Short' if in_short else ''})",
+                    f"- Save as: `{clip_name(s['query'], key)}`",
+                    f"- Length: {secs} s · Shape: {shape}", f"- Prompt: {prompt}", ""]
     else:
         out += ["Nothing to make: every shot has a real image, footage or a clip.", ""]
     (clips / "CLIPS_TODO.md").write_text("\n".join(out))
     return len(todo)
+
+
+def clip_seconds(s: dict) -> int:
+    """Clip length to ask for: the shot's time rounded up, at least 4 and at most 15 seconds."""
+    return max(4, min(15, math.ceil(s["end"] - s["start"])))
 
 
 def write_reports(assets: Path, long_shots: list[dict], shorts: list[list[dict]], finder: Finder,
@@ -266,7 +289,7 @@ def write_reports(assets: Path, long_shots: list[dict], shorts: list[list[dict]]
     out = ["# Visuals review", "",
            f"- Shots: {len(long_shots)} (+ {sum(len(x) for x in shorts)} in Shorts)",
            f"- AI images made this run: {finder.ai_count}",
-           f"- Hand-made clips used: {len(finder.clips_used)} (see clips/CLIPS_TODO.md)",
+           f"- AI clips used: {len(finder.clips_used)} (see clips/CLIPS_TODO.md)",
            f"- Missing: {len(missing)}", f"- Fell back to AI: {len(fallbacks)}", ""]
     if missing:
         out += ["## Missing (fix the cue in script.md or add a file by hand)", ""]
@@ -275,7 +298,7 @@ def write_reports(assets: Path, long_shots: list[dict], shorts: list[list[dict]]
         out += ["## No real image found, AI used instead (check accuracy)", ""]
         out += [f"- {s['start']:.1f}s {s['kind']}: {s['query']}" for s in fallbacks] + [""]
     if clip_problems:
-        out += ["## Hand-made clips not used (fix clips/clips.csv)", ""]
+        out += ["## AI clips not used (fix clips/clips.csv)", ""]
         out += [f"- {p}" for p in clip_problems] + [""]
     if finder.errors:
         out += ["## Errors", ""] + [f"- {e}" for e in finder.errors] + [""]

@@ -50,7 +50,7 @@ At the same time, review each video's thumbnails (`thumbnails/preview.jpg`), `up
 For each of the 10 videos, in order:
 
 - [ ] `python -m pipeline voice <channel> <N>`, then listen to `audio/` for mispronounced names.
-- [ ] `python -m pipeline visuals <channel> <N>`, then fix what `assets/REVIEW.md` lists. Optionally, make the hand-made clips in `clips/CLIPS_TODO.md`.
+- [ ] `python -m pipeline visuals <channel> <N>`, then fix what `assets/REVIEW.md` lists. Then make the clip cues in `clips/CLIPS_TODO.md` with HappyWan in vidIQ (at most about 3 per video).
 - [ ] `python -m pipeline assemble <channel> <N>`, then watch the whole of `render/final.mp4` and the three Shorts. Check `render/REPORT.md`.
 - [ ] `python -m pipeline thumbnail <channel> <N>` to make the final thumbnails (same text and pictures as the drafts).
 - [ ] **Deadline Jan 4:** all 10 rendered.

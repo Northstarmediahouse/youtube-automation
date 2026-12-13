@@ -216,3 +216,21 @@ def test_clip_cue_falls_back_to_ai_until_made(voiced, monkeypatch):
     vi.run(ch, d)
     shots = json.loads((d / "assets" / "shots.json").read_text())["long"]
     assert shots[2]["asset"]["source"] == "hand_clip"
+
+
+def test_clips_todo_names_happywan_length_and_cost(voiced, monkeypatch):
+    ch, d = voiced
+    no_stock(monkeypatch)
+    tl = json.loads((d / "audio" / "timeline.json").read_text())
+    tl["beats"][1]["visuals"] = [{"kind": "clip", "query": "caravan at dawn", "on_screen": ""}]
+    (d / "audio" / "timeline.json").write_text(json.dumps(tl))
+    vi.run(ch, d)
+    todo = (d / "clips" / "CLIPS_TODO.md").read_text()
+    assert "HappyWan in vidIQ" in todo and "model happywan, 720p" in todo
+    assert "- Length: 4 s · Shape: 16:9" in todo and "credits at 140 per 10 seconds" in todo
+
+
+def test_clip_seconds_is_rounded_up_and_bounded():
+    assert vi.clip_seconds({"start": 0, "end": 1.2}) == 4
+    assert vi.clip_seconds({"start": 3, "end": 9.1}) == 7
+    assert vi.clip_seconds({"start": 0, "end": 40}) == 15

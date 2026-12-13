@@ -22,6 +22,9 @@ style:
   music_mood: ambient, percussive, West/East African instrumentation
   ai_image_style: "Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects"
   ai_image_model: gpt-image-1
+  # AI video clips: made with HappyWan in vidIQ (no API, so made outside the pipeline).
+  # credits_per_10s is the vidIQ quote at 720p in December 2026; check vidiq for today's price.
+  ai_clip: {tool: HappyWan, service: vidIQ, model: happywan, resolution: 720p, credits_per_10s: 140}
   captions: {font: Inter, font_file: Inter-Bold.otf, max_words_per_line: 6}
   title_font_file: DejaVuSerif-Bold.ttf   # big on-screen numbers and text cards
   colors: {background: "#2E1C10", accent: "#E0A43A", text: "#FFFFFF"}

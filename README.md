@@ -40,19 +40,22 @@ See `docs/COMPLIANCE.md` for the reason.
 | research | Topic mining, outliers, titles + hooks | ANTHROPIC, YOUTUBE |
 | script | Retention-structured script + sources | ANTHROPIC |
 | voice | Locked ElevenLabs voice per channel | ELEVENLABS (OPENAI backup) |
-| visuals | Wikimedia Commons / Pexels / AI images / hand-made clips + licence log | PEXELS, OPENAI |
+| visuals | Wikimedia Commons / Pexels / AI images / HappyWan clips + licence log | PEXELS, OPENAI |
 | assemble | FFmpeg: motion, music ducking, captions, -14 LUFS, Shorts | - |
 | thumbnail | AI art + text overlay | OPENAI |
 | upload | Metadata, chapters, schedule, AI-content disclosure | OAuth client |
 
-## Hand-made AI clips (Google Flow and other free tools)
-Free web tools such as Google Flow (about 5 Veo clips a day on the free plan) have no API, so
-clips are made by hand. After the visuals stage, open `videos/NNN-*/clips/CLIPS_TODO.md`:
-it lists the shots worth a clip, the exact file name to save each as, and a prompt. Save the
-clip in that `clips/` folder, add its row to `clips/clips.csv` (tool, plan, date, prompt, and
-`commercial_use = yes` once you have checked the tool's terms allow monetised use on your
-plan), then run the visuals stage again. A clip without a complete row is not used. Clips are
-logged in `licences.csv` and turn on the AI-content disclosure at upload. Scripts can also ask
-for a clip with `> VISUAL: clip | prompt`; until you make it, that shot uses an AI image.
+## AI clips (HappyWan in vidIQ)
+AI video clips for both channels are made with HappyWan in vidIQ (set in each channel's
+`style.ai_clip`). vidIQ has no API the pipeline can call, so clips are made outside it: Claude can
+make them through vidIQ, or you can make them in vidIQ yourself. After the visuals stage, open
+`videos/NNN-*/clips/CLIPS_TODO.md`: it lists the shots worth a clip, the exact file name, the
+length and shape (16:9, or 9:16 for Shorts), a prompt, and a rough credit cost. Save the clip in
+that `clips/` folder, add its row to `clips/clips.csv` (tool, plan, date, prompt, and
+`commercial_use = yes` once you have checked vidIQ's terms allow monetised use on your plan),
+then run the visuals stage again. A clip without a complete row is not used. The clip's own sound
+is removed at assembly. Clips are logged in `licences.csv` and turn on the AI-content disclosure
+at upload. Scripts ask for a clip with `> VISUAL: clip | prompt` (at most about 3 per video);
+until it is made, that shot uses an AI image.
 
 Heavy media (audio, assets, renders, clip files) is git-ignored; keep backups in cloud storage.

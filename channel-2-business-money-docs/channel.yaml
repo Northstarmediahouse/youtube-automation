@@ -22,6 +22,9 @@ style:
   music_mood: warm minimal piano and soft ambient pads, understated
   ai_image_style: "Cinematic minimal editorial illustration, black and warm gold palette, dark backgrounds, soft light, no text, no logos, no recognisable real people"
   ai_image_model: gpt-image-1
+  # AI video clips: made with HappyWan in vidIQ (no API, so made outside the pipeline).
+  # credits_per_10s is the vidIQ quote at 720p in December 2026; check vidiq for today's price.
+  ai_clip: {tool: HappyWan, service: vidIQ, model: happywan, resolution: 720p, credits_per_10s: 140}
   captions: {font: Inter, font_file: Inter-Bold.otf, max_words_per_line: 6}
   title_font_file: Inter-Bold.otf   # big on-screen numbers and text cards
   colors: {background: "#0D0D0C", accent: "#E5B969", text: "#FFFFFF"}
