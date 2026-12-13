@@ -49,6 +49,15 @@ credits to remake, a drifted keyframe only 20.
       `06_Video_Production/Ep03_Comet_Trail_Obstacle_Course/final/` in the Adiang workspace.
 
 ### Step 2: Fix the look (about 540 credits)
+
+> ⚠️ **Use `13_Pipeline/data/kf3_prompts.json` as it is. Don't rerun `kf3.py` to rebuild it.**
+> The Adiang workspace's copy of `13_Pipeline/scripts/kf3.py` still describes Maria's old
+> lavender shirt (noted 2026-12-13). Rerunning it would quietly put lavender back into all 22
+> Maria shots and waste about 440 credits. The repo copy was fixed on 2026-12-13 to match the
+> prompt file (forest-green outfit, shots 10 and 42 included), but it reads its inputs from
+> old scratchpad paths, so it won't run as it is anyway. Before rerunning any copy, search it
+> for "lavender": the only matches should be Anyiel's helmet stars and tutu.
+
 - [ ] Make Maria's green turnaround sheet. Save it to `03_Characters/Current_References/`. *(20)*
 - [ ] Re-upload the character sheets if the links in `13_Pipeline/data/refmap.json` have expired.
       They are signed links and expire. *(free)*

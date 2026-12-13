@@ -2,7 +2,7 @@ import json
 S0='/tmp/claude-0/s/804626795225/scratchpad/'
 D={
 'chol':"@chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch.",
-'maria':"@maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Open lavender shirt with rolled sleeves over a white top. Tan cargo joggers, brown belt, white sneakers, black watch.",
+'maria':"@maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Forest-green short-sleeve crew-neck T-shirt, black ankle-length leggings, white sneakers, black watch.",
 'kamau':"@kamau Kamau (10): tall, slim boy. Warm brown skin, short tight dark-brown curls. Navy zip hoodie with cream hood lining and a small gold star on the chest. White T-shirt with a blue-and-orange ringed-planet graphic. Khaki cargo SHORTS (never long pants). White crew socks with blue stripes, navy-and-gold high-tops. No helmet.",
 'anyiel':"@anyiel Anyiel (4): warm brown skin, two big puffs of dark-brown curls below her helmet. Pink vented bike helmet with yellow and lavender stars. Pink ruffle-sleeve bodice with a gold crown (no tiara). Layered pink, lavender and blue tutu with tiny gold stars. Pink sneakers.",
 'sebastian':"@sebastian Sebastian (2): chubby toddler with warm brown skin, round cheeks and full, round curly dark-brown hair. Always barefoot. Royal-blue T-shirt with an orange-and-white rocket. Blue shorts with a planet-and-star print.",
@@ -40,7 +40,7 @@ L=[
 (2,1,'Medium two-shot of kids','Kamau and Anyiel pump fists (Determined → Laughing)','KAMAU & ANYIEL: Ready!','Mini brass STING',
  ['kamau','anyiel','course'],f"Medium two-shot of Kamau and Anyiel side by side at the start of the obstacle course pumping their fists in the air together, excited, both faces visible. {SET}",0),
 (2,1,'Insert close-up','Maria starts the stopwatch at 0:28; Kamau steps to the first cone','—','Stopwatch START click; ticking pulse begins',
- ['maria'],f"Insert close-up of Maria's thumb pressing the button of {SW}, her lavender rolled sleeve and black watch visible, sunny green lawn softly blurred behind.",0),
+ ['maria'],f"Insert close-up of Maria's thumb pressing the button of {SW}, her forest-green short sleeve and black watch visible, sunny green lawn softly blurred behind.",0),
 (4,2,'Low tracking shot','Kamau weaves around the three cones (Determined)','—','Training music kicks in (~115 BPM); quick footsteps; whoosh per cone',
  ['kamau','course'],f"Low tracking shot of Kamau weaving around the bright orange cones of the zigzag course, leaning into a turn, determined smile. {SET}",0),
 (3,2,'Low medium shot','Kamau hops into the flat hoop, steps out; Chol cheers from the side','—','HOP thud; Chol whoops',
@@ -104,7 +104,7 @@ L=[
 (3,4,'Medium two-shot, slight push-in','1:52 — Ocean and Tiko bark once, perfectly together (Happy, proud)','OCEAN & TIKO: Woof!','MUSIC DIPS fully; one clear synchronized bark',
  ['ocean','tiko','course'],f"Medium two-shot of Ocean and Tiko barking together at the same moment, mouths open, happy and proud, the orange foam ball on the grass in front of them. {SET}",0),
 (2,4,'Insert close-up','1:56 — Maria clicks the stopwatch','—','Soft stopwatch CLICK at 1:56; music returns',
- ['maria'],f"Insert close-up of Maria's thumb pressing the button of {SW} to stop it, her lavender rolled sleeve visible, sunny lawn softly blurred behind.",0),
+ ['maria'],f"Insert close-up of Maria's thumb pressing the button of {SW} to stop it, her forest-green short sleeve visible, sunny lawn softly blurred behind.",0),
 (2,4,'Medium-wide shot','The children cheer; Sebastian waves his toy rocket','—','Victory jingle; claps; giggles',
  ['kamau','anyiel','sebastian','course'],f"Medium-wide shot on the lawn by {MAT}: Kamau and Anyiel cheer with raised arms while Sebastian waves {ROCKET} in the air, laughing. {SET}",0),
 (3,4,'Medium close-up on Maria','Maria beams with pride (Happy)','MARIA: Training complete. Great teamwork!','Warm theme returns',
