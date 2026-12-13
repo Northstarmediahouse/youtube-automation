@@ -10,7 +10,8 @@
   voice <channel> <NNN> [--provider openai]   voice the approved script.md
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
-  thumbnail <channel> <NNN> [--text "..." x3] [--from-video] [--draft]   3 thumbnail versions (A/B/C)
+  thumbnail <channel> <NNN> [--text "..." x3] [--from-video] [--draft]
+  endscreens                       docs/END_SCREENS.md: end screens and cards, with updates by date   3 thumbnail versions (A/B/C)
   upload <channel> <NNN> [--at WHEN] [--private] [--prepare-only] [--refresh-text] [--thumb B]
                                  video + Shorts + thumbnail + captions to YouTube (resumable);
                                  always writes upload/STUDIO.md for uploading by hand
@@ -172,6 +173,11 @@ def cmd_assemble(a):
           f"music: {r['music'] or 'none'} -> see render/REPORT.md")
 
 
+def cmd_endscreens(a):
+    from . import endscreens
+    print(f"Wrote {endscreens.write_doc(['african-history', 'business-money-docs']).relative_to(endscreens.ROOT)}")
+
+
 def cmd_thumbnail(a):
     from .stages import thumbnail
     from .llm import LLMError
@@ -277,6 +283,7 @@ def main():
                     help="override the channel voice (whole video only; never mixed)")
     vo.set_defaults(fn=cmd_voice)
     sub.add_parser("voices").set_defaults(fn=cmd_voices)
+    sub.add_parser("endscreens").set_defaults(fn=cmd_endscreens)
     th = sub.add_parser("thumbnail"); th.add_argument("channel"); th.add_argument("number")
     th.add_argument("--text", action="append", help="your own thumbnail text (repeat up to 3 times)")
     th.add_argument("--from-video", action="store_true", help="use a picture from the video, not AI")

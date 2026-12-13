@@ -107,3 +107,18 @@ pinned_comment: 'Anansi is Kwaku Ananse in Twi, and Aunt Nancy in parts of the A
 
   Which Anansi story did you grow up with, and where? We''d love to know how far these
   tales have gone.'
+end_screen:
+  launch: african-history 4
+  later:
+  - from: '2027-01-20'
+    video: african-history 6
+    why: the outro promises Kush next
+cards:
+- anchor: They built some of West Africa's most powerful states, including the Asante
+  video: african-history 8
+  teaser: The Asante queen mother's war
+  from: '2027-01-25'
+- anchor: In the American South, people told a story
+  video: african-history 4
+  teaser: What else crossed the Atlantic
+  from: '2027-01-15'

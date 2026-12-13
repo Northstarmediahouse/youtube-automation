@@ -106,3 +106,18 @@ pinned_comment: 'Small note: sources disagree on some of Nzinga''s dates, and on
 
   Which part of her story surprised you most, the chair, the Dutch alliance, or the
   forty years?'
+end_screen:
+  launch: african-history 2
+  later:
+  - from: '2027-01-15'
+    video: african-history 4
+    why: the outro promises the jollof story next
+cards:
+- anchor: Luanda became one of the busiest ports of the Atlantic slave trade
+  video: african-history 5
+  teaser: Stories that crossed the sea
+  from: '2027-01-18'
+- anchor: Today, Nzinga is a national hero in Angola
+  video: african-history 8
+  teaser: Another queen who went to war
+  from: '2027-01-25'

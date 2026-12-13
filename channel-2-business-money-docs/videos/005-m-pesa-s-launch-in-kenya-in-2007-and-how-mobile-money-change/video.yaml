@@ -111,3 +111,18 @@ pinned_comment: 'The poverty figure comes from Suri and Jack''s 2016 study in Sc
 
   Do you use M-Pesa or another mobile money app? How has it changed the way you handle
   money?'
+end_screen:
+  launch: business-money-docs 1
+  later:
+  - from: '2027-02-06'
+    video: business-money-docs 14
+    why: 'Susu: another way people save without banks'
+cards:
+- anchor: It ran on basic phones
+  video: business-money-docs 1
+  teaser: The phone giant that fell
+  from: '2027-01-10'
+- anchor: saving small amounts often
+  video: business-money-docs 14
+  teaser: The savings circle
+  from: '2027-02-06'

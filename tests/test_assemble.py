@@ -76,7 +76,8 @@ def test_full_render(ready):
     s = probe(final)
     assert {"codec_type": "video", "width": 1920, "height": 1080} in s
     assert any(x["codec_type"] == "audio" for x in s)
-    assert audio.duration(final) == pytest.approx(4 + asm.TAIL, abs=0.15)
+    assert audio.duration(final) == pytest.approx(4 + asm.TAIL + asm.END_SCREEN, abs=0.15)   # end screen hold
+    assert audio.duration(short) == pytest.approx(2 + asm.TAIL, abs=0.15)                   # Shorts: no hold
     assert {"codec_type": "video", "width": 1080, "height": 1920} in probe(short)
     assert r["music"] == "bed.mp3" and len(r["shorts"]) == 1
     assert "2007" in (d / "render" / "final.srt").read_text()

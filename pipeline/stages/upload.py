@@ -289,13 +289,15 @@ def studio_md(ch: Channel, meta: dict, video_dir: Path, data: dict, when: str | 
            f"8. Language: {ch.cfg.get('language', 'en')}. Category: {up.get('category_id', 27)} "
            "(27 = Education). Captions certification: none needed.",
            "9. Next → Video elements → Add subtitles → Upload file → With timing → `render/final.srt`. "
-           "Add an end screen (subscribe + best video).",
+           "Add the end screen and cards listed below.",
            f"10. Visibility → Schedule: **{when or 'pick a time'}** (UTC; Studio shows your local time).",
            ""]
     if (v.get("pinned_comment") or "").strip():
         out += ["11. When it goes live: post this comment from the channel, then ⋮ → **Pin**. "
                 "(YouTube's API can post a comment but cannot pin one, so this step is by hand.)", "",
                 "```", v["pinned_comment"].rstrip(), "```", ""]
+    from .. import endscreens
+    out += endscreens.studio_section(video_dir, meta)
     for i, s in enumerate(data.get("shorts", [])):
         out += [f"## Short {i + 1}: `render/{s['file']}`", "",
                 "Title:", "", "```", s["title"], "```", "",
@@ -474,7 +476,8 @@ def run(channel: Channel, video_dir: Path, when: str | None = None, private: boo
         short_times = (planned + short_times[len(planned):])[:len(shorts_data)]
     (video_dir / "upload" / "STUDIO.md").write_text(
         studio_md(channel, meta, video_dir, data, when_iso, short_times))
-    problems = check_text(data)
+    from .. import endscreens
+    problems = check_text(data) + endscreens.problems(meta)
 
     result = {"errors": errors, "problems": problems, "publish_at": when_iso, "uploaded": [],
               "quota_used": 0, "stopped": None}

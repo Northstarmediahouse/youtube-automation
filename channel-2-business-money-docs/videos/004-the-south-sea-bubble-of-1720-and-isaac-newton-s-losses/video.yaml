@@ -108,3 +108,18 @@ pinned_comment: 'A note on accuracy: the £20,000 figure is the traditional one,
 
   Have you ever sold too early and then bought back in? What did you learn? (Not financial
   advice, just stories.)'
+end_screen:
+  launch: business-money-docs 3
+  later:
+  - from: '2027-01-30'
+    video: business-money-docs 11
+    why: Tulip Mania is the next bubble story
+cards:
+- anchor: Every bubble since has followed a similar pattern
+  video: business-money-docs 11
+  teaser: The tulip bubble myth
+  from: '2027-01-30'
+- anchor: Tech stocks in the late 1990s
+  video: business-money-docs 3
+  teaser: Netflix in the dot-com crash
+  from: '2027-01-12'

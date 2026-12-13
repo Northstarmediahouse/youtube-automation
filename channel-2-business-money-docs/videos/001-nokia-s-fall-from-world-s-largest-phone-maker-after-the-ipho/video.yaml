@@ -114,3 +114,18 @@ pinned_comment: 'One correction to a common myth: Nokia didn''t ignore smartphon
 
   Did you own a Nokia? Which one? And which company today do you think is in Nokia''s
   2007 position?'
+end_screen:
+  launch: business-money-docs 2
+  later:
+  - from: '2027-01-19'
+    video: business-money-docs 6
+    why: 'Kodak is the closest story: saw the future, lost anyway'
+cards:
+- anchor: Its success made the old way feel safe
+  video: business-money-docs 3
+  teaser: Blockbuster's version of this
+  from: '2027-01-12'
+- anchor: What made you successful is not guaranteed to keep you successful
+  video: business-money-docs 6
+  teaser: Kodak made the same mistake
+  from: '2027-01-19'

@@ -109,3 +109,22 @@ pinned_comment: 'No sides taken here. The name comes from the Jolof Empire of Se
 
 
   Settle it in the comments: whose jollof is the best, and why?'
+end_screen:
+  launch: african-history 3
+  later:
+  - from: '2027-01-18'
+    video: african-history 5
+    why: the outro promises Anansi next
+cards:
+- anchor: from Mali to Senegal and down to Sierra Leone
+  video: african-history 1
+  teaser: Mali's richest king
+  from: '2027-01-10'
+- anchor: through the Atlantic trade, from the sixteenth century onward
+  video: african-history 5
+  teaser: Anansi crossed it too
+  from: '2027-01-18'
+- anchor: Food carries history better than most textbooks
+  video: african-history 13
+  teaser: Coffee's African origins
+  from: '2027-02-05'

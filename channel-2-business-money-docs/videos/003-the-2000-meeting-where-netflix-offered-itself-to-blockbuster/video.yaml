@@ -104,3 +104,18 @@ pinned_comment: 'The "struggling not to laugh" detail is Marc Randolph''s memory
 
 
   What''s a "late fee" you pay today that you think someone will disrupt next?'
+end_screen:
+  launch: business-money-docs 1
+  later:
+  - from: '2027-01-19'
+    video: business-money-docs 6
+    why: 'Kodak: another giant that defended the old business'
+cards:
+- anchor: The dot-com bubble was bursting
+  video: business-money-docs 4
+  teaser: How bubbles burst
+  from: '2027-01-14'
+- anchor: They were successful people protecting a successful business
+  video: business-money-docs 1
+  teaser: Nokia fell the same way
+  from: '2027-01-10'

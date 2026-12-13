@@ -107,3 +107,18 @@ pinned_comment: 'For decades, the story of who built Great Zimbabwe was rewritte
 
   Have you visited Great Zimbabwe, or learned about it at school? Tell us what you
   were taught.'
+end_screen:
+  launch: african-history 1
+  later:
+  - from: '2027-01-13'
+    video: african-history 3
+    why: the outro promises Queen Nzinga next
+cards:
+- anchor: The rulers controlled the herds and the gold
+  video: african-history 1
+  teaser: Another African gold empire
+  from: '2027-01-10'
+- anchor: 'Next time: the queen who outplayed Portugal'
+  video: african-history 3
+  teaser: 'Watch: the queen vs Portugal'
+  from: '2027-01-13'

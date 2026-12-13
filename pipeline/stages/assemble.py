@@ -12,6 +12,8 @@ the narrator speaks), and loudness is set to -14 LUFS (YouTube's level).
 
 Writes render/final.mp4, render/captions.srt, render/short_N.mp4 (+ .srt),
 render/chapters.json and render/REPORT.md.
+The long video ends with a 20-second brand-colour hold (style.end_screen_seconds) so YouTube's
+end screen covers nothing; music plays on under it.
 """
 from __future__ import annotations
 
@@ -26,6 +28,7 @@ from ..config import ROOT, Channel
 
 FPS = 30
 TAIL = 1.5            # seconds of picture after the last word
+END_SCREEN = 20.0     # long video only: brand-colour hold under YouTube's end screen
 FONTS = ROOT / "shared" / "fonts"
 MOVES = [
     ("1+0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # slow zoom in
@@ -157,6 +160,10 @@ def build(ch: Channel, shots: list[dict], voice: Path, texts: list[str], music: 
           vertical: bool, assets: Path, render: Path, name: str) -> dict:
     sty = Style(ch, vertical)
     total = audio.duration(voice) + TAIL
+    hold = 0.0 if vertical else float(ch.cfg["style"].get("end_screen_seconds", END_SCREEN))
+    if hold:
+        shots = shots + [{"kind": "text", "query": "", "on_screen": "", "start": total}]
+        total += hold
     silent = render_track(shots, total, sty, assets, render / "_segments")
     words = captions.transcribe(voice, captions.names_hint(texts))
     caps = captions.lines(words, sty.max_words)

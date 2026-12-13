@@ -109,3 +109,18 @@ pinned_comment: 'The turnaround numbers come from LEGO''s own results and report
 
   What was your favourite LEGO set growing up? And have you ever had to cut back to
   the "core" in your own life or work?'
+end_screen:
+  launch: business-money-docs 1
+  later:
+  - from: '2027-01-26'
+    video: business-money-docs 9
+    why: Marvel is the next bankruptcy-to-comeback story
+cards:
+- anchor: It feels like progress while it's happening
+  video: business-money-docs 1
+  teaser: A Nordic giant that didn't
+  from: '2027-01-10'
+- anchor: end up on top
+  video: business-money-docs 9
+  teaser: Marvel's comeback
+  from: '2027-01-26'

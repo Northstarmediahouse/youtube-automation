@@ -111,3 +111,18 @@ pinned_comment: 'Al-Umari, writing years after the hajj, is our main source for 
 
   Question for you: what do you think Mansa Musa should be remembered for, the gold,
   the hajj, or Timbuktu?'
+end_screen:
+  launch: african-history 2
+  later:
+  - from: '2027-01-27'
+    video: african-history 9
+    why: the outro promises the Timbuktu manuscripts story
+cards:
+- anchor: the Mali Empire stretched across West Africa
+  video: african-history 12
+  teaser: Who founded the Mali Empire?
+  from: '2027-02-03'
+- anchor: Timbuktu grew into a centre of Islamic learning
+  video: african-history 9
+  teaser: Saving Timbuktu's books
+  from: '2027-01-27'
