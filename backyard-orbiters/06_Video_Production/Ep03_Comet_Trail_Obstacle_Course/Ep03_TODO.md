@@ -65,7 +65,8 @@ credits to remake, a drifted keyframe only 20.
     old lavender outfit, and rerunning it would have put lavender back into her 22 shots. It now
     has the green outfit (checked 2026-12-13: all 55 prompts it builds match the JSON exactly),
     but it also reads scratch files from the first session and writes to old paths, so the JSON
-    stays the master copy.
+    stays the master copy. Before rerunning any copy, search it for "lavender": the only matches
+    should be Anyiel's helmet stars and tutu.
 - [ ] While remaking those, fold in the fixes that land on the same shots:
   - [ ] Shot 4: waist-up framing for lip-sync.
   - [ ] Shot 5: show the toy rocket being handed to Maria clearly.
