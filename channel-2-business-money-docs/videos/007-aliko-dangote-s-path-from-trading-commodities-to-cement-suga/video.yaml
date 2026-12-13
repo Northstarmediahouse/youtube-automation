@@ -60,3 +60,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: TRADE IT. MAKE IT.
+youtube_text:
+  summary: 'Aliko Dangote started out trading cement, sugar and rice in Nigeria. Then
+    he decided to make them instead. This documentary follows the path that made him,
+    by Forbes''s estimate, Africa''s richest person for more than a decade: from Kano
+    and Lagos to the Obajana cement plant, Dangote Cement across Africa, and the giant
+    Lekki refinery, with a calm look at why his fortune swings with the naira. Net
+    worth figures are dated estimates.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A trader from Kano
+    ACT 1: From importing to making
+    ACT 2: Building a cement giant
+    ACT 3: The Lekki refinery
+    PAYOFF: How big is the fortune?
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Aliko Dangote
+  - Dangote
+  - richest man in Africa
+  - Dangote refinery
+  - Dangote Cement
+  - how Dangote made his money
+  - Aliko Dangote story
+  - Lekki refinery
+  - Nigeria business
+  - African billionaires
+  - business documentary
+  - Obajana cement
+  - Nigerian economy
+  - wealth building lessons
+  hashtags:
+  - '#Dangote'
+  - '#Nigeria'
+  - '#BusinessHistory'
+  shorts:
+  - title: Dangote stopped importing and started making
+    description: One shift, from trading goods to making them, built Africa's biggest
+      fortune. What would you make at home?
+    hashtags:
+    - '#Dangote'
+    - '#Nigeria'
+    - '#BusinessLessons'
+  - title: The giant refinery near Lagos
+    description: About 650,000 barrels a day, on swampy coastal land at Lekki. Did
+      you know Nigeria imported most of its fuel?
+    hashtags:
+    - '#Dangote'
+    - '#Nigeria'
+    - '#Oil'
+  - title: Why Dangote's fortune goes up and down
+    description: Most of his wealth is shares, not cash, and much of it earns in naira.
+      Is your money concentrated in one place?
+    hashtags:
+    - '#Dangote'
+    - '#MoneyLessons'
+    - '#Investing'

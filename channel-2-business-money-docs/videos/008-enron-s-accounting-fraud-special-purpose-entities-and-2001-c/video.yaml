@@ -61,3 +61,59 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: MOST INNOVATIVE?
+youtube_text:
+  summary: 'Fortune called Enron America''s most innovative company six years in a
+    row, from 1996 to 2001. It was hiding billions in debt. This documentary explains,
+    in plain language, how Enron did it: mark-to-market accounting, special purpose
+    entities, the LJM partnerships and the Raptors, the warning signs in 2001, the
+    December bankruptcy, and what the courts found. People are named only as the court
+    record names them.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: From pipelines to trading
+    ACT 1: Counting future profits today
+    ACT 2: Hiding the debt
+    ACT 3: The collapse of 2001
+    PAYOFF: The trials and the new rules
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Enron
+  - Enron scandal
+  - Enron explained
+  - how Enron hid debt
+  - Enron collapse 2001
+  - Enron accounting fraud
+  - mark-to-market accounting
+  - special purpose entities
+  - Jeffrey Skilling
+  - Andrew Fastow
+  - Arthur Andersen
+  - Sarbanes-Oxley
+  - business documentary
+  - corporate fraud
+  hashtags:
+  - '#Enron'
+  - '#BusinessHistory'
+  - '#MoneyLessons'
+  shorts:
+  - title: Most innovative company, six years running
+    description: Then the share price fell from about $90 to under $1. Would you have
+      spotted the warning signs?
+    hashtags:
+    - '#Enron'
+    - '#BusinessHistory'
+    - '#Investing'
+  - title: Enron insured itself with its own shares
+    description: The Raptors were backed mainly by Enron stock. What could go wrong?
+    hashtags:
+    - '#Enron'
+    - '#BusinessHistory'
+    - '#MoneyLessons'
+  - title: The question nobody wanted to ask
+    description: 'In March 2001, a Fortune reporter asked: is Enron overpriced? Can
+      you explain how your investments make money?'
+    hashtags:
+    - '#Enron'
+    - '#Investing'
+    - '#MoneyLessons'

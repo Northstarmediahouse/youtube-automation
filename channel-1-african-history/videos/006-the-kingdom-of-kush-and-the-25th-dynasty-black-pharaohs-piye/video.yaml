@@ -58,3 +58,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: SUDAN'S PHARAOHS
+youtube_text:
+  summary: Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched
+    north along the Nile and took the throne of Egypt. For about a century, kings
+    from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the
+    Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war
+    with Assyria, and the kingdom that went on building pyramids long after it left
+    Egypt.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Kush, Nubia and the holy mountain
+    ACT 1: Piye marches north
+    ACT 2: Kings of all Egypt
+    ACT 3: Taharqa and Assyria
+    PAYOFF: Meroë and the buried statues
+    TAKEAWAY: Look south along the Nile
+    OUTRO: Coming up next
+  tags:
+  - Kingdom of Kush
+  - Black Pharaohs
+  - 25th Dynasty of Egypt
+  - Piye
+  - Taharqa
+  - Nubia
+  - Nubian pharaohs
+  - Sudan pyramids
+  - Meroe pyramids
+  - Jebel Barkal
+  - ancient Sudan
+  - African history
+  - ancient Egypt
+  - African history documentary
+  hashtags:
+  - '#Kush'
+  - '#AfricanHistory'
+  - '#BlackPharaohs'
+  shorts:
+  - title: Sudan has more pyramids than Egypt
+    description: More than two hundred pyramids, built by the kings of Kush. Did you
+      know Sudan had more pyramids than Egypt?
+    hashtags:
+    - '#Sudan'
+    - '#Kush'
+    - '#AfricanHistory'
+  - title: The pharaoh who loved his horses
+    description: Piye conquered Egypt, then got angry about starving horses. Which
+      detail surprised you most?
+    hashtags:
+    - '#Kush'
+    - '#AfricanHistory'
+    - '#AncientEgypt'
+  - title: Statues of kings, smashed and buried
+    description: In 2003, archaeologists in Sudan found a pit of broken statues of
+      the kings of Kush. Have you heard of the Black Pharaohs?
+    hashtags:
+    - '#Kush'
+    - '#Sudan'
+    - '#Archaeology'

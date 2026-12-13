@@ -61,3 +61,59 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: LISTEN. IT TALKS.
+youtube_text:
+  summary: 'Long before telephones, West African drummers could send real words, sentences
+    and even poetry on a drum. This is how the talking drum works: tonal languages
+    like Yoruba and Akan Twi, the hourglass dùndún and its leather cords, the long
+    phrases drummers use to avoid confusion, how far a message could really travel,
+    why a colony banned drums, and how the drum lives on in jùjú and fújì music today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: What a tonal language is
+    ACT 1: How the dùndún talks
+    ACT 2: Phrases, praise poetry and proverbs
+    ACT 3: The Akan drums, distance and a ban
+    PAYOFF: The talking drum today
+    TAKEAWAY: Meaning in melody
+    OUTRO: Coming up next
+  tags:
+  - talking drum
+  - West African talking drum
+  - how the talking drum works
+  - dundun drum
+  - Yoruba talking drum
+  - tonal language
+  - Yoruba language
+  - Akan drums
+  - atumpan
+  - drum language
+  - African music history
+  - African history
+  - African culture
+  - African history documentary
+  hashtags:
+  - '#TalkingDrum'
+  - '#AfricanHistory'
+  - '#Yoruba'
+  shorts:
+  - title: How a drum can say words
+    description: In a tonal language, pitch is part of the word, so a drum can copy
+      speech. Do you speak a tonal language?
+    hashtags:
+    - '#TalkingDrum'
+    - '#Yoruba'
+    - '#AfricanHistory'
+  - title: Why drummers say "the moon looks down"
+    description: Many words share the same tones, so drummers use longer phrases.
+      Can you think of a word that needs explaining?
+    hashtags:
+    - '#TalkingDrum'
+    - '#AfricanHistory'
+    - '#Language'
+  - title: The colony that banned drums
+    description: After a 1739 uprising, South Carolina banned enslaved people from
+      using drums. Why do you think lawmakers feared them?
+    hashtags:
+    - '#BlackHistory'
+    - '#AfricanHistory'
+    - '#TalkingDrum'

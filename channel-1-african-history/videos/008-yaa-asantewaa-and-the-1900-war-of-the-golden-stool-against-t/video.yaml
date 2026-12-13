@@ -56,3 +56,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: NEVER TAKEN
+youtube_text:
+  summary: In March 1900, the British governor of the Gold Coast demanded to sit on
+    the Golden Stool, the sacred stool of the Asante nation that not even the king
+    sits on. Yaa Asantewaa, queen mother of Ejisu, was chosen to lead the war that
+    followed. This is the story of the Golden Stool, the siege of Kumasi, her exile
+    to the Seychelles, and why the stool was never taken. Her famous speech is known
+    from oral tradition, and we say so.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Asante and the Golden Stool
+    ACT 1: Prempeh's exile
+    ACT 2: The governor's demand
+    ACT 3: The siege of Kumasi
+    PAYOFF: The stool was never taken
+    TAKEAWAY: A symbol worth fighting for
+    OUTRO: Coming up next
+  tags:
+  - Yaa Asantewaa
+  - War of the Golden Stool
+  - Golden Stool
+  - Asante Empire
+  - Ashanti Empire
+  - Yaa Asantewaa War
+  - siege of Kumasi
+  - queen mother of Ejisu
+  - Ghana history
+  - African queens
+  - African women in history
+  - African history
+  - colonial history Africa
+  - African history documentary
+  hashtags:
+  - '#YaaAsantewaa'
+  - '#AfricanHistory'
+  - '#Ghana'
+  shorts:
+  - title: The stool no one can sit on
+    description: Not even the king sits on the Golden Stool of the Asante. Had you
+      heard of it before?
+    hashtags:
+    - '#GoldenStool'
+    - '#Ghana'
+    - '#AfricanHistory'
+  - title: The grandmother who led a war
+    description: In 1900, a queen mother in her sixties led the Asante against the
+      British Empire. Who else should we cover?
+    hashtags:
+    - '#YaaAsantewaa'
+    - '#AfricanHistory'
+    - '#Ghana'
+  - title: The men who stripped the Golden Stool
+    description: Around 1920, road workers found the hidden stool and took some of
+      its gold. What should the punishment have been?
+    hashtags:
+    - '#GoldenStool'
+    - '#Ghana'
+    - '#AfricanHistory'

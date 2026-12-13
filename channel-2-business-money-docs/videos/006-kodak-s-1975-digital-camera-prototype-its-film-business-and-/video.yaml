@@ -59,3 +59,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: 1975. 0.01 MP
+youtube_text:
+  summary: 'In 1975, a Kodak engineer built the first digital camera. By his own account,
+    his bosses asked him not to talk about it. Thirty-seven years later, Kodak filed
+    for bankruptcy. This documentary tells the real story: the film business that
+    made Kodak rich, Steve Sasson''s prototype, why Kodak didn''t really ignore digital,
+    how Fujifilm survived the same crisis, and a quiet lesson about letting go of
+    what pays you today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Kodak and the film business
+    ACT 1: The first digital camera
+    ACT 2: Did Kodak bury digital?
+    ACT 3: Digital wins, film collapses
+    PAYOFF: The innovator's dilemma
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Kodak
+  - Kodak bankruptcy
+  - first digital camera
+  - Steve Sasson
+  - why Kodak failed
+  - what happened to Kodak
+  - Kodak digital camera 1975
+  - Kodak vs Fujifilm
+  - innovator's dilemma
+  - business documentary
+  - business failure case study
+  - Eastman Kodak
+  - film photography history
+  - George Eastman
+  hashtags:
+  - '#Kodak'
+  - '#BusinessHistory'
+  - '#Innovation'
+  shorts:
+  - title: The first digital camera weighed 8 pounds
+    description: 0.01 megapixels, recorded on a cassette tape, in 1975. Would you
+      have believed it was the future?
+    hashtags:
+    - '#Kodak'
+    - '#Photography'
+    - '#BusinessHistory'
+  - title: Kodak invented digital, then held back
+    description: Kodak made its money from film, so a camera without film was a threat.
+      Would you have killed your best product?
+    hashtags:
+    - '#Kodak'
+    - '#BusinessHistory'
+    - '#Innovation'
+  - title: How Fujifilm survived what killed Kodak
+    description: Same crisis, very different choices. Did you know Fujifilm makes
+      skin care?
+    hashtags:
+    - '#Fujifilm'
+    - '#Kodak'
+    - '#BusinessLessons'
