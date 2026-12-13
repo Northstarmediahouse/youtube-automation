@@ -1,0 +1,273 @@
+# Launch checklist
+
+Launch: **Sunday, January 10, 2027.** Both channels put out two videos that day, then a video
+every other day and a Short most days. This page covers everything from now until the end of
+launch week, in order. Tick the boxes as you go. All times are UTC (Studio shows your local time).
+
+Where the details live:
+- `docs/CALENDAR.md`: every video's dates and deadlines
+- each video's `upload/DESCRIPTION_DRAFT.md`: description, tags, Shorts captions, pinned comment
+- each video's `upload/STUDIO.md`: step-by-step upload, written by the upload command
+- `docs/COMMUNITY_POSTS.md`, `docs/SHORTS_LAUNCH_WEEK.md`, `docs/END_SCREENS.md`
+
+---
+
+## 1. Setup (aim to finish by Dec 20)
+
+- [ ] **Verify both channels** (Studio → Settings → Channel → Feature eligibility). Phone verification unlocks custom thumbnails, which every launch video needs. While you're there, check whether Community posts are available yet.
+- [ ] **Chronicles About text:** the channel Description was still empty in your last screenshot. Paste it in from `channel-1-african-history/brand/BRAND.md`.
+- [ ] **Quiet Wealth page:** About text and keywords (in `channel-2-business-money-docs/brand/BRAND.md`), banner and profile picture.
+- [ ] **Upload defaults on both channels** (Studio → Settings → Upload defaults): Not made for kids, category Education, language English. This saves clicks on 40 uploads.
+- [ ] **API keys:** add them in the environment settings, never in chat. Claude's key goes in the `ANTHROPIC_API_KEY` environment variable; the others go in Network secrets. Run `python -m pipeline doctor` to see what's still missing.
+  - ElevenLabs (voice) and Pexels (stock footage) are needed to make the videos.
+  - OpenAI is needed for AI images and as the backup voice.
+  - Claude is needed for the next batch of scripts, unless you ask me to write them.
+- [ ] **Voice:** list voices with `python -m pipeline voices`, compare them with `python -m pipeline voice-samples <channel> <voice_id> ...`, then set `voice_id` in each `channel.yaml`.
+- [ ] **Music:** put licensed tracks (for example, from the YouTube Audio Library) in `channel-1-african-history/music/` and `channel-2-business-money-docs/music/`. Without them, videos have no music bed.
+- [ ] **Optional:** the Google Cloud setup in `docs/YOUTUBE_API_SETUP.md`. The launch is uploaded by hand, so this can wait.
+
+## 2. Review and approve the 10 scripts (by Dec 31)
+
+For each video, read `script.md` and `factcheck.md`. Disputed claims are already hedged in the script ("by one account", "reportedly"); check you're happy with the wording, then approve:
+
+- [ ] The Richest Man Who Ever Lived Crashed an Economy (4 disputed claims): `python -m pipeline approve african-history 1 "Your Name"`
+- [ ] The Stone City They Said Africans Couldn't Build (3 disputed claims): `python -m pipeline approve african-history 2 "Your Name"`
+- [ ] The Queen Who Outplayed Portugal for 40 Years (2 disputed claims): `python -m pipeline approve african-history 3 "Your Name"`
+- [ ] The Lost Empire Behind Jollof Rice (2 disputed claims): `python -m pipeline approve african-history 4 "Your Name"`
+- [ ] How a Spider Became Africa's Greatest Trickster (2 disputed claims): `python -m pipeline approve african-history 5 "Your Name"`
+- [ ] How Nokia Lost the Phone Market It Owned (1 disputed claim): `python -m pipeline approve business-money-docs 1 "Your Name"`
+- [ ] How LEGO Came Back From the Edge of Bankruptcy (1 disputed claim): `python -m pipeline approve business-money-docs 2 "Your Name"`
+- [ ] The $50 Million Deal Blockbuster Laughed Off (3 disputed claims): `python -m pipeline approve business-money-docs 3 "Your Name"`
+- [ ] Isaac Newton and the Bubble He Couldn't Calculate (4 disputed claims): `python -m pipeline approve business-money-docs 4 "Your Name"`
+- [ ] How a Text Message Became Kenya's Bank (3 disputed claims): `python -m pipeline approve business-money-docs 5 "Your Name"`
+
+At the same time, review each video's thumbnails (`thumbnails/preview.jpg`), `upload/DESCRIPTION_DRAFT.md` and pinned comment.
+
+- [ ] **Get ahead on the next batch:** the scripts for videos 6 to 8 on each channel come due during launch week (see the deadlines in section 5). Write and approve them before Jan 9 so launch week stays calm.
+
+## 3. Make the videos (Jan 1 to Jan 4)
+
+For each of the 10 videos, in order:
+
+- [ ] `python -m pipeline voice <channel> <N>`, then listen to `audio/` for mispronounced names.
+- [ ] `python -m pipeline visuals <channel> <N>`, then fix what `assets/REVIEW.md` lists. Optionally, make the hand-made clips in `clips/CLIPS_TODO.md`.
+- [ ] `python -m pipeline assemble <channel> <N>`, then watch the whole of `render/final.mp4` and the three Shorts. Check `render/REPORT.md`.
+- [ ] `python -m pipeline thumbnail <channel> <N>` to make the final thumbnails (same text and pictures as the drafts).
+- [ ] **Deadline Jan 4:** all 10 rendered.
+
+## 4. Upload and schedule (Jan 5 to Jan 8)
+
+The API audit is still pending, so the launch is uploaded by hand.
+
+- [ ] For each video, run `python -m pipeline upload <channel> <N> --prepare-only`, then follow its `upload/STUDIO.md` exactly:
+  - long video: schedule, thumbnail A plus Test & compare with B and C, subtitles
+  - its 3 Shorts, scheduled, with the long video's link pasted where it says `{FULL_VIDEO}`
+
+  A scheduled video already has its link, so you can paste it straight away.
+- [ ] Schedule the 16 Community posts from `docs/COMMUNITY_POSTS.md`, if posts are available.
+- [ ] Studio → Content: check that 10 videos and 30 Shorts are scheduled, at the times in `docs/CALENDAR.md`.
+- [ ] Open one scheduled video on your phone to check how the title and thumbnail look.
+- [ ] **Deadline Jan 8:** everything scheduled.
+
+## 5. Launch week, day by day
+
+Generated from the calendar, the Shorts schedule, the Community posts and the end screen plan.
+End screens and cards are added on the day their target video is public; find the times in
+`docs/END_SCREENS.md` and each video's `upload/STUDIO.md`.
+
+### Sat Jan 9
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 15:00 Quiet Wealth Community post (image): Launch tomorrow
+- [ ] 17:00 Chronicles Community post (image): Launch tomorrow
+
+### Sun Jan 10
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth video goes live: **How LEGO Came Back From the Edge of Bankruptcy**
+- 15:00 Quiet Wealth video goes live: **How Nokia Lost the Phone Market It Owned**
+- 17:00 Chronicles video goes live: **The Richest Man Who Ever Lived Crashed an Economy**
+- 17:00 Chronicles video goes live: **The Stone City They Said Africans Couldn't Build**
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 17:00 Quiet Wealth Community post (text + video): Both launch videos are live
+- [ ] 19:00 Chronicles Community post (text + video): Both launch videos are live
+
+By hand:
+
+- [ ] First hour after 15:00: reply to comments on **How LEGO Came Back From the Edge of Bankruptcy**
+- [ ] First hour after 15:00: reply to comments on **How Nokia Lost the Phone Market It Owned**
+- [ ] First hour after 17:00: reply to comments on **The Richest Man Who Ever Lived Crashed an Economy**
+- [ ] First hour after 17:00: reply to comments on **The Stone City They Said Africans Couldn't Build**
+- [ ] Right after 15:00: post and pin the comment on **How LEGO Came Back From the Edge of Bankruptcy** (`upload/STUDIO.md`, step 11)
+- [ ] Right after 15:00: post and pin the comment on **How Nokia Lost the Phone Market It Owned** (`upload/STUDIO.md`, step 11)
+- [ ] Right after 17:00: post and pin the comment on **The Richest Man Who Ever Lived Crashed an Economy** (`upload/STUDIO.md`, step 11)
+- [ ] Right after 17:00: post and pin the comment on **The Stone City They Said Africans Couldn't Build** (`upload/STUDIO.md`, step 11)
+- [ ] **How LEGO Came Back From the Edge of Bankruptcy**: add the end screen, video element **How Nokia Lost the Phone Market It Owned**
+- [ ] **How LEGO Came Back From the Edge of Bankruptcy**: card at about 9:24 → **How Nokia Lost the Phone Market It Owned**, teaser "A Nordic giant that didn't"
+- [ ] **How Nokia Lost the Phone Market It Owned**: add the end screen, video element **How LEGO Came Back From the Edge of Bankruptcy**
+- [ ] **The Richest Man Who Ever Lived Crashed an Economy**: add the end screen, video element **The Stone City They Said Africans Couldn't Build**
+- [ ] **The Stone City They Said Africans Couldn't Build**: add the end screen, video element **The Richest Man Who Ever Lived Crashed an Economy**
+- [ ] **The Stone City They Said Africans Couldn't Build**: card at about 2:05 → **The Richest Man Who Ever Lived Crashed an Economy**, teaser "Another African gold empire"
+
+### Mon Jan 11
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth Short: *Nokia used to make rubber boots*
+- 17:00 Chronicles Short: *The king who made gold cheap*
+- 20:00 Quiet Wealth Short: *LEGO almost ran out of money*
+- 22:00 Chronicles Short: *The cedar beam myth of Great Zimbabwe*
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 15:00 Quiet Wealth Community post (poll): Your first phone
+- [ ] 17:00 Chronicles Community post (quiz): Great Zimbabwe
+
+### Tue Jan 12
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth video goes live: **The $50 Million Deal Blockbuster Laughed Off**
+- 17:00 Chronicles Short: *Mansa Musa refused to bow*
+- 20:00 Quiet Wealth Short: *Why every LEGO brick still fits*
+- 22:00 Chronicles Short: *A stone city with no mortar*
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 17:00 Chronicles Community post (poll): The jollof question
+- [ ] 17:00 Quiet Wealth Community post (quiz + video): Blockbuster is live
+
+Deadlines for the next videos:
+
+- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be script approved today
+
+By hand:
+
+- [ ] First hour after 15:00: reply to comments on **The $50 Million Deal Blockbuster Laughed Off**
+- [ ] Right after 15:00: post and pin the comment on **The $50 Million Deal Blockbuster Laughed Off** (`upload/STUDIO.md`, step 11)
+- [ ] **How Nokia Lost the Phone Market It Owned**: card at about 8:10 → **The $50 Million Deal Blockbuster Laughed Off**, teaser "Blockbuster's version of this"
+- [ ] **The $50 Million Deal Blockbuster Laughed Off**: add the end screen, video element **How Nokia Lost the Phone Market It Owned**
+- [ ] **The $50 Million Deal Blockbuster Laughed Off**: card at about 8:19 → **How Nokia Lost the Phone Market It Owned**, teaser "Nokia fell the same way"
+
+### Wed Jan 13
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth Short: *The burning platform memo*
+- 17:00 Chronicles video goes live: **The Queen Who Outplayed Portugal for 40 Years**
+- 20:00 Quiet Wealth Short: *The LEGO piece budget*
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 15:00 Quiet Wealth Community post (text): The fee you'd drop
+- [ ] 19:00 Chronicles Community post (image + video): Queen Nzinga is live
+
+Deadlines for the next videos:
+
+- [ ] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be script approved today
+
+By hand:
+
+- [ ] First hour after 17:00: reply to comments on **The Queen Who Outplayed Portugal for 40 Years**
+- [ ] Right after 17:00: post and pin the comment on **The Queen Who Outplayed Portugal for 40 Years** (`upload/STUDIO.md`, step 11)
+- [ ] **The Queen Who Outplayed Portugal for 40 Years**: add the end screen, video element **The Stone City They Said Africans Couldn't Build**
+- [ ] **The Stone City They Said Africans Couldn't Build**: card at about 8:07 → **The Queen Who Outplayed Portugal for 40 Years**, teaser "Watch: the queen vs Portugal"
+- [ ] **The Stone City They Said Africans Couldn't Build**: change the end screen video to **The Queen Who Outplayed Portugal for 40 Years**
+
+### Thu Jan 14
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth video goes live: **Isaac Newton and the Bubble He Couldn't Calculate**
+- 17:00 Chronicles Short: *The African king on a medieval map*
+- 20:00 Quiet Wealth Short: *Blockbuster could have bought Netflix*
+- 22:00 Chronicles Short: *The human chair*
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 17:00 Chronicles Community post (poll): What you want more of
+- [ ] 17:00 Quiet Wealth Community post (poll + video): Newton is live
+
+Deadlines for the next videos:
+
+- [ ] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be script approved today
+
+By hand:
+
+- [ ] First hour after 15:00: reply to comments on **Isaac Newton and the Bubble He Couldn't Calculate**
+- [ ] Right after 15:00: post and pin the comment on **Isaac Newton and the Bubble He Couldn't Calculate** (`upload/STUDIO.md`, step 11)
+- [ ] **Isaac Newton and the Bubble He Couldn't Calculate**: add the end screen, video element **The $50 Million Deal Blockbuster Laughed Off**
+- [ ] **Isaac Newton and the Bubble He Couldn't Calculate**: card at about 9:21 → **The $50 Million Deal Blockbuster Laughed Off**, teaser "Netflix in the dot-com crash"
+- [ ] **The $50 Million Deal Blockbuster Laughed Off**: card at about 3:20 → **Isaac Newton and the Bubble He Couldn't Calculate**, teaser "How bubbles burst"
+
+### Fri Jan 15
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth Short: *Nokia saw the future first*
+- 17:00 Chronicles video goes live: **The Lost Empire Behind Jollof Rice**
+- 20:00 Quiet Wealth Short: *Isaac Newton lost a fortune on stocks*
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 15:00 Quiet Wealth Community post (quiz): M-Pesa teaser
+
+Deadlines for the next videos:
+
+- [ ] Chronicles: **The Drum That Could Talk** (live Jan 22) must be script approved today
+- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be rendered today
+
+By hand:
+
+- [ ] First hour after 17:00: reply to comments on **The Lost Empire Behind Jollof Rice**
+- [ ] Right after 17:00: post and pin the comment on **The Lost Empire Behind Jollof Rice** (`upload/STUDIO.md`, step 11)
+- [ ] **The Lost Empire Behind Jollof Rice**: add the end screen, video element **The Queen Who Outplayed Portugal for 40 Years**
+- [ ] **The Lost Empire Behind Jollof Rice**: card at about 2:34 → **The Richest Man Who Ever Lived Crashed an Economy**, teaser "Mali's richest king"
+- [ ] **The Queen Who Outplayed Portugal for 40 Years**: change the end screen video to **The Lost Empire Behind Jollof Rice**
+
+### Sat Jan 16
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth video goes live: **How a Text Message Became Kenya's Bank**
+- 17:00 Chronicles Short: *The bird on Zimbabwe's flag*
+- 20:00 Quiet Wealth Short: *The quote Newton probably never said*
+- 22:00 Chronicles Short: *Jollof is named after an empire*
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 17:00 Chronicles Community post (quiz): Anansi teaser
+
+Deadlines for the next videos:
+
+- [ ] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be rendered today
+- [ ] Quiet Wealth: **How Enron Hid Billions in Plain Sight** (live Jan 23) must be script approved today
+
+By hand:
+
+- [ ] First hour after 15:00: reply to comments on **How a Text Message Became Kenya's Bank**
+- [ ] Right after 15:00: post and pin the comment on **How a Text Message Became Kenya's Bank** (`upload/STUDIO.md`, step 11)
+- [ ] **How a Text Message Became Kenya's Bank**: add the end screen, video element **How Nokia Lost the Phone Market It Owned**
+- [ ] **How a Text Message Became Kenya's Bank**: card at about 8:22 → **How Nokia Lost the Phone Market It Owned**, teaser "The phone giant that fell"
+
+### Sun Jan 17
+
+Goes out on its own (already scheduled):
+
+- 15:00 Quiet Wealth Short: *The late fee trap*
+- 17:00 Chronicles Short: *She hired the enemy's army*
+- 20:00 Quiet Wealth Short: *Kenya's bank is a text message*
+- 22:00 Chronicles Short: *The tomato twist in jollof's story*
+
+Community posts are scheduled ahead; check they went out:
+- [ ] 15:00 Quiet Wealth Community post (poll): Next week's stories
+- [ ] 17:00 Chronicles Community post (text): Week one thank-you
+
+Deadlines for the next videos:
+
+- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be scheduled today
+- [ ] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be rendered today
+
+## 6. Week-one review (Sun Jan 17, evening)
+
+- [ ] Studio → Analytics for each video: click-through rate, average percentage viewed, and where the retention graph drops. Write a note of what you see.
+- [ ] Test & compare: which thumbnail is winning on each video. Keep the winners' style for the next thumbnails.
+- [ ] Shorts: which ones sent the most viewers on to the long video (open each Short's analytics and look at clicks on its related-video link).
+- [ ] Comments: the questions people asked are ideas for future videos. Add the good ones to the research list.
+- [ ] Check the next week: Kodak (Jan 19), Kush (Jan 20), Dangote (Jan 21) and the drum (Jan 22) should already be scheduled.

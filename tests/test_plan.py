@@ -28,12 +28,13 @@ def test_real_plans_cover_30_days():
 def test_shorts_spread_and_after_long_video(ch):
     items = plan.load(ch)
     per_day = Counter(s.date() for i in items for s in i["shorts"])
-    assert max(per_day.values()) <= 2
+    assert max(per_day.values()) <= 3
     for i in items:
         assert len(i["shorts"]) == 3 and len({s.date() for s in i["shorts"]}) == 3
-        assert all(s.date() > i["date"] and s.strftime("%H:%M") in ("17:00", "22:00") for s in i["shorts"])
-    times = [s for i in items for s in i["shorts"]]
-    assert len(times) == len(set(times))                  # two Shorts never go out at the same minute
+        assert all(s.date() > i["date"] and s.strftime("%H:%M") in ("17:00", "22:00", "12:00") for s in i["shorts"])
+    shorts = [s for i in items for s in i["shorts"]]
+    assert len(shorts) == len(set(shorts))                      # no two Shorts share a minute
+    assert not set(shorts) & {i["at"] for i in items}           # or a minute with a long video
 
 
 def test_deadlines(ch):

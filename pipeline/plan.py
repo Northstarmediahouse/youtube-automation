@@ -47,21 +47,22 @@ def load(ch: Channel) -> list[dict]:
     return items
 
 
-SHORTS_SPACING_HOURS = 5   # a second Short on the same day goes out this much later
+SHORT_SLOTS_HOURS = [0, 5, -5]   # same-day offsets from the publish time, so nothing shares a minute
 
 
 def assign_shorts(items: list[dict]) -> None:
     """Fill the emptiest days first, earliest first, never the day of the long video.
-    Two Shorts on one day never share a time: each extra one is SHORTS_SPACING_HOURS later."""
-    per_day: Counter = Counter()
+    A long video counts as taken on its day, so a Short there goes out 5 hours after it; a
+    third item that day goes 5 hours before. Two uploads never share a time."""
+    per_day: Counter = Counter(i["date"] for i in items)
     for i in items:
         days, times = [], []
         for _ in range(SHORTS_PER_VIDEO):
             options = [i["date"] + timedelta(days=k) for k in range(1, SHORTS_WINDOW + 1)]
-            options = [d for d in options if d not in days]
+            options = [d for d in options if d not in days and per_day[d] < len(SHORT_SLOTS_HOURS)]
             best = min(options, key=lambda d: (per_day[d], d))
             times.append(datetime.combine(best, i["at"].timetz())
-                         + timedelta(hours=SHORTS_SPACING_HOURS * per_day[best]))
+                         + timedelta(hours=SHORT_SLOTS_HOURS[per_day[best]]))
             per_day[best] += 1
             days.append(best)
         i["shorts"] = sorted(times)

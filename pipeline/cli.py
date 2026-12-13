@@ -10,8 +10,8 @@
   voice <channel> <NNN> [--provider openai]   voice the approved script.md
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
-  thumbnail <channel> <NNN> [--text "..." x3] [--from-video] [--draft]
-  endscreens                       docs/END_SCREENS.md: end screens and cards, with updates by date   3 thumbnail versions (A/B/C)
+  thumbnail <channel> <NNN> [--text "..." x3] [--from-video] [--draft]   3 thumbnail versions (A/B/C)
+  endscreens                     docs/END_SCREENS.md: end screens and cards, with updates by date
   upload <channel> <NNN> [--at WHEN] [--private] [--prepare-only] [--refresh-text] [--thumb B]
                                  video + Shorts + thumbnail + captions to YouTube (resumable);
                                  always writes upload/STUDIO.md for uploading by hand
