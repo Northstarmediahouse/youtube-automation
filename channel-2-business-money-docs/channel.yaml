@@ -32,7 +32,8 @@ fact_check:
   min_sources: 3
 monetization:
   affiliate_slots: [description_top, pinned_comment, end_screen_mention]
-  disclaimer: "Not financial advice. Some links are affiliate links; I may earn a commission at no cost to you."
+  disclaimer: "Not financial advice."
+  # Once descriptions carry affiliate links, use: "Not financial advice. Some links are affiliate links; I may earn a commission at no cost to you."
 upload:
   default_privacy: private
   category_id: 27

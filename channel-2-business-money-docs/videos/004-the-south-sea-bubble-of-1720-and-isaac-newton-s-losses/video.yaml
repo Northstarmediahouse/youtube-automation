@@ -57,3 +57,47 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: £20,000 GONE
+youtube_text:
+  summary: In 1720, the South Sea Bubble swept London, and Isaac Newton, by the most
+    famous account, lost a fortune in it. This documentary tells the story of the
+    South Sea Company, built on government debt and the slave trade, the mania in
+    Exchange Alley, the crash, and what Newton's losses, and the famous quote he probably
+    never said, can teach us about investing with the crowd.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: War debt and the South Sea Company
+    ACT 1: The 1720 debt scheme
+    ACT 2: Newton buys in
+    ACT 3: The crash
+    PAYOFF: Why genius wasn't enough
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - South Sea Bubble
+  - Isaac Newton South Sea Bubble
+  - Isaac Newton stock market
+  - Newton lost money
+  - South Sea Company
+  - first stock market crash
+  - financial bubbles
+  - stock market history
+  - investing psychology
+  - FOMO investing
+  - economic history
+  - Mississippi Bubble
+  - '1720'
+  - business documentary
+  hashtags:
+  - '#SouthSeaBubble'
+  - '#IsaacNewton'
+  - '#MoneyHistory'
+  shorts:
+  - title: Isaac Newton lost a fortune on stocks
+    description: The man who explained gravity got caught in one of history's great
+      bubbles.
+  - title: The quote Newton probably never said
+    description: '''The madness of people'' is a perfect quote. The evidence for it
+      is thin.'
+  - title: A company nobody knew the purpose of
+    description: The most famous story from the South Sea Bubble is probably made
+      up. Here's why it lasted.

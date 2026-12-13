@@ -1,0 +1,73 @@
+# The $50 Million Deal Blockbuster Laughed Off
+
+Draft for review. Chapter times are estimates from the script's word count; the upload step uses the real times from the render. Video credits (Pexels, Wikimedia) are added under the sources once the visuals are made. To change anything, edit `youtube_text` in video.yaml.
+
+## Description
+
+```
+In 2000, Netflix's founders offered to sell their company to Blockbuster for $50 million, and Blockbuster said no. This documentary tells the real story of Blockbuster and Netflix: late fees, DVDs by mail, the meeting in Dallas, Blockbuster's comeback attempt that nearly worked, and the boardroom fight that ended it, with a lesson for anyone protecting a business, a career or an investment.
+
+Not financial advice.
+
+Chapters
+0:00 Intro
+0:45 Blockbuster and the late fee
+2:38 Netflix and the $50 million offer
+4:04 Why Blockbuster said no
+6:15 The comeback that almost worked
+8:03 Blockbuster's real mistake
+8:50 Lessons for your money
+9:41 Outro
+
+Sources
+- https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html
+- https://www.nbcnews.com/id/wbna39332696
+- https://m.washingtontimes.com/news/2010/sep/23/blockbuster-files-bankruptcy-protection/
+- https://www.nbcsandiego.com/news/business/money-report/netflix-didnt-kill-blockbuster-how-netflix-almost-lost-the-movie-rental-wars/2493680/?amp=1
+
+Thumbnail: "The Last Blockbuster storefront" by UpdateNerd, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:The_Last_Blockbuster_storefront.jpg)
+
+#Blockbuster #Netflix #BusinessHistory
+```
+
+## Tags (14, 246 characters of 500)
+
+Blockbuster, Netflix, Blockbuster vs Netflix, Blockbuster Netflix $50 million, what happened to Blockbuster, why Blockbuster failed, Netflix history, late fees, last Blockbuster, business documentary, business failure case study, John Antioco, Reed Hastings, Marc Randolph
+
+## Shorts
+
+### Short 1: Blockbuster could have bought Netflix
+
+```
+In 2000, Netflix asked for $50 million. Blockbuster passed.
+
+Full story: {FULL_VIDEO}
+
+Not financial advice.
+
+#shorts #Blockbuster #Netflix
+```
+
+### Short 2: The late fee trap
+
+```
+Blockbuster made a fortune from fees its customers hated. That was the opening Netflix needed.
+
+Full story: {FULL_VIDEO}
+
+Not financial advice.
+
+#shorts #Blockbuster #Netflix
+```
+
+### Short 3: Blockbuster almost won
+
+```
+The part of the Netflix story most people leave out.
+
+Full story: {FULL_VIDEO}
+
+Not financial advice.
+
+#shorts #Blockbuster #Netflix
+```

@@ -56,3 +56,47 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: AFRICANS BUILT THIS
+youtube_text:
+  summary: Great Zimbabwe is a medieval stone city in southern Africa, built by the
+    ancestors of the Shona people without mortar, and for decades colonial Rhodesia
+    tried to deny that Africans built it. This is the story of the city, the outsiders
+    who invented myths about it, the archaeologists who proved them wrong, and how
+    the ruins gave a nation its name.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Where and when it was built
+    ACT 1: Inside the Great Enclosure
+    ACT 2: The myths of Solomon and Sheba
+    ACT 3: Archaeologists versus Rhodesia
+    PAYOFF: A nation named after a city
+    TAKEAWAY: Why the city was abandoned
+    OUTRO: Next time
+  tags:
+  - Great Zimbabwe
+  - Great Zimbabwe history
+  - who built Great Zimbabwe
+  - Great Enclosure
+  - Zimbabwe history
+  - Shona history
+  - Zimbabwe bird
+  - Rhodesia history
+  - African history
+  - African architecture
+  - medieval Africa
+  - colonial history Africa
+  - archaeology Africa
+  - African history documentary
+  hashtags:
+  - '#GreatZimbabwe'
+  - '#AfricanHistory'
+  - '#Zimbabwe'
+  shorts:
+  - title: The cedar beam myth of Great Zimbabwe
+    description: In 1871, a geologist sniffed a wooden beam and decided Africans could
+      not have built Great Zimbabwe. He was wrong.
+  - title: A stone city with no mortar
+    description: Great Zimbabwe's walls rise as high as a four-storey building, and
+      not a drop of mortar holds them together.
+  - title: The bird on Zimbabwe's flag
+    description: Carved soapstone birds found at Great Zimbabwe became the symbol
+      of a new nation.

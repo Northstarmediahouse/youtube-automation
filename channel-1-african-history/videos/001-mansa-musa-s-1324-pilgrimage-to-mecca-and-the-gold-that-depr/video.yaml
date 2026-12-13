@@ -38,7 +38,7 @@ factcheck:
   contested: 4
   unsupported: 0
   incorrect: 0
-words: 1258
+words: 1261
 est_minutes: 8.7
 thumbnail_texts:
 - text: TOO MUCH GOLD
@@ -59,3 +59,48 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: GOLD LOST VALUE
+youtube_text:
+  summary: 'In 1324, Mansa Musa, king of the Mali Empire, travelled through Cairo
+    on his pilgrimage to Mecca with so much gold that, according to the Arab historian
+    al-Umari, its value there stayed low for about twelve years. This is the story
+    of the hajj that put West Africa on the world map: where Mali''s gold came from,
+    what Cairo saw, the debts on the way home, and why historians think the famous
+    ''economic crash'' may be exaggerated.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Mali Empire and its gold
+    ACT 1: The hajj of 1324
+    ACT 2: Mansa Musa in Cairo
+    ACT 3: Borrowing on the way home
+    PAYOFF: Did he really crash an economy?
+    TAKEAWAY: More than a number
+    OUTRO: Coming up in this series
+  tags:
+  - Mansa Musa
+  - Mansa Musa hajj
+  - richest man in history
+  - Mali Empire
+  - Mansa Musa gold
+  - Mansa Musa Cairo 1324
+  - African history
+  - West African history
+  - Timbuktu
+  - Catalan Atlas
+  - medieval Africa
+  - African kings
+  - history of Mali
+  - African history documentary
+  hashtags:
+  - '#MansaMusa'
+  - '#AfricanHistory'
+  - '#MaliEmpire'
+  shorts:
+  - title: The king who made gold cheap
+    description: In 1324, Mansa Musa of Mali passed through Cairo with so much gold
+      that, by one historian's account, its value fell for years.
+  - title: Mansa Musa refused to bow
+    description: Custom said a visitor should kiss the ground before Egypt's sultan.
+      The king of Mali had other ideas.
+  - title: The African king on a medieval map
+    description: Decades after his hajj, a European mapmaker drew Mansa Musa holding
+      a gold nugget. This is that map.

@@ -209,3 +209,23 @@ def test_uses_planned_short_dates(ready):
     up.run(ch, d, yt=yt)
     times = [c[2]["status"].get("publishAt") for c in yt.calls if c[0] == "video"]
     assert times == [day(10), day(12), day(15)]
+
+
+def test_saved_text_in_video_yaml_is_used(ready):
+    ch, d = ready
+    m = video.read_meta(d)
+    m["youtube_text"] = {
+        "summary": "Nokia made half the world's smartphones in 2007.",
+        "chapter_titles": {"HOOK": "Intro", "ACT 1": "From boots to phones", "ACT 2": "The iPhone arrives"},
+        "tags": ["Nokia", "Nokia downfall"], "hashtags": ["#Nokia", "#BusinessHistory", "#QuietWealth"],
+        "shorts": [{"title": "Nokia made rubber boots", "description": "Before phones, boots."}]}
+    m["thumbnail_credit"] = "\"Nokia 3310 blue\" by M. B., Public domain, via Wikimedia Commons"
+    video.write_meta(d, m)
+    up.run(ch, d, when=future(), prepare_only=True)
+    data = yaml.safe_load((d / "upload" / "youtube.yaml").read_text())
+    desc = data["video"]["description"]
+    assert desc.startswith("Nokia made half") and "1:00 From boots to phones" in desc
+    assert "5:00 The iPhone arrives" in desc and "Thumbnail: \"Nokia 3310 blue\"" in desc
+    assert data["video"]["tags"] == ["Nokia", "Nokia downfall"] and desc.rstrip().endswith("#QuietWealth")
+    assert data["shorts"][0]["title"] == "Nokia made rubber boots"
+    assert data["shorts"][1]["title"] == "Apple on stage"                 # no saved text: render title

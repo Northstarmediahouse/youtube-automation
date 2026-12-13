@@ -58,3 +58,46 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: SMALL BEATS STRONG
+youtube_text:
+  summary: 'Anansi the spider is the great trickster of Akan folklore from Ghana,
+    the clever hero who, in the most famous tale, won all the world''s stories from
+    the sky god Nyame. This is the story of Anansi: the Akan tales, the sticky doll,
+    the pot of wisdom, and how his stories crossed the Atlantic to Jamaica, the Caribbean
+    and the American South.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Who are the Akan?
+    ACT 1: How Anansi won the stories
+    ACT 2: Python, leopard and hornets
+    ACT 3: The pot of wisdom
+    PAYOFF: Across the Atlantic
+    TAKEAWAY: Anansi today
+    OUTRO: Next time
+  tags:
+  - Anansi
+  - Anansi the spider
+  - Anansi stories
+  - Kwaku Ananse
+  - Akan folklore
+  - Ghana folklore
+  - African folklore
+  - African mythology
+  - trickster tales
+  - Jamaican folklore
+  - Br'er Rabbit tar baby
+  - Ashanti stories
+  - African storytelling
+  - African history
+  hashtags:
+  - '#Anansi'
+  - '#AfricanFolklore'
+  - '#Ghana'
+  shorts:
+  - title: How the spider bought every story
+    description: The sky god set an impossible price for the world's stories. Anansi
+      paid it.
+  - title: Anansi and the sticky doll
+    description: One of Anansi's most famous tales, and its surprising cousin in America.
+  - title: Why wisdom is everywhere
+    description: Anansi tried to keep all the world's wisdom for himself. A child
+      showed him why he couldn't.

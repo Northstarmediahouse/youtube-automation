@@ -63,3 +63,47 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE BURNING PLATFORM
+youtube_text:
+  summary: 'In 2007, Nokia made about half of the world''s smartphones by its own
+    estimate. By 2013, it had agreed to sell its phone business to Microsoft. This
+    documentary tells how Nokia lost the phone market it owned: from Finnish paper
+    mill to the world''s biggest phone maker, the iPhone and Android, the ''burning
+    platform'' memo, and the lessons for anyone whose income depends on one thing
+    staying the same.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: From paper mill to phone giant
+    ACT 1: Nokia at the top
+    ACT 2: The iPhone and Android arrive
+    ACT 3: The burning platform
+    PAYOFF: Why Nokia really fell
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Nokia
+  - Nokia downfall
+  - why Nokia failed
+  - what happened to Nokia
+  - Nokia vs iPhone
+  - Nokia Microsoft deal
+  - burning platform memo
+  - Symbian
+  - business documentary
+  - business failure case study
+  - smartphone history
+  - tech history
+  - Stephen Elop
+  - corporate failure
+  hashtags:
+  - '#Nokia'
+  - '#BusinessHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: Nokia used to make rubber boots
+    description: Before phones, the Nokia name was on paper, boots, tyres and cables.
+  - title: The burning platform memo
+    description: In 2011, Nokia's chief executive told staff they were standing on
+      a burning platform.
+  - title: Nokia saw the future first
+    description: Nokia's engineers built pieces of the smartphone years before the
+      iPhone. So what went wrong?

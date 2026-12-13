@@ -62,3 +62,46 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: BANKS FOUGHT IT
+youtube_text:
+  summary: M-Pesa launched in Kenya in 2007 and turned basic mobile phones into a
+    way to send, receive and save money for millions of people without bank accounts.
+    This documentary tells how M-Pesa began as a microfinance pilot, why corner shops
+    became its branches, how it survived pushback from banks, and what research says
+    about its effect on poverty.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Kenya before M-Pesa
+    ACT 1: The pilot that changed course
+    ACT 2: Launch and fast growth
+    ACT 3: Banks, regulators and research
+    PAYOFF: Why it worked
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - M-Pesa
+  - M-Pesa history
+  - mobile money
+  - mobile money Kenya
+  - Safaricom
+  - M-Pesa Kenya
+  - financial inclusion
+  - unbanked
+  - fintech Africa
+  - Vodafone M-Pesa
+  - how M-Pesa works
+  - Kenya economy
+  - business documentary
+  - African business
+  hashtags:
+  - '#MPesa'
+  - '#MobileMoney'
+  - '#Kenya'
+  shorts:
+  - title: Kenya's bank is a text message
+    description: How a basic phone became a bank for millions of Kenyans.
+  - title: M-Pesa's users had a better idea
+    description: M-Pesa was built for loan repayments. Its users turned it into something
+      bigger.
+  - title: Shops became bank branches
+    description: M-Pesa didn't build branches. It used the corner shops that were
+      already there.

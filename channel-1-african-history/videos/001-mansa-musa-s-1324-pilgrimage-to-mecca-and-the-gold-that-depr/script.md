@@ -1,6 +1,6 @@
 # The Richest Man Who Ever Lived Crashed an Economy
 
-<!-- Topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo | about 1258 words, about 8.7 min at 145 wpm.
+<!-- Topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo | about 1261 words, about 8.7 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
@@ -141,7 +141,7 @@ There is a lesson in that, for anyone with money, whether it is a kingdom's wort
 
 ## OUTRO
 
-Next, we follow those manuscripts, and the librarians who smuggled them to safety when Timbuktu was taken in 2012. This has been Chronicles of MotherLand.
+Later in this series, we follow those manuscripts, and the librarians who smuggled them to safety when Timbuktu was taken in 2012. This has been Chronicles of MotherLand.
 
 > VISUAL: archival | Timbuktu manuscripts conservation
 > VISUAL: text | Chronicles of MotherLand

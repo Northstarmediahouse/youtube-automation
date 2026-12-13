@@ -60,3 +60,45 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: DKK 1.6B LOSS
+youtube_text:
+  summary: 'In 2003, LEGO lost about DKK 1.6 billion and, by insiders'' later accounts,
+    came close to running out of cash. This documentary tells how LEGO came back from
+    the edge of bankruptcy under its young new chief executive, Jørgen Vig Knudstorp:
+    too many products, too many pieces, a painful turnaround, and a return to the
+    brick that made it one of the world''s most successful toy companies.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A carpenter and a brick
+    ACT 1: Growing in every direction
+    ACT 2: The 2003 crisis
+    ACT 3: Knudstorp's turnaround
+    PAYOFF: Back to the brick
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - LEGO
+  - LEGO history
+  - LEGO bankruptcy
+  - LEGO turnaround
+  - how LEGO was saved
+  - LEGO 2003 crisis
+  - Jorgen Vig Knudstorp
+  - business documentary
+  - business turnaround case study
+  - toy industry
+  - company comeback story
+  - brand strategy
+  - business lessons
+  - focus strategy
+  hashtags:
+  - '#LEGO'
+  - '#BusinessHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: LEGO almost ran out of money
+    description: In 2003, one of the world's favourite toy companies was in deep trouble.
+  - title: Why every LEGO brick still fits
+    description: A brick made today still clicks onto one from decades ago. That was
+      a choice.
+  - title: The LEGO piece budget
+    description: How limiting new pieces helped save LEGO.

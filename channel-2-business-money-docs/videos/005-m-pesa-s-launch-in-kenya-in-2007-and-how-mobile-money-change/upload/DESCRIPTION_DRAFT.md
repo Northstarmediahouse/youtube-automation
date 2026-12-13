@@ -1,0 +1,77 @@
+# How a Text Message Became Kenya's Bank
+
+Draft for review. Chapter times are estimates from the script's word count; the upload step uses the real times from the render. Video credits (Pexels, Wikimedia) are added under the sources once the visuals are made. To change anything, edit `youtube_text` in video.yaml.
+
+## Description
+
+```
+M-Pesa launched in Kenya in 2007 and turned basic mobile phones into a way to send, receive and save money for millions of people without bank accounts. This documentary tells how M-Pesa began as a microfinance pilot, why corner shops became its branches, how it survived pushback from banks, and what research says about its effect on poverty.
+
+Not financial advice.
+
+Chapters
+0:00 Intro
+0:40 Kenya before M-Pesa
+2:08 The pilot that changed course
+3:48 Launch and fast growth
+5:50 Banks, regulators and research
+8:02 Why it worked
+9:01 Lessons for your money
+9:42 Outro
+
+Sources
+- https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun
+- https://www.pmi.org/learning/library/top-50-projects-m-pesa-11761
+- https://www.pmi.org/learning/library/bank-global-telecommunications-public-funding-2627
+- https://files.ifi.uzh.ch/hilty/t/Literature_by_RQs/RQ%20304/2007_Hughes_Lonie_M-PESA-%20Mobile%20Money%20for%20the%20Unbanked%20Turning%20Cellphones%20into%2024-Hour%20Tellers%20in%20Kenya.pdf
+- https://computerhistory.org/blog/the-other-internet-part-ii-cambridge-to-kenya/
+- https://nation.africa/kenya/business/treasury-gives-m-pesa-a-clean-bill-of-health--577478
+- https://www.brookings.edu/2014/10/29/mobile-wars-and-political-barriers-to-entry-safaricom-vs-equity-bank/
+- https://new.afi-global.org/wp-content/uploads/publications/afi_casestudy_mpesa_en.pdf
+
+Thumbnail: "M-Pesa on Nokia 1100 20120430" by Rosenfeld Media, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M-Pesa_on_Nokia_1100_20120430.jpg)
+
+#MPesa #MobileMoney #Kenya
+```
+
+## Tags (14, 192 characters of 500)
+
+M-Pesa, M-Pesa history, mobile money, mobile money Kenya, Safaricom, M-Pesa Kenya, financial inclusion, unbanked, fintech Africa, Vodafone M-Pesa, how M-Pesa works, Kenya economy, business documentary, African business
+
+## Shorts
+
+### Short 1: Kenya's bank is a text message
+
+```
+How a basic phone became a bank for millions of Kenyans.
+
+Full story: {FULL_VIDEO}
+
+Not financial advice.
+
+#shorts #MPesa #MobileMoney
+```
+
+### Short 2: M-Pesa's users had a better idea
+
+```
+M-Pesa was built for loan repayments. Its users turned it into something bigger.
+
+Full story: {FULL_VIDEO}
+
+Not financial advice.
+
+#shorts #MPesa #MobileMoney
+```
+
+### Short 3: Shops became bank branches
+
+```
+M-Pesa didn't build branches. It used the corner shops that were already there.
+
+Full story: {FULL_VIDEO}
+
+Not financial advice.
+
+#shorts #MPesa #MobileMoney
+```

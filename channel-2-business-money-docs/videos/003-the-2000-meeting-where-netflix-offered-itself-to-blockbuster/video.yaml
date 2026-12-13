@@ -56,3 +56,45 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: ONE STORE LEFT
+youtube_text:
+  summary: 'In 2000, Netflix''s founders offered to sell their company to Blockbuster
+    for $50 million, and Blockbuster said no. This documentary tells the real story
+    of Blockbuster and Netflix: late fees, DVDs by mail, the meeting in Dallas, Blockbuster''s
+    comeback attempt that nearly worked, and the boardroom fight that ended it, with
+    a lesson for anyone protecting a business, a career or an investment.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Blockbuster and the late fee
+    ACT 1: Netflix and the $50 million offer
+    ACT 2: Why Blockbuster said no
+    ACT 3: The comeback that almost worked
+    PAYOFF: Blockbuster's real mistake
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Blockbuster
+  - Netflix
+  - Blockbuster vs Netflix
+  - Blockbuster Netflix $50 million
+  - what happened to Blockbuster
+  - why Blockbuster failed
+  - Netflix history
+  - late fees
+  - last Blockbuster
+  - business documentary
+  - business failure case study
+  - John Antioco
+  - Reed Hastings
+  - Marc Randolph
+  hashtags:
+  - '#Blockbuster'
+  - '#Netflix'
+  - '#BusinessHistory'
+  shorts:
+  - title: Blockbuster could have bought Netflix
+    description: In 2000, Netflix asked for $50 million. Blockbuster passed.
+  - title: The late fee trap
+    description: Blockbuster made a fortune from fees its customers hated. That was
+      the opening Netflix needed.
+  - title: Blockbuster almost won
+    description: The part of the Netflix story most people leave out.

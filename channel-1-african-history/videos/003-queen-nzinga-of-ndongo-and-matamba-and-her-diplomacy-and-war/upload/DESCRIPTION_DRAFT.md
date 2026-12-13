@@ -1,0 +1,66 @@
+# The Queen Who Outplayed Portugal for 40 Years
+
+Draft for review. Chapter times are estimates from the script's word count; the upload step uses the real times from the render. Video credits (Pexels, Wikimedia) are added under the sources once the visuals are made. To change anything, edit `youtube_text` in video.yaml.
+
+## Description
+
+```
+Queen Nzinga of Ndongo and Matamba (around 1583 to 1663) dealt with Portugal for about forty years through diplomacy, alliances and war, in what is now Angola. From the famous meeting where she refused to sit on the floor, to her alliance with the Dutch and her final treaty, this is the story of one of Africa's most remarkable rulers, including the parts historians still argue about.
+
+Chapters
+0:00 Intro
+0:38 The kingdom of Ndongo
+1:46 The meeting in Luanda, 1622
+3:28 Nzinga takes power
+4:45 War and the Dutch alliance
+6:32 Forty years against Portugal
+7:12 Angola's national hero
+
+Sources
+- https://blackpast.org/gah/queen-nzinga-1583-1663
+- https://sahistory.org.za/people/njinga-ana-de-sousa
+- https://en.wikipedia.org/wiki/Kingdom_of_Ndongo
+- https://en.wikipedia.org/wiki/Luanda
+- https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
+- https://www.historyhit.com/queen-nzinga-a-trailblazing-african-female-leader/
+
+Thumbnail: "Ann Zingha" by Achille Devéria, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ann_Zingha.jpg)
+
+#QueenNzinga #AfricanHistory #Angola
+```
+
+## Tags (13, 212 characters of 500)
+
+Queen Nzinga, Nzinga Mbandi, Queen Njinga, Ndongo and Matamba, Angola history, African queens, African history, Portuguese colonial history, Mbundu, women in history, African warrior queen, history of Angola, African history documentary
+
+## Shorts
+
+### Short 1: The human chair
+
+```
+In 1622, Nzinga was offered a mat on the floor. What she did next is one of history's great power moves.
+
+Full story: {FULL_VIDEO}
+
+#shorts #QueenNzinga #AfricanHistory
+```
+
+### Short 2: She hired the enemy's army
+
+```
+When the Dutch captured Luanda, Queen Nzinga made them her allies against Portugal.
+
+Full story: {FULL_VIDEO}
+
+#shorts #QueenNzinga #AfricanHistory
+```
+
+### Short 3: Queen Nzinga's last move
+
+```
+After decades of war, Nzinga ended her reign on her own terms.
+
+Full story: {FULL_VIDEO}
+
+#shorts #QueenNzinga #AfricanHistory
+```

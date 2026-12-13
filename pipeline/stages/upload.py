@@ -177,7 +177,9 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
     cpath = video_dir / "render" / "chapters.json"
     raw = json.loads(cpath.read_text()) if cpath.exists() else []
     shorts = render.get("shorts") or []
-    if env("ANTHROPIC_API_KEY", required=False):
+    if meta.get("youtube_text"):
+        text = dict(meta["youtube_text"])                 # written by hand, saved in video.yaml
+    elif env("ANTHROPIC_API_KEY", required=False):
         try:
             text = write_text(ch, meta, raw, shorts, script_text(video_dir))
         except llm.LLMError as e:
@@ -186,6 +188,9 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
     else:
         errors.append("No ANTHROPIC_API_KEY: plain description and chapter names; edit youtube.yaml")
         text = fallback_text(meta, raw, shorts)
+    if isinstance(text["chapter_titles"], dict):           # {section: title}, matched to chapters
+        names = fallback_text(meta, raw, shorts)["chapter_titles"]
+        text["chapter_titles"] = [text["chapter_titles"].get(c["section"]) or n for c, n in zip(raw, names)]
     if len(text["chapter_titles"]) != len(raw):
         text["chapter_titles"] = fallback_text(meta, raw, shorts)["chapter_titles"]
     named = [dict(c, title=t) for c, t in zip(raw, text["chapter_titles"])]

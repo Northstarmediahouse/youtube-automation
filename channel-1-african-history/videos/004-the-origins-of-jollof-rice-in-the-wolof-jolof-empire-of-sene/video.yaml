@@ -61,3 +61,46 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: AN EMPIRE'S DISH
+youtube_text:
+  summary: 'Jollof rice takes its name from the Jolof, or Wolof, Empire of Senegal
+    and the Gambia, which rose in the fourteenth century. Before you pick a side in
+    the Nigeria versus Ghana jollof wars, here is the history behind the dish: West
+    Africa''s own ancient rice, the tomatoes and peppers that crossed the Atlantic,
+    and the colonial broken rice that shaped Senegal''s thieboudienne.'
+  chapter_titles:
+    HOOK: 'Intro: the jollof wars'
+    SETUP: The Jolof Empire
+    ACT 1: Africa's own rice
+    ACT 2: Tomatoes from the Americas
+    ACT 3: Peanuts, colonialism and broken rice
+    PAYOFF: An empire on every plate
+    TAKEAWAY: History in a pot
+    OUTRO: Next time
+  tags:
+  - jollof rice
+  - jollof rice history
+  - origin of jollof rice
+  - jollof wars
+  - Nigeria vs Ghana jollof
+  - Senegal jollof
+  - thieboudienne
+  - Wolof Empire
+  - Jolof Empire
+  - West African food
+  - African food history
+  - African rice
+  - African history
+  - Senegal history
+  hashtags:
+  - '#JollofRice'
+  - '#AfricanHistory'
+  - '#Senegal'
+  shorts:
+  - title: Jollof is named after an empire
+    description: The name on every plate of jollof is a memory of the Jolof Empire
+      of Senegal.
+  - title: The tomato twist in jollof's story
+    description: Jollof's tomatoes and peppers came from the Americas. Its rice did
+      not.
+  - title: Why Senegal loves broken rice
+    description: How colonial trade put broken rice into Senegal's favourite dishes.
