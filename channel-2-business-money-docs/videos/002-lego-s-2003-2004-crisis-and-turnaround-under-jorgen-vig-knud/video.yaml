@@ -96,12 +96,26 @@ youtube_text:
   - '#QuietWealth'
   shorts:
   - title: LEGO almost ran out of money
-    description: In 2003, one of the world's favourite toy companies was in deep trouble.
+    description: In 2003, the world's most famous toy company was in serious trouble.
+      What do you think went wrong?
+    hashtags:
+    - '#LEGO'
+    - '#BusinessHistory'
+    - '#Turnaround'
   - title: Why every LEGO brick still fits
-    description: A brick made today still clicks onto one from decades ago. That was
-      a choice.
+    description: A LEGO brick from 1958 still fits one made today. That was a choice.
+      What's the oldest LEGO you still own?
+    hashtags:
+    - '#LEGO'
+    - '#Design'
+    - '#BusinessHistory'
   - title: The LEGO piece budget
-    description: How limiting new pieces helped save LEGO.
+    description: LEGO saved itself partly by limiting how many new pieces its designers
+      could invent. What would your 'piece budget' be?
+    hashtags:
+    - '#LEGO'
+    - '#Focus'
+    - '#BusinessLessons'
 pinned_comment: 'The turnaround numbers come from LEGO''s own results and reporting
   at the time. The "nearly ran out of cash" part comes from insiders'' later accounts,
   so we said so. Sources are in the description.

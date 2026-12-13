@@ -47,18 +47,24 @@ def load(ch: Channel) -> list[dict]:
     return items
 
 
+SHORTS_SPACING_HOURS = 5   # a second Short on the same day goes out this much later
+
+
 def assign_shorts(items: list[dict]) -> None:
-    """Fill the emptiest days first, earliest first, never the day of the long video."""
+    """Fill the emptiest days first, earliest first, never the day of the long video.
+    Two Shorts on one day never share a time: each extra one is SHORTS_SPACING_HOURS later."""
     per_day: Counter = Counter()
     for i in items:
-        days = []
+        days, times = [], []
         for _ in range(SHORTS_PER_VIDEO):
             options = [i["date"] + timedelta(days=k) for k in range(1, SHORTS_WINDOW + 1)]
             options = [d for d in options if d not in days]
             best = min(options, key=lambda d: (per_day[d], d))
+            times.append(datetime.combine(best, i["at"].timetz())
+                         + timedelta(hours=SHORTS_SPACING_HOURS * per_day[best]))
             per_day[best] += 1
             days.append(best)
-        i["shorts"] = sorted(datetime.combine(d, i["at"].timetz()) for d in days)
+        i["shorts"] = sorted(times)
 
 
 def deadlines(item: dict) -> dict:

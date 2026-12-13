@@ -46,37 +46,37 @@ Nokia, Nokia downfall, why Nokia failed, what happened to Nokia, Nokia vs iPhone
 ### Short 1: Nokia used to make rubber boots
 
 ```
-Before phones, the Nokia name was on paper, boots, tyres and cables.
+Before it made half the world's smartphones, Nokia was a paper mill. Did you know Nokia's name was once on rubber boots?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #Nokia #BusinessHistory
+#shorts #Nokia #BusinessHistory #QuietWealth
 ```
 
 ### Short 2: The burning platform memo
 
 ```
-In 2011, Nokia's chief executive told staff they were standing on a burning platform.
+In 2011, Nokia's boss told his staff they were standing on a burning platform. Was the memo honest, or did it make things worse?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #Nokia #BusinessHistory
+#shorts #Nokia #BusinessHistory #QuietWealth
 ```
 
 ### Short 3: Nokia saw the future first
 
 ```
-Nokia's engineers built pieces of the smartphone years before the iPhone. So what went wrong?
+Nokia didn't miss the smartphone. It saw it early, and still lost. Which company today reminds you of Nokia in 2007?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #Nokia #BusinessHistory
+#shorts #Nokia #BusinessHistory #QuietWealth
 ```
 
 ## Pinned comment

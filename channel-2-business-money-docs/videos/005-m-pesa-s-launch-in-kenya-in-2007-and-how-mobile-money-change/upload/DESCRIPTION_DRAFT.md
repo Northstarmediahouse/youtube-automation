@@ -43,37 +43,37 @@ M-Pesa, M-Pesa history, mobile money, mobile money Kenya, Safaricom, M-Pesa Keny
 ### Short 1: Kenya's bank is a text message
 
 ```
-How a basic phone became a bank for millions of Kenyans.
+In 2007, most Kenyans didn't have a bank account. Then a text message became a bank. Do you use mobile money?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #MPesa #MobileMoney
+#shorts #MPesa #MobileMoney #Kenya
 ```
 
 ### Short 2: M-Pesa's users had a better idea
 
 ```
-M-Pesa was built for loan repayments. Its users turned it into something bigger.
+M-Pesa was built to repay small loans. Its users turned it into something much bigger. Ever used a product in a way nobody planned?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #MPesa #MobileMoney
+#shorts #MPesa #MobileMoney #Kenya
 ```
 
 ### Short 3: Shops became bank branches
 
 ```
-M-Pesa didn't build branches. It used the corner shops that were already there.
+Banks need branches. M-Pesa used the corner shops that were already there. What would you build with what's already around you?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #MPesa #MobileMoney
+#shorts #MPesa #MobileMoney #Kenya
 ```
 
 ## Pinned comment

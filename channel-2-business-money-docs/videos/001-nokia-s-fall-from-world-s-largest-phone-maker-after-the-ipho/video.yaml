@@ -100,13 +100,26 @@ youtube_text:
   - '#QuietWealth'
   shorts:
   - title: Nokia used to make rubber boots
-    description: Before phones, the Nokia name was on paper, boots, tyres and cables.
+    description: Before it made half the world's smartphones, Nokia was a paper mill.
+      Did you know Nokia's name was once on rubber boots?
+    hashtags:
+    - '#Nokia'
+    - '#BusinessHistory'
+    - '#Finland'
   - title: The burning platform memo
-    description: In 2011, Nokia's chief executive told staff they were standing on
-      a burning platform.
+    description: In 2011, Nokia's boss told his staff they were standing on a burning
+      platform. Was the memo honest, or did it make things worse?
+    hashtags:
+    - '#Nokia'
+    - '#Leadership'
+    - '#BusinessHistory'
   - title: Nokia saw the future first
-    description: Nokia's engineers built pieces of the smartphone years before the
-      iPhone. So what went wrong?
+    description: Nokia didn't miss the smartphone. It saw it early, and still lost.
+      Which company today reminds you of Nokia in 2007?
+    hashtags:
+    - '#Nokia'
+    - '#Smartphones'
+    - '#BusinessLessons'
 pinned_comment: 'One correction to a common myth: Nokia didn''t ignore smartphones.
   It was building them years before the iPhone. The problem was turning what it saw
   into what it shipped.

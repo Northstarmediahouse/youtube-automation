@@ -31,7 +31,9 @@ def test_shorts_spread_and_after_long_video(ch):
     assert max(per_day.values()) <= 2
     for i in items:
         assert len(i["shorts"]) == 3 and len({s.date() for s in i["shorts"]}) == 3
-        assert all(s.date() > i["date"] and s.strftime("%H:%M") == "17:00" for s in i["shorts"])
+        assert all(s.date() > i["date"] and s.strftime("%H:%M") in ("17:00", "22:00") for s in i["shorts"])
+    times = [s for i in items for s in i["shorts"]]
+    assert len(times) == len(set(times))                  # two Shorts never go out at the same minute
 
 
 def test_deadlines(ch):

@@ -40,31 +40,31 @@ Mansa Musa, Mansa Musa hajj, richest man in history, Mali Empire, Mansa Musa gol
 ### Short 1: The king who made gold cheap
 
 ```
-In 1324, Mansa Musa of Mali passed through Cairo with so much gold that, by one historian's account, its value fell for years.
+In 1324, one king's visit lowered the value of gold in Cairo, by one historian's account. How much gold do you think Mansa Musa carried?
 
 Full story: {FULL_VIDEO}
 
-#shorts #MansaMusa #AfricanHistory
+#shorts #MansaMusa #AfricanHistory #MaliEmpire
 ```
 
 ### Short 2: Mansa Musa refused to bow
 
 ```
-Custom said a visitor should kiss the ground before Egypt's sultan. The king of Mali had other ideas.
+Every visitor kissed the ground before Egypt's sultan. The king of Mali refused. Would you have bowed?
 
 Full story: {FULL_VIDEO}
 
-#shorts #MansaMusa #AfricanHistory
+#shorts #MansaMusa #AfricanHistory #MaliEmpire
 ```
 
 ### Short 3: The African king on a medieval map
 
 ```
-Decades after his hajj, a European mapmaker drew Mansa Musa holding a gold nugget. This is that map.
+Painted in 1375: a crowned African king holding up gold, on one of the most famous maps of the Middle Ages. Had you seen this map before?
 
 Full story: {FULL_VIDEO}
 
-#shorts #MansaMusa #AfricanHistory
+#shorts #MansaMusa #AfricanHistory #MaliEmpire
 ```
 
 ## Pinned comment

@@ -39,31 +39,31 @@ Anansi, Anansi the spider, Anansi stories, Kwaku Ananse, Akan folklore, Ghana fo
 ### Short 1: How the spider bought every story
 
 ```
-The sky god set an impossible price for the world's stories. Anansi paid it.
+Once, all the stories in the world belonged to the sky god, and a spider bought them. Which Anansi story did you grow up with?
 
 Full story: {FULL_VIDEO}
 
-#shorts #Anansi #AfricanFolklore
+#shorts #Anansi #AfricanFolklore #Ghana
 ```
 
 ### Short 2: Anansi and the sticky doll
 
 ```
-One of Anansi's most famous tales, and its surprising cousin in America.
+A trap made of sticky gum, and a story that crossed an ocean. Did you hear this one as a child?
 
 Full story: {FULL_VIDEO}
 
-#shorts #Anansi #AfricanFolklore
+#shorts #Anansi #AfricanFolklore #Ghana
 ```
 
 ### Short 3: Why wisdom is everywhere
 
 ```
-Anansi tried to keep all the world's wisdom for himself. A child showed him why he couldn't.
+Anansi tried to keep all the world's wisdom for himself. A child showed him why he couldn't. What's the wisest thing a child ever told you?
 
 Full story: {FULL_VIDEO}
 
-#shorts #Anansi #AfricanFolklore
+#shorts #Anansi #AfricanFolklore #Ghana
 ```
 
 ## Pinned comment

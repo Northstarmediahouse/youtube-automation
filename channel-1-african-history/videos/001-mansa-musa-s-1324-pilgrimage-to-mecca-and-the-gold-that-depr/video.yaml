@@ -96,14 +96,26 @@ youtube_text:
   - '#MaliEmpire'
   shorts:
   - title: The king who made gold cheap
-    description: In 1324, Mansa Musa of Mali passed through Cairo with so much gold
-      that, by one historian's account, its value fell for years.
+    description: In 1324, one king's visit lowered the value of gold in Cairo, by
+      one historian's account. How much gold do you think Mansa Musa carried?
+    hashtags:
+    - '#MansaMusa'
+    - '#AfricanHistory'
+    - '#MaliEmpire'
   - title: Mansa Musa refused to bow
-    description: Custom said a visitor should kiss the ground before Egypt's sultan.
-      The king of Mali had other ideas.
+    description: Every visitor kissed the ground before Egypt's sultan. The king of
+      Mali refused. Would you have bowed?
+    hashtags:
+    - '#MansaMusa'
+    - '#AfricanHistory'
+    - '#Cairo'
   - title: The African king on a medieval map
-    description: Decades after his hajj, a European mapmaker drew Mansa Musa holding
-      a gold nugget. This is that map.
+    description: 'Painted in 1375: a crowned African king holding up gold, on one
+      of the most famous maps of the Middle Ages. Had you seen this map before?'
+    hashtags:
+    - '#CatalanAtlas'
+    - '#MansaMusa'
+    - '#AfricanHistory'
 pinned_comment: 'Al-Umari, writing years after the hajj, is our main source for gold
   losing its value in Cairo for about twelve years. Some historians think that''s
   overstated, so we kept it as his account. The sources are in the description.

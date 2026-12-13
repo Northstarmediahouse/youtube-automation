@@ -29,7 +29,7 @@ idea:
     at different times, check dates.
   search_keywords: []
 shorts_publish_at:
-- '2027-01-16T17:00:00Z'
+- '2027-01-16T22:00:00Z'
 - '2027-01-20T17:00:00Z'
 - '2027-01-21T17:00:00Z'
 planned_for: '2027-01-15'
@@ -97,13 +97,26 @@ youtube_text:
   - '#Senegal'
   shorts:
   - title: Jollof is named after an empire
-    description: The name on every plate of jollof is a memory of the Jolof Empire
-      of Senegal.
+    description: The word jollof is the name of a lost African empire. Did you know
+      where the name came from?
+    hashtags:
+    - '#Jollof'
+    - '#JollofRice'
+    - '#Senegal'
   - title: The tomato twist in jollof's story
-    description: Jollof's tomatoes and peppers came from the Americas. Its rice did
-      not.
+    description: Jollof can't be as old as the empire it's named after, and tomatoes
+      are the reason. What's in your jollof?
+    hashtags:
+    - '#JollofRice'
+    - '#AfricanFood'
+    - '#FoodHistory'
   - title: Why Senegal loves broken rice
-    description: How colonial trade put broken rice into Senegal's favourite dishes.
+    description: Why many Senegalese cooks prefer broken rice, and the colonial story
+      behind it. Have you cooked with broken rice?
+    hashtags:
+    - '#Senegal'
+    - '#Thieboudienne'
+    - '#AfricanFood'
 pinned_comment: 'No sides taken here. The name comes from the Jolof Empire of Senegal,
   but every country that cooks jollof has made it its own.
 

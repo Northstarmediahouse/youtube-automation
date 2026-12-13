@@ -39,31 +39,31 @@ jollof rice, jollof rice history, origin of jollof rice, jollof wars, Nigeria vs
 ### Short 1: Jollof is named after an empire
 
 ```
-The name on every plate of jollof is a memory of the Jolof Empire of Senegal.
+The word jollof is the name of a lost African empire. Did you know where the name came from?
 
 Full story: {FULL_VIDEO}
 
-#shorts #JollofRice #AfricanHistory
+#shorts #JollofRice #AfricanHistory #Senegal
 ```
 
 ### Short 2: The tomato twist in jollof's story
 
 ```
-Jollof's tomatoes and peppers came from the Americas. Its rice did not.
+Jollof can't be as old as the empire it's named after, and tomatoes are the reason. What's in your jollof?
 
 Full story: {FULL_VIDEO}
 
-#shorts #JollofRice #AfricanHistory
+#shorts #JollofRice #AfricanHistory #Senegal
 ```
 
 ### Short 3: Why Senegal loves broken rice
 
 ```
-How colonial trade put broken rice into Senegal's favourite dishes.
+Why many Senegalese cooks prefer broken rice, and the colonial story behind it. Have you cooked with broken rice?
 
 Full story: {FULL_VIDEO}
 
-#shorts #JollofRice #AfricanHistory
+#shorts #JollofRice #AfricanHistory #Senegal
 ```
 
 ## Pinned comment

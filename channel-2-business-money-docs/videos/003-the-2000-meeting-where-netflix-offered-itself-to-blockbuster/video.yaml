@@ -24,7 +24,7 @@ idea:
     it.
   search_keywords: []
 shorts_publish_at:
-- '2027-01-13T15:00:00Z'
+- '2027-01-13T20:00:00Z'
 - '2027-01-17T15:00:00Z'
 - '2027-01-18T15:00:00Z'
 planned_for: '2027-01-12'
@@ -92,12 +92,26 @@ youtube_text:
   - '#BusinessHistory'
   shorts:
   - title: Blockbuster could have bought Netflix
-    description: In 2000, Netflix asked for $50 million. Blockbuster passed.
+    description: In 2000, Netflix asked Blockbuster for $50 million. Blockbuster said
+      no. Would you have bought it?
+    hashtags:
+    - '#Netflix'
+    - '#Blockbuster'
+    - '#BusinessHistory'
   - title: The late fee trap
     description: Blockbuster made a fortune from fees its customers hated. That was
-      the opening Netflix needed.
+      Netflix's opening. What fee do you hate paying?
+    hashtags:
+    - '#Blockbuster'
+    - '#Netflix'
+    - '#MoneyLessons'
   - title: Blockbuster almost won
-    description: The part of the Netflix story most people leave out.
+    description: Blockbuster nearly won. Here's the part of the Netflix story nobody
+      tells. Did you know Blockbuster fought back?
+    hashtags:
+    - '#Blockbuster'
+    - '#Netflix'
+    - '#BusinessLessons'
 pinned_comment: 'The "struggling not to laugh" detail is Marc Randolph''s memory of
   the meeting, so treat it as his account. Blockbuster turning down the offer isn''t
   in dispute.

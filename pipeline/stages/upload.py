@@ -155,7 +155,7 @@ def short_description(ch: Channel, text: str, hashtags: list[str]) -> str:
     disclaimer = (ch.cfg.get("monetization") or {}).get("disclaimer")
     if disclaimer:
         parts.append(disclaimer)
-    parts.append(" ".join(["#shorts"] + hashtags[:2]))
+    parts.append(" ".join(["#shorts"] + hashtags[:3]))   # YouTube shows the first 3 above the title
     return "\n\n".join(p for p in parts if p)
 
 
@@ -210,8 +210,8 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
     for i, s in enumerate(shorts):
         st = text["shorts"][i] if i < len(text["shorts"]) else {"title": s["title"], "description": ""}
         out["shorts"].append({"file": s["file"], "title": clean(st["title"])[:100],
-                              "description": _lit(short_description(ch, st["description"],
-                                                                    text["hashtags"]))})
+                              "description": _lit(short_description(
+                                  ch, st["description"], st.get("hashtags") or text["hashtags"]))})
     return out
 
 

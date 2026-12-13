@@ -42,37 +42,37 @@ LEGO, LEGO history, LEGO bankruptcy, LEGO turnaround, how LEGO was saved, LEGO 2
 ### Short 1: LEGO almost ran out of money
 
 ```
-In 2003, one of the world's favourite toy companies was in deep trouble.
+In 2003, the world's most famous toy company was in serious trouble. What do you think went wrong?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #LEGO #BusinessHistory
+#shorts #LEGO #BusinessHistory #QuietWealth
 ```
 
 ### Short 2: Why every LEGO brick still fits
 
 ```
-A brick made today still clicks onto one from decades ago. That was a choice.
+A LEGO brick from 1958 still fits one made today. That was a choice. What's the oldest LEGO you still own?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #LEGO #BusinessHistory
+#shorts #LEGO #BusinessHistory #QuietWealth
 ```
 
 ### Short 3: The LEGO piece budget
 
 ```
-How limiting new pieces helped save LEGO.
+LEGO saved itself partly by limiting how many new pieces its designers could invent. What would your 'piece budget' be?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #LEGO #BusinessHistory
+#shorts #LEGO #BusinessHistory #QuietWealth
 ```
 
 ## Pinned comment

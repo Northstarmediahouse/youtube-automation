@@ -30,7 +30,7 @@ idea:
     Jack, 2016).'
   search_keywords: []
 shorts_publish_at:
-- '2027-01-17T15:00:00Z'
+- '2027-01-17T20:00:00Z'
 - '2027-01-21T15:00:00Z'
 - '2027-01-22T15:00:00Z'
 planned_for: '2027-01-16'
@@ -98,13 +98,26 @@ youtube_text:
   - '#Kenya'
   shorts:
   - title: Kenya's bank is a text message
-    description: How a basic phone became a bank for millions of Kenyans.
+    description: In 2007, most Kenyans didn't have a bank account. Then a text message
+      became a bank. Do you use mobile money?
+    hashtags:
+    - '#MPesa'
+    - '#Kenya'
+    - '#MobileMoney'
   - title: M-Pesa's users had a better idea
-    description: M-Pesa was built for loan repayments. Its users turned it into something
-      bigger.
+    description: M-Pesa was built to repay small loans. Its users turned it into something
+      much bigger. Ever used a product in a way nobody planned?
+    hashtags:
+    - '#MPesa'
+    - '#Fintech'
+    - '#Kenya'
   - title: Shops became bank branches
-    description: M-Pesa didn't build branches. It used the corner shops that were
-      already there.
+    description: Banks need branches. M-Pesa used the corner shops that were already
+      there. What would you build with what's already around you?
+    hashtags:
+    - '#MPesa'
+    - '#Kenya'
+    - '#BusinessLessons'
 pinned_comment: 'The poverty figure comes from Suri and Jack''s 2016 study in Science.
   Other researchers question it, so we called it debated. Sources are in the description.
 

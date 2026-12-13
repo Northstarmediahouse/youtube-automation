@@ -94,13 +94,26 @@ youtube_text:
   - '#Ghana'
   shorts:
   - title: How the spider bought every story
-    description: The sky god set an impossible price for the world's stories. Anansi
-      paid it.
+    description: Once, all the stories in the world belonged to the sky god, and a
+      spider bought them. Which Anansi story did you grow up with?
+    hashtags:
+    - '#Anansi'
+    - '#AfricanFolklore'
+    - '#Ghana'
   - title: Anansi and the sticky doll
-    description: One of Anansi's most famous tales, and its surprising cousin in America.
+    description: A trap made of sticky gum, and a story that crossed an ocean. Did
+      you hear this one as a child?
+    hashtags:
+    - '#Anansi'
+    - '#Folklore'
+    - '#Ghana'
   - title: Why wisdom is everywhere
     description: Anansi tried to keep all the world's wisdom for himself. A child
-      showed him why he couldn't.
+      showed him why he couldn't. What's the wisest thing a child ever told you?
+    hashtags:
+    - '#Anansi'
+    - '#AfricanStories'
+    - '#Ghana'
 pinned_comment: 'Anansi is Kwaku Ananse in Twi, and Aunt Nancy in parts of the Americas.
   The stories changed as they travelled, and so did his name.
 

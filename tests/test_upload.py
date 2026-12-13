@@ -241,3 +241,16 @@ def test_pinned_comment_goes_to_yaml_and_studio(ready):
     assert data["video"]["pinned_comment"] == "Did you own a Nokia?\n\nWhich one?"
     studio = (d / "upload" / "STUDIO.md").read_text()
     assert "**Pin**" in studio and "Which one?" in studio
+
+
+def test_short_uses_its_own_hashtags(ready):
+    ch, d = ready
+    m = video.read_meta(d)
+    m["youtube_text"] = {"summary": "s", "chapter_titles": {}, "tags": [], "hashtags": ["#Nokia", "#A", "#B"],
+                         "shorts": [{"title": "Boots", "description": "Nokia made boots.",
+                                     "hashtags": ["#Nokia", "#Finland", "#BusinessHistory"]}]}
+    video.write_meta(d, m)
+    up.run(ch, d, when=future(), prepare_only=True)
+    data = yaml.safe_load((d / "upload" / "youtube.yaml").read_text())
+    assert data["shorts"][0]["description"].rstrip().endswith("#shorts #Nokia #Finland #BusinessHistory")
+    assert data["shorts"][1]["description"].rstrip().endswith("#shorts #Nokia #A #B")

@@ -92,13 +92,26 @@ youtube_text:
   - '#Angola'
   shorts:
   - title: The human chair
-    description: In 1622, Nzinga was offered a mat on the floor. What she did next
-      is one of history's great power moves.
+    description: There was only one chair in the room, so Queen Nzinga made her own.
+      Power move, or just survival?
+    hashtags:
+    - '#QueenNzinga'
+    - '#AfricanHistory'
+    - '#Angola'
   - title: She hired the enemy's army
-    description: When the Dutch captured Luanda, Queen Nzinga made them her allies
-      against Portugal.
+    description: Portugal drove her out of her capital, so she recruited the warriors
+      Portugal had been using against her. Smart, or risky?
+    hashtags:
+    - '#QueenNzinga'
+    - '#AfricanQueens'
+    - '#AfricanHistory'
   - title: Queen Nzinga's last move
-    description: After decades of war, Nzinga ended her reign on her own terms.
+    description: At over seventy, after decades of war, Queen Nzinga won her last
+      battle with a pen. What do you think her greatest skill was?
+    hashtags:
+    - '#QueenNzinga'
+    - '#Angola'
+    - '#AfricanHistory'
 pinned_comment: 'Small note: sources disagree on some of Nzinga''s dates, and on how
   her brother died. Where they disagree, the video tells you. The full list of sources
   is in the description.

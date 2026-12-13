@@ -38,31 +38,31 @@ Queen Nzinga, Nzinga Mbandi, Queen Njinga, Ndongo and Matamba, Angola history, A
 ### Short 1: The human chair
 
 ```
-In 1622, Nzinga was offered a mat on the floor. What she did next is one of history's great power moves.
+There was only one chair in the room, so Queen Nzinga made her own. Power move, or just survival?
 
 Full story: {FULL_VIDEO}
 
-#shorts #QueenNzinga #AfricanHistory
+#shorts #QueenNzinga #AfricanHistory #Angola
 ```
 
 ### Short 2: She hired the enemy's army
 
 ```
-When the Dutch captured Luanda, Queen Nzinga made them her allies against Portugal.
+Portugal drove her out of her capital, so she recruited the warriors Portugal had been using against her. Smart, or risky?
 
 Full story: {FULL_VIDEO}
 
-#shorts #QueenNzinga #AfricanHistory
+#shorts #QueenNzinga #AfricanHistory #Angola
 ```
 
 ### Short 3: Queen Nzinga's last move
 
 ```
-After decades of war, Nzinga ended her reign on her own terms.
+At over seventy, after decades of war, Queen Nzinga won her last battle with a pen. What do you think her greatest skill was?
 
 Full story: {FULL_VIDEO}
 
-#shorts #QueenNzinga #AfricanHistory
+#shorts #QueenNzinga #AfricanHistory #Angola
 ```
 
 ## Pinned comment

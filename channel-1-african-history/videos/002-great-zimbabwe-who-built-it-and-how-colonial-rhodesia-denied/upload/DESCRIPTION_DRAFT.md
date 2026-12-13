@@ -37,31 +37,31 @@ Great Zimbabwe, Great Zimbabwe history, who built Great Zimbabwe, Great Enclosur
 ### Short 1: The cedar beam myth of Great Zimbabwe
 
 ```
-In 1871, a geologist sniffed a wooden beam and decided Africans could not have built Great Zimbabwe. He was wrong.
+A geologist smelled a wooden beam and decided Africans couldn't have built Great Zimbabwe. He was wrong. Why do you think the myth spread so fast?
 
 Full story: {FULL_VIDEO}
 
-#shorts #GreatZimbabwe #AfricanHistory
+#shorts #GreatZimbabwe #AfricanHistory #Zimbabwe
 ```
 
 ### Short 2: A stone city with no mortar
 
 ```
-Great Zimbabwe's walls rise as high as a four-storey building, and not a drop of mortar holds them together.
+Around six hundred years old, and not a drop of mortar. How do you think they built it?
 
 Full story: {FULL_VIDEO}
 
-#shorts #GreatZimbabwe #AfricanHistory
+#shorts #GreatZimbabwe #AfricanHistory #Zimbabwe
 ```
 
 ### Short 3: The bird on Zimbabwe's flag
 
 ```
-Carved soapstone birds found at Great Zimbabwe became the symbol of a new nation.
+The bird on Zimbabwe's flag was carved from soapstone, centuries ago, at Great Zimbabwe. Do you know what your country's flag symbols mean?
 
 Full story: {FULL_VIDEO}
 
-#shorts #GreatZimbabwe #AfricanHistory
+#shorts #GreatZimbabwe #AfricanHistory #Zimbabwe
 ```
 
 ## Pinned comment

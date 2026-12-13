@@ -40,37 +40,37 @@ South Sea Bubble, Isaac Newton South Sea Bubble, Isaac Newton stock market, Newt
 ### Short 1: Isaac Newton lost a fortune on stocks
 
 ```
-The man who explained gravity got caught in one of history's great bubbles.
+The man who explained gravity got caught in one of history's great bubbles. Have you ever bought back in at the top? (Not financial advice.)
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #SouthSeaBubble #IsaacNewton
+#shorts #SouthSeaBubble #IsaacNewton #MoneyHistory
 ```
 
 ### Short 2: The quote Newton probably never said
 
 ```
-'The madness of people' is a perfect quote. The evidence for it is thin.
+'I can calculate the motions of the heavenly bodies, but not the madness of people.' Perfect quote. Probably not Newton's. Did you believe it?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #SouthSeaBubble #IsaacNewton
+#shorts #SouthSeaBubble #IsaacNewton #MoneyHistory
 ```
 
 ### Short 3: A company nobody knew the purpose of
 
 ```
-The most famous story from the South Sea Bubble is probably made up. Here's why it lasted.
+In 1720, London went crazy for shares, and the most famous story from the bubble is probably made up. Spot the bubble today?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #SouthSeaBubble #IsaacNewton
+#shorts #SouthSeaBubble #IsaacNewton #MoneyHistory
 ```
 
 ## Pinned comment

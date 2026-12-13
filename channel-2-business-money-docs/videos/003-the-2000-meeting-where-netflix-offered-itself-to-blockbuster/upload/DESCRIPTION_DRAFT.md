@@ -39,37 +39,37 @@ Blockbuster, Netflix, Blockbuster vs Netflix, Blockbuster Netflix $50 million, w
 ### Short 1: Blockbuster could have bought Netflix
 
 ```
-In 2000, Netflix asked for $50 million. Blockbuster passed.
+In 2000, Netflix asked Blockbuster for $50 million. Blockbuster said no. Would you have bought it?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #Blockbuster #Netflix
+#shorts #Blockbuster #Netflix #BusinessHistory
 ```
 
 ### Short 2: The late fee trap
 
 ```
-Blockbuster made a fortune from fees its customers hated. That was the opening Netflix needed.
+Blockbuster made a fortune from fees its customers hated. That was Netflix's opening. What fee do you hate paying?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #Blockbuster #Netflix
+#shorts #Blockbuster #Netflix #BusinessHistory
 ```
 
 ### Short 3: Blockbuster almost won
 
 ```
-The part of the Netflix story most people leave out.
+Blockbuster nearly won. Here's the part of the Netflix story nobody tells. Did you know Blockbuster fought back?
 
 Full story: {FULL_VIDEO}
 
 Not financial advice.
 
-#shorts #Blockbuster #Netflix
+#shorts #Blockbuster #Netflix #BusinessHistory
 ```
 
 ## Pinned comment

@@ -92,14 +92,26 @@ youtube_text:
   - '#Zimbabwe'
   shorts:
   - title: The cedar beam myth of Great Zimbabwe
-    description: In 1871, a geologist sniffed a wooden beam and decided Africans could
-      not have built Great Zimbabwe. He was wrong.
+    description: A geologist smelled a wooden beam and decided Africans couldn't have
+      built Great Zimbabwe. He was wrong. Why do you think the myth spread so fast?
+    hashtags:
+    - '#GreatZimbabwe'
+    - '#AfricanHistory'
+    - '#Zimbabwe'
   - title: A stone city with no mortar
-    description: Great Zimbabwe's walls rise as high as a four-storey building, and
-      not a drop of mortar holds them together.
+    description: Around six hundred years old, and not a drop of mortar. How do you
+      think they built it?
+    hashtags:
+    - '#GreatZimbabwe'
+    - '#AfricanArchitecture'
+    - '#AfricanHistory'
   - title: The bird on Zimbabwe's flag
-    description: Carved soapstone birds found at Great Zimbabwe became the symbol
-      of a new nation.
+    description: The bird on Zimbabwe's flag was carved from soapstone, centuries
+      ago, at Great Zimbabwe. Do you know what your country's flag symbols mean?
+    hashtags:
+    - '#Zimbabwe'
+    - '#GreatZimbabwe'
+    - '#AfricanHistory'
 pinned_comment: 'For decades, the story of who built Great Zimbabwe was rewritten.
   The archaeologists got it right in 1905 and again in 1929. It still took until independence
   for the story to be told plainly.
