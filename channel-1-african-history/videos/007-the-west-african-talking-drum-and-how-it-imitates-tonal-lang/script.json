@@ -1,0 +1,507 @@
+{
+  "title": "The Drum That Could Talk",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Long before telephones, a village could hear a message from miles away, spoken by a drum. Not a code of long and short beats. Actual words, sentences, even poetry, played on a drum and understood by anyone who knew the language.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic shot of a West African drummer playing an hourglass talking drum held under his arm, curved stick, village at dusk, warm light, shallow depth of field",
+              "on_screen": "Long before telephones"
+            },
+            {
+              "kind": "text",
+              "query": "A drum that speaks words",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "To outsiders, it sounded like music. To the people who heard it, it was speech. This is the story of the talking drum of West Africa, and the clever science of language that makes it work.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yoruba dundun drummers",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "West Africa Nigeria Ghana Yoruba Akan",
+              "on_screen": "West Africa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "To understand the drum, you first need to understand the language it speaks. Many African languages are tonal. That means the pitch of your voice, high, middle or low, is part of the word itself. Change the pitch, and you change the meaning.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Tonal language: pitch changes meaning",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "simple clean graphic of three horizontal lines labelled high, mid and low, with a sound wave moving between them, dark background, gold accents",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "English uses pitch too, but only for feeling. Say \"really?\" with your voice going up, and it is a question. Say \"really\" going down, and it is a statement. The word stays the same. In a tonal language, the pitch is not decoration. It is part of the spelling.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "\"Really?\" ↗ vs \"Really.\" ↘",
+              "on_screen": "English: pitch shows feeling"
+            },
+            {
+              "kind": "stock",
+              "query": "person speaking close up mouth talking",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Yoruba, spoken by tens of millions of people in Nigeria and Benin, has three main tones: high, mid and low. Take the syllables \"i-gba\". Said with different tones, they can mean \"time\", \"two hundred\", \"calabash\" or \"garden egg\", a kind of small eggplant. The letters stay the same. Only the melody changes.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "igba = time · two hundred · calabash · garden egg",
+              "on_screen": "Same letters, different tones"
+            },
+            {
+              "kind": "archival",
+              "query": "Yoruba calabash gourd",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That melody is the key. If you hum a Yoruba sentence without the consonants and vowels, a fluent listener can often still follow it. And if a hum can carry the meaning, so can a drum that changes pitch.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "woman humming eyes closed",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Hum the melody, keep the meaning",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "The best-known talking drum is the Yoruba dùndún. It is shaped like an hourglass, carved from wood, with a skin stretched over each end. The two skins are joined by dozens of leather cords that run down the drum's sides.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "dundun talking drum hourglass",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Dùndún",
+              "on_screen": "The Yoruba talking drum"
+            }
+          ]
+        },
+        {
+          "narration": "The drummer holds the drum under one arm and strikes it with a curved stick. Here is the trick. By squeezing the cords against the body with the arm, the drummer tightens both skins, and the pitch rises. Relax the arm, and the pitch falls. A skilled player can glide smoothly from low to high, just like a voice.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "close-up of a drummer squeezing the leather cords of an hourglass talking drum under his arm while striking it with a curved stick, rhythmic motion, warm light",
+              "on_screen": "Squeeze to raise the pitch"
+            },
+            {
+              "kind": "stock",
+              "query": "talking drum close up hands",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The dùndún comes in a family of sizes. The lead drum, the ìyá ìlù, or mother drum, does most of the talking. A smaller drum called the gángan is common too, and often carries the words. Other drums keep the rhythm underneath.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "dundun drum ensemble Nigeria",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ìyá ìlù, the mother drum · Gángan",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2021, a linguist published a study of Yoruba gángan players. He recorded drummers and speakers saying the same sentences, and measured the drum's pitch against spoken Yoruba. He found the drummers matched not only the basic tones of words, but also the small ways tones bend and blend when words run together in real speech. The drum was copying speech closely, not roughly.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2021 study",
+              "on_screen": "The drum copies how tones blend in speech"
+            },
+            {
+              "kind": "ai",
+              "query": "clean scientific graphic of two pitch lines, one labelled speech and one labelled drum, closely following each other, dark background, gold accents",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Copying tones creates a problem. Many words share the same tone pattern. A drum cannot play consonants and vowels, so how does a listener know which word is meant?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Same tones, many words",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "people listening village gathering",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The answer is context and longer phrases. Drummers rarely play a single word on its own. Instead they use set phrases, often poetic, whose tone pattern is unmistakable. A short word becomes a longer description that only fits one meaning.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a West African village square with a drummer playing and listeners nodding in understanding, morning light, painterly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Short word → longer phrase",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "A British missionary named John Carrington described this in his 1949 book, The Talking Drums of Africa. He worked among the Lokele people of the Congo, who used large wooden slit drums. By his account, drummers did not simply say \"moon\". They said something like \"the moon looks down at the earth\". The extra words removed any doubt.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lokele slit drum Congo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"The moon looks down at the earth\"",
+              "on_screen": "J. F. Carrington, 1949"
+            }
+          ]
+        },
+        {
+          "narration": "Among the Yoruba, drums recite oríkì, the praise poetry of families and kings. They greet important guests by name, announce ceremonies, mark deaths, and call people together. The drum might even tease, or argue, or tell a joke, and the crowd laughs on cue.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yoruba king oba drummers festival",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Oríkì",
+              "on_screen": "Praise poetry on the drum"
+            }
+          ]
+        },
+        {
+          "narration": "The drum could also speak in proverbs. Yoruba is rich in sayings, and a drummer might play one to comment on what was happening, to praise a generous host or gently mock a stingy one. Everyone who understood would get the message at once, while a stranger heard only rhythm. In this way, the drum was not just a messenger. It was a voice with opinions, and a good drummer was admired for wit as much as for skill.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a Yoruba drummer playing for a laughing crowd at an outdoor celebration, an elder host smiling, warm afternoon light, painterly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A voice with opinions",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Being a drummer was often a family calling. Among the Yoruba, many drumming families honour Àyàn, the spirit of the drum. You can still hear it in family names such as Ayandele or Ayanwale. Children learned the drum language from their parents, phrase by phrase, the way others learn to read.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yoruba drummer family",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Àyàn",
+              "on_screen": "Spirit of the drum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "In what is now Ghana, the Akan people developed their own drum language, built on their own tonal language, Twi. At the court of the Asante kings, the most important talking drums were the atumpan. They come as a pair: one drum with a lower voice, called the male, and one with a higher voice, called the female.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "atumpan drums Ghana Asante",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Atumpan",
+              "on_screen": "The Akan talking drums"
+            }
+          ]
+        },
+        {
+          "narration": "The court drummer was a person of high rank. He recited the history of the kingdom, the names of past rulers, and long praise poems on the drums. Many drum performances open by calling on the creator, the drum's maker, and the spirits of the wood and the skin that made the drum. The drum, in a sense, speaks for the whole community.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Asantehene court drummers Kumasi",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "an Akan court drummer playing a pair of tall atumpan drums with curved sticks, royal umbrellas and gold ornaments behind, festival crowd, warm light, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "How far could a drum message travel? Accounts vary, and the honest answer is: it depends. A big drum on a still night, in open country, might be heard several kilometres away. In thick forest or wind, much less. Visitors' stories of drums heard from huge distances were often exaggerated.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "African forest at dusk",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A few kilometres, in good conditions",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But messages could go further by relay. One drummer heard a message and passed it on to the next village, and the next. Carrington and other observers described news crossing long distances this way in a short time, far faster than a runner could carry it.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "village to village relay drum message",
+              "on_screen": "Village to village"
+            },
+            {
+              "kind": "ai",
+              "query": "animated-style map of villages connected by glowing lines as a message passes from one to the next, dark background, gold accents",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That power worried the people who held Africans in slavery. In the American colonies, enslaved people sometimes used drums to send signals. After the Stono Rebellion of 1739 in South Carolina, the colony passed a law in 1740 that banned enslaved people from using drums. Lawmakers feared drums could call people to revolt.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "South Carolina Negro Act 1740",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1740",
+              "on_screen": "South Carolina bans drums"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The talking drum never went silent. In Nigeria, it became a star of popular music. Jùjú and fújì bands put the talking drum at the front of the stage. Musicians like King Sunny Adé made it famous around the world in the 1980s.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "King Sunny Ade juju band talking drum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Jùjú · Fújì",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today you can hear it at weddings, festivals and royal ceremonies across Nigeria, Ghana, Benin and beyond. A good drummer at a Yoruba party will still drum the names and praises of guests as they walk in, and people still answer by spraying money on the drummer.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nigerian wedding talking drum celebration",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "a joyful Yoruba wedding party, a drummer with a talking drum smiling, guests dancing in colourful aso oke clothing, warm evening light, painterly",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the science behind it still fascinates researchers. The talking drum shows something deep about how language works: that meaning can live in melody, and that a culture can turn wood, skin and leather cords into a voice.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "talking drum museum collection",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Meaning can live in melody",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "The talking drum was not a primitive substitute for writing. It was a clever technology, built on a deep understanding of language, and it carried news, history and poetry long before the telephone. It is a reminder that people store and send knowledge in many different ways.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yoruba drummer portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Technology made of wood and skin",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next time, we go to the Asante kingdom in 1900, where a British governor asked to sit on the Golden Stool, and a queen mother answered by going to war. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yaa Asantewaa portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Next: The Queen Mother Who Went to War for the Golden Stool",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Why the drum can talk",
+      "beats": [
+        {
+          "narration": "Many African languages are tonal. The pitch of your voice, high, middle or low, is part of the word. In Yoruba, the syllables \"i-gba\" can mean time, two hundred, calabash or garden egg, depending only on the tones. That gives drummers a way in. The Yoruba talking drum is shaped like an hourglass, with leather cords along its sides. Squeeze the cords under your arm, and the pitch goes up. Relax, and it goes down. So the drum can copy the melody of speech, and people who know the language can understand it. It is not a code. It is the language itself, played on wood and skin. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "dundun talking drum hourglass",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "igba = time · 200 · calabash · garden egg",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How drummers avoid confusion",
+      "beats": [
+        {
+          "narration": "A talking drum copies the tones of speech, but it cannot play consonants or vowels. So how do listeners know which word is meant, when many words share the same tones? Drummers use longer phrases. A missionary named John Carrington, who lived among the Lokele people of the Congo, wrote about it in 1949. By his account, drummers did not just say \"moon\". They said something like \"the moon looks down at the earth\". The extra words make the tone pattern unique, so only one meaning fits. It is a little like spelling out a word over a bad phone line. Watch the full story of the talking drum on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lokele slit drum Congo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"The moon looks down at the earth\"",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The law that banned drums",
+      "beats": [
+        {
+          "narration": "In 1739, enslaved people rose up near the Stono River in South Carolina. It became known as the Stono Rebellion, one of the largest uprisings of enslaved people in the British colonies of North America. The next year, the colony passed a harsh new law. Among many other rules, it banned enslaved people from using drums. Lawmakers feared drums could be used to send signals and call people to revolt. They understood that, in African hands, a drum was never just an instrument. It could carry messages from one plantation to the next. The drum traditions of West Africa, including the famous talking drum, are the story we tell in full on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "South Carolina Negro Act 1740",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1740",
+              "on_screen": "Drums banned"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Yoruba is a tonal language with three main tones (high, mid, low); 'igba' with different tones can mean time, two hundred, calabash or garden egg",
+    "The dundun is an hourglass drum with two skins linked by tension cords; squeezing the cords under the arm raises the pitch",
+    "A 2021 study of the Yoruba gangan found drummers reproduce lexical and grammatical tones and tonal interactions of speech",
+    "J. F. Carrington's 1949 book The Talking Drums of Africa describes Lokele drummers using long stock phrases such as 'the moon looks down at the earth'",
+    "Akan (Asante) atumpan drums come as a male (lower) and female (higher) pair and are used to recite history and praise poetry in Twi",
+    "How far a talking drum message carries: a single drum perhaps several kilometres in good conditions; longer distances by relay",
+    "After the 1739 Stono Rebellion, South Carolina's Negro Act of 1740 banned enslaved people from using drums",
+    "King Sunny Ade brought juju music with the talking drum to international audiences in the 1980s"
+  ]
+}

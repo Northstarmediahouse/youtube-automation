@@ -1,0 +1,599 @@
+{
+  "title": "How Aliko Dangote Built Africa's Biggest Fortune",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "He started by trading cement. He bought it from abroad, shipped it into Nigeria, and sold it on. It was a good business. Then he decided to make it instead.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "stacks of cement bags in warehouse",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Trade it → make it",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That one decision, repeated again and again over forty years, from cement to sugar to salt to fuel, made Aliko Dangote, by Forbes's estimate, the richest person in Africa for more than a decade. This is the story of how he did it, slowly and patiently, by building the things his country was buying from somewhere else.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aliko Dangote portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Richest person in Africa",
+              "on_screen": "Forbes estimate, 2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Aliko Dangote was born in 1957 in Kano, an old trading city in northern Nigeria. Business ran in his family. His great-grandfather, Alhassan Dantata, was a famous trader in kola nuts and groundnuts, and by some accounts one of the wealthiest men in West Africa in his time.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Kano Nigeria",
+              "on_screen": "Kano, northern Nigeria"
+            },
+            {
+              "kind": "archival",
+              "query": "Kano city walls old trading",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Dangote has told a story about himself as a schoolboy. He bought cartons of sweets and sold them to other children for a small profit. Even then, he says, he was more interested in trade than in anything else.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a young Nigerian schoolboy in the 1960s selling sweets from a small carton to classmates in a school yard, warm afternoon light, painterly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The schoolboy trader",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He studied business at Al-Azhar University in Cairo. Then, in the late 1970s, while still around twenty, he started his own trading company. Accounts say he began with a loan from a relative, though the details, the amount and even which relative, vary from source to source. What they agree on is that he paid it back quickly.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Al-Azhar University Cairo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Late 1970s",
+              "on_screen": "A loan from family"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "He moved to Lagos, Nigeria's huge commercial city on the coast. There he traded the basics: cement, sugar, rice, salt. Things almost every household or building site needed, and things Nigeria imported in enormous amounts.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Kano to Lagos Nigeria",
+              "on_screen": "Lagos"
+            },
+            {
+              "kind": "stock",
+              "query": "Lagos port containers ships",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Think about Nigeria then. It was Africa's most populous country, and growing fast. Its cities were expanding, and every new home, road and office needed cement. Yet much of that cement came by ship from abroad, along with much of its sugar and other staples.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lagos construction site skyline",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A growing country, importing the basics",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Trading was profitable, and Dangote became one of the biggest importers in the country. But importing had limits. You depended on foreign suppliers, on shipping, and on exchange rates. Your profit was a small slice between the seller abroad and the buyer at home. And the jobs, the factories and the skills stayed in other countries.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "cargo ship unloading at port",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Importing: thin margins, someone else's factories",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nigeria in those years was also a hard place to plan. The economy rode the price of oil up and down. In the mid-1980s, an economic reform programme sharply devalued the naira, and imported goods suddenly cost far more in local money. Traders who depended on dollars felt every swing. Dangote survived those years, and he learned a lesson that shaped everything after: the less you rely on someone else's factory and someone else's currency, the steadier your business can be.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lagos busy market street 1980s style",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mid-1980s",
+              "on_screen": "The naira is devalued"
+            }
+          ]
+        },
+        {
+          "narration": "Around the end of the 1990s, Dangote made a major shift. Instead of trading goods, he would manufacture them in Nigeria. He has said, in interviews, that it no longer made sense to import what the country could produce for itself.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dangote Group headquarters Lagos",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Around 1999",
+              "on_screen": "From trading to making"
+            }
+          ]
+        },
+        {
+          "narration": "He started with sugar and with other basics, buying and building refineries and processing plants. Dangote Sugar became one of the largest sugar refiners in Africa. His group also moved into flour, pasta and salt. But the biggest bet was cement.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dangote Sugar refinery",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sugar · Salt · Flour",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Making cement is not glamorous. You need a deposit of limestone, a giant kiln heated to well over a thousand degrees, huge amounts of power, and a way to move heavy bags long distances. It takes years and a lot of money before you sell a single bag.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "cement plant kiln industrial",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "a huge cement plant in a dry Nigerian landscape, tall kiln towers, conveyor belts, trucks lining up, golden hour light, cinematic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Dangote built a plant at Obajana, in Kogi State, in the middle of Nigeria, near rich limestone. It became one of the largest cement plants in Africa. More plants followed in Nigeria. The government at the time pushed hard for local production, with policies that favoured companies that built factories at home over those that only imported.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Obajana cement plant Dangote",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Obajana Kogi State Nigeria",
+              "on_screen": "Obajana, Kogi State"
+            }
+          ]
+        },
+        {
+          "narration": "It worked. Over time, Nigeria went from importing much of its cement to producing most of what it needed, and even exporting some. Dangote Cement listed on the Nigerian stock exchange in 2010, and became one of the most valuable companies on it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dangote Cement Nigerian Stock Exchange",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "2010",
+              "on_screen": "Dangote Cement lists"
+            }
+          ]
+        },
+        {
+          "narration": "Then he took the idea across Africa. Dangote Cement built or bought plants in many other countries: Senegal, Ethiopia, Zambia, Cameroon, South Africa, Tanzania and others. It became the largest cement producer in sub-Saharan Africa.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Dangote Cement plants Africa countries",
+              "on_screen": "Plants across Africa"
+            },
+            {
+              "kind": "text",
+              "query": "Largest cement producer in sub-Saharan Africa",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There's a quiet pattern in all of this. Dangote controlled as much of the chain as he could. The limestone. The plants. The power. Even thousands of his own trucks to deliver the bags. When you own every step, fewer things can go wrong, and more of the profit stays with you.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "fleet of trucks on highway Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Own the whole chain",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2008, he joined Forbes's billionaires list for the first time. By the early 2010s, Forbes was ranking him as the richest person in Africa. And here is something worth noticing. Most of that fortune was not cash. It was his ownership of companies, above all Dangote Cement.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Most of the fortune: company shares",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Forbes Africa Dangote cover",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Subscribe to Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calm desk with coffee and notebook",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Then came the biggest bet of his life. Nigeria is one of Africa's largest oil producers. Yet for years, it imported most of the petrol and diesel it used. Its state-owned refineries had been working far below their capacity, or not at all. The country shipped crude oil out, and bought fuel back in.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "oil tanker at sea",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Exports crude, imports fuel",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "To Dangote, it was the same problem as cement, just much bigger. So he set out to build a refinery. Not a small one. One of the largest in the world.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The same problem, much bigger",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Why build so big? Because size changes the cost of everything. A huge refinery spreads the price of its land, its port, its power plant and its engineers over far more barrels than a small one. It also meant one refinery could, on paper, supply most of Nigeria's fuel needs and still have some left over to sell to its neighbours. It was a bet that only works at enormous scale.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Bigger plant, lower cost per barrel",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "refinery towers at dusk",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "aerial view of an enormous oil refinery under construction on a coastal plain, cranes and steel towers, sea in the distance, cinematic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The site was the Lekki Free Zone, east of Lagos, on swampy coastal land. Before building the refinery, his teams had to build up the ground itself, and bring in equipment so heavy that, by the company's account, they built their own jetty and roads to move it.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Lekki Free Zone Lagos Nigeria",
+              "on_screen": "Lekki, Lagos"
+            },
+            {
+              "kind": "archival",
+              "query": "Dangote refinery construction Lekki",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The project took years longer than planned, and cost far more. Estimates of the final cost are commonly put at around twenty billion dollars, though figures vary. The refinery was officially opened in 2023, and began producing fuel in 2024. It is designed to process about six hundred and fifty thousand barrels of crude oil a day, making it the largest single-train refinery in the world.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dangote refinery Lekki aerial",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "About 650,000 barrels a day",
+              "on_screen": "Opened 2023"
+            }
+          ]
+        },
+        {
+          "narration": "The refinery has faced real challenges: getting enough local crude oil, competing with imported fuel, and disagreements over prices and supply. Those questions are still playing out. But if it succeeds, it could change how Nigeria, and much of West Africa, gets its fuel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "fuel station Nigeria queue",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Challenges: crude supply, pricing, competition",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Next to the refinery, his group also built a large fertiliser plant, producing urea for farmers in Nigeria and abroad. Once again: find something the region imports, and make it at home.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dangote fertiliser plant Lekki",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Fertiliser, made at home",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "So how big is the fortune? It depends on the day, and on how you value companies that are not all publicly traded. In early 2025, Forbes estimated Dangote's net worth at around twenty-four billion dollars, and ranked him Africa's richest person for the fourteenth year in a row. Later estimates, which put a higher value on his stake in the refinery, came out higher still.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Early 2025",
+              "on_screen": "About $24 billion, Forbes estimate"
+            },
+            {
+              "kind": "stock",
+              "query": "city skyline Lagos at night",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The fortune has also swung with Nigeria's currency. When the naira lost value against the dollar, the dollar value of his Nigerian companies fell too. Being concentrated in one country, and a few big companies, has a cost as well as a benefit.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The naira and the fortune",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Nigerian naira banknotes",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Dangote has also given large sums through the Aliko Dangote Foundation, especially for health and nutrition, including work against polio in northern Nigeria alongside other donors.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aliko Dangote Foundation",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Aliko Dangote Foundation",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Look back at the whole path, and it's surprisingly simple. Trade the goods people need. Learn the market. Then build the factory, so you stop depending on someone else's. Then do it again, a little bigger each time. It took more than forty years.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Trade → learn → build → repeat",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Aliko Dangote speaking conference",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "There are a few quiet lessons here. First, trading teaches you the market. Dangote spent decades learning what people bought, from whom, and at what price, before he built anything. Knowing your customer comes before building your factory.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "market stall trader Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Learn the market first",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Second, the most lasting businesses often make boring, essential things. Cement, sugar, salt, fuel. Nobody gets excited about them, but everybody needs them, every day. And third, concentration builds great fortunes, but it also brings great risk. Dangote's wealth rises and falls with one country, one currency and a few huge projects. This is not financial advice. For most of us, spreading risk is the calmer path.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Boring, essential, lasting",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person reviewing notebook calm",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "He could have stayed a trader, and still been rich. Instead, he kept building the things his country was buying from abroad. Build quietly. This is Quiet Wealth.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dangote refinery Lekki aerial",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "From importer to maker",
+      "beats": [
+        {
+          "narration": "Aliko Dangote started out as a trader in Nigeria. In the late 1970s, he imported cement, sugar and rice and sold them on. It was a good business. But importing meant thin margins and depending on foreign factories. So around 1999, he made a big shift: instead of importing goods, he would make them in Nigeria. He built sugar refineries, then giant cement plants. Over time, Nigeria went from importing much of its cement to producing most of it, and Dangote Cement became the largest cement producer in sub-Saharan Africa. That one shift, from trading to making, repeated patiently for decades, built Africa's biggest fortune. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "stacks of cement bags in warehouse",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Trade it → make it",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The giant refinery in Lagos",
+      "beats": [
+        {
+          "narration": "Nigeria is one of Africa's biggest oil producers, but for years it imported most of its petrol and diesel. Its own refineries barely worked. Aliko Dangote, Africa's richest person by Forbes's estimate, decided to fix that by building one of the largest refineries in the world. It sits on swampy coastal land at Lekki, east of Lagos. It took years longer than planned, needed its own jetty and roads, and cost, by common estimates, around twenty billion dollars. It opened in 2023 and is designed to process about six hundred and fifty thousand barrels of oil a day. It's the largest single-train refinery on earth. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dangote refinery Lekki aerial",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "About 650,000 barrels a day",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why his fortune goes up and down",
+      "beats": [
+        {
+          "narration": "Forbes has ranked Aliko Dangote as Africa's richest person for more than a decade. In early 2025, it estimated his fortune at around twenty-four billion dollars. But that number moves a lot. Why? Because most of his wealth isn't cash. It's his ownership of companies like Dangote Cement and his giant oil refinery. And most of those companies are in Nigeria, earning money in naira. When the naira loses value against the dollar, his fortune in dollars falls too. It's a quiet lesson in concentration. Owning a lot of one thing can make you very rich, and it can also make you very exposed. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nigerian naira banknotes",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Most of the fortune is shares, not cash",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Dangote was born in 1957 in Kano; his great-grandfather Alhassan Dantata was a prominent trader, by some accounts among the wealthiest in West Africa",
+    "He started trading in the late 1970s with a loan from a relative and repaid it quickly",
+    "Around 1999 the group shifted from trading to manufacturing; Obajana in Kogi State became the largest cement plant in sub-Saharan Africa; Dangote Cement listed in 2010 and is sub-Saharan Africa's largest cement producer",
+    "The Lekki refinery was opened in 2023, began producing in 2024, and is designed for about 650,000 barrels per day, the largest single-train refinery",
+    "The refinery cost around $20 billion",
+    "In early 2025 Forbes estimated his net worth at about $23.9 billion and ranked him Africa's richest for the 14th year; later estimates were higher",
+    "He first joined Forbes's billionaires list in 2008; his dollar wealth has fallen with naira devaluations",
+    "The Dangote group built a urea fertiliser plant at Lekki; the Aliko Dangote Foundation has funded health work including polio eradication",
+    "Nigeria's 1986 Structural Adjustment Programme sharply devalued the naira",
+    "At full capacity the Lekki refinery could in principle meet most of Nigeria's fuel demand with surplus for export"
+  ]
+}

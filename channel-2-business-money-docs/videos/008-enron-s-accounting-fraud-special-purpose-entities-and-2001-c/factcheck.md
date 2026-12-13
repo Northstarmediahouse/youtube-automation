@@ -1,0 +1,42 @@
+# Fact-check
+
+Checked by web search while writing (Dec 12). The script already hedges every CONTESTED claim; read those lines closely before you approve.
+
+- **OK** Fortune named Enron America's Most Innovative Company six consecutive years, 1996-2001
+  - https://en.wikipedia.org/wiki/Enron_scandal
+- **OK** Enron received approval to use mark-to-market accounting for gas contracts in 1992; share price peaked about $90 in August 2000
+  - https://en.wikipedia.org/wiki/Enron_scandal
+  - https://en.wikipedia.org/wiki/Enron
+- **CONTESTED** Enron booked over $100 million in profit from the Blockbuster video-on-demand venture via an entity (Braveheart)
+  - Correction: Based on later investigations and SEC/prosecutors' findings (about $111 million over two quarters); the script says 'according to later investigations'.
+  - https://en.wikipedia.org/wiki/Enron_scandal
+- **OK** SPEs could be kept off the balance sheet if outside investors held at least 3% equity at risk; Chewco, JEDI, LJM1/LJM2 (run by CFO Andrew Fastow) and the Raptors (backed by Enron stock) did not truly meet this
+  - https://en.wikipedia.org/wiki/Enron_scandal
+  - https://www.govinfo.gov/content/pkg/CPRT-107SPRT80393/html/CPRT-107SPRT80393.htm
+- **OK** Fastow disclosed he earned tens of millions (reported $45 million) from LJM
+  - https://en.wikipedia.org/wiki/Enron_scandal
+- **OK** Timeline: McLean's 'Is Enron Overpriced?' (March 2001); Skilling CEO Feb 2001, resigned Aug 2001; Watkins memo Aug 2001; 16 Oct 2001 $618m loss and $1.2bn equity reduction; Nov 2001 restatement; Dynegy merger collapsed; bankruptcy 2 Dec 2001 with $63.4bn assets
+  - https://en.wikipedia.org/wiki/Enron_scandal
+  - https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20Role%20of%20Board%20of%20Directors%20In%20Enron's%20Collapse%20(July%202002)1.pdf
+- **OK** Arthur Andersen was convicted of obstruction in 2002; the Supreme Court overturned it in 2005
+  - https://en.wikipedia.org/wiki/Arthur_Andersen
+  - https://en.wikipedia.org/wiki/Arthur_Andersen_LLP_v._United_States
+- **OK** Fastow pleaded guilty (2004), sentenced to six years; Skilling convicted May 2006 of conspiracy, securities fraud, insider trading and false statements to auditors, later resentenced to 168 months; Lay convicted May 2006, died July 2006, convictions vacated
+  - https://en.wikipedia.org/wiki/Trial_of_Kenneth_Lay_and_Jeffrey_Skilling
+  - https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges
+  - https://www.cbsnews.com/news/judge-vacates-kenneth-lay-conviction
+- **OK** The Sarbanes-Oxley Act of 2002 required CEO/CFO certification of accounts and tightened auditor rules
+  - https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act
+
+## All pages the search found
+
+- [https://en.wikipedia.org/wiki/Enron_scandal](https://en.wikipedia.org/wiki/Enron_scandal)
+- [https://en.wikipedia.org/wiki/Enron](https://en.wikipedia.org/wiki/Enron)
+- [https://www.govinfo.gov/content/pkg/CPRT-107SPRT80393/html/CPRT-107SPRT80393.htm](https://www.govinfo.gov/content/pkg/CPRT-107SPRT80393/html/CPRT-107SPRT80393.htm)
+- [https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20Role%20of%20Board%20of%20Directors%20In%20Enron's%20Collapse%20(July%202002)1.pdf](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20Role%20of%20Board%20of%20Directors%20In%20Enron's%20Collapse%20(July%202002)1.pdf)
+- [https://en.wikipedia.org/wiki/Arthur_Andersen](https://en.wikipedia.org/wiki/Arthur_Andersen)
+- [https://en.wikipedia.org/wiki/Arthur_Andersen_LLP_v._United_States](https://en.wikipedia.org/wiki/Arthur_Andersen_LLP_v._United_States)
+- [https://en.wikipedia.org/wiki/Trial_of_Kenneth_Lay_and_Jeffrey_Skilling](https://en.wikipedia.org/wiki/Trial_of_Kenneth_Lay_and_Jeffrey_Skilling)
+- [https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges](https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges)
+- [https://www.cbsnews.com/news/judge-vacates-kenneth-lay-conviction](https://www.cbsnews.com/news/judge-vacates-kenneth-lay-conviction)
+- [https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act](https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act)

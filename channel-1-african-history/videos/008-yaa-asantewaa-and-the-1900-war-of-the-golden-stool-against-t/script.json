@@ -1,0 +1,507 @@
+{
+  "title": "The Queen Mother Who Went to War for the Golden Stool",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1900, a British governor asked to sit on a stool. It started a war. To him, it was a piece of royal furniture, a symbol of power he believed now belonged to the British Empire.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic shot of a carved wooden ceremonial stool covered in gold, glowing in a dark room, dust in a beam of light, no people",
+              "on_screen": "1900"
+            },
+            {
+              "kind": "archival",
+              "query": "Frederic Hodgson governor Gold Coast",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "To the Asante people of what is now Ghana, it was something far more. It held the soul of their nation. Nobody sat on it, not even their own king. The person who rose to defend it was not a general or a king. She was a grandmother in her sixties, a queen mother named Yaa Asantewaa.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yaa Asantewaa portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Yaa Asantewaa",
+              "on_screen": "Queen mother of Ejisu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The Asante kingdom rose in the forests of West Africa around 1700. Its capital was Kumasi. Rich in gold and powerful in war, it grew into one of the strongest states in West Africa, with roads, a civil service, and a royal treasury that weighed gold dust on finely made brass weights.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Asante Empire Kumasi Ghana",
+              "on_screen": "Asante, in today's Ghana"
+            },
+            {
+              "kind": "archival",
+              "query": "Akan brass gold weights",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At the centre of Asante life was the Golden Stool, the Sika Dwa Kofi. By tradition, around 1700, a great priest named Okomfo Anokye called it down from the sky. It landed on the knees of the first Asantehene, or king, Osei Tutu. The priest declared that the stool held the sunsum, the spirit, of the whole Asante nation.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a golden stool descending from a stormy sky in a dark cloud, onto the knees of an Akan king in kente cloth, crowd of chiefs watching in awe, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sika Dwa Kofi",
+              "on_screen": "The Golden Stool"
+            }
+          ]
+        },
+        {
+          "narration": "The rules around it were strict. The stool is never placed directly on the ground. It has its own chair, and its own attendants. On the greatest occasions, the king is lifted toward it, but even he does not sit on it. To harm or capture the Golden Stool would be to harm the nation itself.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Golden Stool Asante ceremony",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No one sits on it, not even the king",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Asante women held real political power too. Every chief had a queen mother, an ohemaa, often his mother, sister or aunt. She advised him, helped choose his successor, and had her own court. Yaa Asantewaa held this office in Ejisu, a town a short distance from Kumasi.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Asante queen mother ohemaa",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Ejisu Kumasi Ghana",
+              "on_screen": "Ejisu, near Kumasi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "For most of the nineteenth century, Asante and Britain fought on and off. Britain held forts and trading posts along the coast and wanted control of the gold-rich interior. In 1874, British troops reached Kumasi and burned much of the city. Asante recovered, but the pressure kept growing.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Anglo-Ashanti war 1874 Kumasi",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1874",
+              "on_screen": "Kumasi burned"
+            }
+          ]
+        },
+        {
+          "narration": "In 1896, the British marched into Kumasi again. This time, the Asantehene, Prempeh the First, did not fight, hoping to avoid bloodshed. The British arrested him anyway, along with members of his family and senior chiefs. They were sent into exile, first to Sierra Leone and later to the Seychelles, islands far away in the Indian Ocean.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Prempeh I Asantehene exile",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Kumasi to Sierra Leone to Seychelles",
+              "on_screen": "Exiled across the world"
+            }
+          ]
+        },
+        {
+          "narration": "Among those taken was the chief of Ejisu, Yaa Asantewaa's grandson. With him gone, she became one of the most important voices in her town. She was by then probably in her late fifties or early sixties. Her exact birth year is not known.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "an older Akan woman in dark adinkra cloth standing in a courtyard, looking out with a stern, determined face, women and elders behind her, warm light, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Born around 1840",
+              "on_screen": "exact year unknown"
+            }
+          ]
+        },
+        {
+          "narration": "The British now treated Asante as theirs. They demanded payments, and they wanted one more thing. They wanted the Golden Stool. The Asante had hidden it deep in the forest, and British officers searched for it without success.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "British officers Kumasi fort 1890s",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "Asante men carrying a cloth-covered stool through dense rainforest at night by torchlight, secretive, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "On the twenty-eighth of March, 1900, the British governor of the Gold Coast, Sir Frederic Hodgson, called the Asante chiefs to a meeting in Kumasi. He told them their king would not return. Then, by the accounts of the time, he demanded to know where the Golden Stool was, and why he, as the representative of the Queen of England, was not sitting on it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Hodgson Kumasi 1900 meeting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "28 March 1900",
+              "on_screen": "\"Why am I not sitting on the Golden Stool?\""
+            }
+          ]
+        },
+        {
+          "narration": "For the Asante, this was beyond insult. A foreigner had asked to sit on the soul of their nation. The chiefs left in silence. That night, and in the days that followed, they met in secret to decide what to do.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Akan chiefs in dark cloth gathered in a dim room by firelight, tense faces, an older woman standing among them, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A secret meeting",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "What happened next is remembered mainly through oral tradition, passed down in Asante, and versions differ. The story goes that some chiefs hesitated. Fighting the British had cost them dearly before. Then Yaa Asantewaa stood up.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "From oral tradition",
+              "on_screen": "Versions differ"
+            },
+            {
+              "kind": "archival",
+              "query": "Yaa Asantewaa statue Ejisu",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the best-known version, she asked whether it was true that the bravery of Asante was no more. She said that if the men would not go forward, then the women would, and that they would fight until the last of them fell on the battlefield. Whatever her exact words, the message was clear. The chiefs chose war, and they chose her to lead it.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "an older Akan queen mother speaking passionately to seated chiefs, one hand raised, firelight on her face, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"If you, the men, will not go forward, we will.\"",
+              "on_screen": "As remembered in oral tradition"
+            }
+          ]
+        },
+        {
+          "narration": "It was extraordinary. A woman, chosen as war leader of the Asante fighting force, against the most powerful empire on earth.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chosen to lead the war",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Asante warriors 1900",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Within days, the fighting began. Hodgson, his wife Mary, and other British officials, along with soldiers and hundreds of local people who sought safety, took refuge in the small British fort in Kumasi. Asante forces surrounded it. The siege of Kumasi had begun.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Kumasi fort 1900 siege",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Kumasi fort siege 1900",
+              "on_screen": "The siege of Kumasi"
+            }
+          ]
+        },
+        {
+          "narration": "The Asante did not try to storm the stone walls. Instead, they built stockades of logs across the roads and cut the fort off. Inside, food ran short. Disease spread. People died of hunger. Relief columns trying to reach the fort had to fight their way through the forest.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a small stone colonial fort in a tropical forest clearing, wooden log stockades blocking the roads around it, smoke, overcast, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Ashanti stockade 1900",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In June, Hodgson and most of the garrison broke out and escaped to the coast, leaving a small group behind. In July, a large relief force under Colonel James Willcocks fought its way into Kumasi and lifted the siege.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Willcocks Ashanti relief 1900",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "July 1900",
+              "on_screen": "The siege is lifted"
+            }
+          ]
+        },
+        {
+          "narration": "The war did not end there. British forces, with many soldiers recruited from other parts of West Africa, spent months clearing Asante positions and burning villages. By common estimates, around a thousand British and allied troops died, and perhaps twice as many Asante, though figures vary.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Ashanti campaign 1900 soldiers",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Thousands dead",
+              "on_screen": "Figures vary"
+            }
+          ]
+        },
+        {
+          "narration": "By the end of the fighting, Yaa Asantewaa was in British hands. Accounts differ on whether she was captured or gave herself up. She was sent into exile in the Seychelles, joining Prempeh and the others. On the first of January 1902, Britain formally annexed Asante into its Gold Coast colony.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Seychelles Asante exiles",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1 January 1902",
+              "on_screen": "Asante annexed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Yaa Asantewaa never saw her home again. She died in the Seychelles in October 1921. Three years later, Prempeh was allowed to return to Kumasi, and, by most accounts, her remains were brought home with the other exiles to be buried with honour.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Seychelles Mahe island historical",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1921",
+              "on_screen": "She dies in exile"
+            }
+          ]
+        },
+        {
+          "narration": "But there is one thing the British never got. The Golden Stool. They never found it, and the war ended without it in their hands. In time, Britain gave up the demand altogether. When British officials later wrote about Asante, they warned that the stool must be left alone.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Golden Stool Asante",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The stool was never taken",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Around 1920, road workers stumbled on the stool's hiding place and stripped some of its gold ornaments. An Asante court sentenced them to death. The British stepped in and changed the sentence to exile. Even under colonial rule, the stool was still sacred.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Akan elders in a tense court gathering under a large tree, a cloth-covered golden stool on its own chair, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Still sacred",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today, Yaa Asantewaa is one of Ghana's great heroes. A girls' secondary school in Kumasi bears her name. Ghana marked the hundredth anniversary of the war in the year 2000 with celebrations in her honour. Many Ghanaians see her stand as part of the long road to independence, which came in 1957.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yaa Asantewaa Girls Secondary School Kumasi",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Ghana independence 1957",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "The governor saw a stool. The Asante saw their soul. Yaa Asantewaa lost the war, but she won the thing that mattered most to her people: the Golden Stool was never taken. Sometimes a symbol is worth more than any army can understand.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yaa Asantewaa memorial",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A symbol worth fighting for",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next time, we travel to Timbuktu, where librarians risked their lives to smuggle hundreds of thousands of old manuscripts to safety. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Timbuktu manuscripts",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Next: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The stool no one can sit on",
+      "beats": [
+        {
+          "narration": "In Ghana, there is a stool that no one is allowed to sit on, not even the king. It is the Golden Stool of the Asante people. By tradition, around 1700, a priest called it down from the sky, and it landed on the knees of the first Asante king. It is believed to hold the spirit of the whole Asante nation. It is never placed on the ground. It even has its own chair. So in 1900, when a British governor demanded to sit on it, the Asante went to war. The British never captured the stool. The story of the woman who led that war is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Golden Stool Asante ceremony",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No one sits on it",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The grandmother who led a war",
+      "beats": [
+        {
+          "narration": "In 1900, the British governor of the Gold Coast demanded to sit on the Golden Stool, the sacred symbol of the Asante nation. The chiefs met in secret. According to oral tradition, some hesitated. Then a queen mother in her sixties stood up. Her name was Yaa Asantewaa. In the best-known version of the story, she said that if the men would not fight, the women would. The chiefs chose her to lead the war. Her forces surrounded the British fort in Kumasi and besieged it for months, while food and water inside ran short. She lost the war and died in exile, but the British never got the stool. Her full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yaa Asantewaa portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"If the men will not fight, the women will\"",
+              "on_screen": "Oral tradition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The men who stole from the stool",
+      "beats": [
+        {
+          "narration": "Around 1920, road workers in Ghana found something hidden in the forest. It was the Golden Stool of the Asante, the sacred stool the British had failed to capture during a war in 1900. The workers stripped off some of its gold ornaments to sell. When the Asante found out, an Asante court sentenced them to death. The British colonial government stepped in and changed the punishment to exile. Nobody had been allowed to touch it for two centuries. Even under British rule, the Golden Stool was still the soul of the Asante nation. The story of the queen mother who went to war to protect it is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Golden Stool Asante",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Around 1920",
+              "on_screen": "The stool is found"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "On 28 March 1900 Governor Frederic Hodgson demanded the Golden Stool and asked why he was not sitting on it",
+    "Yaa Asantewaa's speech to the chiefs ('if the men will not go forward, the women will')",
+    "Yaa Asantewaa was queen mother of Ejisu; her grandson the chief of Ejisu was exiled with Prempeh I in 1896; her birth year is uncertain (about 1840)",
+    "The British fort at Kumasi was besieged; Hodgson broke out in June and Willcocks's relief force lifted the siege in July 1900",
+    "Casualties: around 1,000 British and allied dead and roughly 2,000 Asante dead",
+    "Yaa Asantewaa was exiled to the Seychelles and died there on 17 October 1921; Prempeh I returned in 1924; Asante annexed 1 January 1902",
+    "The British never obtained the Golden Stool; around 1920-21 road workers stripped some of its ornaments, were sentenced to death by an Asante court, and the British commuted this to exile",
+    "Golden Stool tradition: Okomfo Anokye brought it down from the sky for Osei Tutu around 1700; it holds the nation's sunsum and nobody sits on it"
+  ]
+}

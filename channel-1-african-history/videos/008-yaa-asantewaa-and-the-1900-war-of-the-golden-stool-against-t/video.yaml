@@ -1,5 +1,5 @@
 topic: Yaa Asantewaa and the 1900 War of the Golden Stool against the British
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Queen Mother Who Went to War for the Golden Stool
 title_options:
@@ -7,7 +7,12 @@ title_options:
 hook: In 1900, a British governor asked to sit on a stool. It started a war.
 publish_at: '2027-01-25T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/War_of_the_Golden_Stool
+- https://www.modernghana.com/news/386160/this-day-in-history-28th-march-1900.html
+- https://en.wikipedia.org/wiki/Yaa_Asantewaa
+- https://www.cambridge.org/core/books/the-ashanti-campaign-of-1900/51001BCD246F0DCE4037D583CFA858D0
+- https://en.wikipedia.org/wiki/Golden_Stool
 ai_imagery_realistic: false
 reviewed_by: null
 angle: When the British governor demanded to sit on the Golden Stool, a queen mother
@@ -25,3 +30,10 @@ shorts_publish_at:
 planned_for: '2027-01-25'
 planned_title: The Queen Mother Who Went to War for the Golden Stool
 launch: false
+factcheck:
+  supported: 6
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1207
+est_minutes: 8.3

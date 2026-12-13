@@ -1,0 +1,491 @@
+{
+  "title": "When Kush Ruled Egypt",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Around 730 BC, an army from the south marched north along the Nile and took the throne of Egypt. It did not come from Persia or Greece or Rome. It came from Kush, a kingdom in what is now Sudan.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic shot of an ancient army with chariots and archers marching along the green banks of the Nile at dawn, palm trees, desert beyond, no modern objects",
+              "on_screen": "Around 730 BC"
+            },
+            {
+              "kind": "map",
+              "query": "Kingdom of Kush Napata Nile Sudan Egypt",
+              "on_screen": "Kush, in today's Sudan"
+            }
+          ]
+        },
+        {
+          "narration": "For almost a century, kings from Kush ruled as pharaohs over all of Egypt. They built temples at Thebes, revived old traditions, and faced down the most feared empire of their age. Today they are often called the Black Pharaohs. This is the story of the kings of Kush, and how they came to rule the land of the pyramids.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Taharqa statue Kerma museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The 25th Dynasty",
+              "on_screen": "Kings of Kush, pharaohs of Egypt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Kush lay south of Egypt, along the stretch of the Nile broken by rocky rapids called cataracts. The region is also known as Nubia. People there had built kingdoms for thousands of years. One of the oldest, centred on the city of Kerma, was already powerful when the first pyramids rose in Egypt.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Nile cataracts Nubia Kerma Egypt border",
+              "on_screen": "Nubia"
+            },
+            {
+              "kind": "archival",
+              "query": "Kerma Western Deffufa Sudan",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Egypt and Kush were neighbours, rivals and trading partners. Gold, ivory, ebony and incense came north from Kush. For long periods, Egypt's armies pushed south and ruled Nubia as a colony. During that time, many Nubians took up Egyptian ways, and above all the worship of the god Amun.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Nubian tribute Egyptian tomb painting",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "ancient Nubian traders carrying gold rings, ivory tusks and ebony logs along the Nile, Egyptian boats in the background, warm light, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At the heart of that faith stood a mountain. Jebel Barkal is a flat-topped sandstone hill near the Nile, with a tall rock pinnacle on one side. Egyptians and Nubians alike believed Amun lived inside it. At its foot grew the city of Napata, and later the capital of a new, independent kingdom of Kush.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Jebel Barkal Sudan mountain",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Temple of Amun Jebel Barkal ruins",
+              "on_screen": "Jebel Barkal"
+            }
+          ]
+        },
+        {
+          "narration": "By the eighth century BC, the tables had turned. Egypt was no longer one strong state. It had split into rival kingdoms, each with its own ruler calling himself king. Kush, meanwhile, was united and growing. A Kushite king named Kashta pushed his power north to the old religious capital of Thebes.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Egypt divided Third Intermediate Period rival kingdoms",
+              "on_screen": "A divided Egypt"
+            },
+            {
+              "kind": "text",
+              "query": "Kashta",
+              "on_screen": "Kush reaches Thebes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Kashta's son was Piye. Historians usually date his reign to roughly 744 to 714 BC, though the exact years are still debated. Piye saw Egypt's divisions as a duty as much as a chance. As a devoted follower of Amun, he presented himself as the god's chosen protector of Egypt.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Piye victory stela",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Piye",
+              "on_screen": "about 744 to 714 BC"
+            }
+          ]
+        },
+        {
+          "narration": "The trigger came from the north. A ruler named Tefnakht, based at Sais in the Nile Delta, was building an alliance and moving south. Several local kings joined him. Piye sent his army, and then, at some point between about 730 and 727 BC, he came north himself.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Sais Nile Delta Hermopolis Memphis Thebes",
+              "on_screen": "Tefnakht moves south"
+            },
+            {
+              "kind": "ai",
+              "query": "ancient Kushite king in a leopard skin and a cap crown with two cobras, standing on a river boat with soldiers, sailing north on the Nile, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "We know the story because Piye told it, in stone. He set up a great granite stela at the temple of Jebel Barkal. Its long inscription follows the campaign city by city. It is one of the most detailed war records to survive from ancient Egypt.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Piye stela Cairo Egyptian Museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Piye's victory stela",
+              "on_screen": "Jebel Barkal"
+            }
+          ]
+        },
+        {
+          "narration": "It describes a siege at the city of Hermopolis, where King Nimlot finally surrendered. Then comes a famous detail. When Piye inspected the royal stables, he found the horses starving. By the stela's account, he was angrier about the hungry horses than about the rebellion.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Piye stela relief kings bowing",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "ancient Egyptian royal stables with thin starving horses, a Kushite king looking at them angrily, soldiers behind him, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The hardest fight came at Memphis, the ancient capital, with its thick walls. The stela says Piye's troops used boats in the harbour to get over the walls on the river side. The city fell. One by one, the rulers of the north came and lay on their bellies before him.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "ancient walled city of Memphis on the Nile under attack, warships pressed against the river walls, soldiers climbing, dust and smoke, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Memphis Egypt ruins Mit Rahina",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Then Piye did something unexpected. He went home. After his victory, he sailed back to Napata and never returned to Egypt. The northern kings stayed in place, now as his subjects, at least on paper. Real control of the north came under his successors.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Memphis to Napata journey south",
+              "on_screen": "Back to Napata"
+            },
+            {
+              "kind": "archival",
+              "query": "Nile river Sudan landscape",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His brother Shabaka finished the job. Around 720 BC, give or take a few years, Shabaka brought the whole of Egypt under Kushite rule, from the Delta to the far south. Now one dynasty governed the Nile from the Mediterranean deep into Sudan. Egyptian historians later counted it as the Twenty-fifth Dynasty.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "25th Dynasty empire Mediterranean to Sudan",
+              "on_screen": "One kingdom along the Nile"
+            },
+            {
+              "kind": "archival",
+              "query": "Shabaka statue",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The Kushite pharaohs did not try to change Egypt into Kush. If anything, they wanted Egypt to be more Egyptian. They looked back to the glory of the age of the pyramids, centuries earlier, and copied its art, its writing and its styles. Shabaka had an old religious text copied onto a block of black stone, saying the original was worm-eaten. Today it is known as the Shabaka Stone.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Shabaka Stone British Museum",
+              "on_screen": "The Shabaka Stone"
+            },
+            {
+              "kind": "archival",
+              "query": "25th Dynasty sculpture",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "They brought something back to Kush too. The Kushite kings began to bury themselves in pyramids, a tradition Egypt had stopped using for its kings centuries before. Piye was buried in a pyramid at el-Kurru, near Napata. Close to it, archaeologists found the graves of his horses.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "el-Kurru pyramids Sudan",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "el-Kurru tomb painted burial chamber",
+              "on_screen": "el-Kurru"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "The greatest of the Kushite pharaohs was Taharqa, who ruled from about 690 to 664 BC. Early in his reign, the Nile rose in an unusually high flood that watered the fields. Taharqa had the flood recorded on stelae as a sign of the gods' favour.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Taharqa sphinx British Museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Taharqa",
+              "on_screen": "about 690 to 664 BC"
+            }
+          ]
+        },
+        {
+          "narration": "He built on a grand scale. He added a great colonnade at the temple of Karnak in Thebes, one of its columns still standing today. He built temples at Jebel Barkal and at Kawa. His statues show a strong, broad face, wearing the cap crown of Kush with two cobras on the brow, one for each kingdom.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Taharqa column Karnak temple",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Kushite double uraeus crown statue",
+              "on_screen": "Two cobras: Egypt and Kush"
+            }
+          ]
+        },
+        {
+          "narration": "But a storm was coming from the east. Assyria, based in what is now northern Iraq, had built the largest army the region had ever seen. It conquered by terror, and it wanted Egypt. The Bible remembers Taharqa too, as Tirhakah, king of Kush, marching out against the Assyrians, though historians debate exactly when.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Assyrian army relief Nineveh",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Assyrian Empire Nineveh to Egypt",
+              "on_screen": "Assyria"
+            }
+          ]
+        },
+        {
+          "narration": "In 674 BC, Taharqa's army drove back an Assyrian invasion. Three years later, the Assyrian king Esarhaddon returned and took Memphis. Taharqa escaped, but members of his family were captured, including the crown prince, and carried off to Assyria. An Assyrian monument shows a figure often identified as Taharqa's son, kneeling with a rope around his neck.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Esarhaddon victory stela Zincirli",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "ancient Kushite king escaping south along the Nile at night by boat, burning city in the distance behind him, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Taharqa fought back and retook Egypt, then lost it again to the next Assyrian king. He died in 664 BC and was buried at Nuri, near Napata, beneath the largest pyramid there. His successor Tantamani made one last bold push north and briefly retook Memphis. Then the Assyrians came back, and in 663 BC they sacked Thebes. Kushite rule over Egypt was over.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Nuri pyramids Sudan Taharqa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "663 BC",
+              "on_screen": "Thebes is sacked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Kush itself was not finished. The kingdom lasted for roughly another thousand years. Its capital moved south to Meroë, where queens and kings built hundreds more pyramids, steep and narrow. Sudan today has more pyramids than Egypt.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Meroe pyramids Sudan",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Napata to Meroe Sudan",
+              "on_screen": "The capital moves south"
+            }
+          ]
+        },
+        {
+          "narration": "Egypt's later rulers tried to erase the memory of the Kushite pharaohs. Their names were chipped off monuments. In 2003, archaeologists at Dukki Gel, near Kerma in Sudan, uncovered a pit of smashed statues of Kushite kings, including Taharqa. They had been broken, it seems, during an Egyptian invasion around 593 BC. Pieced back together, they now stand in a museum in Kerma.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dukki Gel statues Kerma Taharqa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "2003",
+              "on_screen": "Statues found at Dukki Gel"
+            }
+          ]
+        },
+        {
+          "narration": "For a long time, many European scholars treated Kush as a pale copy of Egypt, or ignored it. That view has changed. Kush was a great African civilisation in its own right, with its own language, its own gods alongside Amun, and its own way of power. For about a century, it was strong enough to rule Egypt too.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Meroitic script inscription",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Apedemak lion god temple Naqa",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "The kings of Kush did not see themselves as foreigners in Egypt. They saw themselves as the rightful guardians of its gods and its traditions. History is often told from the centre outward. The story of Kush is a reminder to look south along the Nile too.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Jebel Barkal sunset",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Look south along the Nile",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next time, we travel to West Africa, to an instrument that could carry words across the forest. It is called the talking drum, and it really talks. Watch The Drum That Could Talk next. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yoruba talking drum dundun",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Next: The Drum That Could Talk",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Sudan has more pyramids than Egypt",
+      "beats": [
+        {
+          "narration": "Here is a fact that surprises a lot of people. Sudan has more pyramids than Egypt. They were built by the Kingdom of Kush, which grew up along the Nile south of Egypt. Kushite kings started building pyramids around 700 BC, long after Egypt had stopped burying its kings in them. Their pyramids are smaller and much steeper. At sites like Nuri, el-Kurru and Meroë, there are more than two hundred of them, rising out of the desert sand. The kings of Kush did not just copy Egypt. For about a century, they ruled it, as the pharaohs of the Twenty-fifth Dynasty, from the Mediterranean all the way to Sudan. The full story of the kings of Kush is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Meroe pyramids Sudan",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sudan has more pyramids than Egypt",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The king who cared about the horses",
+      "beats": [
+        {
+          "narration": "Around 730 BC, a king from Kush, in today's Sudan, marched north and conquered Egypt. His name was Piye. He recorded the whole campaign, city by city, on a huge granite slab at the holy mountain of Jebel Barkal. One scene stands out. After taking the city of Hermopolis, Piye visited the royal stables and found the horses starving. According to his own inscription, the hungry horses made him angrier than the rebellion did. Piye loved horses so much that, when he died, his horses were buried in graves near his pyramid at el-Kurru. He was the first of the Kushite kings who ruled as pharaohs of Egypt. Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Piye victory stela",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "ancient Kushite king gently touching a thin horse in a royal stable, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The statues buried in a pit",
+      "beats": [
+        {
+          "narration": "In 2003, archaeologists digging at Dukki Gel, near Kerma in Sudan, found a pit full of broken statues. They were the kings of Kush, including Taharqa, who ruled Egypt as pharaoh around 690 BC. The statues had been smashed on purpose, it seems, during an Egyptian invasion around 593 BC, and then buried. Egypt's later rulers wanted to erase the memory of the kings from the south. It did not work. Archaeologists carefully fitted the pieces back together, and today the statues stand in a museum in Kerma. They show the strong, proud faces of the pharaohs who came from Kush, still wearing their crowns. Their full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dukki Gel statues Kerma Taharqa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "2003",
+              "on_screen": "A pit full of kings"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Piye reigned roughly 744-714 BC; his campaign into Egypt is dated variously, commonly about 730-727 BC",
+    "Piye's victory stela at Jebel Barkal records the campaign against Tefnakht of Sais, the siege of Hermopolis, the starving horses and the fall of Memphis; Piye then returned to Napata",
+    "Shabaka brought all of Egypt under Kushite rule around 720 BC (give or take a few years); the Shabaka Stone copies an older religious text said to be worm-eaten",
+    "Taharqa ruled about 690-664 BC, built at Karnak, Jebel Barkal and Kawa, lost Memphis to Esarhaddon in 671 BC (family captured), died 664 BC and was buried at Nuri; Assyrians sacked Thebes in 663 BC",
+    "The Biblical Tirhakah is identified with Taharqa; the date of his campaign against Assyria is debated",
+    "Piye was buried in a pyramid at el-Kurru with horse burials nearby; Sudan has more pyramids (over 200) than Egypt",
+    "In 2003 a cache of smashed statues of Kushite kings including Taharqa was found at Dukki Gel near Kerma, probably broken during Psamtik II's campaign around 593 BC"
+  ]
+}

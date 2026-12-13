@@ -1,5 +1,5 @@
 topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy
-status: idea
+status: scripted
 created: '2026-12-11'
 title: Kodak Invented the Digital Camera. Then It Killed Them.
 title_options:
@@ -8,7 +8,16 @@ hook: In 1975, a Kodak engineer built the first digital camera. His bosses asked
   not to talk about it.
 publish_at: '2027-01-19T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Steven_Sasson
+- https://spectrum.ieee.org/first-digital-camera-history
+- https://www.nbcnews.com/id/wbna9261340
+- https://columbian.com/news/2013/sep/03/kodak-moments-just-a-memory-bankruptcy
+- https://en.wikipedia.org/wiki/Kodak
+- https://thedailyrecord.com/2012/01/19/former-trailblazer-kodak-files-for-chapter-11/
+- https://www.financierworldwide.com/eastman-kodak-finally-exits-bankruptcy
+- https://en.wikipedia.org/wiki/Instagram
+- https://en.wikipedia.org/wiki/Fujifilm
 ai_imagery_realistic: false
 reviewed_by: null
 angle: They built the future in their own lab and protected the past instead
@@ -24,3 +33,10 @@ shorts_publish_at:
 planned_for: '2027-01-19'
 planned_title: Kodak Invented the Digital Camera. Then It Killed Them.
 launch: false
+factcheck:
+  supported: 6
+  contested: 3
+  unsupported: 0
+  incorrect: 0
+words: 1530
+est_minutes: 10.6

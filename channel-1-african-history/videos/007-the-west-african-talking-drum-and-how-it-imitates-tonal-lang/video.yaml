@@ -1,6 +1,6 @@
 topic: The West African talking drum and how it imitates tonal languages to carry
   messages
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Drum That Could Talk
 title_options:
@@ -9,7 +9,17 @@ hook: Long before telephones, a village could hear a message from miles away, sp
   by a drum.
 publish_at: '2027-01-22T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Yoruba_language
+- https://www.frontiersin.org/articles/10.3389/fcomm.2021.650382/full
+- https://en.wikipedia.org/wiki/Talking_drum
+- https://www.smithsonianmag.com/smart-news/how-west-african-drums-really-talk-180978296/
+- https://www.frontiersin.org/news/2021/07/27/talking-drum-yoruba-mimic-speech-communication
+- https://en.wikipedia.org/wiki/John_F._Carrington
+- https://en.wikipedia.org/wiki/Atumpan
+- https://en.wikipedia.org/wiki/Negro_Act_of_1740
+- https://en.wikipedia.org/wiki/Stono_Rebellion
+- https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9
 ai_imagery_realistic: false
 reviewed_by: null
 angle: 'Not rhythm: speech. How a drum copies the tones of Yoruba and Akan'
@@ -25,3 +35,10 @@ shorts_publish_at:
 planned_for: '2027-01-22'
 planned_title: The Drum That Could Talk
 launch: false
+factcheck:
+  supported: 7
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1247
+est_minutes: 8.6

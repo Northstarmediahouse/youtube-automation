@@ -1,5 +1,5 @@
 topic: Aliko Dangote's path from trading commodities to cement, sugar and a refinery
-status: idea
+status: scripted
 created: '2026-12-11'
 title: How Aliko Dangote Built Africa's Biggest Fortune
 title_options:
@@ -7,7 +7,17 @@ title_options:
 hook: He started by trading cement. Then he decided to make it instead.
 publish_at: '2027-01-21T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Aliko_Dangote
+- https://www.bloomberg.com/billionaires/id/15411413
+- https://en.wikipedia.org/wiki/Dangote_Cement
+- https://en.wikipedia.org/wiki/Dangote_Refinery
+- https://moneyweek.com/people/aliko-dangote-nigerian-billionaire-industrialising-africa
+- https://www.pulse.ng/lifestyle/richest-man-in-nigeria/stwptnm
+- https://africa.com/business/how-africas-richest-man-just-crossed-32-billion
+- https://en.wikipedia.org/wiki/Wealth_of_Aliko_Dangote
+- https://en.wikipedia.org/wiki/Dangote_Group
+- https://en.wikipedia.org/wiki/Structural_Adjustment_Program_(Nigeria)
 ai_imagery_realistic: false
 reviewed_by: null
 angle: 'Not luck: a decades-long bet on making things Nigeria used to import'
@@ -24,3 +34,10 @@ shorts_publish_at:
 planned_for: '2027-01-21'
 planned_title: How Aliko Dangote Built Africa's Biggest Fortune
 launch: false
+factcheck:
+  supported: 8
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1492
+est_minutes: 10.3
