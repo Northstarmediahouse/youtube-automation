@@ -123,3 +123,18 @@ pinned_comment: 'A note on dates: historians don''t agree on the exact years of 
 
   Had you heard of the kings of Kush before? Is Sudan''s history taught where you
   went to school?'
+end_screen:
+  launch: african-history 2
+  later:
+  - from: '2027-01-22'
+    video: african-history 7
+    why: the outro promises the talking drum next
+cards:
+- anchor: many European scholars treated Kush as a pale copy of Egypt
+  video: african-history 2
+  teaser: They denied this city too
+  from: '2027-01-10'
+- anchor: The kingdom lasted for roughly another thousand years
+  video: african-history 14
+  teaser: 'Aksum: the empire after Kush'
+  from: '2027-02-08'

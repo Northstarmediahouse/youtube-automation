@@ -124,3 +124,18 @@ pinned_comment: 'Everyone named in this video is described as the court record h
 
   Could you explain how every company you invest in makes its money? Which business
   today do you find hardest to understand? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later:
+  - from: '2027-01-30'
+    video: business-money-docs 11
+    why: 'Tulip Mania: the next story about a famous bubble'
+cards:
+- anchor: In 2000, Enron signed a deal with Blockbuster
+  video: business-money-docs 3
+  teaser: The Blockbuster story
+  from: '2027-01-12'
+- anchor: The share price fell below one dollar
+  video: business-money-docs 4
+  teaser: Even Newton got burned
+  from: '2027-01-14'

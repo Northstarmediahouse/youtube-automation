@@ -124,3 +124,18 @@ pinned_comment: 'Dangote''s net worth changes with share prices and the naira, s
 
   What''s something your country imports that you think could be made at home? (Not
   financial advice, just a question worth asking.)'
+end_screen:
+  launch: business-money-docs 5
+  later:
+  - from: '2027-02-06'
+    video: business-money-docs 14
+    why: 'Susu: building wealth from small, steady steps'
+cards:
+- anchor: he began with a loan from a relative
+  video: business-money-docs 13
+  teaser: From $5,000 to Spanx
+  from: '2027-02-04'
+- anchor: the most lasting businesses often make boring, essential things
+  video: business-money-docs 5
+  teaser: Kenya's bank on a phone
+  from: '2027-01-16'

@@ -124,3 +124,18 @@ pinned_comment: '"That''s cute, but don''t tell anyone about it" is how Steve Sa
 
   Did your family have a Kodak camera? What''s a skill or income of yours that might
   be your own "film business"?'
+end_screen:
+  launch: business-money-docs 1
+  later:
+  - from: '2027-01-28'
+    video: business-money-docs 10
+    why: 'Toys R Us: another giant''s slow decline, and its real cause'
+cards:
+- anchor: It was protecting the blades
+  video: business-money-docs 3
+  teaser: Blockbuster did the same
+  from: '2027-01-12'
+- anchor: Economists call this the innovator's dilemma
+  video: business-money-docs 1
+  teaser: Nokia had the same dilemma
+  from: '2027-01-10'

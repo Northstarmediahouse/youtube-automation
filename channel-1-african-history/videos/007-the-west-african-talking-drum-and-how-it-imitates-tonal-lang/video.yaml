@@ -124,3 +124,18 @@ pinned_comment: 'How far a talking drum could be heard depends on the drum, the 
 
   Do you speak a tonal language like Yoruba, Twi, Igbo or Ewe? Have you ever heard
   a drum "say" something you understood?'
+end_screen:
+  launch: african-history 5
+  later:
+  - from: '2027-01-25'
+    video: african-history 8
+    why: the outro promises Yaa Asantewaa next
+cards:
+- anchor: At the court of the Asante kings
+  video: african-history 8
+  teaser: The Asante queen mother's war
+  from: '2027-01-25'
+- anchor: enslaved people sometimes used drums to send signals
+  video: african-history 5
+  teaser: Anansi crossed the ocean too
+  from: '2027-01-18'

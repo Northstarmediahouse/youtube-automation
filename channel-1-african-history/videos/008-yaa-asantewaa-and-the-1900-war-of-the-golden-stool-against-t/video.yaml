@@ -120,3 +120,18 @@ pinned_comment: 'Yaa Asantewaa''s famous words to the chiefs come to us through 
 
   Did you learn about Yaa Asantewaa at school? Which African heroine should we cover
   next?'
+end_screen:
+  launch: african-history 3
+  later:
+  - from: '2027-01-27'
+    video: african-history 9
+    why: the outro promises the Timbuktu librarians next
+cards:
+- anchor: A woman, chosen as war leader of the Asante fighting force
+  video: african-history 3
+  teaser: The queen who fought Portugal
+  from: '2027-01-13'
+- anchor: In 1896, the British marched into Kumasi again
+  video: african-history 11
+  teaser: 'Benin, 1897: the bronzes'
+  from: '2027-02-01'
