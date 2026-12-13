@@ -1,0 +1,60 @@
+BACKYARD ORBITERS — YOUTUBE SHORTS FROM EPISODES 1 AND 2
+Files: 06_Video_Production/Ep01_*/shorts/ and 06_Video_Production/Ep02_*/shorts/
+Format: 1080x1920, 24 fps, H.264, captions burned in, about -13 LUFS. Every clip is under 60 seconds.
+
+UPLOAD SETTINGS (every Short)
+- Audience: Yes, it's made for kids (COPPA).
+- Altered or synthetic content: Yes (AI-generated animation).
+- Related video: link the matching full episode (this is the "watch the full episode" link; there is no on-screen tag).
+- Playlist: "Backyard Orbiters Shorts".
+- Suggested schedule: one Short every 2–3 days between the weekly episodes. Post Ep 1 Shorts after Ep 1 is live, and Ep 2 Shorts after Ep 2.
+- Hashtags: YouTube shows the first three above the title. Keep them as written.
+
+------------------------------------------------------------
+EP 1 · SHORT 1 — Backyard_Orbiters_Ep01_Short1_What_Is_An_Orbit.mp4 (38 s, from 0:18–0:57)
+Title: What Is an Orbit? 🌍☀️ Space for Kids #shorts
+Description:
+Can we go around the Sun without leaving our backyard? Chalk, a big pretend Sun and one family of Orbiters show how planets travel on a path called an orbit! 🌍
+Watch the full episode: The Great Backyard Orbit.
+#shorts #spaceforkids #solarsystemforkids
+
+EP 1 · SHORT 2 — Backyard_Orbiters_Ep01_Short2_Space_Pups_Fetch.mp4 (45 s, from 1:21–2:06)
+Title: Space Pups Fetch the Asteroid! 🐶☄️ #shorts
+Description:
+Ready, space pups? Ocean and Tiko race to fetch the pretend asteroid. Can you spot where it bounced? 🐾
+Watch the full episode: The Great Backyard Orbit.
+#shorts #kidscartoon #puppies
+
+EP 1 · SHORT 3 — Backyard_Orbiters_Ep01_Short3_Orbit_Quiz_Blast_Off.mp4 (19 s, from 2:11–2:30)
+Title: Orbit Quiz! Can You Answer? 🚀 #shorts
+Description:
+What do we call a path around the Sun? Shout your answer, then blast off with the Backyard Orbiters! 🚀
+Watch the full episode: The Great Backyard Orbit.
+#shorts #spaceforkids #learningforkids
+
+------------------------------------------------------------
+EP 2 · SHORT 1 — Backyard_Orbiters_Ep02_Short1_Learn_Shapes.mp4 (20 s, from 0:09–0:29)
+Title: Learn Shapes with a Cardboard Rocket! 🔺⬛⚪ #shorts
+Description:
+A rectangle body, a triangle top and a circle window: meet the S.S. Star Explorer! Can you find each shape? 🚀
+Watch the full episode: The Cardboard Starship.
+#shorts #shapesforkids #learningforkids
+
+EP 2 · SHORT 2 — Backyard_Orbiters_Ep02_Short2_Power_Core_Delivery.mp4 (56 s, from 1:08–2:04)
+Title: Space Pups Deliver the Power Core! 🐶⚡ #shorts
+Description:
+Sparkle shields activated! Ocean and Tiko fetch the pretend power core for the cardboard starship. Teamwork! 🐾
+Watch the full episode: The Cardboard Starship.
+#shorts #kidscartoon #puppies
+
+EP 2 · SHORT 3 — Backyard_Orbiters_Ep02_Short3_Countdown_Liftoff.mp4 (26 s, from 2:04–2:30)
+Title: 3… 2… 1… LIFTOFF! Count Down with Us 🚀 #shorts
+Description:
+We built it together! Count down with the Backyard Orbiters: three… two… one… we have liftoff! 🚀
+Watch the full episode: The Cardboard Starship.
+#shorts #countingforkids #spaceforkids
+
+------------------------------------------------------------
+REBUILD OR MAKE NEW SHORTS
+python3 13_Pipeline/scripts/make_shorts.py   (edit the SHORTS list: episode, number, start, end, hook lines, name)
+Cut points are snapped to shot changes. Captions come from the episode SRT, with speaker names removed.

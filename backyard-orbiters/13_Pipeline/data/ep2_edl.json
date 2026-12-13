@@ -1,0 +1,345 @@
+[
+{
+"shot": 1,
+"start": 0.0,
+"dur": 5.0417,
+"slot": 4,
+"dialogue": false
+},
+{
+"shot": 2,
+"start": 5.0417,
+"dur": 4.9583,
+"slot": 4,
+"dialogue": false
+},
+{
+"shot": 3,
+"start": 10.0,
+"dur": 3.4583,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 4,
+"start": 13.4583,
+"dur": 2.875,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 5,
+"start": 16.3333,
+"dur": 3.5,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 6,
+"start": 19.8333,
+"dur": 4.625,
+"slot": 5,
+"dialogue": true
+},
+{
+"shot": 7,
+"start": 24.4583,
+"dur": 2.4167,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 8,
+"start": 26.875,
+"dur": 2.5,
+"slot": 2,
+"dialogue": false
+},
+{
+"shot": 9,
+"start": 29.375,
+"dur": 1.4583,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 10,
+"start": 30.8333,
+"dur": 1.25,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 11,
+"start": 32.0833,
+"dur": 4.9583,
+"slot": 4,
+"dialogue": false
+},
+{
+"shot": 12,
+"start": 37.0417,
+"dur": 2.7917,
+"slot": 4,
+"dialogue": true
+},
+{
+"shot": 13,
+"start": 39.8333,
+"dur": 2.25,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 14,
+"start": 42.0833,
+"dur": 3.1667,
+"slot": 4,
+"dialogue": true
+},
+{
+"shot": 15,
+"start": 45.25,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 16,
+"start": 48.9583,
+"dur": 1.25,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 17,
+"start": 50.2083,
+"dur": 4.9583,
+"slot": 4,
+"dialogue": false
+},
+{
+"shot": 18,
+"start": 55.1667,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 19,
+"start": 58.875,
+"dur": 3.5833,
+"slot": 5,
+"dialogue": true
+},
+{
+"shot": 20,
+"start": 62.4583,
+"dur": 2.0,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 21,
+"start": 64.4583,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 22,
+"start": 68.1667,
+"dur": 2.5,
+"slot": 2,
+"dialogue": false
+},
+{
+"shot": 23,
+"start": 70.6667,
+"dur": 2.375,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 24,
+"start": 73.0417,
+"dur": 1.6667,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 25,
+"start": 74.7083,
+"dur": 3.125,
+"slot": 4,
+"dialogue": true
+},
+{
+"shot": 26,
+"start": 77.8333,
+"dur": 1.625,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 27,
+"start": 79.4583,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 28,
+"start": 83.1667,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 29,
+"start": 86.875,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 30,
+"start": 90.5833,
+"dur": 1.875,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 31,
+"start": 92.4583,
+"dur": 4.9583,
+"slot": 4,
+"dialogue": false
+},
+{
+"shot": 32,
+"start": 97.4167,
+"dur": 1.25,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 33,
+"start": 98.6667,
+"dur": 4.9583,
+"slot": 4,
+"dialogue": false
+},
+{
+"shot": 34,
+"start": 103.625,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 35,
+"start": 107.3333,
+"dur": 2.5,
+"slot": 2,
+"dialogue": false
+},
+{
+"shot": 36,
+"start": 109.8333,
+"dur": 2.5,
+"slot": 2,
+"dialogue": false
+},
+{
+"shot": 37,
+"start": 112.3333,
+"dur": 2.5,
+"slot": 2,
+"dialogue": false
+},
+{
+"shot": 38,
+"start": 114.8333,
+"dur": 2.5,
+"slot": 2,
+"dialogue": false
+},
+{
+"shot": 39,
+"start": 117.3333,
+"dur": 2.1667,
+"slot": 4,
+"dialogue": true
+},
+{
+"shot": 40,
+"start": 119.5,
+"dur": 4.9583,
+"slot": 4,
+"dialogue": false
+},
+{
+"shot": 41,
+"start": 124.4583,
+"dur": 3.0833,
+"slot": 4,
+"dialogue": true
+},
+{
+"shot": 42,
+"start": 127.5417,
+"dur": 1.25,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 43,
+"start": 128.7917,
+"dur": 1.7917,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 44,
+"start": 130.5833,
+"dur": 1.375,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 45,
+"start": 131.9583,
+"dur": 5.5417,
+"slot": 5,
+"dialogue": true
+},
+{
+"shot": 46,
+"start": 137.5,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+},
+{
+"shot": 47,
+"start": 141.2083,
+"dur": 1.9583,
+"slot": 2,
+"dialogue": true
+},
+{
+"shot": 48,
+"start": 143.1667,
+"dur": 3.125,
+"slot": 3,
+"dialogue": true
+},
+{
+"shot": 49,
+"start": 146.2917,
+"dur": 3.7083,
+"slot": 3,
+"dialogue": false
+}
+]
