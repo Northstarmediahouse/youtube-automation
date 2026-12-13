@@ -66,3 +66,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #MansaMusa #AfricanHistory
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+Al-Umari, writing years after the hajj, is our main source for gold losing its value in Cairo for about twelve years. Some historians think that's overstated, so we kept it as his account. The sources are in the description.
+
+Question for you: what do you think Mansa Musa should be remembered for, the gold, the hajj, or Timbuktu?
+```

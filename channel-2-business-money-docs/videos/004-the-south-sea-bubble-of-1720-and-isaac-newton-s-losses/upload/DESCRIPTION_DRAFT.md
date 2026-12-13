@@ -72,3 +72,13 @@ Not financial advice.
 
 #shorts #SouthSeaBubble #IsaacNewton
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+A note on accuracy: the £20,000 figure is the traditional one, and the records show Newton bought and sold several times in 1720. The famous "madness of people" quote probably isn't his. We kept all of that in the video.
+
+Have you ever sold too early and then bought back in? What did you learn? (Not financial advice, just stories.)
+```

@@ -216,7 +216,8 @@ def cmd_upload(a):
     print(f"YouTube quota used this run: about {r['quota_used']} of 10,000 units/day (shared by both channels)")
     if r["stopped"]:
         raise SystemExit(r["stopped"])
-    print("Check in Studio: Test & compare thumbnails B and C, end screen, Shorts 'Related video'.")
+    print("Check in Studio: Test & compare thumbnails B and C, end screen, Shorts 'Related video', "
+          "and post + pin the comment in upload/STUDIO.md once the video is live.")
 
 
 def cmd_youtube_login(a):

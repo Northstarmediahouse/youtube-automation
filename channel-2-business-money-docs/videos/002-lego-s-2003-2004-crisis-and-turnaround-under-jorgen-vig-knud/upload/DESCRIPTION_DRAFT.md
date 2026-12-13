@@ -74,3 +74,13 @@ Not financial advice.
 
 #shorts #LEGO #BusinessHistory
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+The turnaround numbers come from LEGO's own results and reporting at the time. The "nearly ran out of cash" part comes from insiders' later accounts, so we said so. Sources are in the description.
+
+What was your favourite LEGO set growing up? And have you ever had to cut back to the "core" in your own life or work?
+```

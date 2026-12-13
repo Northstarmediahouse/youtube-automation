@@ -64,3 +64,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #QueenNzinga #AfricanHistory
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+Small note: sources disagree on some of Nzinga's dates, and on how her brother died. Where they disagree, the video tells you. The full list of sources is in the description.
+
+Which part of her story surprised you most, the chair, the Dutch alliance, or the forty years?
+```

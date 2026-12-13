@@ -71,3 +71,13 @@ Not financial advice.
 
 #shorts #Blockbuster #Netflix
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+The "struggling not to laugh" detail is Marc Randolph's memory of the meeting, so treat it as his account. Blockbuster turning down the offer isn't in dispute.
+
+What's a "late fee" you pay today that you think someone will disrupt next?
+```

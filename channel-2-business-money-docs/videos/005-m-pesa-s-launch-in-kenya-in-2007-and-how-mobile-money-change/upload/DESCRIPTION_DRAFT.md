@@ -75,3 +75,13 @@ Not financial advice.
 
 #shorts #MPesa #MobileMoney
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+The poverty figure comes from Suri and Jack's 2016 study in Science. Other researchers question it, so we called it debated. Sources are in the description.
+
+Do you use M-Pesa or another mobile money app? How has it changed the way you handle money?
+```

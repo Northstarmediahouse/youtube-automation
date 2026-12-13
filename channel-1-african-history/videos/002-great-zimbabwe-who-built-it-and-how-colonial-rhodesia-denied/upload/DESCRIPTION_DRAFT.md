@@ -63,3 +63,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #GreatZimbabwe #AfricanHistory
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+For decades, the story of who built Great Zimbabwe was rewritten. The archaeologists got it right in 1905 and again in 1929. It still took until independence for the story to be told plainly.
+
+Have you visited Great Zimbabwe, or learned about it at school? Tell us what you were taught.
+```

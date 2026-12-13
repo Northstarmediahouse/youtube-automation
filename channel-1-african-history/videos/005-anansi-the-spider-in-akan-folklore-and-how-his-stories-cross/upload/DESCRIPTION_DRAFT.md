@@ -65,3 +65,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #Anansi #AfricanFolklore
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+Anansi is Kwaku Ananse in Twi, and Aunt Nancy in parts of the Americas. The stories changed as they travelled, and so did his name.
+
+Which Anansi story did you grow up with, and where? We'd love to know how far these tales have gone.
+```

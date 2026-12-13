@@ -78,3 +78,13 @@ Not financial advice.
 
 #shorts #Nokia #BusinessHistory
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+One correction to a common myth: Nokia didn't ignore smartphones. It was building them years before the iPhone. The problem was turning what it saw into what it shipped.
+
+Did you own a Nokia? Which one? And which company today do you think is in Nokia's 2007 position?
+```

@@ -229,3 +229,15 @@ def test_saved_text_in_video_yaml_is_used(ready):
     assert data["video"]["tags"] == ["Nokia", "Nokia downfall"] and desc.rstrip().endswith("#QuietWealth")
     assert data["shorts"][0]["title"] == "Nokia made rubber boots"
     assert data["shorts"][1]["title"] == "Apple on stage"                 # no saved text: render title
+
+
+def test_pinned_comment_goes_to_yaml_and_studio(ready):
+    ch, d = ready
+    m = video.read_meta(d)
+    m["pinned_comment"] = "Did you own a Nokia?\n\nWhich one?"
+    video.write_meta(d, m)
+    up.run(ch, d, when=future(), prepare_only=True)
+    data = yaml.safe_load((d / "upload" / "youtube.yaml").read_text())
+    assert data["video"]["pinned_comment"] == "Did you own a Nokia?\n\nWhich one?"
+    studio = (d / "upload" / "STUDIO.md").read_text()
+    assert "**Pin**" in studio and "Which one?" in studio

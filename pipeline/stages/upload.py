@@ -204,7 +204,8 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
     desc = long_description(ch, meta, dict(text, chapter_titles=[c["title"] for c in chapters]),
                             chapters, credits)
     out = {"video": {"title": clean(meta.get("title") or meta["topic"])[:100],
-                     "description": _lit(desc), "tags": fit_tags(text["tags"]), "thumbnail": "A"},
+                     "description": _lit(desc), "tags": fit_tags(text["tags"]), "thumbnail": "A",
+                     "pinned_comment": _lit((meta.get("pinned_comment") or "").strip())},
            "shorts": []}
     for i, s in enumerate(shorts):
         st = text["shorts"][i] if i < len(text["shorts"]) else {"title": s["title"], "description": ""}
@@ -291,6 +292,10 @@ def studio_md(ch: Channel, meta: dict, video_dir: Path, data: dict, when: str | 
            "Add an end screen (subscribe + best video).",
            f"10. Visibility → Schedule: **{when or 'pick a time'}** (UTC; Studio shows your local time).",
            ""]
+    if (v.get("pinned_comment") or "").strip():
+        out += ["11. When it goes live: post this comment from the channel, then ⋮ → **Pin**. "
+                "(YouTube's API can post a comment but cannot pin one, so this step is by hand.)", "",
+                "```", v["pinned_comment"].rstrip(), "```", ""]
     for i, s in enumerate(data.get("shorts", [])):
         out += [f"## Short {i + 1}: `render/{s['file']}`", "",
                 "Title:", "", "```", s["title"], "```", "",

@@ -65,3 +65,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #JollofRice #AfricanHistory
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+No sides taken here. The name comes from the Jolof Empire of Senegal, but every country that cooks jollof has made it its own.
+
+Settle it in the comments: whose jollof is the best, and why?
+```
