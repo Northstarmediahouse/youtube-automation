@@ -39,3 +39,22 @@ factcheck:
   incorrect: 0
 words: 1284
 est_minutes: 8.9
+thumbnail_texts:
+- text: BLACK PHARAOHS
+  accent_word: PHARAOHS
+- text: KUSH TOOK EGYPT
+  accent_word: KUSH
+- text: SUDAN'S PHARAOHS
+  accent_word: SUDAN'S
+thumbnail_credit: '"Granite Sphinx of Nubian King Taharqo, Napatan, Kushite, 25th
+  Dynasty, c. 680 BC (36221066480)" by Gary Todd, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Granite_Sphinx_of_Nubian_King_Taharqo%2C_Napatan%2C_Kushite%2C_25th_Dynasty%2C_c._680_BC_%2836221066480%29.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BLACK PHARAOHS
+  B:
+    file: thumbnails/B.jpg
+    text: KUSH TOOK EGYPT
+  C:
+    file: thumbnails/C.jpg
+    text: SUDAN'S PHARAOHS

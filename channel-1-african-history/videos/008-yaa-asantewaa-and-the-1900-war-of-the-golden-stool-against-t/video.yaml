@@ -37,3 +37,22 @@ factcheck:
   incorrect: 0
 words: 1207
 est_minutes: 8.3
+thumbnail_texts:
+- text: SHE WENT TO WAR
+  accent_word: WAR
+- text: WAR FOR A STOOL
+  accent_word: STOOL
+- text: NEVER TAKEN
+  accent_word: NEVER
+thumbnail_credit: '"Yaa Asantewaa, Queen of Ejisu" by Naula Ayisabun Aningore, CC
+  BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Yaa_Asantewaa%2C_Queen_of_Ejisu.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: SHE WENT TO WAR
+  B:
+    file: thumbnails/B.jpg
+    text: WAR FOR A STOOL
+  C:
+    file: thumbnails/C.jpg
+    text: NEVER TAKEN

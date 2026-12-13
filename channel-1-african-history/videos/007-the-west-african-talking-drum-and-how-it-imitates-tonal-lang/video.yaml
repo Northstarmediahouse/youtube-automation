@@ -42,3 +42,22 @@ factcheck:
   incorrect: 0
 words: 1247
 est_minutes: 8.6
+thumbnail_texts:
+- text: IT SPEAKS WORDS
+  accent_word: WORDS
+- text: NOT A CODE
+  accent_word: CODE
+- text: LISTEN. IT TALKS.
+  accent_word: TALKS.
+thumbnail_credit: '"Yoruba Talking Drum Performer in Nigeria" by Tijani Taofeek Bamidele,
+  CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Yoruba_Talking_Drum_Performer_in_Nigeria.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: IT SPEAKS WORDS
+  B:
+    file: thumbnails/B.jpg
+    text: NOT A CODE
+  C:
+    file: thumbnails/C.jpg
+    text: LISTEN. IT TALKS.

@@ -42,3 +42,22 @@ factcheck:
   incorrect: 0
 words: 1478
 est_minutes: 10.2
+thumbnail_texts:
+- text: READ THE FOOTNOTES
+  accent_word: FOOTNOTES
+- text: $90 TO UNDER $1
+  accent_word: $1
+- text: MOST INNOVATIVE?
+  accent_word: INNOVATIVE?
+thumbnail_credit: '"Enron Code of Ethics cover" by Enron Corporation, Public domain,
+  via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Enron_Code_of_Ethics_cover.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: READ THE FOOTNOTES
+  B:
+    file: thumbnails/B.jpg
+    text: $90 TO UNDER $1
+  C:
+    file: thumbnails/C.jpg
+    text: MOST INNOVATIVE?

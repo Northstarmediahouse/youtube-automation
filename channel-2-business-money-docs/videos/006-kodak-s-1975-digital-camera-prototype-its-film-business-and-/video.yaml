@@ -40,3 +40,22 @@ factcheck:
   incorrect: 0
 words: 1530
 est_minutes: 10.6
+thumbnail_texts:
+- text: THEY HAD IT FIRST
+  accent_word: FIRST
+- text: DON'T TELL ANYONE
+  accent_word: ANYONE
+- text: 1975. 0.01 MP
+  accent_word: '1975.'
+thumbnail_credit: '"Kodak Sasson BL" by Bertrand Labévue, CC BY-SA 4.0, via Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THEY HAD IT FIRST
+  B:
+    file: thumbnails/B.jpg
+    text: DON'T TELL ANYONE
+  C:
+    file: thumbnails/C.jpg
+    text: 1975. 0.01 MP

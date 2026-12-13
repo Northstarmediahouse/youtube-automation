@@ -41,3 +41,22 @@ factcheck:
   incorrect: 0
 words: 1492
 est_minutes: 10.3
+thumbnail_texts:
+- text: MAKE IT AT HOME
+  accent_word: HOME
+- text: FROM CEMENT TO OIL
+  accent_word: OIL
+- text: TRADE IT. MAKE IT.
+  accent_word: MAKE
+thumbnail_credit: '"Aliko Dangote" by World Economic Forum, CC BY-SA 2.0, via Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:Aliko_Dangote.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: MAKE IT AT HOME
+  B:
+    file: thumbnails/B.jpg
+    text: FROM CEMENT TO OIL
+  C:
+    file: thumbnails/C.jpg
+    text: TRADE IT. MAKE IT.
