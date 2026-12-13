@@ -44,3 +44,22 @@ factcheck:
   incorrect: 0
 words: 1454
 est_minutes: 10.0
+thumbnail_texts:
+- text: 50% TO 3%
+  accent_word: 3%
+- text: THEY SAW IT COMING
+  accent_word: COMING
+- text: THE BURNING PLATFORM
+  accent_word: BURNING
+thumbnail_credit: '"Nokia 3310 blue" by Michael Brandtner, Public domain, via Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 50% TO 3%
+  B:
+    file: thumbnails/B.jpg
+    text: THEY SAW IT COMING
+  C:
+    file: thumbnails/C.jpg
+    text: THE BURNING PLATFORM

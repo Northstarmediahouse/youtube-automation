@@ -38,3 +38,22 @@ factcheck:
   incorrect: 0
 words: 1452
 est_minutes: 10.0
+thumbnail_texts:
+- text: GENIUS. STILL LOST.
+  accent_word: LOST.
+- text: HE SOLD TOO EARLY
+  accent_word: EARLY
+- text: £20,000 GONE
+  accent_word: GONE
+thumbnail_credit: '"Portrait of Sir Isaac Newton, 1689 (brightened)" by Godfrey Kneller,
+  Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: GENIUS. STILL LOST.
+  B:
+    file: thumbnails/B.jpg
+    text: HE SOLD TOO EARLY
+  C:
+    file: thumbnails/C.jpg
+    text: £20,000 GONE

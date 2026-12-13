@@ -194,6 +194,8 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
         errors.append("Fewer than 3 chapters of 10 s or more: no chapters in the description")
     cr = video_dir / "assets" / "credits.txt"
     credits = cr.read_text() if cr.exists() else ""
+    if meta.get("thumbnail_credit"):
+        credits = (credits.rstrip() + "\nThumbnail: " + meta["thumbnail_credit"]).strip()
     desc = long_description(ch, meta, dict(text, chapter_titles=[c["title"] for c in chapters]),
                             chapters, credits)
     out = {"video": {"title": clean(meta.get("title") or meta["topic"])[:100],

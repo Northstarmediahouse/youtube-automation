@@ -42,3 +42,22 @@ factcheck:
   incorrect: 0
 words: 1203
 est_minutes: 8.3
+thumbnail_texts:
+- text: OLDER THAN NIGERIA
+  accent_word: OLDER
+- text: IT'S FROM SENEGAL
+  accent_word: SENEGAL
+- text: AN EMPIRE'S DISH
+  accent_word: EMPIRE'S
+thumbnail_credit: '"Jollof (Jollof- Rice)" by DromoTetteh, CC BY-SA 4.0, via Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: OLDER THAN NIGERIA
+  B:
+    file: thumbnails/B.jpg
+    text: IT'S FROM SENEGAL
+  C:
+    file: thumbnails/C.jpg
+    text: AN EMPIRE'S DISH

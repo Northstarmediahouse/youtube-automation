@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 1445
 est_minutes: 10.0
+thumbnail_texts:
+- text: TOO MANY PIECES
+  accent_word: PIECES
+- text: BACK TO THE BRICK
+  accent_word: BRICK
+- text: DKK 1.6B LOSS
+  accent_word: LOSS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: TOO MANY PIECES
+  B:
+    file: thumbnails/B.jpg
+    text: BACK TO THE BRICK
+  C:
+    file: thumbnails/C.jpg
+    text: DKK 1.6B LOSS

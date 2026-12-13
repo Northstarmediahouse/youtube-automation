@@ -65,3 +65,19 @@ def test_long_text_still_fits():
     font, lines = th._fit_font(ImageDraw.Draw(img), "The Richest Man Who Ever Lived",
                                th.FONTS / "Inter-Bold.otf", 660, 446)
     assert len(lines) <= 3
+
+
+def test_draft_uses_saved_texts_and_own_background(vid):
+    ch, d = vid
+    m = video.read_meta(d)
+    m.update(status="scripted", reviewed_by=None, thumbnail_texts=[
+        {"text": "50% to 3%", "accent_word": "3%"}, {"text": "They Saw It Coming", "accent_word": "Coming"}])
+    video.write_meta(d, m)
+    with pytest.raises(SystemExit):
+        th.run(ch, d)                                   # not approved, no --draft
+    (d / "thumbnails").mkdir()
+    Image.new("RGB", (1280, 720), "#2266aa").save(d / "thumbnails" / "background.jpg")
+    r = th.run(ch, d, draft=True)                       # no Claude, no AI image needed
+    assert [t["text"] for t in r["thumbnails"].values()] == ["50% to 3%", "They Saw It Coming"]
+    assert Image.open(d / "thumbnails" / "A.jpg").getpixel((1200, 360))[2] > 120
+    assert video.read_meta(d)["status"] == "scripted"

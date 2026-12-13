@@ -39,3 +39,22 @@ factcheck:
   incorrect: 0
 words: 1166
 est_minutes: 8.0
+thumbnail_texts:
+- text: HE OWNS EVERY STORY
+  accent_word: STORY
+- text: FROM GHANA TO JAMAICA
+  accent_word: JAMAICA
+- text: SMALL BEATS STRONG
+  accent_word: SMALL
+thumbnail_credit: '"Staff of Office Figures spider web and spider motif" by Unknown
+  authorUnknown author, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Staff_of_Office_Figures_spider_web_and_spider_motif.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HE OWNS EVERY STORY
+  B:
+    file: thumbnails/B.jpg
+    text: FROM GHANA TO JAMAICA
+  C:
+    file: thumbnails/C.jpg
+    text: SMALL BEATS STRONG

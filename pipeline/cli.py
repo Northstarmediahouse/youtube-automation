@@ -10,7 +10,7 @@
   voice <channel> <NNN> [--provider openai]   voice the approved script.md
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
-  thumbnail <channel> <NNN> [--text "..." x3] [--from-video]   3 thumbnail versions (A/B/C)
+  thumbnail <channel> <NNN> [--text "..." x3] [--from-video] [--draft]   3 thumbnail versions (A/B/C)
   upload <channel> <NNN> [--at WHEN] [--private] [--prepare-only] [--refresh-text] [--thumb B]
                                  video + Shorts + thumbnail + captions to YouTube (resumable);
                                  always writes upload/STUDIO.md for uploading by hand
@@ -178,7 +178,7 @@ def cmd_thumbnail(a):
     ch = load_channel(a.channel)
     d = video.find_video(ch, a.number)
     try:
-        r = thumbnail.run(ch, d, texts=a.text, from_video=a.from_video)
+        r = thumbnail.run(ch, d, texts=a.text, from_video=a.from_video, draft=a.draft)
     except LLMError as e:
         raise SystemExit(f"Thumbnail text failed: {e}. Pass your own with --text \"...\"")
     for k, t in r["thumbnails"].items():
@@ -279,6 +279,7 @@ def main():
     th = sub.add_parser("thumbnail"); th.add_argument("channel"); th.add_argument("number")
     th.add_argument("--text", action="append", help="your own thumbnail text (repeat up to 3 times)")
     th.add_argument("--from-video", action="store_true", help="use a picture from the video, not AI")
+    th.add_argument("--draft", action="store_true", help="preview before the script is approved")
     th.set_defaults(fn=cmd_thumbnail)
     asm = sub.add_parser("assemble"); asm.add_argument("channel"); asm.add_argument("number")
     asm.add_argument("--no-shorts", action="store_true")

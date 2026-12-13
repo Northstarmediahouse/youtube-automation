@@ -43,3 +43,22 @@ factcheck:
   incorrect: 0
 words: 1447
 est_minutes: 10.0
+thumbnail_texts:
+- text: NO BANK NEEDED
+  accent_word: 'NO'
+- text: IT RUNS ON THIS
+  accent_word: THIS
+- text: BANKS FOUGHT IT
+  accent_word: FOUGHT
+thumbnail_credit: '"M-Pesa on Nokia 1100 20120430" by Rosenfeld Media, CC BY 2.0,
+  via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M-Pesa_on_Nokia_1100_20120430.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: NO BANK NEEDED
+  B:
+    file: thumbnails/B.jpg
+    text: IT RUNS ON THIS
+  C:
+    file: thumbnails/C.jpg
+    text: BANKS FOUGHT IT

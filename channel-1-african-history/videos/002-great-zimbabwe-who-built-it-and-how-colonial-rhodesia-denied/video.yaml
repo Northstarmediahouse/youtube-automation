@@ -37,3 +37,22 @@ factcheck:
   incorrect: 0
 words: 1183
 est_minutes: 8.2
+thumbnail_texts:
+- text: NO MORTAR
+  accent_word: MORTAR
+- text: THE LIE THEY TOLD
+  accent_word: LIE
+- text: AFRICANS BUILT THIS
+  accent_word: BUILT
+thumbnail_credit: '"Great inclosure - Great Zimbabwe (14)" by Fanny Schertzer, CC
+  BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Great_inclosure_-_Great_Zimbabwe_(14).jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: NO MORTAR
+  B:
+    file: thumbnails/B.jpg
+    text: THE LIE THEY TOLD
+  C:
+    file: thumbnails/C.jpg
+    text: AFRICANS BUILT THIS

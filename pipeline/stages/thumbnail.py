@@ -1,8 +1,11 @@
 """Stage: thumbnail. Makes 3 thumbnail versions (A/B/C) for YouTube's "Test & compare".
 
-Background: an AI image made from the research's thumbnail idea, or (no OpenAI key, or
---from-video) the strongest picture already in the video. Text: 2-4 big words written by
-Claude to add to the title, never repeat it (or --text "..." to set your own).
+Background: thumbnails/background.jpg if you put one there (1280x720 is best; its credit
+goes in video.yaml `thumbnail_credit`), else an AI image made from the research's thumbnail
+idea, else (no OpenAI key, or --from-video) the strongest picture already in the video.
+Text: --text "..." if given, else video.yaml `thumbnail_texts` (a list of {text, accent_word}),
+else 2-4 big words written by Claude to add to the title, never repeat it.
+--draft makes them before the script is approved (for planning; status is not changed).
 
 Writes in the video folder:
   thumbnails/A.jpg, B.jpg, C.jpg   1280x720, under YouTube's 2 MB limit
@@ -69,6 +72,9 @@ def best_video_picture(video_dir: Path) -> Image.Image | None:
 
 
 def background(ch: Channel, meta: dict, video_dir: Path, from_video: bool, errors: list) -> Image.Image:
+    own = video_dir / "thumbnails" / "background.jpg"
+    if own.exists() and not from_video:
+        return Image.open(own)
     if not from_video:
         concept = (meta.get("idea") or {}).get("thumbnail_concept") or meta.get("topic")
         prompt = (f"YouTube thumbnail background: {concept}. Strong single focal point on the "
@@ -147,13 +153,17 @@ def preview(paths: list[Path], out: Path) -> None:
     sheet.save(out, "JPEG", quality=90)
 
 
-def run(channel: Channel, video_dir: Path, texts: list[str] | None = None, from_video: bool = False, **_):
+def run(channel: Channel, video_dir: Path, texts: list[str] | None = None, from_video: bool = False,
+        draft: bool = False, **_):
     meta = video.read_meta(video_dir)
-    if not meta.get("reviewed_by"):
-        raise SystemExit(f"{video_dir.name}: script not approved yet.")
+    if not meta.get("reviewed_by") and not draft:
+        raise SystemExit(f"{video_dir.name}: script not approved yet (use --draft to preview).")
     errors: list[str] = []
     if texts:
         options = [{"text": t, "accent_word": t.split()[-1]} for t in texts[:3]]
+    elif meta.get("thumbnail_texts"):
+        options = [{"text": o["text"], "accent_word": o.get("accent_word") or o["text"].split()[-1]}
+                   for o in meta["thumbnail_texts"][:3]]
     else:
         options = text_options(channel, meta)
     bg = background(channel, meta, video_dir, from_video, errors)
@@ -166,7 +176,7 @@ def run(channel: Channel, video_dir: Path, texts: list[str] | None = None, from_
         paths.append(p)
     preview(paths, out / "preview.jpg")
     thumbs = {p.stem: {"file": f"thumbnails/{p.name}", "text": o["text"]} for p, o in zip(paths, options)}
-    if meta["status"] == "rendered":
+    if meta["status"] == "rendered" and not draft:
         video.set_status(video_dir, "thumbnail", thumbnails=thumbs)
     else:
         meta["thumbnails"] = thumbs

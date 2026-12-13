@@ -38,3 +38,22 @@ factcheck:
   incorrect: 0
 words: 1157
 est_minutes: 8.0
+thumbnail_texts:
+- text: NO CHAIR FOR HER
+  accent_word: CHAIR
+- text: PORTUGAL FEARED HER
+  accent_word: FEARED
+- text: QUEEN. SPY. GENERAL.
+  accent_word: GENERAL.
+thumbnail_credit: '"Ann Zingha" by Achille Devéria, Public domain, via Wikimedia Commons
+  (https://commons.wikimedia.org/wiki/File:Ann_Zingha.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: NO CHAIR FOR HER
+  B:
+    file: thumbnails/B.jpg
+    text: PORTUGAL FEARED HER
+  C:
+    file: thumbnails/C.jpg
+    text: QUEEN. SPY. GENERAL.

@@ -37,3 +37,22 @@ factcheck:
   incorrect: 0
 words: 1449
 est_minutes: 10.0
+thumbnail_texts:
+- text: $50 MILLION? NO.
+  accent_word: NO.
+- text: THEY ALMOST WON
+  accent_word: ALMOST
+- text: ONE STORE LEFT
+  accent_word: ONE
+thumbnail_credit: '"The Last Blockbuster storefront" by UpdateNerd, CC0, via Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:The_Last_Blockbuster_storefront.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $50 MILLION? NO.
+  B:
+    file: thumbnails/B.jpg
+    text: THEY ALMOST WON
+  C:
+    file: thumbnails/C.jpg
+    text: ONE STORE LEFT

@@ -40,3 +40,22 @@ factcheck:
   incorrect: 0
 words: 1258
 est_minutes: 8.7
+thumbnail_texts:
+- text: TOO MUCH GOLD
+  accent_word: GOLD
+- text: CAIRO, 1324
+  accent_word: '1324'
+- text: GOLD LOST VALUE
+  accent_word: LOST
+thumbnail_credit: '"Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)" by attributed
+  to Abraham Cresques, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: TOO MUCH GOLD
+  B:
+    file: thumbnails/B.jpg
+    text: CAIRO, 1324
+  C:
+    file: thumbnails/C.jpg
+    text: GOLD LOST VALUE
