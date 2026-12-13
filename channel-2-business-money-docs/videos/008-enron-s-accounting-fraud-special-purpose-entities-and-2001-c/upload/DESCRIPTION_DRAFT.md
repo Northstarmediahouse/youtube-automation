@@ -77,3 +77,13 @@ Not financial advice.
 
 #shorts #Enron #BusinessHistory #MoneyLessons
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+Everyone named in this video is described as the court record has it. Lay's convictions were vacated after his death, before sentencing, and we said so. Sources, including the DOJ and the Senate report, are in the description.
+
+Could you explain how every company you invest in makes its money? Which business today do you find hardest to understand? (Not financial advice.)
+```

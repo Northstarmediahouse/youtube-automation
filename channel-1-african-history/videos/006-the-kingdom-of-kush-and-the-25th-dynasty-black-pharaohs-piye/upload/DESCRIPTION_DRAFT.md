@@ -67,3 +67,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #Kush #AfricanHistory #BlackPharaohs
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+A note on dates: historians don't agree on the exact years of Piye's reign or his march north, so we gave ranges. "Black Pharaohs" is a modern nickname. In their own inscriptions, they were kings of Kush and of Egypt. Sources are in the description.
+
+Had you heard of the kings of Kush before? Is Sudan's history taught where you went to school?
+```

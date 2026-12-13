@@ -64,3 +64,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #YaaAsantewaa #AfricanHistory #Ghana
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+Yaa Asantewaa's famous words to the chiefs come to us through oral tradition, and versions differ, so we said so in the video. Casualty figures for the war vary too. Sources are in the description.
+
+Did you learn about Yaa Asantewaa at school? Which African heroine should we cover next?
+```
