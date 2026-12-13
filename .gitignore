@@ -18,9 +18,21 @@ __pycache__/
 .pytest_cache/
 
 # Other projects: big media files stay out of git (keep backups in cloud storage)
-backyard-orbiters/media/*
-!backyard-orbiters/media/.gitkeep
 mosaic-moments/media/*
 !mosaic-moments/media/.gitkeep
 big-chocolate-papi/media/*
 !big-chocolate-papi/media/.gitkeep
+
+# Backyard Orbiters: big media stays out of git (full copies live in the Adiang workspace + backup zips)
+backyard-orbiters/**/*.mp4
+backyard-orbiters/**/*.mov
+backyard-orbiters/**/*.webm
+backyard-orbiters/**/*.wav
+backyard-orbiters/**/*.mp3
+backyard-orbiters/**/*.m4a
+backyard-orbiters/**/*.aac
+backyard-orbiters/**/*.zip
+backyard-orbiters/**/*.docx
+backyard-orbiters/**/*.pdf
+backyard-orbiters/06_Video_Production/**/keyframes/
+backyard-orbiters/06_Video_Production/**/clips/

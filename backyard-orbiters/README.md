@@ -44,13 +44,33 @@ real story and consistent characters.
 
 ## Folders
 
-- `brand/`: logo, colours, fonts, voice and style notes (`BRAND.md`)
-- `season-1/episodes/`: one folder per episode
-- `season-1/scripts/`: episode scripts
-- `ideas/`: ideas and research notes, one file per idea
-- `media/`: big video, audio and image files. **Not saved to git**: keep a backup in cloud storage
+This folder uses the same numbered layout as the master production folder in the Adiang
+workspace and the Master Game Plan, so a file has the same place in both.
+**Start with [`00_START_HERE/README.md`](00_START_HERE/README.md).**
+
+| Folder | What goes here | In git now |
+|---|---|---|
+| `00_START_HERE/` | Start-here guide, Master Game Plan v2, corrections log | ✅ |
+| `01_Series_Bible/` | Series bible | empty |
+| `02_Season_1_Scripts/` | Episode scripts (save as `.md` so they can live in git) | empty |
+| `03_Characters/` | `character_bible.md`; `Current_References/` for the approved character sheets | ✅ bible |
+| `04_Branding/` | Logo, key art, colours, fonts | empty |
+| `05_Houston_Landmarks/` | Landmark facts and reference images for Episodes 4-10 | empty |
+| `06_Video_Production/EpNN_*/` | One folder per episode: shot list, beat map, shot sheet | ✅ Ep01, Ep03 |
+| `07_Season_2_and_Early_Ideas/` | Story bank and new ideas, one file per idea | empty |
+| `08_Production_and_Launch/` | Production checklist; YouTube titles, descriptions and tags | ✅ |
+| `09_Development_History/` | Timeline and old versions | empty |
+| `10_Related_Star_Explorers_Channel_Work/` | Notes on the Star Explorers songs | empty |
+| `11_Voices_and_Audio/` | Locked voice notes, pup barks, music and sound-effect lists | empty |
+| `12_Sets_and_Props/` | Set and prop references | empty |
+| `13_Pipeline/` | Build scripts (`scripts/`) and their prompt and edit data (`data/`) | ✅ |
+
+**Big files are not saved to git.** Videos, audio, zips, Word files, PDFs and each
+episode's `keyframes/` and `clips/` folders are ignored automatically. The full copies live
+in the Adiang workspace and its backup zips, so keep those zips somewhere safe (for example
+Google Drive). Small images such as character sheets and logos can go in git.
 
 ## Next step
 
-Fill in the brief, then ask Claude to plan the first piece of content and the cheapest set of
-tools to make it.
+Episode 3 is next: top up Runway credits, remake the 22 keyframes that still show Maria's
+lavender outfit, then animate. See `00_START_HERE/README.md` for the full pipeline and rules.
