@@ -73,4 +73,7 @@ Google Drive). Small images such as character sheets and logos can go in git.
 ## Next step
 
 Episode 3 is next: top up Runway credits, remake the 22 keyframes that still show Maria's
-lavender outfit, then animate. See `00_START_HERE/README.md` for the full pipeline and rules.
+lavender outfit, then animate. The step-by-step list with a credit estimate (about 2,600
+Runway credits) is in
+[`06_Video_Production/Ep03_Comet_Trail_Obstacle_Course/Ep03_TODO.md`](06_Video_Production/Ep03_Comet_Trail_Obstacle_Course/Ep03_TODO.md).
+See `00_START_HERE/README.md` for the full pipeline and rules.
