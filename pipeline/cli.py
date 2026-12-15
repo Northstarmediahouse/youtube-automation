@@ -24,6 +24,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import shutil
 import subprocess
 
@@ -51,6 +52,18 @@ def cmd_doctor(_):
         print(f"  {'OK ' if have else '-- '} {key:<20} needed for: {', '.join(stages)}")
     cs = client_secret_path()
     print(f"  {'OK ' if cs.exists() else '-- '} {'OAuth client':<20} needed for: youtube-login ({cs.name})")
+    from . import llm
+    on, asked = llm.free_tasks(), llm.free_tasks_asked()
+    if on:
+        print(f"  ON  {'FreeLLMAPI':<20} used for: {', '.join(sorted(on))} "
+              f"({os.getenv('FREELLMAPI_URL') or llm.FREE_URL_DEFAULT}); the app must be running")
+    elif asked:
+        print(f"  -- {'FreeLLMAPI':<20} FREELLMAPI_TASKS is set but FREELLMAPI_KEY is missing: off")
+    else:
+        print(f"  -- {'FreeLLMAPI':<20} optional, off: free models for {', '.join(llm.FREE_TASKS)}")
+    for t in sorted(asked - set(llm.FREE_TASKS)):
+        print(f"  !! FREELLMAPI_TASKS: '{t}' can't use free models (allowed: "
+              f"{', '.join(llm.FREE_TASKS)}); it stays on Claude")
     from .stages import upload
     for ch in all_channels():
         signed = bool(env(upload.token_env(ch), required=False)) or upload.token_path(ch).exists()

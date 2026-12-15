@@ -45,7 +45,7 @@ def text_options(ch: Channel, meta: dict) -> list[dict]:
         f"Channel: {ch.cfg.get('name')} | Tone: {ch.cfg['style']['tone']}\n"
         f"Title: {meta.get('title')}\nHook: {meta.get('hook')}\n"
         f"Thumbnail idea: {idea.get('thumbnail_concept', '')}\nGive 3 different options.",
-        TEXT_SCHEMA, effort="low")
+        TEXT_SCHEMA, effort="low", task="thumbnail")
     return out["options"][:3]
 
 

@@ -30,7 +30,7 @@ from pathlib import Path
 import yaml
 
 from .. import llm, video
-from ..config import ROOT, Channel, client_secret_path, env
+from ..config import ROOT, Channel, client_secret_path
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.force-ssl"]   # captions, channel check
@@ -104,7 +104,7 @@ def write_text(ch: Channel, meta: dict, chapters: list[dict], shorts: list[dict]
         f"Channel: {ch.cfg.get('name')} | Tone: {ch.cfg['style']['tone']}\n"
         f"Title: {meta.get('title')}\n\nChapters:\n{chap}\n\nShorts:\n{sh}\n\n"
         f"Script:\n{script[:30000]}",
-        TEXT_SCHEMA, effort="medium")
+        TEXT_SCHEMA, effort="medium", task="metadata")
 
 
 def fallback_text(meta: dict, chapters: list[dict], shorts: list[dict]) -> dict:
@@ -179,14 +179,15 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
     shorts = render.get("shorts") or []
     if meta.get("youtube_text"):
         text = dict(meta["youtube_text"])                 # written by hand, saved in video.yaml
-    elif env("ANTHROPIC_API_KEY", required=False):
+    elif llm.can_write("metadata"):
         try:
             text = write_text(ch, meta, raw, shorts, script_text(video_dir))
         except llm.LLMError as e:
-            errors.append(f"Claude could not write the description ({e}); used a plain version")
+            errors.append(f"The AI could not write the description ({e}); used a plain version")
             text = fallback_text(meta, raw, shorts)
     else:
-        errors.append("No ANTHROPIC_API_KEY: plain description and chapter names; edit youtube.yaml")
+        errors.append("No ANTHROPIC_API_KEY (or FreeLLMAPI for metadata): plain description and "
+                      "chapter names; edit youtube.yaml")
         text = fallback_text(meta, raw, shorts)
     if isinstance(text["chapter_titles"], dict):           # {section: title}, matched to chapters
         names = fallback_text(meta, raw, shorts)["chapter_titles"]

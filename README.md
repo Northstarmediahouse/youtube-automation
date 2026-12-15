@@ -42,8 +42,8 @@ See `docs/COMPLIANCE.md` for the reason.
 | voice | Locked ElevenLabs voice per channel | ELEVENLABS (OPENAI backup) |
 | visuals | Wikimedia Commons / Pexels / AI images / HappyWan clips + licence log | PEXELS, OPENAI |
 | assemble | FFmpeg: motion, music ducking, captions, -14 LUFS, Shorts | - |
-| thumbnail | AI art + text overlay | OPENAI |
-| upload | Metadata, chapters, schedule, AI-content disclosure | OAuth client |
+| thumbnail | AI art + text overlay | OPENAI (text: ANTHROPIC or FreeLLMAPI) |
+| upload | Metadata, chapters, schedule, AI-content disclosure | OAuth client (text: ANTHROPIC or FreeLLMAPI) |
 
 ## AI clips (HappyWan in vidIQ)
 AI video clips for both channels are made with HappyWan in vidIQ (set in each channel's
@@ -57,5 +57,31 @@ then run the visuals stage again. A clip without a complete row is not used. The
 is removed at assembly. Clips are logged in `licences.csv` and turn on the AI-content disclosure
 at upload. Scripts ask for a clip with `> VISUAL: clip | prompt` (at most about 3 per video);
 until it is made, that shot uses an AI image.
+
+## Optional: free models with FreeLLMAPI
+[FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) is a free app that runs on your own
+computer and sends requests to free AI models. The pipeline can use it for two low-stakes
+writing tasks, to save Claude costs:
+
+| Task name | What it writes |
+|---|---|
+| `metadata` | Upload stage: YouTube description, chapter names, tags, hashtags, Short descriptions |
+| `thumbnail` | Thumbnail stage: the 3 thumbnail text options |
+
+Research, fact-checks and scripts always use Claude: free models can't search the web and get
+facts wrong more often. To turn it on, install and open the app, then set these in `.env`:
+
+```
+FREELLMAPI_KEY=freellmapi-...          # the unified key from the app's Keys page
+FREELLMAPI_TASKS=metadata,thumbnail     # either or both
+FREELLMAPI_URL=http://127.0.0.1:31415/v1   # desktop app (Docker installs: http://localhost:3001/v1)
+```
+
+Run `python -m pipeline doctor` to check it shows `ON`. The app must be running while the
+pipeline runs. If FreeLLMAPI fails or gives a broken answer, the pipeline uses Claude instead
+(when `ANTHROPIC_API_KEY` is set) and prints that it did. Every free answer prints which model
+wrote it. **Check the description and thumbnail text before publishing**, as you would anyway:
+free models make more mistakes. Free tiers also have their own terms; some use your prompts for
+training, so don't send anything private.
 
 Heavy media (audio, assets, renders, clip files) is git-ignored; keep backups in cloud storage.
