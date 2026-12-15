@@ -28,6 +28,11 @@ Notes:
   720p clearly isn't good enough.
 - Episode 3's voice lines and lip-sync may not have been started in the Adiang session. If some
   already exist, skip those rows.
+- *Checked 2026-12-13 in the master folder:* no Episode 3 voice lines or lip-sync exist yet, so
+  rows 5 and 6 stand. The prices match `00_START_HERE/README.md` (Kling 4 Flash ≈ 9.4 credits/s,
+  clips 3–20 s). Three Kling 4 Flash test clips already exist in `kling_flash_test/` (shots 13,
+  25, 33); they predate the green outfit and keyframe remakes, so the estimate still counts
+  those shots.
 
 ## Small saving: about 20–75 credits
 
@@ -49,21 +54,19 @@ credits to remake, a drifted keyframe only 20.
       `06_Video_Production/Ep03_Comet_Trail_Obstacle_Course/final/` in the Adiang workspace.
 
 ### Step 2: Fix the look (about 540 credits)
-
-> ⚠️ **Use `13_Pipeline/data/kf3_prompts.json` as it is. Don't rerun `kf3.py` to rebuild it.**
-> The Adiang workspace's copy of `13_Pipeline/scripts/kf3.py` still describes Maria's old
-> lavender shirt (noted 2026-12-13). Rerunning it would quietly put lavender back into all 22
-> Maria shots and waste about 440 credits. The repo copy was fixed on 2026-12-13 to match the
-> prompt file (forest-green outfit, shots 10 and 42 included), but it reads its inputs from
-> old scratchpad paths, so it won't run as it is anyway. Before rerunning any copy, search it
-> for "lavender": the only matches should be Anyiel's helmet stars and tutu.
-
 - [ ] Make Maria's green turnaround sheet. Save it to `03_Characters/Current_References/`. *(20)*
 - [ ] Re-upload the character sheets if the links in `13_Pipeline/data/refmap.json` have expired.
       They are signed links and expire. *(free)*
 - [ ] Remake the 22 Maria keyframes. The prompts are already updated in
       `13_Pipeline/data/kf3_prompts.json`. Shots: 2, 4, 5, 8, 10, 18, 21, 24, 25, 27, 28, 37, 38,
       39, 42, 44, 45, 46, 50, 52, 54, 55. *(440)*
+  - **Warning:** use `13_Pipeline/data/kf3_prompts.json` as it is, and don't rerun
+    `13_Pipeline/scripts/kf3.py` to rebuild it. Until 2026-12-13 the script still had Maria's
+    old lavender outfit, and rerunning it would have put lavender back into her 22 shots. It now
+    has the green outfit (checked 2026-12-13: all 55 prompts it builds match the JSON exactly),
+    but it also reads scratch files from the first session and writes to old paths, so the JSON
+    stays the master copy. Before rerunning any copy, search it for "lavender": the only matches
+    should be Anyiel's helmet stars and tutu.
 - [ ] While remaking those, fold in the fixes that land on the same shots:
   - [ ] Shot 4: waist-up framing for lip-sync.
   - [ ] Shot 5: show the toy rocket being handed to Maria clearly.
