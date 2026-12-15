@@ -1,5 +1,5 @@
 topic: The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa)
-status: approved
+status: voiced
 created: '2026-12-11'
 title: When Kush Ruled Egypt
 title_options:
@@ -138,3 +138,5 @@ cards:
   video: african-history 14
   teaser: 'Aksum: the empire after Kush'
   from: '2027-02-08'
+duration_seconds: 527.7
+voice_provider: elevenlabs
