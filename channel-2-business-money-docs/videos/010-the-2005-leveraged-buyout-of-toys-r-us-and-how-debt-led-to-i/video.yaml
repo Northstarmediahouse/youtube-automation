@@ -1,5 +1,5 @@
 topic: The 2005 leveraged buyout of Toys R Us and how debt led to its 2017-2018 bankruptcy
-status: idea
+status: scripted
 created: '2026-12-11'
 title: It Wasn't Amazon That Killed Toys R Us
 title_options:
@@ -7,7 +7,13 @@ title_options:
 hook: When Toys R Us closed, everyone blamed Amazon. The bigger problem was a loan.
 publish_at: '2027-01-28T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Charles_Lazarus_(businessman)
+- https://en.wikipedia.org/wiki/Toys_%22R%22_Us
+- https://money.cnn.com/2006/03/02/news/companies/toysrus/
+- https://abcnews.go.com/Technology/story?id=7830608
+- https://www.bloomberg.com/news/articles/2017-09-19/bain-kkr-vornado-suffer-wipeout-in-toys-r-us-bankruptcy
+- https://en.wikipedia.org/wiki/Babies_%22R%22_Us
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The debt it was loaded with mattered more than online shopping
@@ -24,3 +30,10 @@ shorts_publish_at:
 planned_for: '2027-01-28'
 planned_title: It Wasn't Amazon That Killed Toys R Us
 launch: false
+factcheck:
+  supported: 10
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1459
+est_minutes: 10.1

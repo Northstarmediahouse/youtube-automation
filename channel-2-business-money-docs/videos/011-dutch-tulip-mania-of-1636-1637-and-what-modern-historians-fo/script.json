@@ -1,0 +1,598 @@
+{
+  "title": "Tulip Mania: The Bubble That Wasn't What You Heard",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "A single tulip bulb, sold for the price of a house. People across a whole country, mad with greed, selling everything they owned to buy flowers. Then a sudden crash, and ruin everywhere. That's the famous story of tulip mania, in the Netherlands in the 1630s.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic close-up of a single red and white flamed tulip in a dark Dutch Golden Age interior, candlelight, a few gold coins on a wooden table beside it, painterly, no people, no text",
+              "on_screen": "1637"
+            },
+            {
+              "kind": "text",
+              "query": "Tulip mania",
+              "on_screen": "1636–1637"
+            }
+          ]
+        },
+        {
+          "narration": "It's told again every time a market seems to go crazy. It's in finance books, newspaper articles and classrooms. But when historians went back to the actual records, they found something quite different. This is the story of tulip mania, and of what the archives really say.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dutch tulip mania 1637 pamphlet",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "What do the records say?",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "To understand the story, we start with the flower. Tulips aren't native to the Netherlands. They came from Central Asia and were grown in the Ottoman Empire, where they were loved at the sultan's court. In the sixteenth century, they reached Western Europe.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "tulip spread Ottoman Empire to Netherlands 16th century",
+              "on_screen": "From the Ottoman Empire to Holland"
+            },
+            {
+              "kind": "archival",
+              "query": "Ottoman tulip illustration",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "One of the people who helped make them popular in the Netherlands was a botanist named Carolus Clusius. In 1593 he moved to the university in Leiden, where he looked after a botanical garden and grew tulips. Before long, wealthy Dutch collectors wanted them too.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Carolus Clusius portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1593",
+              "on_screen": "Clusius in Leiden"
+            }
+          ]
+        },
+        {
+          "narration": "This was the Dutch Golden Age. The Dutch Republic was one of the richest places in Europe. Its merchants traded across the world, and its new middle class had money to spend on paintings, fine houses and gardens. A rare flower was a sign of good taste, and of wealth.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Amsterdam 17th century painting harbour",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Dutch Golden Age",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Flowers were part of that culture. Dutch painters made detailed still lifes of bouquets, full of rare blooms that could never have flowered at the same time. Wealthy collectors visited each other's gardens to admire their tulips, and swapped bulbs the way people today might swap rare stamps or art prints.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dutch Golden Age flower still life painting tulips",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Flowers as art and status",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "The most prized tulips were called \"broken\" tulips. Their petals had dramatic streaks and flames of colour, like brush strokes. No one at the time knew why. Today we know the patterns were caused by a virus, spread by small insects called aphids.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "broken tulip Semper Augustus watercolour",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"Broken\" tulips",
+              "on_screen": "Caused by a virus"
+            }
+          ]
+        },
+        {
+          "narration": "The virus made the patterns, but it also weakened the bulbs. They reproduced slowly. That made the most beautiful flowers rare, and rare things are expensive. The most famous variety was called Semper Augustus, red and white, and very few existed.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Semper Augustus tulip painting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Semper Augustus",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Growers gave their best varieties grand names, often after admirals and generals, as if each bulb were a celebrity. Collectors even had illustrated catalogues made, called tulip books, so buyers could see a flower's colours in winter, when only the bulb could be bought.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "17th century Dutch tulip book watercolour catalogue",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Tulip books",
+              "on_screen": "Shopping by picture"
+            }
+          ]
+        },
+        {
+          "narration": "Tulips bloom only briefly in spring. For most of the year, the bulbs sit in the ground. So in the 1630s, people began trading bulbs during the winter, while they were still underground. Buyers signed contracts promising to pay for a bulb when it was lifted out of the soil in summer.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Dutch Golden Age garden in winter, bare flower beds with small wooden markers, frost on the ground, a merchant in a dark cloak writing in a small book, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Trading bulbs still in the ground",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In a sense, these were early futures contracts. Often no money and no bulbs changed hands at the time of the deal. People traded promises. Much of this trading happened in taverns, in informal groups sometimes called \"colleges\", with their own customs and rules.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Dutch tavern 17th century painting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Trading promises in taverns",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Through late 1636 and into early 1637, prices rose fast. Some contracts were sold again and again, each time at a higher price. Then, in early February 1637, in the town of Haarlem, buyers simply stopped showing up. Within days, the trade froze and prices collapsed.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "February 1637",
+              "on_screen": "The buyers stop coming"
+            },
+            {
+              "kind": "stock",
+              "query": "empty old wooden tavern table candle",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Just two days later, on the fifth of February, came the most famous sale of all. In the town of Alkmaar, the orphans' chamber auctioned the bulb collection of a tavern keeper who had died, to provide for his children. On paper, the sale brought in around ninety thousand guilders. It's often quoted as proof of the madness. But it was held right at the peak, and historians doubt that all of those sums were ever actually paid.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Alkmaar 17th century town painting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Alkmaar, 5 February 1637",
+              "on_screen": "About 90,000 guilders on paper"
+            }
+          ]
+        },
+        {
+          "narration": "That much is true. But the version most people know comes mostly from one book: Extraordinary Popular Delusions and the Madness of Crowds, written by the Scottish journalist Charles Mackay in 1841. Mackay told of a whole nation gripped by tulips, of nobles and chimney sweeps alike, and of a country ruined by the crash.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Charles Mackay Extraordinary Popular Delusions 1841",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Charles Mackay, 1841",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He also told colourful stories. In one, a sailor saw a valuable bulb on a merchant's counter, mistook it for an onion, and ate it with his herring. That single bite, the story says, cost as much as feeding a whole ship's crew for a year.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a sailor at a 17th century Dutch merchant's counter holding a tulip bulb like an onion next to a herring on a plate, warm candlelight, humorous but painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The sailor and the \"onion\"",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Where did Mackay get these stories? Largely from a German writer of the 1700s, Johann Beckmann, and from pamphlets printed in 1637, just after the crash. And those pamphlets weren't neutral reports. Many were moral lessons, written by religious and political critics who saw the tulip trade as a sin of greed and vanity.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "tulip mania satire 1637 Brueghel monkeys",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The sources were sermons, not statistics",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Some took the form of imaginary conversations, between a sensible character and a foolish one. They were written to warn, not to record. Over two centuries, the warnings were repeated as if they were facts.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Samenspraeck tussen Waermondt ende Gaergoedt 1637",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Warnings repeated as facts",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There was even a print showing tulip traders as monkeys, haggling over flowers and weeping over their losses. It was satire, meant to make people laugh and to shame them. Later writers sometimes treated pictures and pamphlets like these as if they were eyewitness reports.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Jan Brueghel the Younger satire on tulip mania monkeys",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Satire, read as history",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Subscribe to Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calm desk with coffee and notebook",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "In 2007, the historian Anne Goldgar published a book based on years of work in Dutch archives: contracts, court cases, letters and notary records. She went looking for the ruin that Mackay described. She didn't find it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Anne Goldgar Tulipmania book",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Anne Goldgar, 2007",
+              "on_screen": "Back to the archives"
+            }
+          ]
+        },
+        {
+          "narration": "First, she found that the trade was much smaller than the legend says. She was able to identify only around three hundred and fifty people taking part in the trade. They weren't chimney sweeps and peasants. Most were well-off merchants and skilled craftspeople, many of whom knew each other.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "About 350 identified traders",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old ledger handwritten pages",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Second, she couldn't find anyone who went bankrupt because of tulips. Not one case. The Dutch economy kept growing through the 1630s and beyond. There was no national collapse.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "No bankruptcies found",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Amsterdam 1640s painting prosperous",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Not every historian agrees on every detail, and some argue that the losses for individual traders could still be painful. But the picture of a whole country brought to its knees by flowers does not survive a look at the records.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Painful for some. Not a national ruin.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old ledger handwritten pages",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Third, the famous prices were real, but rare. The highest-priced bulbs did sell for around five thousand guilders, roughly the price of a nice house in Amsterdam. But those were the rarest flowers, bought by very wealthy collectors. Most bulbs sold for far less.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Up to about 5,000 guilders",
+              "on_screen": "The rare exceptions"
+            },
+            {
+              "kind": "archival",
+              "query": "Amsterdam canal house 17th century",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The economist Peter Garber made a related point in 1989. Rare new flower varieties, he argued, are often very expensive at first, and fall in price as they become common. Even today, a brand new variety can cost far more than an ordinary bulb. Not every high price is madness.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Peter Garber, 1989",
+              "on_screen": "Rare flowers start expensive"
+            },
+            {
+              "kind": "stock",
+              "query": "tulip field Netherlands spring",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "So what did the crash actually damage? According to Goldgar, mostly trust. When buyers refused to pay, sellers were left with broken promises. Disputes dragged on, and many were settled privately for a fraction of the original price. In a society built on credit and reputation, that hurt. Who could you trust, if a signed promise meant nothing?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The real damage: trust",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "two hands shaking close-up",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There really was a sharp rise and a sudden fall in tulip prices in 1637. In that sense, there was a bubble. But it was a short, local event among a fairly small group of traders. It wasn't the nationwide madness of the legend.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A real bubble, but a small one",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the tulip itself survived the crash just fine. The Dutch kept growing and trading bulbs, and over the centuries tulips became one of the country's most famous exports. Today, the Netherlands is still the world's leading producer of tulip bulbs, and millions of visitors come each spring to see the fields in bloom.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "aerial tulip fields Netherlands colorful stripes",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The tulip outlived the legend",
+              "on_screen": ""
+            },
+            {
+              "kind": "clip",
+              "query": "slow cinematic time-lapse of a single tulip opening and then wilting on a dark table, soft side light, painterly, no text",
+              "on_screen": "Short and local"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "There are two quiet lessons in tulip mania. The first is the one everyone tells: prices can run far ahead of value, and the crowd can be wrong. That's true, and it's worth remembering.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Prices can run ahead of value",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person reviewing budget calmly at kitchen table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "You'll still hear tulip mania mentioned whenever something rises fast, from internet shares in the late 1990s to new digital assets today. Sometimes the comparison is fair. Sometimes it's used to dismiss something new without looking at the details.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "\"It's just like tulips\"",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "stock chart on screen dark room",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The second lesson is quieter. A good story isn't the same as good evidence. The tulip legend was repeated for nearly two centuries because it was memorable and it taught a moral. When you hear a dramatic money story, ask where it comes from. This is not financial advice. But checking the source is one of the cheapest habits there is.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A good story is not good evidence",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "hands writing in notebook",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "The tulips were real, and so were a few astonishing prices. The ruined nation was mostly a story, told and retold for two hundred years. Build quietly. This is Quiet Wealth.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "tulip field Netherlands spring",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The tulip mania myth",
+      "beats": [
+        {
+          "narration": "You've probably heard that in 1637 the Dutch went mad for tulips, paid the price of a house for a single bulb, and ruined their country when the market crashed. The historian Anne Goldgar went back to the Dutch archives to check. She could identify only around three hundred and fifty traders, mostly well-off merchants and craftspeople. She found no one who went bankrupt because of tulips. The very highest prices were real, but they were rare exceptions. The ruined nation was mostly a legend, built from moral pamphlets written after the crash and repeated for two hundred years. There was a bubble. It was just much smaller than you heard. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "No bankruptcies found",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "tulip field Netherlands spring",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The sailor who ate a tulip",
+      "beats": [
+        {
+          "narration": "There's a famous story from tulip mania. A sailor sees a valuable tulip bulb on a merchant's counter, thinks it's an onion, and eats it with his herring. The bulb, the story says, was worth enough to feed a ship's crew for a year. It's a great story. It was made famous by Charles Mackay's 1841 book about the madness of crowds. But historians can't find any evidence that it happened. Mackay relied on older writers and moralising pamphlets from 1637, which were written to warn people against greed, not to record what happened. A good story isn't the same as good evidence. Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The sailor and the \"onion\"",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Charles Mackay Extraordinary Popular Delusions 1841",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why broken tulips cost so much",
+      "beats": [
+        {
+          "narration": "The most valuable tulips in the 1630s were called \"broken\" tulips. Their petals had dramatic flames and streaks of colour. Nobody then knew why. Today we know the patterns were caused by a virus, spread by insects called aphids. The virus made the flowers beautiful, but it also weakened the bulbs, so they multiplied slowly. That made them rare, and rare things are expensive. The most famous, Semper Augustus, could reportedly sell for thousands of guilders. So the most prized flower of tulip mania was, in a sense, a sick one. Today's striped tulips are bred to look that way, without the virus. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "broken tulip Semper Augustus watercolour",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Beautiful, because of a virus",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Tulips came to Western Europe from the Ottoman Empire in the 16th century; Carolus Clusius moved to Leiden in 1593 and grew tulips there.",
+    "Broken tulips' streaks were caused by a virus spread by aphids, which also weakened the bulbs.",
+    "In the 1630s bulbs were traded in winter by contract while still in the ground, often in taverns in groups called 'colleges'; the market froze in Haarlem in early February 1637.",
+    "Charles Mackay's 1841 book popularised the story of national ruin and the sailor who ate a bulb, drawing on Johann Beckmann and moralising 1637 pamphlets.",
+    "Anne Goldgar (2007) identified about 350 traders, mostly well-off merchants and artisans, and found no bankruptcies caused by tulips.",
+    "The highest-priced bulbs sold for around 5,000 guilders, roughly the price of a good house in Amsterdam.",
+    "Economist Peter Garber argued in 1989 that high prices for rare new varieties that later fall are normal in flower markets.",
+    "Many unpaid contracts were settled privately for a fraction of the price, and the main damage was to trust and reputation.",
+    "On 5 February 1637 the Alkmaar orphans' chamber auctioned a dead tavern keeper's bulbs for his children; the sale totalled about 90,000 guilders on paper, though not all of it was necessarily paid."
+  ]
+}

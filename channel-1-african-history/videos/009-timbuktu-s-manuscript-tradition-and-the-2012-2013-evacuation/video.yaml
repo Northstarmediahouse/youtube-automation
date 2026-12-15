@@ -1,6 +1,6 @@
 topic: Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts
   from occupied Timbuktu
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 title_options:
@@ -9,7 +9,16 @@ hook: In 2012, armed men took Timbuktu. Librarians began moving hundreds of thou
   of manuscripts out, in secret.
 publish_at: '2027-01-27T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Fall_of_Timbuktu_(2012)
+- https://www.smithsonianmag.com/history/Race-Save-Mali-Artifacts-180947965/
+- https://mg.co.za/article/2014-05-30-scroll-smugglers-how-timbuktus-secret-treasures-were-saved
+- https://en.wikipedia.org/wiki/Timbuktu_Manuscripts
+- https://en.wikipedia.org/wiki/Ahmad_Baba_al_Massufi
+- https://en.wikipedia.org/wiki/Ahmed_Baba_Institute
+- https://en.wikipedia.org/wiki/Ahmad_al-Faqi_al-Mahdi
+- https://www.csmc.uni-hamburg.de/timbuktu/manuscripts.html
+- https://en.wikipedia.org/wiki/Djinguereber_Mosque
 ai_imagery_realistic: false
 reviewed_by: null
 angle: Centuries of African scholarship, saved by librarians with footlockers and
@@ -28,3 +37,10 @@ shorts_publish_at:
 planned_for: '2027-01-27'
 planned_title: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 launch: false
+factcheck:
+  supported: 8
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1239
+est_minutes: 8.5

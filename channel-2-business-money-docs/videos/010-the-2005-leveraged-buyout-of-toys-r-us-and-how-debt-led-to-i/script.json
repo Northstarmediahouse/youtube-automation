@@ -1,0 +1,600 @@
+{
+  "title": "It Wasn't Amazon That Killed Toys R Us",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 2018, Toys R Us began closing its American stores. Hundreds of them. For millions of people, it felt like the end of a childhood memory: the giant aisles, the giraffe, the backwards R.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic dolly shot down a long empty toy store aisle with bare shelves, fluorescent lights flickering, a single toy left on a bottom shelf, no people, no logos, no readable text",
+              "on_screen": "2018"
+            },
+            {
+              "kind": "text",
+              "query": "2018",
+              "on_screen": "The stores close"
+            }
+          ]
+        },
+        {
+          "narration": "When it happened, almost everyone blamed Amazon. Online shopping, the story went, had killed another store. But that's only part of the story. The bigger problem was a loan. This is how Toys R Us was bought with borrowed money, and how that debt left it with no room to fight.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Not just Amazon. A loan.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "stack of loan documents on desk",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The story begins in 1948, with a young man named Charles Lazarus. He opened a shop in Washington, D.C., selling baby furniture. Customers kept asking for toys. Lazarus noticed something useful: a crib is bought once, but toys are bought again and again.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Charles Lazarus Toys R Us founder",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1948",
+              "on_screen": "A baby furniture shop"
+            }
+          ]
+        },
+        {
+          "narration": "So he switched to toys, and in the 1950s he opened a new kind of store: a huge toy supermarket, with low prices and shelves stacked to the ceiling. The name became Toys R Us, with the R written backwards, as if a child had written it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "toy store shelves full of colorful toys",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A toy supermarket",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The idea worked brilliantly. By the 1980s and early 1990s, Toys R Us was the biggest toy seller in the United States, with stores around the world. It was what's called a category killer: a store so big and so cheap in one category that smaller shops couldn't compete. Its giraffe mascot, Geoffrey, and its jingle became part of growing up for a generation.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Toys R Us store 1980s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The category killer",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The company grew in other directions too. In 1996 it bought Baby Superstore and turned it into Babies R Us, selling cribs, strollers and nappies. In a way, Lazarus had come full circle, back to the baby furniture he had started with.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "baby stroller in store aisle",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Babies R Us",
+              "on_screen": "Full circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "But the giant was not standing still in a quiet world. By the late 1990s, discount chains like Walmart and Target were selling toys too, often at very low prices, sometimes even at a loss, to bring parents into the store. Around 1998, Walmart passed Toys R Us as the biggest toy seller in America.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "big box discount store exterior parking lot",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Around 1998",
+              "on_screen": "Walmart takes the top spot"
+            }
+          ]
+        },
+        {
+          "narration": "Toys were now just one aisle in a store that also sold groceries and clothes. Parents could pick up a toy while doing their weekly shopping. Toys R Us, which sold only toys and baby goods, was squeezed on price.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "shopping cart in supermarket aisle",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Squeezed on price",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then came the internet. In 1999, Toys R Us had trouble delivering online orders in time for Christmas. So in 2000, it made a deal with Amazon. For ten years, Toys R Us would be the exclusive seller of toys on Amazon's website. Reportedly, Toys R Us paid Amazon around fifty million dollars a year, plus a share of sales, for the privilege.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2000",
+              "on_screen": "A ten-year deal with Amazon"
+            },
+            {
+              "kind": "stock",
+              "query": "person shopping online laptop",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It seemed like a smart shortcut. But it meant Toys R Us didn't build its own strong website. Its online business ran through someone else's store.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Its online store was someone else's store",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "cardboard delivery boxes on doorstep",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then Amazon began allowing other sellers to offer toys on its site. Toys R Us said this broke the exclusive deal and sued in 2004. In 2006, a court agreed with Toys R Us, and the deal ended. Toys R Us won the case, and in 2009 Amazon agreed to pay it fifty-one million dollars to settle the dispute. But Toys R Us had lost years it could have spent building its own online business.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2004",
+              "on_screen": "Toys R Us sues Amazon"
+            },
+            {
+              "kind": "stock",
+              "query": "courthouse steps",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "By the early 2000s, Toys R Us was still a big company, with billions of dollars in sales, but its profits were thin and its share price was weak. In 2005, a group of investors saw an opportunity.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Big sales, thin profits",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "stock chart falling line on screen",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The group was made of two private equity firms, Bain Capital and KKR, and a property company called Vornado Realty Trust. In March 2005, they agreed to buy Toys R Us for about six point six billion dollars.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "March 2005",
+              "on_screen": "Bain Capital · KKR · Vornado"
+            },
+            {
+              "kind": "text",
+              "query": "About $6.6 billion",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "This was a leveraged buyout. In a leveraged buyout, the buyers put in only part of the money themselves. They borrow the rest. And here's the key: the debt doesn't sit with the buyers. It's placed on the company that's being bought.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "clean animated diagram style illustration: a small stack of gold coins labeled owners, a much larger stack of dark blocks labeled debt, both pushing a store building onto a scale, dark background, gold accents, no readable text",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Leveraged buyout",
+              "on_screen": "The company carries the debt"
+            }
+          ]
+        },
+        {
+          "narration": "It's a little like buying a house with a small deposit and a huge mortgage, except the house itself has to make the mortgage payments.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "house keys on mortgage paperwork",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The house pays its own mortgage",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Why would buyers do this? Because borrowing magnifies the result. If the company grows and is sold later for more, the buyers' small slice of their own money can turn into a large profit. If things go badly, much of the pain falls on the company, its workers and its lenders.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Small stake, big debt, magnified result",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "balance scale gold coins",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "After the deal, Toys R Us carried around five billion dollars of debt. Paying the interest alone cost it, by most reports, around four hundred million dollars a year. Some estimates put it higher, at close to half a billion in some years.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "About $5 billion of debt",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "About $400 million a year in interest",
+              "on_screen": "Estimates vary"
+            }
+          ]
+        },
+        {
+          "narration": "To understand what that means, think about what four hundred million dollars a year could have paid for. It could have modernised tired stores. It could have built a world-class website. It could have lowered prices to fight Walmart and Amazon. Instead, a large part of the company's cash went to the lenders.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "What $400 million a year could have bought",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old worn store interior",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Subscribe to Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calm desk with coffee and notebook",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "The new owners did try to improve the business. They brought in new managers and opened some new stores. Around 2010, there were plans to sell shares to the public again, which would have raised money to pay down debt. But those plans were dropped.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Around 2010",
+              "on_screen": "Plans to go public again, dropped"
+            },
+            {
+              "kind": "stock",
+              "query": "empty boardroom table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, the world kept changing. Amazon grew into a giant. Walmart and Target kept pressing on price. Children were spending more time on phones and tablets. And many Toys R Us stores looked much the same as they had in the 1990s. Customers often described them as tired and poorly staffed.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "child using tablet on sofa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The world moves on",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Money for improvements was always tight. Stores went years without a refresh. Staff numbers were cut to save costs, so customers often struggled to find help. Its website lagged far behind rivals. None of this happened because the managers didn't see the problems. It happened because the cash had somewhere else to go first.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "worn shop floor tiles empty aisle",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The cash had somewhere else to go first",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The company kept selling billions of dollars of toys each year. It wasn't empty. But it was rarely making a real profit after paying its interest. And each year, large chunks of the debt came due and had to be refinanced, often at high interest rates.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Busy stores, little profit",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calendar pages turning",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The owners, meanwhile, were not left empty-handed during these years. According to Bloomberg, the three firms collected more than four hundred and seventy million dollars in fees from Toys R Us over the life of their ownership. When the company eventually failed, they lost their original investment. But the fees had already been paid.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Over $470 million in fees",
+              "on_screen": "Bloomberg"
+            },
+            {
+              "kind": "stock",
+              "query": "fountain pen signing document",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "By 2017, a big repayment was approaching, and suppliers were growing nervous. Some began asking to be paid in cash upfront. In September 2017, just before the holiday season, Toys R Us filed for Chapter 11 bankruptcy protection, with about five billion dollars of debt.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "September 2017",
+              "on_screen": "Chapter 11"
+            },
+            {
+              "kind": "archival",
+              "query": "Toys R Us bankruptcy 2017 news",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The company hoped to recover. But the holiday season that followed was weak. In March 2018, Toys R Us announced it would close or sell all of its stores in the United States. Around thirty thousand people lost their jobs.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "cinematic slow shot of a store's metal security shutter coming down at dusk, warm interior light disappearing, empty parking lot, no people, no logos, no readable text",
+              "on_screen": "March 2018"
+            },
+            {
+              "kind": "text",
+              "query": "Around 30,000 jobs lost",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "So did Amazon kill Toys R Us? Online shopping was a real threat, and so were Walmart and Target. Many retailers struggled in those years. But other retailers had time and money to adapt. Toys R Us, with hundreds of millions of dollars going to interest each year, had very little of either.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Competition was real. The debt took away the room to fight.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person thinking looking out window",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There was one more painful detail. When the stores closed, many workers received no severance pay at first. After public pressure, the investors Bain Capital and KKR set up a twenty-million-dollar fund for former employees. Critics said it was far too little.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A $20 million fund for former workers",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "empty store parking lot dusk",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The name, and Geoffrey the giraffe, have since come back in smaller forms, with new owners, smaller shops and online sales. But the toy giant that once ruled the industry is gone.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The name came back. The giant didn't.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "plush giraffe toy on shelf",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "There's a quiet lesson here about debt. Debt doesn't always kill a business directly. What it does is take away flexibility. When markets change, the companies that survive are usually the ones with the room to adapt. Toys R Us had to pay the bank first, and its future second. Many companies faced Amazon in those years. The ones carrying less debt had far more choices about how to respond.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Debt takes away room to adapt",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person reviewing budget calmly at kitchen table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The same is true in a household. A big monthly payment can be manageable in good times. It becomes dangerous when something changes: a job loss, a move, a new cost. This is not financial advice. But leaving yourself room to move is often worth more than it looks on paper.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Leave yourself room to move",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calm sea horizon",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "When Toys R Us closed, Amazon got the blame. The quieter truth was a loan taken out thirteen years earlier. Build quietly. This is Quiet Wealth.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "plush giraffe toy on shelf",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "It wasn't just Amazon",
+      "beats": [
+        {
+          "narration": "When Toys R Us shut its American stores in 2018, most people blamed Amazon. But the bigger problem was a loan. In 2005, private equity firms Bain Capital and KKR, together with Vornado Realty Trust, bought Toys R Us for about six point six billion dollars, mostly with borrowed money. That debt, about five billion dollars, was placed on Toys R Us itself. Paying the interest reportedly cost around four hundred million dollars a year. That was money that could have rebuilt stores, built a better website, or cut prices. Instead, it went to lenders. When the market changed, it had little room to fight back. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2005",
+              "on_screen": "About $6.6 billion, mostly borrowed"
+            },
+            {
+              "kind": "stock",
+              "query": "stack of loan documents on desk",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The deal with Amazon",
+      "beats": [
+        {
+          "narration": "In 2000, Toys R Us made a deal with Amazon. For ten years, it would be the only toy seller on Amazon's website. It reportedly paid Amazon around fifty million dollars a year, plus a share of sales. Then Amazon let other sellers offer toys too. Toys R Us sued and won in 2006, and the deal ended. Amazon later paid fifty-one million dollars to settle. But by then, it had spent years with its online store inside someone else's website, instead of building its own, and it fell behind. Shortcuts can save time. They can also leave you depending on a competitor. The full Toys R Us story is on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2000",
+              "on_screen": "A ten-year deal with Amazon"
+            },
+            {
+              "kind": "stock",
+              "query": "person shopping online laptop",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What is a leveraged buyout?",
+      "beats": [
+        {
+          "narration": "A leveraged buyout is when investors buy a company mostly with borrowed money, and the debt is placed on the company they bought. Think of buying a house with a small deposit and a huge mortgage, except the house has to pay its own mortgage. If things go well, the buyers win big. That's what happened to Toys R Us in 2005. Afterwards it carried about five billion dollars of debt, and reportedly around four hundred million dollars a year in interest. When the market changed, it had little room to adapt. In 2018, its American stores closed, and around thirty thousand people lost their jobs. Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Leveraged buyout",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "house keys on mortgage paperwork",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Charles Lazarus started a baby furniture shop in Washington, D.C. in 1948 and turned it into the Toys R Us toy supermarket in the 1950s.",
+    "Walmart passed Toys R Us as the largest US toy seller around 1998.",
+    "In 2000 Toys R Us signed a ten-year exclusive deal with Amazon, reportedly paying about $50 million a year in fees plus a share of sales; it sued in 2004 when Amazon allowed other toy sellers, won in 2006, and Amazon paid $51 million to settle in 2009.",
+    "In March 2005 Bain Capital, KKR and Vornado agreed to buy Toys R Us for about $6.6 billion in a leveraged buyout.",
+    "After the buyout Toys R Us carried about $5 billion of debt and paid around $400 million a year in interest.",
+    "Toys R Us filed for an IPO around 2010 but the plans were dropped.",
+    "Toys R Us filed for Chapter 11 in September 2017 with about $5 billion of debt, and in March 2018 announced it would close or sell all US stores; around 30,000 jobs were lost.",
+    "Bain Capital and KKR set up a $20 million fund for former employees after public pressure.",
+    "The brand and Geoffrey later returned in smaller forms under new owners.",
+    "Bain, KKR and Vornado collected more than $470 million in fees from Toys R Us during their ownership.",
+    "Toys R Us bought Baby Superstore in 1996 and turned it into Babies R Us."
+  ]
+}

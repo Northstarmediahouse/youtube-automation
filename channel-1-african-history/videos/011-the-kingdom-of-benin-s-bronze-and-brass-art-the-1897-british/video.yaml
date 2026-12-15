@@ -1,6 +1,6 @@
 topic: The Kingdom of Benin's bronze and brass art, the 1897 British punitive expedition,
   and the return debate
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'The Benin Bronzes: Taken in 1897, Fought Over Today'
 title_options:
@@ -9,7 +9,16 @@ hook: In 1897, British soldiers carried away thousands of works of art. Some are
   now going home.
 publish_at: '2027-02-01T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Kingdom_of_Benin
+- https://en.wikipedia.org/wiki/Igun_Street
+- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0283415
+- https://en.wikipedia.org/wiki/Benin_Bronzes
+- https://en.wikipedia.org/wiki/Queen_Idia_mask
+- https://en.wikipedia.org/wiki/Benin_Expedition_of_1897
+- https://en.wikipedia.org/wiki/Ovonramwen
+- https://www.theartnewspaper.com/keywords/benin-bronzes
+- https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes
 ai_imagery_realistic: false
 reviewed_by: null
 angle: Masterpieces of a royal court, their removal, and the slow fight to bring them
@@ -28,3 +37,10 @@ shorts_publish_at:
 planned_for: '2027-02-01'
 planned_title: 'The Benin Bronzes: Taken in 1897, Fought Over Today'
 launch: false
+factcheck:
+  supported: 8
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1251
+est_minutes: 8.6

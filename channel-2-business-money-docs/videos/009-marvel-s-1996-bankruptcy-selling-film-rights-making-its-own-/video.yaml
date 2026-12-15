@@ -1,6 +1,6 @@
 topic: Marvel's 1996 bankruptcy, selling film rights, making its own films, and the
   2009 Disney deal
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'From Bankruptcy to $4 Billion: The Marvel Comeback'
 title_options:
@@ -9,7 +9,14 @@ hook: In 1996, Marvel was bankrupt. Thirteen years later, Disney paid four billi
   dollars for it.
 publish_at: '2027-01-26T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Marvel_Entertainment
+- https://en.wikipedia.org/wiki/Heroes_World_Distribution
+- https://www.boxofficemojo.com/title/tt0145487/
+- https://en.wikipedia.org/wiki/Marvel_Studios
+- https://en.wikipedia.org/wiki/Iron_Man_(2008_film)
+- https://en.wikipedia.org/wiki/Acquisition_of_Marvel_Entertainment_by_the_Walt_Disney_Company
+- https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A comic company that sold its best characters to survive, then bet on the ones
@@ -27,3 +34,10 @@ shorts_publish_at:
 planned_for: '2027-01-26'
 planned_title: 'From Bankruptcy to $4 Billion: The Marvel Comeback'
 launch: false
+factcheck:
+  supported: 8
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1487
+est_minutes: 10.3

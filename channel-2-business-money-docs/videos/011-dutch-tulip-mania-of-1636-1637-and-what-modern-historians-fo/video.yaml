@@ -1,5 +1,5 @@
 topic: Dutch tulip mania of 1636-1637 and what modern historians found about it
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'Tulip Mania: The Bubble That Wasn''t What You Heard'
 title_options:
@@ -8,7 +8,14 @@ hook: A single tulip bulb for the price of a house. That's the story. The record
   say something else.
 publish_at: '2027-01-30T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Tulip_mania
+- https://en.wikipedia.org/wiki/Carolus_Clusius
+- https://en.wikipedia.org/wiki/Tulip_breaking_virus
+- https://en.wikipedia.org/wiki/Extraordinary_Popular_Delusions_and_the_Madness_of_Crowds
+- https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis
+- https://reviews.history.ac.uk/review/666
+- https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The most famous bubble in history may be mostly myth, and that's the lesson
@@ -25,3 +32,10 @@ shorts_publish_at:
 planned_for: '2027-01-30'
 planned_title: 'Tulip Mania: The Bubble That Wasn''t What You Heard'
 launch: false
+factcheck:
+  supported: 8
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1456
+est_minutes: 10.0

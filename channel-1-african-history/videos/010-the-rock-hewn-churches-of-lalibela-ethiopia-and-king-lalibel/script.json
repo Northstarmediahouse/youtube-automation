@@ -1,0 +1,492 @@
+{
+  "title": "The Churches Carved Down Into Solid Rock",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "These churches weren't built. They were carved, downward, out of the ground. No bricks, no blocks, no mortar. Each one was cut from a single mass of rock, with its walls, windows, columns and roof all part of the same stone.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic aerial shot descending toward a cross-shaped church carved down into red rock, deep trench around it, highland landscape, morning light, no people",
+              "on_screen": "Carved, not built"
+            },
+            {
+              "kind": "archival",
+              "query": "Bete Giyorgis Lalibela aerial",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Walk across the hillside, and you might not see them at all, until you reach the edge of a deep trench and look down. They are around eight hundred years old, and they are not ruins. Priests still pray in them every day. This is the story of Lalibela, in the highlands of Ethiopia.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela priests church",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Lalibela Ethiopia Amhara highlands",
+              "on_screen": "Lalibela, Ethiopia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Ethiopia has one of the oldest Christian traditions in the world. In the fourth century, the kingdom of Aksum, in the north of today's Ethiopia and Eritrea, adopted Christianity under King Ezana. That was centuries before most of Europe became Christian.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksum stelae Ethiopia",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "4th century",
+              "on_screen": "Aksum becomes Christian"
+            }
+          ]
+        },
+        {
+          "narration": "Ethiopia's church developed in its own way, with its own ancient language for worship, called Ge'ez, its own calendar, its own music and its own art. For many centuries, it kept close ties with the church of Egypt, and Ethiopian pilgrims travelled to Jerusalem to visit the holy places of their faith.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Ethiopian Orthodox manuscript Ge'ez",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ge'ez",
+              "on_screen": "The language of the church"
+            }
+          ]
+        },
+        {
+          "narration": "By the twelfth century, power in the highlands had passed to a dynasty called the Zagwe. Their capital was a town in the mountains of Lasta, then called Roha, about two and a half thousand metres above sea level. Its most famous king was Gebre Meskel Lalibela, who is thought to have reigned from around 1181 to 1221.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Zagwe dynasty Lasta Roha Ethiopia",
+              "on_screen": "The Zagwe kingdom"
+            },
+            {
+              "kind": "ai",
+              "query": "a medieval Ethiopian king in rich robes and a tall crown, standing on a highland ridge above terraced fields, clouds below, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Lalibela's life is wrapped in legend. One story says that when he was born, a swarm of bees surrounded him, and his mother took it as a sign of future greatness. His name is often explained as meaning \"the bees recognise his sovereignty\". That is legend, not record, but it is how Ethiopians have told his story for centuries.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a swarm of golden bees circling gently above a sleeping baby in a highland hut, warm light, painterly, legend-like",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Legend: the bees recognised a king",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Why would a king carve churches into the ground? Tradition gives an answer. In 1187, the Muslim ruler Saladin captured Jerusalem. For Christians far away, the journey to the holy city became harder. According to tradition, Lalibela set out to build a new Jerusalem in his own kingdom, so his people could make their pilgrimage at home.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Jerusalem 1187 Saladin Ethiopia pilgrimage",
+              "on_screen": "A pilgrimage far from home"
+            },
+            {
+              "kind": "text",
+              "query": "1187",
+              "on_screen": "Jerusalem falls to Saladin"
+            }
+          ]
+        },
+        {
+          "narration": "You can see that idea in the names. A small stream that runs through the site is called the Jordan, after the river where Jesus was baptised. Places in the complex carry names such as Golgotha and the Tomb of Adam. The whole hillside became a map of the holy land, cut in stone.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela Jordan river channel",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Jordan · Golgotha",
+              "on_screen": "A holy land in stone"
+            }
+          ]
+        },
+        {
+          "narration": "There are eleven churches. Ten stand in two main groups on either side of that stream, linked by trenches, tunnels and narrow passages. The eleventh, Bete Giyorgis, the church of Saint George, stands on its own a little way off.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Lalibela churches site plan northern eastern group Bete Giyorgis",
+              "on_screen": "Eleven churches"
+            },
+            {
+              "kind": "archival",
+              "query": "Lalibela tunnel passage",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The rock is a soft volcanic stone, red and grey, easy enough to cut when fresh, which then hardens on the surface over time. That made the carving possible. It did not make it easy.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "volcanic rock texture red close up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Soft volcanic rock",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Here is how it worked. First, the carvers chose a block of rock and dug deep trenches around all four sides, leaving it standing free, like a giant stone block in a pit. Then they went to work on the block itself, from the top down.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "simple clean illustration showing three steps: a flat rock surface, deep trenches cut around a rectangular block, the block hollowed out into a church with windows, dark background, gold accents",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1. Trench · 2. Shape · 3. Hollow out",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "They shaped the roof, then the walls, then cut windows and doors, and finally hollowed out the inside: halls, columns, arches and chapels, all from the same stone. There was no room for error. You can add a brick to a wall. You cannot add back rock you have cut away.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela church interior columns",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No room for mistakes",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The work was done with simple iron tools: chisels, hammers and picks. Huge amounts of rock had to be broken up and carried away by hand. Some churches stand fully free in their pits. Others are still joined to the rock on one side, carved partly into the cliff.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "medieval Ethiopian workers with iron chisels and picks cutting into red rock inside a deep trench, baskets of rubble carried up ladders, dust in sunlight, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Lalibela semi-monolithic church",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The builders also had to think about water. The highlands get heavy rain each summer, and a church sitting in a pit could easily flood. So they cut channels and drains into the rock, to lead the rainwater away from the walls and down the hillside. Some of that ancient drainage still works today.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela trench drainage channel",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Drains cut into the rock",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The largest, Bete Medhane Alem, the House of the Saviour of the World, is surrounded by columns and is often described as the largest church in the world carved from a single block of rock. Inside, rows of square pillars hold up the roof, like a forest of stone.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Bete Medhane Alem Lalibela",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bete Medhane Alem",
+              "on_screen": "House of the Saviour of the World"
+            }
+          ]
+        },
+        {
+          "narration": "How long did all this take? Tradition says Lalibela finished the churches in his own lifetime, and a famous legend says angels joined the workers at night, carving twice as much while the men slept. That is a legend, and Ethiopians tell it as one.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "ethereal angels with soft light carving stone by night in a deep rock trench, stars above, painterly, legend-like",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Legend: angels worked by night",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Archaeologists tell a more complicated story. Studying the tool marks and the way the buildings join together, some argue that the complex grew in several phases over a long time. Parts of it may be older than Lalibela, perhaps first cut for other purposes and later turned into churches. Others think more of it dates to his reign. The debate continues.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela church carving detail",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Built in phases?",
+              "on_screen": "Archaeologists debate"
+            }
+          ]
+        },
+        {
+          "narration": "What almost everyone agrees on is that the work reached its high point around the time of Lalibela, in the late twelfth and early thirteenth centuries, and that his name has been tied to the site ever since. The town of Roha itself was renamed Lalibela in his honour.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Roha → Lalibela",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Lalibela town Ethiopia",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The most beautiful church of all, by many people's judgement, is Bete Giyorgis. From above, it is a perfect cross, three crosses nested inside each other on its flat roof. Its walls drop about twelve metres into a square pit. You reach it through a narrow trench and a tunnel, and suddenly it rises in front of you.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Bete Giyorgis Lalibela cross roof",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bete Giyorgis",
+              "on_screen": "About 12 metres deep"
+            }
+          ]
+        },
+        {
+          "narration": "A legend says that when Lalibela had finished his other churches, Saint George himself rode up on his horse and complained that none had been made for him. So the king carved this one. Hoof marks of Saint George's horse, people say, can still be seen in the stone.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Saint George on a white horse at the edge of a rock trench at dawn, a king bowing, highland mist, painterly, legend-like",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Legend: Saint George asked for a church",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Lalibela is not a museum. It is a living holy place. Priests and deacons lead services in Ge'ez, the old church language. Many priests keep ancient crosses, books and paintings in the churches, and show them to visitors.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela priest holding processional cross",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A living holy place",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Twice a year, the site fills with pilgrims. At Genna, Ethiopian Christmas on the seventh of January, and at Timket, the feast of Epiphany about two weeks later, tens of thousands of people in white shawls crowd the rim of the trenches, singing through the night.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela Genna pilgrims white",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Genna · Timket",
+              "on_screen": "Tens of thousands of pilgrims"
+            }
+          ]
+        },
+        {
+          "narration": "In 1978, Lalibela was among the very first places added to UNESCO's World Heritage list. Caring for it is hard. Rain and the seasons wear away the soft stone. In the 2000s, large protective roofs were put up over several churches, and people still debate how best to protect them in the long run. In 2021, during Ethiopia's civil war, fighting reached the town, raising fears for the churches. By later reports, they came through undamaged.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela protective roof shelter",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1978",
+              "on_screen": "UNESCO World Heritage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Most monuments are built up, stone on stone. Lalibela was made by taking away, patiently, until only what mattered was left. It was made by a faith that was already eight centuries old, and it is still a place of prayer eight centuries later.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela church at sunset",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Made by taking away",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next time, we go to the Kingdom of Benin, in what is now Nigeria, where artists cast masterpieces in brass, and where, in 1897, British soldiers carried thousands of them away. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Benin Bronze plaque",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Next: The Benin Bronzes: Taken in 1897, Fought Over Today",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Carved down, not built up",
+      "beats": [
+        {
+          "narration": "In the highlands of Ethiopia, there are churches you could walk right past without seeing. They aren't built from bricks or blocks. Each one was carved out of the ground, from a single mass of volcanic rock. First, workers dug deep trenches around a huge block of stone. Then they shaped it from the top down: the roof, the walls, the windows, and finally the inside, with its columns and arches. There was no room for mistakes. You can't put rock back once it's cut away. There are eleven of these churches at Lalibela, around eight hundred years old, and priests still pray in them every day. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Bete Giyorgis Lalibela aerial",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Carved, not built",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The church shaped like a cross",
+      "beats": [
+        {
+          "narration": "From above, the church of Bete Giyorgis in Lalibela, Ethiopia, is a perfect cross, with three crosses nested inside each other on its flat roof. Its walls drop about twelve metres into a pit cut straight down into the rock. It was carved from a single block of stone, top to bottom. A legend says that when King Lalibela had finished his other churches, Saint George rode up on his horse and complained that none had been made for him. So the king carved this one. People say you can still see the hoof marks in the stone. Whatever you believe, it's one of the most remarkable buildings on Earth. Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Bete Giyorgis Lalibela cross roof",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "About 12 metres deep",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ethiopia's New Jerusalem",
+      "beats": [
+        {
+          "narration": "In 1187, Saladin captured Jerusalem, and for Christians far away, the journey to the holy city became harder. In the highlands of Ethiopia, tradition says King Lalibela had an answer: build a new Jerusalem at home. You can see the idea in the names. A stream running through the site is called the Jordan. Other places are named Golgotha and the Tomb of Adam. Eleven churches were carved straight down into the rock. Archaeologists still debate how long it all took, and whether some parts are older than the king. But one thing is certain: by then, Ethiopia's Christian faith was already eight centuries old. The full story of Lalibela is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela Jordan river channel",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A holy land in stone",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Lalibela has eleven monolithic rock-hewn churches, carved top-down, in two main groups separated by a channel called the Jordan, with Bete Giyorgis apart; UNESCO World Heritage since 1978",
+    "King Gebre Meskel Lalibela of the Zagwe dynasty reigned roughly 1181-1221; tradition says he built a New Jerusalem after Saladin took Jerusalem in 1187",
+    "Construction dates: the complex may have developed in several phases, with parts possibly older than Lalibela's reign",
+    "Legends: bees at Lalibela's birth; angels carving at night; Saint George asking for a church",
+    "Bete Giyorgis is cross-shaped and about 12 m deep; Bete Medhane Alem is often described as the largest monolithic church",
+    "Aksum adopted Christianity under King Ezana in the 4th century",
+    "Protective shelters were put over several churches in the 2000s; in 2021 fighting in the Tigray war reached Lalibela and the churches were reported undamaged",
+    "Genna (7 January) and Timket draw large numbers of pilgrims to Lalibela"
+  ]
+}
