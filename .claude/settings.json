@@ -59,6 +59,12 @@
         "source": "github",
         "repo": "blotato/contentskills"
       }
+    },
+    "instagram-agent-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Jakeschincariol/instagram-agent-skill"
+      }
     }
   },
   "enabledPlugins": {
@@ -72,6 +78,7 @@
     "motion-reel@aries-spring": true,
     "motion-reel-voice@aries-spring": true,
     "fonthound@fonthound": true,
-    "contentskills@contentskills": true
+    "contentskills@contentskills": true,
+    "instagram-agent@instagram-agent-skill": true
   }
 }
