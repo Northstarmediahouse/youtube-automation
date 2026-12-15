@@ -29,7 +29,7 @@ The user resolved the open decision by editing the approved thumbnails to show M
 - Forest-green short-sleeve crew-neck T-shirt, black ankle-length leggings, white sneakers, black watch, gold hoop earrings.
 - Face: unchanged v2 face (`maria_mom_v2_APPROVED.png` stays the **face** reference).
 - Outfit references: `maria_mom_v3_green_outfit_APPROVED.png` (standing, full body) and `maria_mom_v3_green_outfit_ep01_pose.png` (running). Both are cropped from the user's edited Episode 2 and Episode 1 thumbnails. Pass the v2 face sheet **and** a v3 outfit crop as references in every Maria shot.
-- The lavender outfit is retired. It still appears in the Episode 1 and 2 final videos; remaking those Maria shots is a separate decision.
+- The lavender outfit is retired. It still appears in the Episode 1 and 2 final videos, and they stay that way: the user decided on 2026-12-15 not to remake those Maria shots. Green applies from Episode 3 onward.
 - A full turnaround sheet (v2 face + green outfit) should be generated once Runway credits are topped up.
 
 ## Locked descriptions (paste into every prompt)
