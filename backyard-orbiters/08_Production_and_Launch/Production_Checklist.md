@@ -44,7 +44,7 @@
 - [x] Ep 1–2 thumbnails: user finals with Maria in green.
 - [ ] Generate a full Maria turnaround sheet (v2 face + green outfit) — about 20 Runway credits.
 - [ ] Ep 3: remake the 22 keyframes that show Maria (prompts already updated in `13_Pipeline/data/kf3_prompts.json`) — about 22 images. Shots: 2, 4, 5, 8, 10, 18, 21, 24, 25, 27, 28, 37, 38, 39, 42, 44, 45, 46, 50, 52, 54, 55.
-- [ ] Decide whether to remake the Maria shots in the Ep 1–2 final videos (they still show lavender).
+- [x] Decide whether to remake the Maria shots in the Ep 1–2 final videos (they still show lavender). **Decided 2026-12-15: no.** Episodes 1–2 keep the lavender outfit; green applies from Episode 3 onward.
 
 ## Shorts (2026-12-08)
 

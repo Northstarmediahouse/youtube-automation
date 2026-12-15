@@ -107,5 +107,6 @@ credits to remake, a drifted keyframe only 20.
       as the pattern.
 
 ### Still to decide
-- [ ] Do you also remake the Maria shots in the finished Episode 1 and 2 videos? They still
-      show her old lavender outfit. This isn't in the estimate above.
+- [x] Do you also remake the Maria shots in the finished Episode 1 and 2 videos? They still
+      show her old lavender outfit. **Decided 2026-12-15: no.** Episodes 1 and 2 stay as they are,
+      so the estimate above is unchanged.
