@@ -10,24 +10,14 @@ Claude can make them for you through vidIQ, or you can make them yourself. For e
    commercial use (monetised YouTube) on your plan.
 4. Run the visuals stage again. Shots without a clip keep their current picture.
 
-The 1 clip cue(s) come to 8 seconds, about 112 vidIQ credits at 140 per 10 seconds (check today's price before making them). AI-still shots below are optional.
+Clips in use: 1
 
 ## Shots worth a clip
-
-### 0.0s (clip cue)
-- Save as: `slow-cinematic-shot-of-an-ancient-army-w-aa8c7687e455.mp4`
-- Length: 8 s · Shape: 16:9
-- Prompt: slow cinematic shot of an ancient army with chariots and archers marching along the green banks of the Nile at dawn, palm trees, desert beyond, no modern objects. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 7.5s (AI still now)
 - Save as: `kingdom-of-kush-napata-nile-sudan-egypt-887155251891.mp4`
 - Length: 8 s · Shape: 16:9
 - Prompt: Kingdom of Kush Napata Nile Sudan Egypt. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 15.4s (AI still now)
-- Save as: `taharqa-statue-kerma-museum-09c617ce9e2f.mp4`
-- Length: 12 s · Shape: 16:9
-- Prompt: Taharqa statue Kerma museum. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 38.4s (AI still now)
 - Save as: `nile-cataracts-nubia-kerma-egypt-border-0cdddcbf0b50.mp4`
@@ -48,16 +38,6 @@ The 1 clip cue(s) come to 8 seconds, about 112 vidIQ credits at 140 per 10 secon
 - Save as: `ancient-nubian-traders-carrying-gold-rin-dd5bdf78b1a4.mp4`
 - Length: 11 s · Shape: 16:9
 - Prompt: ancient Nubian traders carrying gold rings, ivory tusks and ebony logs along the Nile, Egyptian boats in the background, warm light, painterly, historically grounded. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 80.3s (AI still now)
-- Save as: `jebel-barkal-sudan-mountain-55f675e5017d.mp4`
-- Length: 11 s · Shape: 16:9
-- Prompt: Jebel Barkal Sudan mountain. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 90.9s (AI still now)
-- Save as: `temple-of-amun-jebel-barkal-ruins-4f62bb83b9d4.mp4`
-- Length: 11 s · Shape: 16:9
-- Prompt: Temple of Amun Jebel Barkal ruins. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 101.8s (AI still now)
 - Save as: `egypt-divided-third-intermediate-period-5b01f5d6716e.mp4`
@@ -99,11 +79,6 @@ The 1 clip cue(s) come to 8 seconds, about 112 vidIQ credits at 140 per 10 secon
 - Length: 10 s · Shape: 16:9
 - Prompt: ancient walled city of Memphis on the Nile under attack, warships pressed against the river walls, soldiers climbing, dust and smoke, painterly, historically grounded. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
-### 211.4s (AI still now)
-- Save as: `memphis-egypt-ruins-mit-rahina-3598529c7d6f.mp4`
-- Length: 10 s · Shape: 16:9
-- Prompt: Memphis Egypt ruins Mit Rahina. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
 ### 221.2s (AI still now)
 - Save as: `memphis-to-napata-journey-south-a3e47e52baf8.mp4`
 - Length: 10 s · Shape: 16:9
@@ -123,11 +98,6 @@ The 1 clip cue(s) come to 8 seconds, about 112 vidIQ credits at 140 per 10 secon
 - Save as: `shabaka-statue-582da5195338.mp4`
 - Length: 11 s · Shape: 16:9
 - Prompt: Shabaka statue. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 261.9s (AI still now)
-- Save as: `shabaka-stone-british-museum-6c65233e1f11.mp4`
-- Length: 14 s · Shape: 16:9
-- Prompt: Shabaka Stone British Museum. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 275.1s (AI still now)
 - Save as: `25th-dynasty-sculpture-e9c4e0f8e484.mp4`
