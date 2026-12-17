@@ -11,11 +11,9 @@ Status: OUTLINE, not a script. Nothing here is voiced until the owner reviews it
 
 Two of the great cattle peoples of the Nile tell a story in which they began as brothers. Linguists and historians find real roots under that story. This episode tells the tradition, then shows what the evidence says, and ends where part 2 begins: two brothers, one new nation.
 
-## Working titles (pick one later)
+## Title (chosen by the owner, 2026-12-17)
 
-1. When the Dinka and the Nuer Were Brothers
-2. The Stolen Calf: South Sudan's Oldest Story
-3. Two Brothers, One River
+When the Dinka and the Nuer Were Brothers
 
 ## Structure
 
@@ -90,4 +88,4 @@ Two of the great cattle peoples of the Nile tell a story in which they began as 
 ## Questions for the owner
 1. Does your family tell this story? If your father remembers any version, even a line, it would make a beautiful opening or closing.
 2. Any words, names or pronunciations you want right (Jieng, Naath, Nhialic, Kwoth, Juba)? I'll add them to pronunciations.yaml.
-3. Title preference from the three above?
+3. (Title chosen: When the Dinka and the Nuer Were Brothers.)
