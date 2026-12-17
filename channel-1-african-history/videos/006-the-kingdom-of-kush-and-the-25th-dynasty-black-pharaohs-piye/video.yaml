@@ -17,7 +17,7 @@ sources:
 - https://en.wikipedia.org/wiki/El-Kurru
 - https://en.wikipedia.org/wiki/Kerma
 - https://en.wikipedia.org/wiki/Psamtik_II
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: owner
 angle: The African kingdom south of Egypt that conquered it and ruled as pharaohs
 pillar: empires_and_kingdoms
