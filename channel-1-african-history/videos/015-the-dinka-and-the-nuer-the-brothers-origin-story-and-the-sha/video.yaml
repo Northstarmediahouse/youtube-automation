@@ -1,6 +1,6 @@
 topic: 'The Dinka and the Nuer: the brothers'' origin story and the shared roots of
   two Nilotic peoples'
-status: scripted
+status: voiced
 created: '2026-12-17'
 title: When the Dinka and the Nuer Were Brothers
 title_options:
@@ -18,7 +18,9 @@ sources:
 - https://en.wikipedia.org/wiki/Dinka_people
 - https://en.wikipedia.org/wiki/Western_Nilotic_languages
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: owner
 angle: The oral tradition that the Dinka and Nuer began as brothers, and the history
   and language evidence behind it
 pillar: folklore_and_myth
+duration_seconds: 482.6
+voice_provider: elevenlabs

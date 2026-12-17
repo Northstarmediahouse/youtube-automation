@@ -90,9 +90,9 @@ There were also ways to make peace. Among the Nuer, a respected figure known as 
 
 > VISUAL: ai | Nilotic elders seated in a circle under a large tree negotiating peace, a man wearing a leopard skin over one shoulder, cattle nearby, painterly, historically grounded
 
-Then came the twentieth century. Under Anglo-Egyptian rule, colonial officials mapped the peoples of the south as separate tribes and drew boundaries between them. Lines that people had crossed for generations began to harden. That is where our next story begins.
+Then came the twentieth century. Under Anglo-Egyptian rule, colonial officials mapped the peoples of the south as separate tribes and drew boundaries between them. Lines that people had crossed for generations began to harden.
 
-The Nuer felt this new power sharply. In the late 1920s, British forces fought a campaign against Nuer communities that resisted colonial rule, using soldiers and even aircraft. Prophets who had led their people were hunted down, and cattle were seized. It was in the years just after this campaign that Evans-Pritchard arrived to study the Nuer. The record we have of the brothers story was written down in the shadow of that conquest.
+The Nuer felt this new power sharply. In the late 1920s, British forces fought a campaign against Nuer communities that resisted colonial rule, using soldiers and even aircraft. Prophets who had led their people were hunted down, and cattle were seized. It was in the years just after this campaign that Evans-Pritchard arrived to study the Nuer. The record we have of the brothers story was written down in the shadow of that conquest. And that is where our next story begins.
 
 > VISUAL: archival | Anglo-Egyptian Sudan 1920s British administration Upper Nile
 > VISUAL: text | Late 1920s | The colonial campaign against the Nuer
