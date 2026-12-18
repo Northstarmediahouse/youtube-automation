@@ -62,7 +62,7 @@ def frame_spans(shots: list[dict], total: float) -> list[int]:
 
 def _drawtext(text_file: Path, font: Path, size: int, color: str, y: str, box: bool, fade: bool) -> str:
     s = (f"drawtext=fontfile={font}:textfile={text_file}:fontsize={size}:fontcolor={color}"
-         f":x=(w-text_w)/2:y={y}:line_spacing=12")
+         f":x=(w-text_w)/2:y={y}:line_spacing=12:text_align=C")
     if box:
         s += ":box=1:boxcolor=black@0.45:boxborderw=28"
     if fade:
@@ -74,10 +74,16 @@ def _fit(text: str, size: int, width: int) -> tuple[str, int]:
     """Wrap a title so it fits the frame (about 0.6 em per character), shrinking it if one
     word alone is too wide. Returns the wrapped text and the font size to use."""
     import textwrap
+    if not text.strip():
+        return text, size
     while size > 24:
         per_line = max(1, int(width * 0.86 / (size * 0.6)))
         if max((len(w) for w in text.split()), default=0) <= per_line:
-            return "\n".join(textwrap.wrap(text, per_line)) or text, size
+            n = len(textwrap.wrap(text, per_line)) or 1
+            width = -(-len(text) // n)            # balance the lines: narrowest wrap that
+            while len(textwrap.wrap(text, width)) > n:   # still needs only n lines
+                width += 1
+            return "\n".join(textwrap.wrap(text, width)) or text, size
         size = int(size * 0.9)
     return text, size
 
@@ -87,7 +93,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
     caption = (shot.get("on_screen") or "").strip()
     move = MOVES[idx % len(MOVES)]
-    key = hashlib.sha256(json.dumps([kind, a.get("file"), caption, n_frames, idx % 4, sty.w, sty.h,
+    key = hashlib.sha256(json.dumps(["v2", kind, a.get("file"), caption, n_frames, idx % 4, sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():

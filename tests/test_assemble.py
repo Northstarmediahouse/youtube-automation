@@ -116,3 +116,21 @@ def test_long_titles_wrap_to_fit_the_frame():
     per_line = int(1920 * 0.86 / (size * 0.6))
     assert all(len(line) <= per_line for line in text.split("\n"))
     assert _fit("Together", 108, 1920) == ("Together", 108)
+
+
+def test_caption_lines_never_overlap(tmp_path):
+    import re
+    from pipeline import captions
+    caps = [{"text": "one", "start": 0.0, "end": 1.0}, {"text": "two", "start": 1.0, "end": 2.0}]
+    out = tmp_path / "c.ass"
+    captions.write_ass(caps, out, 1920, 1080, "Inter", "#FFCC00", False)
+    times = re.findall(r"Dialogue: 0,([^,]+),([^,]+),", out.read_text())
+    assert times[0][1] <= times[1][0]
+
+
+def test_wrapped_titles_are_balanced():
+    from pipeline.stages.assemble import _fit
+    text, _ = _fit("Two cobras: Egypt and Kush", 108, 1920)
+    lines = text.split("\n")
+    if len(lines) == 2:
+        assert abs(len(lines[0]) - len(lines[1])) <= 6
