@@ -10,19 +10,9 @@ Claude can make them for you through vidIQ, or you can make them yourself. For e
    commercial use (monetised YouTube) on your plan.
 4. Run the visuals stage again. Shots without a clip keep their current picture.
 
-The 2 clip cue(s) come to 27 seconds, about 378 vidIQ credits at 140 per 10 seconds (check today's price before making them). AI-still shots below are optional.
+Clips in use: 2
 
 ## Shots worth a clip
-
-### 0.0s (clip cue)
-- Save as: `slow-cinematic-shot-at-dawn-of-a-long-li-9a0f7d2525f0.mp4`
-- Length: 13 s · Shape: 16:9
-- Prompt: slow cinematic shot at dawn of a long line of South Sudanese voters waiting quietly outside a simple polling station under acacia trees, elders and young people, flags and dust in golden light, no readable signs, no recognisable faces. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 249.9s (clip cue)
-- Save as: `slow-cinematic-wide-shot-of-a-long-line-8ec8bc03b603.mp4`
-- Length: 14 s · Shape: 16:9
-- Prompt: slow cinematic wide shot of a long line of young boys walking across an empty dry plain at dusk, carrying small bundles and water containers, seen from behind, no faces, dust in low sun. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 12.7s (AI still now)
 - Save as: `an-elderly-south-sudanese-man-and-a-youn-fea4b296b53e.mp4`
