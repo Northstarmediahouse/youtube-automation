@@ -22,7 +22,7 @@ sources:
 - https://www.cfr.org/backgrounders/sudan-john-garangs-death
 - https://www.aljazeera.com/news/2011/2/7/south-sudan-votes-to-secede
 - https://peaceaccords.nd.edu/implementation/independence-referendum-2011-2
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: owner
 pillar: heroes_and_rulers
 angle: South Sudan from the Torit mutiny (1955) to independence (9 July 2011), told

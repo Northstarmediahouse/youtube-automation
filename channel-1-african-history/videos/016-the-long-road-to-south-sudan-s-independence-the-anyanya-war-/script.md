@@ -121,8 +121,7 @@ Six years later came the vote. From the ninth to the fifteenth of January, 2011,
 
 On the ninth of July, 2011, in Juba, the flag of the Republic of South Sudan was raised. The crowd sang a new national anthem. People wept who had waited their whole lives for that moment. The world had a new nation.
 
-> VISUAL: clip | slow cinematic shot of a new national flag rising on a tall pole above a vast joyful crowd in an African city at midday, dust and sunlight, people raising their hands, no recognisable faces, no readable text | Juba, 9 July 2011
-> VISUAL: archival | South Sudan independence day Juba 2011
+> VISUAL: archival | South Sudan independence day Juba 2011 | Juba, 9 July 2011
 
 ## PAYOFF
 
