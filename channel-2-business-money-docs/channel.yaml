@@ -1,6 +1,9 @@
 id: business-money-docs
 name: Quiet Wealth
 handle: "@QuietWealthNSMH"
+# YouTube channel ID: uploads are checked against it, so a video never lands on the wrong channel.
+channel_id: UCLb1d_XFiUx65Z84dCExm-w
+url: https://www.youtube.com/channel/UCLb1d_XFiUx65Z84dCExm-w
 language: en
 niche: Business and money documentaries - how fortunes were made and lost, each ending in a personal-finance takeaway
 format:

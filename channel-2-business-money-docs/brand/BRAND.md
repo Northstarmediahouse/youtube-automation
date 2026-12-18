@@ -1,5 +1,7 @@
 # Quiet Wealth: brand
 
+Channel: https://www.youtube.com/channel/UCLb1d_XFiUx65Z84dCExm-w (@QuietWealthNSMH)
+
 ## Brand assets (Dec 11)
 
 - Tagline: **Business • Money • History**

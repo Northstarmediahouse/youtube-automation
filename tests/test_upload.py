@@ -10,6 +10,9 @@ from pipeline import config, video
 from pipeline.stages import upload as up
 
 
+QW_ID = "UCLb1d_XFiUx65Z84dCExm-w"
+
+
 class Req:
     def __init__(self, fn):
         self.fn = fn
@@ -24,14 +27,15 @@ class Req:
 class FakeYT:
     """Records calls; `fail_on` makes the Nth video insert hit the daily quota."""
 
-    def __init__(self, handle, fail_on=None):
+    def __init__(self, handle, fail_on=None, cid=None):
         self.handle, self.fail_on, self.calls, self.n = handle, fail_on, [], 0
+        self.cid = cid or (QW_ID if handle.lower() == "@quietwealthnsmh" else "UCsomeOtherChannel0000000")
 
     def channels(self):
         return self
 
     def list(self, **k):
-        return Req(lambda: {"items": [{"snippet": {"customUrl": self.handle, "title": "x"}}]})
+        return Req(lambda: {"items": [{"id": self.cid, "snippet": {"customUrl": self.handle, "title": "x"}}]})
 
     def videos(self):
         return self
@@ -154,6 +158,24 @@ def test_refuses_wrong_channel(ready):
     ch, d = ready
     with pytest.raises(SystemExit, match="Signed in to @chroniclesofmotherland"):
         up.run(ch, d, private=True, yt=FakeYT("@chroniclesofmotherland"))
+
+
+def test_channel_checked_by_id_when_known(ready):
+    ch, d = ready
+    assert ch.cfg["channel_id"] == QW_ID
+    # A renamed handle still passes: the channel ID is what counts.
+    up.check_channel(FakeYT("@renamed", cid=QW_ID), ch)
+    # The right handle on a different channel is refused.
+    with pytest.raises(SystemExit, match="UCsomeOther"):
+        up.check_channel(FakeYT("@quietwealthnsmh", cid="UCsomeOther000"), ch)
+
+
+def test_channel_checked_by_handle_without_id(ready, monkeypatch):
+    ch, d = ready
+    monkeypatch.delitem(ch.cfg, "channel_id")
+    up.check_channel(FakeYT("@QuietWealthNSMH", cid="UCanything"), ch)
+    with pytest.raises(SystemExit, match="Signed in to @renamed"):
+        up.check_channel(FakeYT("@renamed", cid=QW_ID), ch)
 
 
 def test_refuses_past_time(ready):

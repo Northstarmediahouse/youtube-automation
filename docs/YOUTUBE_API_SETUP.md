@@ -28,7 +28,9 @@ python -m pipeline youtube-login business-money-docs
 ```
 
 In Google's account chooser, pick the **channel** (the Brand Account), not just your Gmail.
-The pipeline checks the handle and refuses if it doesn't match channel.yaml.
+The pipeline checks the channel and refuses if it doesn't match channel.yaml: by `channel_id`
+when one is set (Quiet Wealth: `UCLb1d_XFiUx65Z84dCExm-w`), otherwise by `handle`. The ID never
+changes, so a later handle change won't break uploads.
 Each sign-in is saved as `secrets/youtube_token_<channel>.json` (git-ignored; treat it like a password).
 
 To upload from a cloud session, add the file's contents as an environment variable in the

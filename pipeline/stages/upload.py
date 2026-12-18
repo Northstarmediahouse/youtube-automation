@@ -369,14 +369,23 @@ def service(creds):
 
 
 def check_channel(yt, ch: Channel) -> str:
+    """Make sure the signed-in channel is this one: by channel ID when channel.yaml has one
+    (it never changes), otherwise by handle."""
     items = yt.channels().list(part="snippet", mine=True).execute().get("items") or []
     if not items:
         raise SystemExit("That Google account has no YouTube channel. Sign in again and pick the "
                          "channel's Brand Account.")
-    got = (items[0]["snippet"].get("customUrl") or "").lower()
+    sn = items[0]["snippet"]
+    got = (sn.get("customUrl") or "").lower()
+    want_id = ch.cfg.get("channel_id")
+    if want_id and want_id != "TBD":
+        if items[0].get("id") != want_id:
+            raise SystemExit(f"Signed in to {got or sn.get('title')} ({items[0].get('id')}), but {ch.id} "
+                             f"is channel {want_id}. Run youtube-login {ch.id} again and pick the right channel.")
+        return got or sn.get("title", "")
     want = (ch.cfg.get("handle") or "").lower()
     if got != want:
-        raise SystemExit(f"Signed in to {got or items[0]['snippet'].get('title')}, but {ch.id} is "
+        raise SystemExit(f"Signed in to {got or sn.get('title')}, but {ch.id} is "
                          f"{want}. Run youtube-login {ch.id} again and pick the right channel.")
     return got
 
