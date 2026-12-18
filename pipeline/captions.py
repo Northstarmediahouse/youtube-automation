@@ -39,6 +39,53 @@ def names_hint(texts: list[str]) -> str:
     return ", ".join(dict.fromkeys(names))
 
 
+def _norm(w: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def _spread(tokens: list[str], start: float, end: float) -> list[dict]:
+    """Give tokens times across [start, end], in proportion to their length."""
+    end = max(end, start + 0.05 * len(tokens))
+    weights = [max(len(t), 1) for t in tokens]
+    total, t, out = sum(weights), start, []
+    for tok, wt in zip(tokens, weights):
+        d = (end - start) * wt / total
+        out.append({"word": tok, "start": t, "end": t + d})
+        t += d
+    return out
+
+
+def align_to_script(words: list[dict], texts: list[str]) -> list[dict]:
+    """Caption words come from the script; Whisper supplies only the timing.
+
+    Whisper mishears names (Torit -> "Torret", Khartoum -> "Cartoon"), splits numbers
+    ("98 .83 %") and sometimes skips a phrase. The script is what the narrator read, so we
+    align Whisper's words to the script's words and show the script's spelling. Script words
+    Whisper missed get times spread across the gap where they belong.
+    """
+    from difflib import SequenceMatcher
+    script = re.findall(r"\S+", " ".join(texts))
+    if not words or not script:
+        return words
+    a, b = [_norm(w["word"]) for w in words], [_norm(t) for t in script]
+    out: list[dict] = []
+    for op, i1, i2, j1, j2 in SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        toks = script[j1:j2]
+        if op == "equal":
+            out += [{"word": t, "start": w["start"], "end": w["end"]} for t, w in zip(toks, words[i1:i2])]
+        elif op == "replace":
+            out += _spread(toks, words[i1]["start"], words[i2 - 1]["end"])
+        elif op == "insert":
+            start = out[-1]["end"] if out else words[0]["start"]
+            end = words[i1]["start"] if i1 < len(words) else start + 0.35 * len(toks)
+            out += _spread(toks, start, end)
+        # "delete": words Whisper heard that are not in the script are dropped
+    for prev, cur in zip(out, out[1:]):  # keep times in order where Whisper's overlap
+        cur["start"] = max(cur["start"], prev["start"])
+        cur["end"] = max(cur["end"], cur["start"])
+    return out
+
+
 def lines(words: list[dict], max_words: int = 6, max_gap: float = 0.6) -> list[dict]:
     """Group words into short caption lines; break at sentence ends and pauses."""
     out, cur = [], []

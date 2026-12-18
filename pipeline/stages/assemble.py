@@ -70,6 +70,18 @@ def _drawtext(text_file: Path, font: Path, size: int, color: str, y: str, box: b
     return s
 
 
+def _fit(text: str, size: int, width: int) -> tuple[str, int]:
+    """Wrap a title so it fits the frame (about 0.6 em per character), shrinking it if one
+    word alone is too wide. Returns the wrapped text and the font size to use."""
+    import textwrap
+    while size > 24:
+        per_line = max(1, int(width * 0.86 / (size * 0.6)))
+        if max((len(w) for w in text.split()), default=0) <= per_line:
+            return "\n".join(textwrap.wrap(text, per_line)) or text, size
+        size = int(size * 0.9)
+    return text, size
+
+
 def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, out: Path) -> Path:
     a = shot.get("asset") or {}
     kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
@@ -87,10 +99,11 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
     if kind in ("text", "missing"):
         words = caption or (shot["query"] if kind == "text" else "")
+        words, size = _fit(words, int(H * (0.07 if sty.vertical else 0.1)), W)
         txt.write_text(words)
         vf = f"format=yuv420p"
         if words:
-            vf = _drawtext(txt, sty.title_font, int(H * (0.07 if sty.vertical else 0.1)),
+            vf = _drawtext(txt, sty.title_font, size,
                            sty.accent, "(h-text_h)/2", box=False, fade=False) + "," + vf
         audio.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
                    f"color=c={sty.bg}:s={W}x{H}:r={FPS}", "-vf", vf, *enc])
@@ -98,8 +111,9 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
     overlay = ""
     if caption:
+        caption, size = _fit(caption, int(H * (0.045 if sty.vertical else 0.06)), W)
         txt.write_text(caption)
-        overlay = "," + _drawtext(txt, sty.title_font, int(H * (0.045 if sty.vertical else 0.06)),
+        overlay = "," + _drawtext(txt, sty.title_font, size,
                                   "white", "h*0.12", box=True, fade=True)
     src = assets / a["file"]
     if kind == "video":
@@ -165,7 +179,7 @@ def build(ch: Channel, shots: list[dict], voice: Path, texts: list[str], music: 
         shots = shots + [{"kind": "text", "query": "", "on_screen": "", "start": total}]
         total += hold
     silent = render_track(shots, total, sty, assets, render / "_segments")
-    words = captions.transcribe(voice, captions.names_hint(texts))
+    words = captions.align_to_script(captions.transcribe(voice, captions.names_hint(texts)), texts)
     caps = captions.lines(words, sty.max_words)
     captions.write_srt(caps, render / f"{name}.srt")
     ass = render / f"{name}.ass"

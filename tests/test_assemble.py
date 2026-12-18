@@ -91,3 +91,28 @@ def test_refuses_before_visuals(ready):
     m = video.read_meta(d); m["status"] = "voiced"; video.write_meta(d, m)
     with pytest.raises(SystemExit):
         asm.run(ch, d)
+
+
+def test_captions_take_spelling_from_script():
+    from pipeline import captions
+    heard = [{"word": w, "start": i * 0.5, "end": i * 0.5 + 0.4}
+             for i, w in enumerate("a small town called Torret . Cartoon moved".split())]
+    words = captions.align_to_script(heard, ["A small town called Torit. Khartoum moved"])
+    assert [w["word"] for w in words] == ["A", "small", "town", "called", "Torit.", "Khartoum", "moved"]
+    assert all(b["start"] >= a["start"] for a, b in zip(words, words[1:]))
+
+
+def test_captions_fill_in_words_whisper_skipped():
+    from pipeline import captions
+    heard = [{"word": w, "start": i, "end": i + 0.5} for i, w in enumerate(["soldiers", "of", "the", "days"])]
+    words = captions.align_to_script(heard, ["soldiers of the Equatoria Corps mutinied in the following days"])
+    assert " ".join(w["word"] for w in words) == "soldiers of the Equatoria Corps mutinied in the following days"
+    assert all(b["start"] >= a["start"] for a, b in zip(words, words[1:]))
+
+
+def test_long_titles_wrap_to_fit_the_frame():
+    from pipeline.stages.assemble import _fit
+    text, size = _fit("Comprehensive Peace Agreement", 108, 1920)
+    per_line = int(1920 * 0.86 / (size * 0.6))
+    assert all(len(line) <= per_line for line in text.split("\n"))
+    assert _fit("Together", 108, 1920) == ("Together", 108)
