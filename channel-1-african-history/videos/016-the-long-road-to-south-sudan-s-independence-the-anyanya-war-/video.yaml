@@ -1,12 +1,29 @@
 topic: 'The long road to South Sudan''s independence: the Anyanya war, the Addis Ababa
   peace, the SPLA, the 2005 peace deal and the 2011 referendum'
-status: outline
+status: scripted
 created: '2026-12-17'
-title: null  # owner to choose; working: The Long Road to Independence
-title_options: []
-hook: null
+title: The Long Road to Independence
+title_options:
+- The Long Road to Independence
+- '56 Years to Freedom: The Long Road to South Sudan'
+- 'Two Wars and a Vote: How South Sudan Was Born'
+- The Day a New Flag Rose Over Juba
+hook: It is the ninth of January, 2011. Before dawn, across southern Sudan, people
+  are already standing in line.
 publish_at: null
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Torit_mutiny
+- https://en.wikipedia.org/wiki/Juba_Conference_(1947)
+- https://www.globalsecurity.org/military/world/para/anya-nya.htm
+- https://www.globalsecurity.org/military/world/para/spla-1.htm
+- https://en.wikipedia.org/wiki/Bor_massacre
+- https://sudantribune.com/article/41540
+- https://www.cfr.org/backgrounders/sudan-john-garangs-death
+- https://www.aljazeera.com/news/2011/2/7/south-sudan-votes-to-secede
+- https://peaceaccords.nd.edu/implementation/independence-referendum-2011-2
 ai_imagery_realistic: false
 reviewed_by: null
+pillar: heroes_and_rulers
+angle: South Sudan from the Torit mutiny (1955) to independence (9 July 2011), told
+  through people, with care on the 1991 split
