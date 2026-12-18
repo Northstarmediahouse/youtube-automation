@@ -1,6 +1,6 @@
 topic: 'The long road to South Sudan''s independence: the Anyanya war, the Addis Ababa
   peace, the SPLA, the 2005 peace deal and the 2011 referendum'
-status: scripted
+status: voiced
 created: '2026-12-17'
 title: The Long Road to Independence
 title_options:
@@ -23,7 +23,9 @@ sources:
 - https://www.aljazeera.com/news/2011/2/7/south-sudan-votes-to-secede
 - https://peaceaccords.nd.edu/implementation/independence-referendum-2011-2
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: owner
 pillar: heroes_and_rulers
 angle: South Sudan from the Torit mutiny (1955) to independence (9 July 2011), told
   through people, with care on the 1991 split
+duration_seconds: 496.0
+voice_provider: elevenlabs
