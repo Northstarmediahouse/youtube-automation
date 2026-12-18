@@ -14,16 +14,6 @@ Clips in use: 1
 
 ## Shots worth a clip
 
-### 7.5s (AI still now)
-- Save as: `kingdom-of-kush-napata-nile-sudan-egypt-887155251891.mp4`
-- Length: 8 s · Shape: 16:9
-- Prompt: Kingdom of Kush Napata Nile Sudan Egypt. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 38.4s (AI still now)
-- Save as: `nile-cataracts-nubia-kerma-egypt-border-0cdddcbf0b50.mp4`
-- Length: 10 s · Shape: 16:9
-- Prompt: Nile cataracts Nubia Kerma Egypt border. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
 ### 48.2s (AI still now)
 - Save as: `kerma-western-deffufa-sudan-c7a92ce77ab5.mp4`
 - Length: 10 s · Shape: 16:9
@@ -39,20 +29,10 @@ Clips in use: 1
 - Length: 11 s · Shape: 16:9
 - Prompt: ancient Nubian traders carrying gold rings, ivory tusks and ebony logs along the Nile, Egyptian boats in the background, warm light, painterly, historically grounded. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
-### 101.8s (AI still now)
-- Save as: `egypt-divided-third-intermediate-period-5b01f5d6716e.mp4`
-- Length: 11 s · Shape: 16:9
-- Prompt: Egypt divided Third Intermediate Period rival kingdoms. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
 ### 124.4s (AI still now)
 - Save as: `piye-victory-stela-446b97dc07da.mp4`
 - Length: 11 s · Shape: 16:9
 - Prompt: Piye victory stela. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 146.0s (AI still now)
-- Save as: `sais-nile-delta-hermopolis-memphis-thebe-07d7243ece8b.mp4`
-- Length: 11 s · Shape: 16:9
-- Prompt: Sais Nile Delta Hermopolis Memphis Thebes. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 156.0s (AI still now)
 - Save as: `ancient-kushite-king-in-a-leopard-skin-a-72c435abe0de.mp4`
@@ -79,20 +59,10 @@ Clips in use: 1
 - Length: 10 s · Shape: 16:9
 - Prompt: ancient walled city of Memphis on the Nile under attack, warships pressed against the river walls, soldiers climbing, dust and smoke, painterly, historically grounded. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
-### 221.2s (AI still now)
-- Save as: `memphis-to-napata-journey-south-a3e47e52baf8.mp4`
-- Length: 10 s · Shape: 16:9
-- Prompt: Memphis to Napata journey south. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
 ### 230.4s (AI still now)
 - Save as: `nile-river-sudan-landscape-6372419d1244.mp4`
 - Length: 10 s · Shape: 16:9
 - Prompt: Nile river Sudan landscape. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 239.9s (AI still now)
-- Save as: `25th-dynasty-empire-mediterranean-to-sud-c31ca65bddb3.mp4`
-- Length: 11 s · Shape: 16:9
-- Prompt: 25th Dynasty empire Mediterranean to Sudan. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 250.7s (AI still now)
 - Save as: `shabaka-statue-582da5195338.mp4`
@@ -134,11 +104,6 @@ Clips in use: 1
 - Length: 12 s · Shape: 16:9
 - Prompt: Assyrian army relief Nineveh. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
-### 359.7s (AI still now)
-- Save as: `assyrian-empire-nineveh-to-egypt-cd3f9f769f2c.mp4`
-- Length: 12 s · Shape: 16:9
-- Prompt: Assyrian Empire Nineveh to Egypt. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
 ### 371.4s (AI still now)
 - Save as: `esarhaddon-victory-stela-zincirli-0b370a5e6ea0.mp4`
 - Length: 13 s · Shape: 16:9
@@ -158,11 +123,6 @@ Clips in use: 1
 - Save as: `meroe-pyramids-sudan-0fd94c2a2f09.mp4`
 - Length: 9 s · Shape: 16:9
 - Prompt: Meroe pyramids Sudan. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
-
-### 434.6s (AI still now)
-- Save as: `napata-to-meroe-sudan-cd3ac472ce93.mp4`
-- Length: 9 s · Shape: 16:9
-- Prompt: Napata to Meroe Sudan. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
 ### 443.3s (AI still now)
 - Save as: `dukki-gel-statues-kerma-taharqa-c8da62aedf9a.mp4`
