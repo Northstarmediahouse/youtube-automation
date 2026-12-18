@@ -131,7 +131,11 @@ Style: Cap,{font},{size},&H00FFFFFF,{accent_bgr},&H00000000,&H64000000,-1,0,0,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+    # A line stays up to 0.05 s past its last word, but never past the next line's start:
+    # two lines on screen at once stack on top of each other.
+    ends = [min(c["end"] + 0.05, nxt["start"]) for c, nxt in zip(caps, caps[1:])]
+    ends += [c["end"] + 0.05 for c in caps[-1:]]
     body = "".join(
-        f"Dialogue: 0,{_ts(c['start'], '.')},{_ts(c['end'] + 0.05, '.')},Cap,,0,0,0,,"
-        f"{c['text'].replace('{', '(').replace('}', ')')}\n" for c in caps)
+        f"Dialogue: 0,{_ts(c['start'], '.')},{_ts(e, '.')},Cap,,0,0,0,,"
+        f"{c['text'].replace('{', '(').replace('}', ')')}\n" for c, e in zip(caps, ends))
     path.write_text(head + body)
