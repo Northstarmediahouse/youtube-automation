@@ -17,7 +17,7 @@ sources:
 - https://en.wikipedia.org/wiki/Nuer_people
 - https://en.wikipedia.org/wiki/Dinka_people
 - https://en.wikipedia.org/wiki/Western_Nilotic_languages
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: owner
 angle: The oral tradition that the Dinka and Nuer began as brothers, and the history
   and language evidence behind it
