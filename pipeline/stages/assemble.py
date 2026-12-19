@@ -93,7 +93,11 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
     caption = (shot.get("on_screen") or "").strip()
     move = MOVES[idx % len(MOVES)]
-    key = hashlib.sha256(json.dumps(["v2", kind, a.get("file"), caption, n_frames, idx % 4, sty.w, sty.h,
+    src_stamp = None  # a picture replaced under the same name must be drawn again
+    if a.get("file") and (assets / a["file"]).exists():
+        st = (assets / a["file"]).stat()
+        src_stamp = [st.st_size, int(st.st_mtime)]
+    key = hashlib.sha256(json.dumps(["v2", kind, a.get("file"), src_stamp, caption, n_frames, idx % 4, sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
