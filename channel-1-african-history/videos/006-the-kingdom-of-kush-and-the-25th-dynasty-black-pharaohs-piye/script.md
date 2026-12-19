@@ -153,13 +153,25 @@ Here is a fact that surprises a lot of people. Sudan has more pyramids than Egyp
 
 > VISUAL: archival | Meroe pyramids Sudan
 > VISUAL: text | Sudan has more pyramids than Egypt
+> VISUAL: map | Kingdom of Kush Napata Nile Sudan Egypt
+> VISUAL: archival | el-Kurru pyramids Sudan
+> VISUAL: archival | Nuri pyramids Sudan Taharqa
+> VISUAL: archival | Jebel Barkal sunset
+> VISUAL: map | 25th Dynasty empire Mediterranean to Sudan
+> VISUAL: archival | Shabaka statue
 
 ## The king who cared about the horses
 
 Around 730 BC, a king from Kush, in today's Sudan, marched north and conquered Egypt. His name was Piye. He recorded the whole campaign, city by city, on a huge granite slab at the holy mountain of Jebel Barkal. One scene stands out. After taking the city of Hermopolis, Piye visited the royal stables and found the horses starving. According to his own inscription, the hungry horses made him angrier than the rebellion did. Piye loved horses so much that, when he died, his horses were buried in graves near his pyramid at el-Kurru. He was the first of the Kushite kings who ruled as pharaohs of Egypt. Watch the full story on the channel.
 
+> VISUAL: clip | slow cinematic shot of an ancient army with chariots and archers marching along the green banks of the Nile at dawn, palm trees, desert beyond, no modern objects
+> VISUAL: ai | ancient Kushite king in a leopard skin and a cap crown with two cobras, standing on a river boat with soldiers, sailing north on the Nile, painterly, historically grounded
 > VISUAL: archival | Piye victory stela
+> VISUAL: map | Sais Nile Delta Hermopolis Memphis Thebes
+> VISUAL: ai | ancient Egyptian royal stables with thin starving horses, a Kushite king looking at them angrily, soldiers behind him, painterly, historically grounded
 > VISUAL: ai | ancient Kushite king gently touching a thin horse in a royal stable, painterly, historically grounded
+> VISUAL: archival | el-Kurru pyramids Sudan
+> VISUAL: archival | Piye stela relief kings bowing
 
 ## The statues buried in a pit
 
@@ -167,3 +179,7 @@ In 2003, archaeologists digging at Dukki Gel, near Kerma in Sudan, found a pit f
 
 > VISUAL: archival | Dukki Gel statues Kerma Taharqa
 > VISUAL: text | 2003 | A pit full of kings
+> VISUAL: archival | Kushite double uraeus crown statue
+> VISUAL: archival | 25th Dynasty sculpture
+> VISUAL: archival | Taharqa statue Kerma museum
+> VISUAL: archival | Shabaka statue
