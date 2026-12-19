@@ -151,7 +151,7 @@ Clips in use: 1
 - Length: 8 s · Shape: 16:9
 - Prompt: Yoruba talking drum dundun. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 16:9, no text.
 
-### 22.9s (AI still now, Short)
+### 28.7s (AI still now, Short)
 - Save as: `ancient-kushite-king-gently-touching-a-t-c5a021f74213.mp4`
-- Length: 15 s · Shape: 9:16
+- Length: 6 s · Shape: 9:16
 - Prompt: ancient Kushite king gently touching a thin horse in a royal stable, painterly, historically grounded. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects. Cinematic, 9:16, no text.
