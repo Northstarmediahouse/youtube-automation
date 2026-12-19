@@ -134,3 +134,24 @@ def test_wrapped_titles_are_balanced():
     lines = text.split("\n")
     if len(lines) == 2:
         assert abs(len(lines[0]) - len(lines[1])) <= 6
+
+
+def test_title_cards_borrow_the_nearest_still():
+    from pipeline.stages.assemble import with_backdrops
+    img = lambda f: {"kind": "ai", "asset": {"file": f, "media_type": "image"}}
+    shots = [img("a.jpg"), {"kind": "text", "query": "Title"}, img("b.jpg"),
+             {"kind": "text", "query": "Opening"}]
+    out = with_backdrops([{"kind": "text", "query": "First"}] + shots)
+    assert out[0]["backdrop"] == "a.jpg"        # nothing before: takes the one after
+    assert out[2]["backdrop"] == "a.jpg"        # prefers the picture before
+    assert out[4]["backdrop"] == "b.jpg"
+    assert "backdrop" not in shots[1]            # input left unchanged
+
+
+def test_title_cards_prefer_a_scene_to_a_map():
+    from pipeline.stages.assemble import with_backdrops
+    pic = lambda kind, f: {"kind": kind, "asset": {"file": f, "media_type": "image"}}
+    out = with_backdrops([pic("ai", "scene.jpg"), pic("map", "map.png"), {"kind": "text", "query": "T"}])
+    assert out[2]["backdrop"] == "scene.jpg"
+    out = with_backdrops([pic("map", "map.png"), {"kind": "text", "query": "T"}])
+    assert out[1]["backdrop"] == "map.png"
