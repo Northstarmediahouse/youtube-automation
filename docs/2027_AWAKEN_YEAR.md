@@ -28,28 +28,56 @@ A sacred thing is concrete. Chol defined freedom (2026-12-19) not as a bank bala
 **time and money for the family**. This is the Freedom List, and every dollar the projects earn
 is pointed at it:
 
-| # | Freedom goal | Needs time | Needs money | Monthly cost (Chol to fill in) |
-|---|---|---|---|---|
-| 1 | Be more available to the family, more each month | ✅ | | (no cost: measured in hours freed up) |
-| 2 | More money for family activities | | ✅ | $ TBD |
-| 3 | Short weekend trips to California, Arizona or Utah | ✅ | ✅ | $ TBD per trip ÷ months between trips |
-| 4 | Attend more of Kamau's sporting events | ✅ | | (no cost: put the schedule on the calendar) |
-| 5 | Take my wife out on more dates | ✅ | ✅ | $ TBD per date × dates a month |
-| 6 | Visit my parents and sisters in Cypress, TX with my wife and kids | ✅ | ✅ | $ TBD per trip ÷ months between trips |
+| # | Freedom goal | Needs | How often | Cost per time | Per year | **Per month** |
+|---|---|---|---|---|---|---|
+| 1 | Be more available to the family, more each month | Time | Every month | – | – | (hours, not dollars) |
+| 2 | More money for family activities | Money | – | $ TBD | $ TBD | **$ TBD** |
+| 3 | Weekend trips to California, Arizona or Utah | Time + money | 15 a year | $1,500 | $22,500 | **$1,875** |
+| 4 | Attend more of Kamau's sporting events | Time | Every game we can | – | – | (hours, not dollars) |
+| 5 | Date nights with my wife (dinner $300, drinks $150, show or concert $450) | Time + money | 20 a year | $900 | $18,000 | **$1,500** |
+| 6 | Cypress, TX family visits (food $1,000, activities $1,000, shopping and gifts $1,500, plus flights for 5) | Time + money | 4 a year | $3,500 + flights | $14,000 + flights | **$1,167 + flights** |
+| | **Freedom List total** | | | | **$54,500 + flights + #2** | **$4,542 + flights + #2** |
 
-**Freedom Number** = the family's monthly costs + the monthly cost of goals 2, 3, 5 and 6.
+*Figures from Chol, 2026-12-19. Flights for 5 and the activities budget (#2) are still to fill in.*
+
+**Household costs per month** (from Chol, 2026-12-19):
+
+| Rent | Internet | Phones | Gas, 2 cars | Car insurance | Groceries | Daycare | Entertainment | **Total** |
+|---|---|---|---|---|---|---|---|---|
+| $1,800 | $300 | $250 | $750 | $350 | $500 | $900 | $250 | **$5,100** |
+
+Not listed yet, so not counted: electricity, water, health insurance, savings, Kamau's sports fees, any loans.
+
 **Freedom Hours** = the hours a week Chol takes back for goals 1 and 4.
 
-| | Amount |
-|---|---|
-| Family's base monthly costs (home, food, bills, kids, savings) | $ TBD |
-| Freedom List costs per month (goals 2, 3, 5, 6) | $ TBD |
-| **Freedom Number** | **$ TBD** |
-| Current monthly content income (Dec 2026) | $0 |
+| | Per month | Per year |
+|---|---|---|
+| Household costs | $5,100 | $61,200 |
+| Freedom List (known so far) | $4,542 | $54,500 |
+| **Freedom Number (known so far)** | **$9,642** | **$115,700** |
+| Plus: Cypress flights, activities budget (#2), missing bills | TBD | TBD |
+| Current monthly content income (Dec 2026) | $0 | $0 |
+
+**Taxes:** content income is self-employment income, taxed before we can spend it. A common rule
+of thumb is to set aside 25–30% of it. Check the real figure with a tax preparer once money
+comes in. So to *spend* the Freedom Number, the projects need to *earn* more than it.
+
+**The Freedom Ladder: what content income pays for, one rung at a time** *(Chol can reorder)*
+
+| Rung | Steady content income per month (after tax set-aside) | What it pays for |
+|---|---|---|
+| 1 | $1,500 | 20 date nights a year 🎉 |
+| 2 | +$1,167 + flights ($2,667 + flights in total) | 4 Cypress family visits a year |
+| 3 | +$1,875 ($4,542 + flights in total) | 15 weekend trips a year: **the full Freedom List** |
+| 4 | +$5,100 ($9,642 + flights in total) | All household costs: **full financial freedom** |
+
+Rungs 1–3 are the extras the family wants. Rung 4 means the job becomes a choice.
+Each rung must hold for 3 months in a row before it counts as climbed.
 
 **Two kinds of wins in 2027:**
 - **Money wins:** each new income stream pays for one Freedom List goal, in order. For example,
-  the first steady $X a month pays for date nights, the next pays for the Cypress trips, and so on.
+  the first steady $1,500 a month pays for date nights, the next pays for the Cypress trips, and so on
+  (see the Freedom Ladder above).
   Seeing a real goal funded keeps the work sacred.
 - **Time wins:** the work must *give* family time, not take it. Claude automates everything that
   can be automated (scripts, captions, edits, uploads, analysis) so Chol's hours go to the
@@ -114,7 +142,7 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 ### Q1 (Jan–Mar): Launch and find our rhythm
 - Quiet Wealth and Chronicles go live (first video by Jan 10, per `docs/ROADMAP.md`).
 - Big_Chocolate_Papi: **4 Reels + 1 carousel a week** *(proposed; adjust to Chol's real hours)*.
-- Put rough costs on the Freedom List, fill in the Freedom Number, publishing hours and tool budget.
+- Add the missing costs (Cypress flights, activities budget, unlisted bills), publishing hours and tool budget.
 - Put Kamau's sports schedule and a monthly date night on the family calendar before any content work.
 - Build **media kit v1** (one page: story, audience, numbers, past work, contact).
 - Finish Backyard Orbiters Episode 3.
@@ -161,7 +189,7 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 
 ## What Chol needs to give, and what Claude gives
 
-**Chol:** rough costs for the Freedom List, real hours per week, the tool budget, real family moments,
+**Chol:** the missing costs (flights, activities, unlisted bills), real hours per week, the tool budget, real family moments,
 your face and voice, final approval on everything, and the call on every brand deal.
 
 **Claude:** strategy, scripts, hooks, captions, carousels, b-roll and shot lists, video
