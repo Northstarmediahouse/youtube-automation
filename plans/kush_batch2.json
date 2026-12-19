@@ -1,0 +1,73 @@
+{
+ "note": "Kush (006) Batch 2 stills, approved by the user on 2026-12-19 at 156 credits (13 x 12). Each 'query' is the script cue; key = shot_key('archival', query). Append STYLE to each prompt; for Dukki Gel use STYLE_MODERN. Order is priority: the first four fill 5:08-6:02 (the flood, Karnak building work, the crown statue, Assyria), as the user asked on 2026-12-19. Done items are listed in 'done'.",
+ "STYLE": ", painterly, historically grounded. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects",
+ "STYLE_MODERN": ", painterly. Painterly cinematic illustration, Sudan, warm earth tones, soft volumetric light, no text, no logos",
+ "items": [
+  [
+   "Taharqa sphinx British Museum",
+   "Taharqa and the great flood",
+   "Taharqa, a Kushite pharaoh in a cap crown with two cobras, standing on a temple terrace watching the Nile in an unusually high flood spreading across green fields, farmers celebrating on the banks"
+  ],
+  [
+   "Taharqa column Karnak temple",
+   "Taharqa's column at Karnak",
+   "Taharqa, a Kushite pharaoh in a cap crown with two cobras, watching builders raise a giant papyrus-shaped stone column in the temple of Karnak at Thebes, ramps and ropes"
+  ],
+  [
+   "Kushite double uraeus crown statue",
+   "The double-cobra crown",
+   "close view of a black granite statue head of a Kushite king wearing a close-fitting cap crown with two rearing cobras at the brow, dramatic side light"
+  ],
+  [
+   "Assyrian army relief Nineveh",
+   "The Assyrian army",
+   "an ancient Assyrian army on the march, soldiers in conical helmets with spears and round shields, horse chariots and archers, dust and a fortified city behind"
+  ],
+  [
+   "el-Kurru tomb painted burial chamber",
+   "Piye's burial at el-Kurru",
+   "a royal Kushite funeral procession at dusk approaching a small steep pyramid at el-Kurru, priests carrying offerings, a line of horses with beaded harness and plumes led beside them"
+  ],
+  [
+   "Esarhaddon victory stela Zincirli",
+   "Esarhaddon's stela",
+   "an Assyrian king in a tall conical crown standing beside a tall carved stone victory stela in a palace courtyard, courtiers around him, the stela carved with figures only and no readable writing"
+  ],
+  [
+   "Nuri pyramids Sudan Taharqa",
+   "The pyramids of Nuri",
+   "the royal pyramids of Nuri in Sudan, one very large pyramid among many smaller ones, desert in soft morning light"
+  ],
+  [
+   "Meroe pyramids Sudan",
+   "The pyramids of Meroe",
+   "dozens of steep narrow pyramids with small chapels at Meroe in the Sudanese desert, orange sand dunes, golden light"
+  ],
+  [
+   "Dukki Gel statues Kerma Taharqa",
+   "The buried statues",
+   "archaeologists in a sandy pit in Sudan carefully brushing sand from broken black granite statues of Kushite kings, trowels and brushes, sunlit dig site"
+  ],
+  [
+   "Meroitic script inscription",
+   "Meroitic writing",
+   "close view of a weathered sandstone block carved with rows of small worn ancient signs too eroded to read, raking sunlight"
+  ],
+  [
+   "Apedemak lion god temple Naqa",
+   "The lion temple at Naqa",
+   "the sandstone lion temple of Apedemak at Naqa in the Sudanese desert, its gateway carved with a lion-headed god, acacia trees"
+  ],
+  [
+   "Jebel Barkal sunset",
+   "Jebel Barkal at sunset",
+   "the flat-topped sacred mountain Jebel Barkal at sunset, temple ruins and small pyramids at its foot, the Nile and palms nearby"
+  ],
+  [
+   "Yoruba talking drum dundun",
+   "The talking drum",
+   "a West African drummer playing an hourglass-shaped talking drum held under his arm, squeezing its cords, villagers listening at dusk"
+  ]
+ ],
+ "done": []
+}
