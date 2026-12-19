@@ -150,12 +150,43 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 
 ---
 
+## Time and money we put in (from Chol, 2026-12-19)
+
+**Time: 4 hours a day.** We use 6 days a week (24 hours) and keep **one full day a week for
+family only**: no filming, no posting, no editing. That's the sacred day off.
+If a Kamau game or a date night falls on a work day, the 4 hours move. They never squeeze the family.
+
+| Project | Hours a week | What Chol does in that time |
+|---|---|---|
+| @Big_Chocolate_Papi (Sacred #1) | 12 | Film 4 Reels + 1 carousel, approve captions, 30 min a day of replies and engagement |
+| Quiet Wealth (Sacred #2) | 6 | Review and approve 1 long video + its Shorts, record or approve the voice, thumbnails |
+| Chronicles of MotherLand | 3 | Review and approve 1 video every 2 weeks |
+| Backyard Orbiters | 2 | Episode 3 approvals until it's finished, then this time goes to Papi |
+| Rituals (Monday plan, weekly review) | 1 | Plan the week, read the scoreboard |
+| **Total** | **24** | |
+
+Claude does the rest: research, scripts, captions, edits through the pipeline, uploads, analysis.
+
+**Money: $200 a month for tools.** Rules:
+1. Tools are paid in order of the project roles: sacred projects first.
+2. Free tiers first. Claude checks the real current price and commercial-use terms before any sign-up.
+3. Nothing new is added unless something is cut or it pays for itself.
+4. Tool costs come out of content income **before** the Freedom Ladder. Business costs are paid
+   first, and they're usually tax-deductible (keep the receipts).
+5. Big one-off costs, like about 2,600 Runway credits for Backyard Orbiters Episode 3, may not
+   fit in one month. They get spread over months or wait for income.
+
+| Tool | What it's for | Cost a month |
+|---|---|---|
+| *(Chol to list current subscriptions)* | | $ TBD |
+| **Total** | | **≤ $200** |
+
 ## The year in four quarters
 
 ### Q1 (Jan–Mar): Launch and find our rhythm
 - Quiet Wealth and Chronicles go live (first video by Jan 10, per `docs/ROADMAP.md`).
-- Big_Chocolate_Papi: **4 Reels + 1 carousel a week** *(proposed; adjust to Chol's real hours)*.
-- Fill in publishing hours and tool budget.
+- Big_Chocolate_Papi: **4 Reels + 1 carousel a week** (fits Chol's 12 hours a week).
+- List current tool subscriptions so the $200 budget is tracked.
 - Put Kamau's sports schedule and a monthly date night on the family calendar before any content work.
 - Build **media kit v1** (one page: story, audience, numbers, past work, contact).
 - Finish Backyard Orbiters Episode 3.
@@ -202,7 +233,7 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 
 ## What Chol needs to give, and what Claude gives
 
-**Chol:** real hours per week, the tool budget, real family moments,
+**Chol:** 4 hours a day (6 days a week), $200 a month for tools, real family moments,
 your face and voice, final approval on everything, and the call on every brand deal.
 
 **Claude:** strategy, scripts, hooks, captions, carousels, b-roll and shot lists, video
