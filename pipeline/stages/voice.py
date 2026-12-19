@@ -38,7 +38,13 @@ class Voice:
     def __init__(self, ch: Channel, provider: str | None = None):
         v = ch.cfg["voice"]
         self.provider = provider or v["provider"]
-        if self.provider == "elevenlabs":
+        self.ext, self.free = "mp3", False
+        if self.provider == "kokoro":
+            k = {"voice": "am_michael", "speed": 1.0, "lang": "en-us", **(v.get("kokoro") or {})}
+            self.voice, self.model, self.settings = k["voice"], "kokoro-v1.0", {"speed": k["speed"],
+                                                                                 "lang": k["lang"]}
+            self.ext, self.free = "wav", True
+        elif self.provider == "elevenlabs":
             if v.get("voice_id") in (None, "TBD"):
                 raise SystemExit("No voice chosen yet: set voice.voice_id in channel.yaml "
                                  "(try: python -m pipeline voice-samples <channel> <voice_id> ...)")
@@ -52,25 +58,29 @@ class Voice:
         return hashlib.sha256(raw.encode()).hexdigest()[:16]
 
     def synth(self, text: str, prev: str = "", nxt: str = "") -> bytes:
+        if self.provider == "kokoro":
+            return tts.kokoro(text, self.voice, self.settings["speed"], self.settings["lang"])
         if self.provider == "elevenlabs":
             return tts.elevenlabs(text, self.voice, self.model, self.settings, prev, nxt)
         return tts.openai(text, self.voice, self.model, self.instructions)
 
 
 def render_beats(voice: Voice, texts: list[str], cache: Path) -> tuple[list[Path], int]:
-    """Voice each paragraph (or reuse its cached clip). Returns wav paths and chars billed."""
+    """Voice each paragraph (or reuse its cached clip). Returns wav paths and chars billed
+    (always 0 for a free voice)."""
     cache.mkdir(parents=True, exist_ok=True)
     wavs, billed = [], 0
     for i, text in enumerate(texts):
         k = voice.key(text)
         wav = cache / f"{k}.wav"
         if not wav.exists():
-            mp3 = cache / f"{k}.mp3"
+            raw = cache / f"{k}.raw.{voice.ext}"
             prev = texts[i - 1] if i else ""
             nxt = texts[i + 1] if i + 1 < len(texts) else ""
-            mp3.write_bytes(voice.synth(text, prev, nxt))
-            audio.to_wav(mp3, wav)
-            billed += len(text)
+            raw.write_bytes(voice.synth(text, prev, nxt))
+            audio.to_wav(raw, wav)   # same sample rate and format whichever voice made it
+            if not voice.free:
+                billed += len(text)
         wavs.append(wav)
     return wavs, billed
 
@@ -138,8 +148,10 @@ def run(channel: Channel, video_dir: Path, provider: str | None = None, **_):
     return {"duration": length, "chars_billed": total_billed, "shorts": len(shorts)}
 
 
-def samples(channel: Channel, voice_ids: list[str], text: str | None = None) -> list[Path]:
-    """Render the same passage in several voices so you can compare them by ear."""
+def samples(channel: Channel, voice_ids: list[str], text: str | None = None,
+            provider: str = "elevenlabs") -> list[Path]:
+    """Render the same passage in several voices so you can compare them by ear.
+    provider "kokoro" uses free Kokoro voices (e.g. am_michael, bm_george) instead."""
     text = text or (f"{channel.cfg.get('name')}. In 1324, a king left his capital with "
                     "sixty thousand people, and so much gold that a city's economy would feel it "
                     "for a decade. But the gold is not the strangest part of this story.")
@@ -147,6 +159,12 @@ def samples(channel: Channel, voice_ids: list[str], text: str | None = None) -> 
     out.mkdir(parents=True, exist_ok=True)
     made = []
     for vid in voice_ids:
+        if provider == "kokoro":
+            k = channel.cfg["voice"].get("kokoro") or {}
+            p = out / f"kokoro_{vid}.wav"
+            p.write_bytes(tts.kokoro(text, vid, k.get("speed", 1.0), k.get("lang", "en-us")))
+            made.append(p)
+            continue
         p = out / f"{vid}.mp3"
         p.write_bytes(tts.elevenlabs(text, vid, channel.cfg["voice"].get("model", "eleven_multilingual_v2"),
                                      channel.cfg["voice"].get("settings")))

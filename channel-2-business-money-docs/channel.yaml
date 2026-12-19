@@ -17,6 +17,7 @@ voice:
   model: eleven_multilingual_v2
   settings: {stability: 0.5, similarity_boost: 0.75, style: 0.0, use_speaker_boost: true}
   backup: {provider: openai, voice: ash}   # used only with --provider openai
+  kokoro: {voice: am_michael, speed: 1.0, lang: en-us}   # free voice: --provider kokoro, or set provider: kokoro
   pause_between_paragraphs: 0.35
   pause_between_sections: 0.8
 style:
