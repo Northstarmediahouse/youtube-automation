@@ -42,20 +42,31 @@ is pointed at it:
 
 **Household costs per month** (from Chol, 2026-12-19):
 
-| Rent | Internet | Phones | Gas, 2 cars | Car insurance | Groceries | Daycare | Entertainment | **Total** |
-|---|---|---|---|---|---|---|---|---|
-| $1,800 | $300 | $250 | $750 | $350 | $500 | $900 | $250 | **$5,100** |
-
-Not listed yet, so not counted: electricity, water, health insurance, savings, Kamau's sports fees, any loans.
+| Bill | Per month | Per year |
+|---|---|---|
+| Rent | $1,800 | $21,600 |
+| Internet | $300 | $3,600 |
+| Phones | $250 | $3,000 |
+| Gas, 2 cars | $750 | $9,000 |
+| Car insurance | $350 | $4,200 |
+| Groceries | $500 | $6,000 |
+| Daycare | $900 | $10,800 |
+| Entertainment | $250 | $3,000 |
+| Electricity | $250 | $3,000 |
+| Water | $175 | $2,100 |
+| Health insurance | $425 | $5,100 |
+| Kamau's sports fees | $83 | $1,000 |
+| **Bills subtotal** | **$6,033** | **$72,400** |
+| Savings | $2,500 | $30,000 |
+| **Household total** | **$8,533** | **$102,400** |
 
 **Freedom Hours** = the hours a week Chol takes back for goals 1 and 4.
 
 | | Per month | Per year |
 |---|---|---|
-| Household costs | $5,100 | $61,200 |
+| Household (bills + savings) | $8,533 | $102,400 |
 | Freedom List | $5,542 | $66,500 |
-| **Freedom Number (known so far)** | **$10,642** | **$127,700** |
-| Plus: bills not listed yet | TBD | TBD |
+| **Freedom Number** | **$14,075** | **$168,900** |
 | Current monthly content income (Dec 2026) | $0 | $0 |
 
 **Taxes:** content income is self-employment income, taxed before we can spend it. A common rule
@@ -69,9 +80,11 @@ comes in. So to *spend* the Freedom Number, the projects need to *earn* more tha
 | 1 | $1,500 | 20 date nights a year 🎉 |
 | 2 | +$1,667 ($3,167 in total) | 4 Cypress family visits a year |
 | 3 | +$2,375 ($5,542 in total) | 15 weekend trips a year and $500 a month for activities: **the full Freedom List** |
-| 4 | +$5,100 ($10,642 in total) | All household costs: **full financial freedom** |
+| 4 | +$6,033 ($11,575 in total) | All household bills: **the job becomes a choice** |
+| 5 | +$2,500 ($14,075 in total) | $2,500 a month into savings: **full financial freedom** |
 
 Rungs 1–3 are the extras the family wants. Rung 4 means the job becomes a choice.
+Rung 5 builds wealth: savings that keep the family safe if income dips.
 Each rung must hold for 3 months in a row before it counts as climbed.
 
 **Two kinds of wins in 2027:**
@@ -142,7 +155,7 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 ### Q1 (Jan–Mar): Launch and find our rhythm
 - Quiet Wealth and Chronicles go live (first video by Jan 10, per `docs/ROADMAP.md`).
 - Big_Chocolate_Papi: **4 Reels + 1 carousel a week** *(proposed; adjust to Chol's real hours)*.
-- Add the bills not listed yet, publishing hours and tool budget.
+- Fill in publishing hours and tool budget.
 - Put Kamau's sports schedule and a monthly date night on the family calendar before any content work.
 - Build **media kit v1** (one page: story, audience, numbers, past work, contact).
 - Finish Backyard Orbiters Episode 3.
@@ -189,7 +202,7 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 
 ## What Chol needs to give, and what Claude gives
 
-**Chol:** the bills not listed yet, real hours per week, the tool budget, real family moments,
+**Chol:** real hours per week, the tool budget, real family moments,
 your face and voice, final approval on everything, and the call on every brand deal.
 
 **Claude:** strategy, scripts, hooks, captions, carousels, b-roll and shot lists, video
