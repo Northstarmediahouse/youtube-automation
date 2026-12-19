@@ -31,14 +31,14 @@ is pointed at it:
 | # | Freedom goal | Needs | How often | Cost per time | Per year | **Per month** |
 |---|---|---|---|---|---|---|
 | 1 | Be more available to the family, more each month | Time | Every month | – | – | (hours, not dollars) |
-| 2 | More money for family activities | Money | – | $ TBD | $ TBD | **$ TBD** |
+| 2 | More money for family activities | Money | Monthly | $500 | $6,000 | **$500** |
 | 3 | Weekend trips to California, Arizona or Utah | Time + money | 15 a year | $1,500 | $22,500 | **$1,875** |
 | 4 | Attend more of Kamau's sporting events | Time | Every game we can | – | – | (hours, not dollars) |
 | 5 | Date nights with my wife (dinner $300, drinks $150, show or concert $450) | Time + money | 20 a year | $900 | $18,000 | **$1,500** |
 | 6 | Cypress, TX family visits (flights for 5 $1,500, food $1,000, activities $1,000, shopping and gifts $1,500) | Time + money | 4 a year | $5,000 | $20,000 | **$1,667** |
-| | **Freedom List total** | | | | **$60,500 + #2** | **$5,042 + #2** |
+| | **Freedom List total** | | | | **$66,500** | **$5,542** |
 
-*Figures from Chol, 2026-12-19. The activities budget (#2) is still to fill in.*
+*Figures from Chol, 2026-12-19.*
 
 **Household costs per month** (from Chol, 2026-12-19):
 
@@ -53,9 +53,9 @@ Not listed yet, so not counted: electricity, water, health insurance, savings, K
 | | Per month | Per year |
 |---|---|---|
 | Household costs | $5,100 | $61,200 |
-| Freedom List (known so far) | $5,042 | $60,500 |
-| **Freedom Number (known so far)** | **$10,142** | **$121,700** |
-| Plus: activities budget (#2), missing bills | TBD | TBD |
+| Freedom List | $5,542 | $66,500 |
+| **Freedom Number (known so far)** | **$10,642** | **$127,700** |
+| Plus: bills not listed yet | TBD | TBD |
 | Current monthly content income (Dec 2026) | $0 | $0 |
 
 **Taxes:** content income is self-employment income, taxed before we can spend it. A common rule
@@ -68,8 +68,8 @@ comes in. So to *spend* the Freedom Number, the projects need to *earn* more tha
 |---|---|---|
 | 1 | $1,500 | 20 date nights a year 🎉 |
 | 2 | +$1,667 ($3,167 in total) | 4 Cypress family visits a year |
-| 3 | +$1,875 ($5,042 in total) | 15 weekend trips a year: **the full Freedom List** |
-| 4 | +$5,100 ($10,142 in total) | All household costs: **full financial freedom** |
+| 3 | +$2,375 ($5,542 in total) | 15 weekend trips a year and $500 a month for activities: **the full Freedom List** |
+| 4 | +$5,100 ($10,642 in total) | All household costs: **full financial freedom** |
 
 Rungs 1–3 are the extras the family wants. Rung 4 means the job becomes a choice.
 Each rung must hold for 3 months in a row before it counts as climbed.
@@ -142,7 +142,7 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 ### Q1 (Jan–Mar): Launch and find our rhythm
 - Quiet Wealth and Chronicles go live (first video by Jan 10, per `docs/ROADMAP.md`).
 - Big_Chocolate_Papi: **4 Reels + 1 carousel a week** *(proposed; adjust to Chol's real hours)*.
-- Add the missing costs (activities budget, unlisted bills), publishing hours and tool budget.
+- Add the bills not listed yet, publishing hours and tool budget.
 - Put Kamau's sports schedule and a monthly date night on the family calendar before any content work.
 - Build **media kit v1** (one page: story, audience, numbers, past work, contact).
 - Finish Backyard Orbiters Episode 3.
@@ -189,7 +189,7 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 
 ## What Chol needs to give, and what Claude gives
 
-**Chol:** the missing costs (activities, unlisted bills), real hours per week, the tool budget, real family moments,
+**Chol:** the bills not listed yet, real hours per week, the tool budget, real family moments,
 your face and voice, final approval on everything, and the call on every brand deal.
 
 **Claude:** strategy, scripts, hooks, captions, carousels, b-roll and shot lists, video
