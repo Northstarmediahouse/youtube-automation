@@ -88,6 +88,26 @@ def _fit(text: str, size: int, width: int) -> tuple[str, int]:
     return text, size
 
 
+def with_backdrops(shots: list[dict]) -> list[dict]:
+    """Title cards show their words over the nearest still picture (the one before, else the
+    one after), darkened and softened, instead of over a plain dark card."""
+    def still(s):
+        a = s.get("asset") or {}
+        return a.get("file") if a.get("media_type") == "image" else None
+    out = []
+    for i, s in enumerate(shots):
+        if s["kind"] == "text" and not (s.get("asset") or {}).get("file"):
+            near = [j for j in sorted(range(len(shots)), key=lambda j: (abs(j - i), j > i))
+                    if j != i and still(shots[j])]
+            # a painted or photographed scene within three shots beats a map (maps blur to beige)
+            scene = [j for j in near if shots[j]["kind"] != "map" and abs(j - i) <= 3]
+            file = still(shots[(scene or near)[0]]) if near else None
+            if file:
+                s = {**s, "backdrop": file}
+        out.append(s)
+    return out
+
+
 def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, out: Path) -> Path:
     a = shot.get("asset") or {}
     kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
@@ -97,7 +117,8 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     if a.get("file") and (assets / a["file"]).exists():
         st = (assets / a["file"]).stat()
         src_stamp = [st.st_size, int(st.st_mtime)]
-    key = hashlib.sha256(json.dumps(["v2", kind, a.get("file"), src_stamp, caption, n_frames, idx % 4, sty.w, sty.h,
+    backdrop = shot.get("backdrop") if kind == "text" else None
+    key = hashlib.sha256(json.dumps(["v2", kind, a.get("file"), src_stamp, backdrop, caption, n_frames, idx % 4, sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
@@ -115,6 +136,14 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         if words:
             vf = _drawtext(txt, sty.title_font, size,
                            sty.accent, "(h-text_h)/2", box=False, fade=False) + "," + vf
+        if backdrop and (assets / backdrop).exists():
+            if words:
+                vf = vf.replace("text_align=C", "text_align=C:shadowcolor=black@0.7:shadowx=4:shadowy=4", 1)
+            vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                  f"boxblur=12:2,eq=brightness=-0.30:saturation=0.8,setsar=1," + vf)
+            audio.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS),
+                       "-i", str(assets / backdrop), "-vf", vf, *enc])
+            return seg
         audio.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
                    f"color=c={sty.bg}:s={W}x{H}:r={FPS}", "-vf", vf, *enc])
         return seg
@@ -145,6 +174,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
 def render_track(shots: list[dict], total: float, sty: Style, assets: Path, work: Path) -> Path:
     work.mkdir(parents=True, exist_ok=True)
+    shots = with_backdrops(shots)
     spans = frame_spans(shots, total)
     workers = max(1, (os.cpu_count() or 2) // 2)
     with ThreadPoolExecutor(workers) as pool:
