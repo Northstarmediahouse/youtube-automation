@@ -232,8 +232,12 @@ def write_clips_todo(clips: Path, long_shots: list[dict], shorts: list[list[dict
            "1. Use the prompt, length and shape shown. The clip's own sound is removed at assembly.",
            "2. Save it in this folder with the exact file name shown.",
            f"3. Add a row to clips.csv: file, tool ({tool}), plan, commercial_use, made_on (YYYY-MM-DD), prompt.",
-           "   Write commercial_use = yes only after checking that the tool's terms allow",
-           "   commercial use (monetised YouTube) on your plan.",
+           *([f"   Terms: {ct['commercial_terms']} allow commercial use (monetised YouTube)."]
+             if ct.get("commercial_terms") else
+             ["   Check that the tool's terms allow commercial use (monetised YouTube) on your plan."]),
+           "   Then watch the clip, and write commercial_use = yes only if it does not look like a",
+           "   real person, show a logo or brand, or copy someone else's work. The video's",
+           "   altered or synthetic content label is turned on at upload.",
            "4. Run the visuals stage again. Shots without a clip keep their current picture.", ""]
     if problems:
         out += ["## Clips not used yet", ""] + [f"- {p}" for p in problems] + [""]

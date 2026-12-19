@@ -27,7 +27,10 @@ style:
   ai_image_model: gpt-image-1
   # AI video clips: made with HappyWan in vidIQ (no API, so made outside the pipeline).
   # credits_per_10s is the vidIQ quote at 720p in December 2026; check vidiq for today's price.
-  ai_clip: {tool: HappyWan, service: vidIQ, model: happywan, resolution: 720p, credits_per_10s: 140}
+  # Plan: Boost for 2 channels (2,500 credits a month). Commercial use: vidIQ Terms of Service section 14 (in effect since 2026-10-19): clips may be used for personal or commercial purposes on any plan, no credit to vidIQ needed, and they stay usable after cancelling.
+  # Checked 2026-12-19. Each clip still needs a look before commercial_use = yes (see CLIPS_TODO.md).
+  ai_clip: {tool: HappyWan, service: vidIQ, model: happywan, resolution: 720p, credits_per_10s: 140,
+            plan: Boost, commercial_terms: "vidIQ ToS s.14, any plan (checked 2026-12-19)"}
   captions: {font: Inter, font_file: Inter-Bold.otf, max_words_per_line: 6}
   title_font_file: Inter-Bold.otf   # big on-screen numbers and text cards
   colors: {background: "#0D0D0C", accent: "#E5B969", text: "#FFFFFF"}

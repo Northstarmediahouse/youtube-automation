@@ -6,8 +6,10 @@ Claude can make them for you through vidIQ, or you can make them yourself. For e
 1. Use the prompt, length and shape shown. The clip's own sound is removed at assembly.
 2. Save it in this folder with the exact file name shown.
 3. Add a row to clips.csv: file, tool (HappyWan), plan, commercial_use, made_on (YYYY-MM-DD), prompt.
-   Write commercial_use = yes only after checking that the tool's terms allow
-   commercial use (monetised YouTube) on your plan.
+   Terms: vidIQ ToS s.14, any plan (checked 2026-12-19) allow commercial use (monetised YouTube).
+   Then watch the clip, and write commercial_use = yes only if it does not look like a
+   real person, show a logo or brand, or copy someone else's work. The video's
+   altered or synthetic content label is turned on at upload.
 4. Run the visuals stage again. Shots without a clip keep their current picture.
 
 Clips in use: 2

@@ -52,7 +52,8 @@ make them through vidIQ, or you can make them in vidIQ yourself. After the visua
 `videos/NNN-*/clips/CLIPS_TODO.md`: it lists the shots worth a clip, the exact file name, the
 length and shape (16:9, or 9:16 for Shorts), a prompt, and a rough credit cost. Save the clip in
 that `clips/` folder, add its row to `clips/clips.csv` (tool, plan, date, prompt, and
-`commercial_use = yes` once you have checked vidIQ's terms allow monetised use on your plan),
+`commercial_use = yes` once you have watched the clip and it shows no real person, logo or
+someone else's work; vidIQ's Terms of Service, section 14, allow commercial use on any plan),
 then run the visuals stage again. A clip without a complete row is not used. The clip's own sound
 is removed at assembly. Clips are logged in `licences.csv` and turn on the AI-content disclosure
 at upload. Scripts ask for a clip with `> VISUAL: clip | prompt` (at most about 3 per video);
