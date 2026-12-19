@@ -24,24 +24,54 @@ we'll rebuild this plan around it.)*
 
 ### 1. Objectification: give the goal a shape we can see
 
-A sacred thing is concrete. "Financial freedom" becomes a number:
+A sacred thing is concrete. Chol defined freedom (2026-12-19) not as a bank balance but as
+**time and money for the family**. This is the Freedom List, and every dollar the projects earn
+is pointed at it:
+
+| # | Freedom goal | Needs time | Needs money | Monthly cost (Chol to fill in) |
+|---|---|---|---|---|
+| 1 | Be more available to the family, more each month | ✅ | | (no cost: measured in hours freed up) |
+| 2 | More money for family activities | | ✅ | $ TBD |
+| 3 | Short weekend trips to California, Arizona or Utah | ✅ | ✅ | $ TBD per trip ÷ months between trips |
+| 4 | Attend more of Kamau's sporting events | ✅ | | (no cost: put the schedule on the calendar) |
+| 5 | Take my wife out on more dates | ✅ | ✅ | $ TBD per date × dates a month |
+| 6 | Visit my parents and sisters in Cypress, TX with my wife and kids | ✅ | ✅ | $ TBD per trip ÷ months between trips |
+
+**Freedom Number** = the family's monthly costs + the monthly cost of goals 2, 3, 5 and 6.
+**Freedom Hours** = the hours a week Chol takes back for goals 1 and 4.
 
 | | Amount |
 |---|---|
-| **Freedom Number**: the family's monthly costs (home, food, bills, kids, savings) | **$ TBD: Chol to fill in** |
-| Content income needed per month to cover it | = Freedom Number |
+| Family's base monthly costs (home, food, bills, kids, savings) | $ TBD |
+| Freedom List costs per month (goals 2, 3, 5, 6) | $ TBD |
+| **Freedom Number** | **$ TBD** |
 | Current monthly content income (Dec 2026) | $0 |
 
-Freedom = content and business income that covers the Freedom Number every month, for 6 months
-in a row. We track the gap monthly in the scoreboard below. 2027's aim is to close as much of
-the gap as possible and prove which income streams work.
+**Two kinds of wins in 2027:**
+- **Money wins:** each new income stream pays for one Freedom List goal, in order. For example,
+  the first steady $X a month pays for date nights, the next pays for the Cypress trips, and so on.
+  Seeing a real goal funded keeps the work sacred.
+- **Time wins:** the work must *give* family time, not take it. Claude automates everything that
+  can be automated (scripts, captions, edits, uploads, analysis) so Chol's hours go to the
+  camera, the family and approvals.
+
+Full freedom = content and business income that covers the Freedom Number every month, for
+6 months in a row. We track the gap monthly in the scoreboard below.
+
+**Family time is sacred too:**
+- Kamau's games, date nights and family trips go on the calendar **first**. Content work fits
+  around them, never the other way round.
+- Not every family moment becomes content. Chol decides what is shared, and the kids' faces
+  are shown only with Chol's OK.
+- Trips can *also* feed the brand (travel, family and road-trip content draws brand deals),
+  but only when it doesn't take away from the trip itself.
 
 ### 2. Commitment: what we give up for it
 
 A sacred thing is protected. That means **saying no**. Five projects at once split our time
 and money five ways. In 2027 each project gets a role:
 
-| Project | Money path | 2027 role (proposed: **Chol decides**) | Why |
+| Project | Money path | 2027 role (**agreed by Chol, 2026-12-19**) | Why |
 |---|---|---|---|
 | **@Big_Chocolate_Papi** | Brand deals, sponsorships, affiliate links, later YouTube | **SACRED #1: daily focus** | Family and dad content is one of the most sponsor-friendly niches: brands pay for trust, and trust comes from a real face and a real family. It can't be copied by AI channels and doesn't risk YouTube's automated-content rules. |
 | **Quiet Wealth** | YouTube ads (business and money topics pay some of the highest ad rates), finance-app sponsors, affiliate links | **SACRED #2: steady weekly output** | Pipeline is built and 11 videos are drafted. High value per view. |
@@ -84,7 +114,8 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 ### Q1 (Jan–Mar): Launch and find our rhythm
 - Quiet Wealth and Chronicles go live (first video by Jan 10, per `docs/ROADMAP.md`).
 - Big_Chocolate_Papi: **4 Reels + 1 carousel a week** *(proposed; adjust to Chol's real hours)*.
-- Fill in the Freedom Number, publishing hours and tool budget.
+- Put rough costs on the Freedom List, fill in the Freedom Number, publishing hours and tool budget.
+- Put Kamau's sports schedule and a monthly date night on the family calendar before any content work.
 - Build **media kit v1** (one page: story, audience, numbers, past work, contact).
 - Finish Backyard Orbiters Episode 3.
 - Outcome targets are set **after 30 days of real data**, not guessed now.
@@ -122,15 +153,15 @@ We tell it on purpose. It goes in the media kit, the bio and the "Dad to the Wor
 
 ## The Scoreboard (update every Sunday)
 
-| Week | Posts out | Best post (views / saves / shares) | New followers (IG / QW / CoM) | Brand contacts | Income this week | Freedom gap |
+| Week | Posts out | Best post (views / saves / shares) | New followers (IG / QW / CoM) | Brand contacts | Income this week | Family hours (games, dates, trips) | Freedom gap |
 |---|---|---|---|---|---|---|
-| 2027-W01 | | | | | | |
+| 2027-W01 | | | | | | | |
 
 ---
 
 ## What Chol needs to give, and what Claude gives
 
-**Chol:** the Freedom Number, real hours per week, the tool budget, real family moments,
+**Chol:** rough costs for the Freedom List, real hours per week, the tool budget, real family moments,
 your face and voice, final approval on everything, and the call on every brand deal.
 
 **Claude:** strategy, scripts, hooks, captions, carousels, b-roll and shot lists, video
