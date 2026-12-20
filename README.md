@@ -39,11 +39,27 @@ See `docs/COMPLIANCE.md` for the reason.
 |---|---|---|
 | research | Topic mining, outliers, titles + hooks | ANTHROPIC, YOUTUBE |
 | script | Retention-structured script + sources | ANTHROPIC |
-| voice | Locked ElevenLabs voice per channel | ELEVENLABS (OPENAI backup) |
+| voice | Locked voice per channel: ElevenLabs, or free Kokoro on your computer | ELEVENLABS (OPENAI backup; Kokoro: none) |
 | visuals | Wikimedia Commons / Pexels / AI images / HappyWan clips + licence log | PEXELS, OPENAI |
 | assemble | FFmpeg: motion, music ducking, captions, -14 LUFS, Shorts | - |
 | thumbnail | AI art + text overlay | OPENAI (text: ANTHROPIC or FreeLLMAPI) |
 | upload | Metadata, chapters, schedule, AI-content disclosure | OAuth client (text: ANTHROPIC or FreeLLMAPI) |
+
+## Free voice (Kokoro)
+Kokoro is an open-source voice (model Apache 2.0, engine MIT; allowed for monetised videos) that
+runs on your own computer: no key, no GPU, nothing billed. It speaks at about real time on an
+ordinary computer, so a 10-minute video takes roughly 10 minutes to voice.
+
+1. Install the engine: `pip install kokoro-onnx`
+2. Download the voice model once (about 120 MB): `python -m pipeline kokoro-setup`
+3. List the voices: `python -m pipeline voices --provider kokoro`
+4. Compare by ear: `python -m pipeline voice-samples business-money-docs am_michael am_adam bm_george --provider kokoro`
+   (files land in the channel's `brand/voice_samples/`)
+5. Voice one video with it: `python -m pipeline voice business-money-docs 001 --provider kokoro`
+
+Each channel's starting Kokoro voice is under `voice.kokoro` in its `channel.yaml`. To make Kokoro
+the channel's normal voice, set `voice.provider: kokoro`. One voice per video: providers are never
+mixed. Once a channel has launched, keep its voice: listeners know it.
 
 ## AI clips (HappyWan in vidIQ)
 AI video clips for both channels are made with HappyWan in vidIQ (set in each channel's

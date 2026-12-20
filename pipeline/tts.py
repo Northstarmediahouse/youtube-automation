@@ -1,5 +1,11 @@
-"""Text-to-speech providers. ElevenLabs is the main voice; OpenAI is the backup."""
+"""Text-to-speech providers. ElevenLabs is the main voice; OpenAI is the backup;
+Kokoro is the free one (open source, runs on your own computer, no key, no GPU needed)."""
 from __future__ import annotations
+
+import io
+import os
+import wave
+from pathlib import Path
 
 import requests
 
@@ -59,3 +65,78 @@ def list_elevenlabs_voices() -> list[dict]:
     return [{"voice_id": v["voice_id"], "name": v["name"],
              "labels": v.get("labels", {}), "preview_url": v.get("preview_url")}
             for v in r.json().get("voices", [])]
+
+
+# --- Kokoro: free, open-source voice (model Apache 2.0, kokoro-onnx MIT) ------------------
+KOKORO_RELEASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0"
+KOKORO_MODELS = ("kokoro-v1.0.int8.onnx", "kokoro-v1.0.onnx")   # small (~90 MB) first, then full
+KOKORO_VOICES = "voices-v1.0.bin"
+_kokoro = None
+
+
+def kokoro_dir() -> Path:
+    return Path(os.environ.get("KOKORO_MODEL_DIR") or Path.home() / ".cache" / "kokoro")
+
+
+def kokoro_files() -> tuple[Path, Path] | None:
+    """(model, voices) if downloaded, else None."""
+    d = kokoro_dir()
+    voices = d / KOKORO_VOICES
+    for name in KOKORO_MODELS:
+        if (d / name).exists() and voices.exists():
+            return d / name, voices
+    return None
+
+
+def kokoro_download() -> list[Path]:
+    """Fetch the small model and the voices file (about 120 MB, once)."""
+    d = kokoro_dir()
+    d.mkdir(parents=True, exist_ok=True)
+    got = []
+    for name in (KOKORO_MODELS[0], KOKORO_VOICES):
+        dst = d / name
+        if not dst.exists():
+            with requests.get(f"{KOKORO_RELEASE}/{name}", stream=True, timeout=60) as r:
+                if not r.ok:
+                    raise TTSError(f"Kokoro download failed ({r.status_code}) for {name}")
+                tmp = dst.with_suffix(dst.suffix + ".part")
+                with open(tmp, "wb") as f:
+                    for chunk in r.iter_content(1 << 20):
+                        f.write(chunk)
+                tmp.rename(dst)
+        got.append(dst)
+    return got
+
+
+def _kokoro_engine():
+    global _kokoro
+    if _kokoro is None:
+        try:
+            from kokoro_onnx import Kokoro
+        except ImportError:
+            raise TTSError("Kokoro isn't installed. Run: pip install kokoro-onnx") from None
+        files = kokoro_files()
+        if not files:
+            raise TTSError("Kokoro model not downloaded yet. Run: python -m pipeline kokoro-setup")
+        _kokoro = Kokoro(str(files[0]), str(files[1]))
+    return _kokoro
+
+
+def kokoro_voices() -> list[str]:
+    return sorted(_kokoro_engine().get_voices())
+
+
+def kokoro(text: str, voice: str = "am_michael", speed: float = 1.0, lang: str = "en-us") -> bytes:
+    """Speak text with Kokoro on this computer. Returns WAV bytes. Free: nothing is billed."""
+    engine = _kokoro_engine()
+    if voice not in engine.get_voices():
+        raise TTSError(f"Unknown Kokoro voice '{voice}'. Try: python -m pipeline voices --provider kokoro")
+    samples, rate = engine.create(text, voice=voice, speed=speed, lang=lang)
+    pcm = (samples.clip(-1, 1) * 32767).astype("<i2").tobytes()
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(pcm)
+    return buf.getvalue()
