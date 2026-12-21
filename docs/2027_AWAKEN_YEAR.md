@@ -178,20 +178,20 @@ Claude does the rest: research, scripts, captions, edits through the pipeline, u
 
 | Tool | What it's for | Cost a month | Review (2026-12-21) |
 |---|---|---|---|
-| Claude | Partner: strategy, scripts, code, the pipeline | $ TBD | Keep: the core of the work |
+| Claude | Partner: strategy, scripts, code, the pipeline | $20 | Keep: the core of the work |
 | vidIQ | Research, keywords, analytics, title and thumbnail scoring, thumbnails | $39 | Keep. Use only for what it alone does (no voices or AI video in vidIQ) |
 | Runway | AI video for Backyard Orbiters | $35 | ~4,900 credits already banked cover Episode 3. Check which workspace the $35 plan is on; downgrade or pause after Episode 3 |
 | ElevenLabs | Voices | $22 | Both channels now narrate with free Kokoro. Cancel unless it's needed elsewhere |
 | Kokoro | Narration for Quiet Wealth and Chronicles | $0 | Free, open source |
-| **Total now** | | **$96 + Claude** | |
-| **After cutting ElevenLabs** | | **$74 + Claude** | Saves $264 a year |
+| **Total now** | | **$116** | $84 under budget |
+| **After cutting ElevenLabs** | | **$94** | Saves $264 a year; $106 left for growth tools when needed |
 
 ## The year in four quarters
 
 ### Q1 (Jan–Mar): Launch and find our rhythm
 - Quiet Wealth and Chronicles go live (first video by Jan 10, per `docs/ROADMAP.md`).
 - Big_Chocolate_Papi: **4 Reels + 1 carousel a week** (fits Chol's 12 hours a week).
-- Add Claude's monthly price to the tool table; decide on ElevenLabs and Runway after Episode 3.
+- Decide on ElevenLabs now and on Runway after Episode 3.
 - Put Kamau's sports schedule and a monthly date night on the family calendar before any content work.
 - Build **media kit v1** (one page: story, audience, numbers, past work, contact).
 - Finish Backyard Orbiters Episode 3.
