@@ -1,5 +1,5 @@
 topic: LEGO's 2003-2004 crisis and turnaround under Jorgen Vig Knudstorp
-status: scripted
+status: voiced
 created: '2026-12-11'
 title: How LEGO Came Back From the Edge of Bankruptcy
 title_options:
@@ -20,7 +20,7 @@ sources:
 - https://en.wikipedia.org/wiki/Galidor
 - https://en.wikipedia.org/wiki/Lego_Mindstorms
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: owner
 angle: The toy company that nearly drowned in its own ideas, and saved itself by doing
   less
 pillar: comeback_stories
@@ -138,3 +138,5 @@ cards:
   video: business-money-docs 9
   teaser: Marvel's comeback
   from: '2027-01-26'
+duration_seconds: 574.2
+voice_provider: kokoro

@@ -1,5 +1,5 @@
 topic: Nokia's fall from world's largest phone maker after the iPhone and Android
-status: scripted
+status: voiced
 created: '2026-12-11'
 title: How Nokia Lost the Phone Market It Owned
 title_options:
@@ -22,7 +22,7 @@ sources:
 - https://en.wikipedia.org/wiki/Nokia_N95
 - https://en.wikipedia.org/wiki/Ovi_(Nokia)
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: owner
 angle: They saw the smartphone coming. Here's why seeing it wasn't enough
 pillar: company_collapses
 idea:
@@ -142,3 +142,5 @@ cards:
   video: business-money-docs 6
   teaser: Kodak made the same mistake
   from: '2027-01-19'
+duration_seconds: 595.9
+voice_provider: kokoro
