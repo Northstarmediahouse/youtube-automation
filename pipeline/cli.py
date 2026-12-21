@@ -7,7 +7,7 @@
   research <channel> [--count N] [--no-youtube]   find outliers, rank new ideas
   pick <channel> <n> [<n> ...]   turn ideas from the latest research into video folders
   script <channel> <NNN> [--minutes M] [--no-factcheck] [--force]   write + fact-check a script
-  voice <channel> <NNN> [--provider openai]   voice the approved script.md
+  voice <channel> <NNN> [--provider openai|kokoro]   voice the approved script.md (kokoro: free)
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
   thumbnail <channel> <NNN> [--text "..." x3] [--from-video] [--draft]   3 thumbnail versions (A/B/C)
@@ -18,8 +18,9 @@
   youtube-login <channel> [--no-browser]   sign in to the channel (run on your own computer)
   calendar [--create <channel>|all]   30-day plan: progress + deadlines, writes docs/CALENDAR.md;
                                  --create makes video folders (with publish dates) from the plan
-  voices                         list ElevenLabs voices on your account
-  voice-samples <channel> <voice_id> [...]    same passage in each voice, to compare
+  voices [--provider kokoro]     list ElevenLabs voices on your account (or the free Kokoro voices)
+  voice-samples <channel> <voice_id> [...] [--provider kokoro]   same passage in each voice, to compare
+  kokoro-setup                   download the free Kokoro voice model (~120 MB, once)
 """
 from __future__ import annotations
 
@@ -45,6 +46,18 @@ def cmd_doctor(_):
     except ImportError:
         ok = False
         print("  MISSING faster-whisper (pip install -r requirements.txt)")
+
+    from . import tts
+    try:
+        import kokoro_onnx  # noqa: F401
+        k_inst = True
+    except ImportError:
+        k_inst = False
+    if k_inst and tts.kokoro_files():
+        print("  OK  Kokoro (free voice)")
+    else:
+        need = "pip install kokoro-onnx, then " if not k_inst else ""
+        print(f"  --  Kokoro (free voice): optional. {need}python -m pipeline kokoro-setup")
 
     print("API keys")
     for key, stages in REQUIRED_KEYS.items():
@@ -74,7 +87,7 @@ def cmd_doctor(_):
     print("Channels")
     for ch in all_channels():
         missing = [k for k in ("name", "handle") if ch.cfg.get(k) in (None, "TBD")]
-        if ch.cfg["voice"].get("voice_id") in (None, "TBD"):
+        if ch.cfg["voice"]["provider"] == "elevenlabs" and ch.cfg["voice"].get("voice_id") in (None, "TBD"):
             missing.append("voice_id")
         n = len(video.list_videos(ch))
         status = "ready" if not missing else "TBD: " + ", ".join(missing)
@@ -149,12 +162,22 @@ def cmd_voice(a):
         r = voice.run(ch, d, provider=a.provider)
     except (TTSError, RuntimeError) as e:
         raise SystemExit(f"Voice failed: {e}")
+    cost = ("free voice: nothing billed" if (a.provider or ch.cfg["voice"]["provider"]) == "kokoro"
+            else f"{r['chars_billed']:,} new characters billed")
     print(f"Voiced {d.name}: {r['duration'] / 60:.1f} min + {r['shorts']} Shorts "
-          f"({r['chars_billed']:,} new characters billed; unchanged paragraphs reused)")
+          f"({cost}; unchanged paragraphs reused)")
 
 
 def cmd_voices(a):
     from . import tts
+    if a.provider == "kokoro":
+        try:
+            names = tts.kokoro_voices()
+        except tts.TTSError as e:
+            raise SystemExit(str(e))
+        print("Free Kokoro voices. a/b = American/British, f/m = female/male (e.g. am_michael):")
+        print("  " + "  ".join(n for n in names if n[:2] in ("af", "am", "bf", "bm")))
+        return
     for v in tts.list_elevenlabs_voices():
         labels = ", ".join(f"{k}: {x}" for k, x in v["labels"].items())
         print(f"{v['voice_id']}  {v['name']:<24} {labels}")
@@ -162,8 +185,26 @@ def cmd_voices(a):
 
 def cmd_voice_samples(a):
     from .stages import voice
-    for p in voice.samples(load_channel(a.channel), a.voice_ids):
+    from .tts import TTSError
+    try:
+        made = voice.samples(load_channel(a.channel), a.voice_ids, provider=a.provider)
+    except TTSError as e:
+        raise SystemExit(str(e))
+    for p in made:
         print(f"Saved {p}")
+
+
+def cmd_kokoro_setup(_):
+    from . import tts
+    print(f"Downloading the Kokoro voice model to {tts.kokoro_dir()} (about 120 MB, once)...")
+    for f in tts.kokoro_download():
+        print(f"  OK  {f.name}")
+    try:
+        import kokoro_onnx  # noqa: F401
+    except ImportError:
+        print("Now install the engine: pip install kokoro-onnx")
+        return
+    print("Ready. Try: python -m pipeline voices --provider kokoro")
 
 
 def cmd_visuals(a):
@@ -292,10 +333,13 @@ def main():
     sc.add_argument("--force", action="store_true", help="rewrite an approved script (clears approval)")
     sc.set_defaults(fn=cmd_script)
     vo = sub.add_parser("voice"); vo.add_argument("channel"); vo.add_argument("number")
-    vo.add_argument("--provider", choices=["elevenlabs", "openai"],
+    vo.add_argument("--provider", choices=["elevenlabs", "openai", "kokoro"],
                     help="override the channel voice (whole video only; never mixed)")
     vo.set_defaults(fn=cmd_voice)
-    sub.add_parser("voices").set_defaults(fn=cmd_voices)
+    vl = sub.add_parser("voices"); vl.add_argument("--provider", choices=["elevenlabs", "kokoro"],
+                                                    default="elevenlabs")
+    vl.set_defaults(fn=cmd_voices)
+    sub.add_parser("kokoro-setup").set_defaults(fn=cmd_kokoro_setup)
     sub.add_parser("endscreens").set_defaults(fn=cmd_endscreens)
     th = sub.add_parser("thumbnail"); th.add_argument("channel"); th.add_argument("number")
     th.add_argument("--text", action="append", help="your own thumbnail text (repeat up to 3 times)")
@@ -308,6 +352,7 @@ def main():
     vi = sub.add_parser("visuals"); vi.add_argument("channel"); vi.add_argument("number")
     vi.set_defaults(fn=cmd_visuals)
     vs = sub.add_parser("voice-samples"); vs.add_argument("channel"); vs.add_argument("voice_ids", nargs="+")
+    vs.add_argument("--provider", choices=["elevenlabs", "kokoro"], default="elevenlabs")
     vs.set_defaults(fn=cmd_voice_samples)
     up = sub.add_parser("upload"); up.add_argument("channel"); up.add_argument("number")
     up.add_argument("--at", help="publish time, UTC: 2027-01-05 (channel's usual time) or '2027-01-05 17:00'")

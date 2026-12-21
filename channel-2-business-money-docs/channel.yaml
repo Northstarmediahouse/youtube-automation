@@ -12,11 +12,12 @@ format:
 audience: Men and women 22-45 in US/UK/CA who want to build wealth
 pillars: [company_collapses, comeback_stories, wild_deals, billionaire_origins, scams_and_bubbles, diaspora_money]
 voice:
-  provider: elevenlabs
-  voice_id: TBD      # locked on Dec 14; never change after launch
+  provider: kokoro   # free voice, chosen by Chol 2026-12-20 (am_michael); never change after launch
+  voice_id: TBD      # ElevenLabs voice, only if the channel ever switches back (before launch only)
   model: eleven_multilingual_v2
   settings: {stability: 0.5, similarity_boost: 0.75, style: 0.0, use_speaker_boost: true}
   backup: {provider: openai, voice: ash}   # used only with --provider openai
+  kokoro: {voice: am_michael, speed: 1.0, lang: en-us}   # the channel's narrator (Kokoro "Michael")
   pause_between_paragraphs: 0.35
   pause_between_sections: 0.8
 style:

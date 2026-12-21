@@ -29,6 +29,7 @@ SCRIPT = {"title": "T", "sections": [
 def setup(tmp_path, monkeypatch):
     ch = config.load_channel("african-history")
     ch.cfg = json.loads(json.dumps(ch.cfg))
+    ch.cfg["voice"]["provider"] = "elevenlabs"   # these tests cover the paid voice; Kokoro has its own
     ch.cfg["voice"]["voice_id"] = "test-voice"
     ch.dir = tmp_path
     (tmp_path / "videos").mkdir()
@@ -81,3 +82,46 @@ def test_only_changed_paragraphs_are_billed_again(setup):
 
 def test_spoken_prefers_longest_match():
     assert vo.spoken("Musa and Mansa Musa", {"Musa": "Moo-sah", "Mansa Musa": "MM"}) == "Moo-sah and MM"
+
+
+def fake_wav(text, *a, **k):
+    """A real wav (24 kHz, like Kokoro) whose length is 0.01 s per character."""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=f=220:r=24000",
+                        "-t", f"{len(text) * 0.01:.2f}", "-f", "wav", "-"], capture_output=True, check=True)
+    return r.stdout
+
+
+def test_kokoro_is_free_and_uses_channel_settings(setup, monkeypatch):
+    ch, d, sent = setup
+    ch.cfg["voice"]["kokoro"] = {"voice": "bm_george", "speed": 1.1, "lang": "en-gb"}
+    calls = []
+    monkeypatch.setattr(vo.tts, "kokoro", lambda text, *a: (calls.append(a), fake_wav(text))[1])
+    approve(d)
+    r = vo.run(ch, d, provider="kokoro")
+    assert r["chars_billed"] == 0 and not sent                      # nothing went to ElevenLabs
+    assert calls and all(c == ("bm_george", 1.1, "en-gb") for c in calls)
+    tl = json.loads((d / "audio" / "timeline.json").read_text())
+    assert tl["voice"] == {"provider": "kokoro", "voice": "bm_george"}
+    assert audio.duration(d / "audio" / "narration.wav") == pytest.approx(tl["beats"][-1]["end"], abs=0.1)
+    assert video.read_meta(d)["voice_provider"] == "kokoro"
+
+
+def test_kokoro_defaults_when_channel_has_no_settings(setup):
+    ch, _, _ = setup
+    ch.cfg["voice"].pop("kokoro", None)
+    v = vo.Voice(ch, "kokoro")
+    assert (v.voice, v.settings, v.free) == ("am_michael", {"speed": 1.0, "lang": "en-us"}, True)
+
+
+def test_switching_provider_never_reuses_the_other_voice(setup, monkeypatch):
+    ch, _, _ = setup
+    assert vo.Voice(ch).key("Same text") != vo.Voice(ch, "kokoro").key("Same text")
+
+
+def test_kokoro_explains_missing_model(monkeypatch, tmp_path):
+    from pipeline import tts
+    monkeypatch.setenv("KOKORO_MODEL_DIR", str(tmp_path))
+    monkeypatch.setattr(tts, "_kokoro", None)
+    assert tts.kokoro_files() is None
+    with pytest.raises(tts.TTSError, match="kokoro-setup|pip install kokoro-onnx"):
+        tts.kokoro("Hello")
