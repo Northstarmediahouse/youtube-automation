@@ -1,0 +1,8 @@
+{
+  "note": "MP3s are gitignored. Re-download with: curl -sfo <file> <url>. Generated with vidIQ music (instrumental), owned by the account.",
+  "tracks": [
+    {"file": "01-warm-documentary.mp3", "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/a7bdacf2-8240-460e-b2b2-e64e81d99b2b/f54cc4e6-2376-4dfb-9ecf-faea3ef10e18.mp3", "seconds": 174.3},
+    {"file": "02-nile-valley-ancient.mp3", "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/a7bdacf2-8240-460e-b2b2-e64e81d99b2b/0c818e28-60c2-4667-bbb5-210e4eb999e0.mp3", "seconds": 171.7},
+    {"file": "03-hopeful-percussive.mp3", "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/a7bdacf2-8240-460e-b2b2-e64e81d99b2b/1fae41b2-5ede-4f6a-afda-35ac953024b1.mp3", "seconds": 175.2}
+  ]
+}

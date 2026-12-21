@@ -1,0 +1,101 @@
+{
+  "approved": "2026-12-20, user approved the week batch: 'Yes, approve the batch' (015's 13 missing pictures)",
+  "episode": "015",
+  "STYLE": ", painterly, historically grounded. Painterly cinematic illustration, historically grounded African setting, warm earth tones, soft volumetric light, no text, no logos, no modern objects",
+  "rules": "No flags. No recognizable likeness of real people. No readable writing. Respectful depiction of Dinka and Nuer culture.",
+  "items": [
+    [
+      "archival",
+      "Sudd wetland South Sudan aerial",
+      "The Sudd",
+      "A vast green swamp seen from high above, the White Nile winding through endless papyrus and reed islands, shining channels of water to the horizon, South Sudan, soft morning light"
+    ],
+    [
+      "archival",
+      "Dinka cattle camp South Sudan",
+      "Dinka cattle camp",
+      "A Dinka cattle camp at dusk on the South Sudan floodplain, tall herders among white long-horned cattle tethered to pegs, smoke from dung fires drifting, warm golden haze"
+    ],
+    [
+      "archival",
+      "Nuer cattle long horns South Sudan",
+      "Nuer cattle",
+      "A Nuer herder beside a magnificent white ox with very long curved horns, grassland and river behind, gentle afternoon light, painterly portrait of the animal"
+    ],
+    [
+      "archival",
+      "Evans-Pritchard The Nuer 1940 book",
+      "A visiting anthropologist, 1930s",
+      "A small canvas tent on the edge of a Nuer cattle camp in the 1930s, a folding table with an open notebook, a pencil and a pipe, cattle and herders in the distance, no readable writing"
+    ],
+    [
+      "archival",
+      "Jacob and Esau blessing painting",
+      "Jacob and Esau",
+      "An old blind father in a tent blessing a kneeling son who wears goatskin on his arms, the mother watching from the shadows, oil lamp light, biblical scene in the style of an old master painting"
+    ],
+    [
+      "ai",
+      "What does the story do? It explains a hard fact of the past: cattle raids between neighbours. But notice how it explains them. Not as a war between strangers, but as a quarrel inside one family.",
+      "A quarrel inside one family",
+      "Two young brothers in a Nuer and Dinka cattle camp at dawn standing apart, a calf between them, the father watching from beside a fire, tension and family feeling"
+    ],
+    [
+      "ai",
+      "So is there truth inside the story? Historians and linguists say there is.",
+      "Is there truth in the story?",
+      "An elder storyteller seated under a large tree at evening telling a story to children and young herders gathered around him, cattle in the background, firelight on faces"
+    ],
+    [
+      "archival",
+      "Nuer initiation scarification forehead",
+      "Gaar, the marks of manhood",
+      "Side view of a young Nuer man with the traditional six parallel lines of gaar across his forehead, proud calm expression, cattle camp softly blurred behind, respectful portrait"
+    ],
+    [
+      "archival",
+      "South Sudan cattle market",
+      "Cattle market",
+      "A busy cattle market in South Sudan, herders and traders among long-horned cattle, dust in the afternoon light, people bargaining"
+    ],
+    [
+      "ai",
+      "Then came the twentieth century. Under Anglo-Egyptian rule, colonial officials mapped the peoples of the south as separate tribes and drew boundaries between them. Lines that people had crossed for ge",
+      "Lines on a map",
+      "1920s British colonial officers in khaki and pith helmets bent over a large map on a table in a riverside office in the Upper Nile, drawing boundary lines, local chiefs waiting outside the door, no readable writing"
+    ],
+    [
+      "archival",
+      "Anglo-Egyptian Sudan 1920s British administration Upper Nile",
+      "Anglo-Egyptian rule",
+      "A small colonial district post on the Upper Nile in the 1920s, a whitewashed building with a veranda, a river steamer at the bank, local people and a uniformed police guard, no flags"
+    ],
+    [
+      "archival",
+      "Nile river South Sudan sunrise",
+      "Sunrise on the Nile",
+      "Sunrise over the White Nile in South Sudan, papyrus along the banks, a dugout canoe, mist on the water, calm and hopeful"
+    ],
+    [
+      "archival",
+      "South Sudan flag Juba independence 2011",
+      "Independence, 2011",
+      "Joyful crowds celebrating independence day in Juba in July 2011, dancing and singing, women ululating, children on shoulders, colorful clothing, no flags, no readable writing"
+    ]
+  ],
+  "done": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ]
+}
