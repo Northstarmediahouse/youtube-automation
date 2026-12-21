@@ -23,6 +23,9 @@ Where the details live:
   - OpenAI is needed for AI images and as the backup voice.
   - Claude is needed for the next batch of scripts, unless you ask me to write them.
 - [ ] **Voice:** list voices with `python -m pipeline voices`, compare them with `python -m pipeline voice-samples <channel> <voice_id> ...`, then set `voice_id` in each `channel.yaml`.
+  - Quiet Wealth: **done**. Free Kokoro voice `am_michael` (chosen 2026-12-20). On your computer, run `pip install kokoro-onnx` and `python -m pipeline kokoro-setup` once.
+  - Chronicles of MotherLand: **done**. Free Kokoro voice `bm_lewis` (chosen 2026-12-20), replacing ElevenLabs George.
+    Videos 006, 015 and 016 were voiced with George: voice them again (free), then run visuals and assemble again, so every video has the same narrator.
 - [ ] **Music:** put licensed tracks (for example, from the YouTube Audio Library) in `channel-1-african-history/music/` and `channel-2-business-money-docs/music/`. Without them, videos have no music bed.
 - [ ] **Optional:** the Google Cloud setup in `docs/YOUTUBE_API_SETUP.md`. The launch is uploaded by hand, so this can wait.
 
