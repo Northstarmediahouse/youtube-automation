@@ -29,6 +29,7 @@ SCRIPT = {"title": "T", "sections": [
 def setup(tmp_path, monkeypatch):
     ch = config.load_channel("african-history")
     ch.cfg = json.loads(json.dumps(ch.cfg))
+    ch.cfg["voice"]["provider"] = "elevenlabs"   # these tests cover the paid voice; Kokoro has its own
     ch.cfg["voice"]["voice_id"] = "test-voice"
     ch.dir = tmp_path
     (tmp_path / "videos").mkdir()
