@@ -1,5 +1,7 @@
 import json
-S0='/tmp/claude-0/s/804626795225/scratchpad/'
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]  # the Backyard_Orbiters folder
+DATA=ROOT/'13_Pipeline/data'
 D={
 'chol':"@chol Chol (Dad): tall, slim-fit Black dad in his 30s. Deep brown skin, short tight black curls, neat trimmed beard. Navy denim overshirt with sleeves rolled up, over an ivory T-shirt with a small gold star. Cuffed olive-khaki chinos, navy canvas sneakers with white soles, black watch.",
 'maria':"@maria Maria (Mom): petite, curvy Mexican mom in her 30s, about 5 ft tall. Warm tan skin, brown eyes, long wavy brown hair with caramel highlights, gold hoop earrings. Forest-green short-sleeve crew-neck T-shirt, black ankle-length leggings, white sneakers, black watch.",
@@ -132,8 +134,8 @@ L=[
 (3,5,'Wide end frame, slow pull-back, fade out','The whole family and pups smiling with the comet trail course behind; logo added in edit','—','Theme resolves on a warm button. Official BACKYARD ORBITERS logo; fade out at 2:30',
  ['chol','maria','kamau','anyiel','sebastian','ocean','tiko','course'],f"Wide end frame on the lawn: the whole family and both pups smile and wave at the camera, the three children wearing {STAR}, Sebastian holding {ROCKET}; behind them the three orange cones and the flat blue hoop of the comet trail course. {SET}{PARK}",0),
 ]
-COURSE=open(S0+'course3.task').read().strip()
-refs=json.load(open(S0+'remake/refs.json'))
+refs=json.load(open(DATA/'refmap.json'))
+COURSE=refs['course']
 t=0; out={}; sl=[]
 def tc(x): return '%d:%02d'%(x//60,x%60)
 for _i in (2,14,27,45,46): L[_i-1]=(L[_i-1][0]-1,)+L[_i-1][1:]
@@ -147,7 +149,7 @@ for i,(d,sc,cam,act,dlg,sfx,tags,p,lip) in enumerate(L,1):
     out[i]={'size':'2K' if lip else '1K','prompt':p,'refs':R,'lip':lip}
     sl.append({'shot':i,'tc':f'{tc(t)}–{tc(t+d)}','scene':sc,'camera':cam,'action':act,'dialogue':dlg,'sfx':sfx,'lip':bool(lip)})
     t+=d
-json.dump(out,open(S0+'kf3_prompts.json','w'),indent=0)
-json.dump(sl,open('/home/user/adiang/episode3/shotlist.json','w'),indent=1)
+json.dump(out,open(DATA/'kf3_prompts.json','w'),indent=0)
+json.dump(sl,open(ROOT/'06_Video_Production/Ep03_Comet_Trail_Obstacle_Course/shotlist.json','w'),indent=1)
 print(len(L),'shots; lip',sum(x[8] for x in L),'; longest prompt',max(len(v['prompt']) for v in out.values()))
 for s in sl: print(s['shot'],s['tc'],s['dialogue'][:50])
