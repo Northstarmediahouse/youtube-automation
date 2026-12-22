@@ -44,3 +44,22 @@ factcheck:
   incorrect: 0
 words: 1239
 est_minutes: 8.5
+thumbnail_texts:
+- text: THEY SAVED THE BOOKS
+  accent_word: BOOKS
+- text: SMUGGLED TO SAFETY
+  accent_word: SAFETY
+- text: THE SECRET RESCUE
+  accent_word: SECRET
+thumbnail_credit: '"Timbuktu Manuscript (48522180467)" by Mark Fischer, CC BY-SA 2.0,
+  via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Timbuktu_Manuscript_(48522180467).jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THEY SAVED THE BOOKS
+  B:
+    file: thumbnails/B.jpg
+    text: SMUGGLED TO SAFETY
+  C:
+    file: thumbnails/C.jpg
+    text: THE SECRET RESCUE

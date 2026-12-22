@@ -39,3 +39,22 @@ factcheck:
   incorrect: 0
 words: 1243
 est_minutes: 8.6
+thumbnail_texts:
+- text: CARVED, NOT BUILT
+  accent_word: CARVED
+- text: DUG DOWN INTO ROCK
+  accent_word: DOWN
+- text: ONE SOLID ROCK
+  accent_word: SOLID
+thumbnail_credit: '"Bete Giyorgis 01" by Bernard Gagnon, CC BY-SA 3.0, via Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: CARVED, NOT BUILT
+  B:
+    file: thumbnails/B.jpg
+    text: DUG DOWN INTO ROCK
+  C:
+    file: thumbnails/C.jpg
+    text: ONE SOLID ROCK

@@ -39,3 +39,23 @@ factcheck:
   incorrect: 0
 words: 1456
 est_minutes: 10.0
+thumbnail_texts:
+- text: A HOUSE FOR A BULB?
+  accent_word: BULB?
+- text: THE TULIP MYTH
+  accent_word: MYTH
+- text: NOBODY WENT BROKE
+  accent_word: BROKE
+thumbnail_credit: '"Twee tulpen met nachtvlinder Present van Jacob Jansse Marcus Aurelius
+  (titel op object), RP-T-1950-266-24-2" by Rijksmuseum, CC0, via Wikimedia Commons
+  (https://commons.wikimedia.org/wiki/File:Twee_tulpen_met_nachtvlinder_Present_van_Jacob_Jansse_Marcus_Aurelius_(titel_op_object),_RP-T-1950-266-24-2.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: A HOUSE FOR A BULB?
+  B:
+    file: thumbnails/B.jpg
+    text: THE TULIP MYTH
+  C:
+    file: thumbnails/C.jpg
+    text: NOBODY WENT BROKE
