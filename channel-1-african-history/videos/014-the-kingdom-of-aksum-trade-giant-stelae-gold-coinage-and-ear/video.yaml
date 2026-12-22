@@ -1,5 +1,5 @@
 topic: 'The Kingdom of Aksum: trade, giant stelae, gold coinage and early Christianity'
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'Aksum: The African Empire That Minted Its Own Gold'
 title_options:
@@ -8,7 +8,20 @@ hook: A Persian prophet once listed the four great powers of the world. One of t
   was in Africa.
 publish_at: '2027-02-08T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Kingdom_of_Aksum
+- https://whc.unesco.org/en/list/15/
+- https://en.wikipedia.org/wiki/Adulis
+- https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century
+- https://en.wikipedia.org/wiki/Aksumite_currency
+- https://en.wikipedia.org/wiki/Aksum_stelae
+- https://en.wikipedia.org/wiki/Obelisk_of_Axum
+- https://en.wikipedia.org/wiki/Ezana_of_Axum
+- https://en.wikipedia.org/wiki/Frumentius
+- https://en.wikipedia.org/wiki/Ge%CA%BDez_script
+- https://en.wikipedia.org/wiki/Kaleb_of_Axum
+- https://en.wikipedia.org/wiki/Kebra_Nagast
+- https://en.wikipedia.org/wiki/Migration_to_Abyssinia
 ai_imagery_realistic: false
 reviewed_by: null
 angle: An African trading superpower that a 3rd-century writer ranked among the four
@@ -26,3 +39,10 @@ shorts_publish_at:
 planned_for: '2027-02-08'
 planned_title: 'Aksum: The African Empire That Minted Its Own Gold'
 launch: false
+factcheck:
+  supported: 13
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1196
+est_minutes: 8.2

@@ -1,0 +1,539 @@
+{
+  "title": "Warren Buffett's $200 Billion Mistake",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Warren Buffett is often called the greatest investor of his time. His company, Berkshire Hathaway, became one of the most valuable businesses in the world. And yet Buffett has said that buying Berkshire Hathaway was one of the worst decisions he ever made.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic dolly shot through a vast empty 1960s New England textile mill, rows of silent looms, dust in shafts of window light, no people",
+              "on_screen": "1964"
+            },
+            {
+              "kind": "text",
+              "query": "His worst decision?",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2010, he put a number on it: about two hundred billion dollars. And he admitted that it started with something very small. A few cents per share, and a feeling of being cheated. This is the story of Warren Buffett's most expensive mistake, in his own words.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "About $200 billion",
+              "on_screen": "His own estimate"
+            },
+            {
+              "kind": "stock",
+              "query": "old stock certificates on desk",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Berkshire Hathaway was not always an investment giant. It began as a textile company in New England, formed when two old mill businesses, Berkshire Fine Spinning and Hathaway Manufacturing, merged in 1955. Its main mills were in New Bedford, Massachusetts. They made cloth, including suit linings.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Berkshire Hathaway New Bedford textile mill",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1955",
+              "on_screen": "A textile company"
+            }
+          ]
+        },
+        {
+          "narration": "It was a business in decline. Cheaper cloth was coming from mills in the American South and from overseas. Year after year, Berkshire Hathaway closed mills and shrank. The company was run by a proud manager named Seabury Stanton, who kept spending money on new machinery in the hope of turning things around.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "old textile loom machinery close up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Seabury Stanton",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "New Bedford had once been one of the wealthiest towns in America, first from whaling, then from cotton mills. By the 1950s, many of those mills had closed, and thousands of jobs had gone with them. Berkshire was one of the survivors, but only just.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "New Bedford whaling port 19th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "New Bedford",
+              "on_screen": "From whaling to cloth"
+            }
+          ]
+        },
+        {
+          "narration": "In the early 1960s, Warren Buffett was a young investor in Omaha, Nebraska, running an investment partnership for friends and family. His style then was to buy shares in struggling companies that were selling for less than the value of their assets. He later called this \"cigar butt\" investing: picking up a discarded cigar that still has one free puff left in it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "young Warren Buffett 1960s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"Cigar butt\" investing",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Here's how that kind of deal works. If a company's factories, stock and cash are worth, say, ten dollars a share, and the shares sell for seven, a patient buyer can profit even if the business never improves. You're not betting on the company. You're betting that the price will catch up with the assets.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Worth $10. Selling for $7.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calculator and ledger on desk",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Berkshire Hathaway looked like a perfect cigar butt. Its shares were cheap, at around seven or eight dollars. And Buffett noticed a pattern. Each time Berkshire closed mills, it used some of the cash to buy back its own shares. So in 1962, his partnership began buying the stock, planning to sell it back to the company at a profit.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "1962",
+              "on_screen": "About $7.50 a share"
+            },
+            {
+              "kind": "stock",
+              "query": "stock ticker tape vintage",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "By 1964, the partnership owned a large stake. According to Buffett's own account, written fifty years later in his 2014 letter to shareholders, Stanton asked him a simple question: at what price would he sell his shares back to the company?",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Berkshire Hathaway 2014 shareholder letter",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Buffett's own account",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Buffett said eleven dollars and fifty cents. Stanton agreed. A deal, it seemed.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "$11.50 a share",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then a letter arrived from the company, offering to buy shares at eleven dollars and three-eighths. That's twelve and a half cents less than the price Buffett remembered agreeing.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "$11 3/8",
+              "on_screen": "An eighth of a dollar less"
+            },
+            {
+              "kind": "stock",
+              "query": "old typewritten business letter envelope",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "It was a small amount of money. But Buffett was furious. He felt Stanton had gone back on his word. So instead of selling, he did the opposite. He bought more shares, and kept buying, until his partnership controlled the company. In 1965, he took charge, and Stanton was out.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Instead of selling, he bought more",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "an empty boardroom in a 1960s New England mill office, a long wooden table, papers left behind, painterly",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Buffett has suggested that if Stanton had simply stuck to eleven and a half dollars, he would have sold, taken a modest profit, and moved on. Berkshire Hathaway might have stayed a small, forgotten mill company.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "If the price had stayed at $11.50",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Buffett has told this story many times. He doesn't tell it as a victory. In his own words, he had now put a large part of his partnership's money into a terrible business that he understood well, and that he knew was in decline.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A terrible business he understood well",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He was now in charge of old factories, falling sales and hundreds of workers whose jobs depended on the business. Money he could have used for better investments was tied up in looms and buildings.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "textile mill workers vintage",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Money tied up in looms",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For the next twenty years, Berkshire kept making cloth. Buffett put in a good manager and tried to keep the mills going, partly out of loyalty to the workers and the town. But the business could not compete with cheaper cloth. In 1985, Berkshire Hathaway closed its textile operations for good.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "New Bedford mill closed 1980s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1985",
+              "on_screen": "The mills close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "So where does the figure of two hundred billion dollars come from? It isn't about the mills alone. It's about what Buffett did next.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Where does $200 billion come from?",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1967, Buffett began using Berkshire Hathaway to buy other businesses, starting with an insurance company in Omaha called National Indemnity. Insurance was the business that would make him famous. Insurance companies collect premiums before they pay claims, and that money, called the float, can be invested in the meantime.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "National Indemnity Company Omaha",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1967",
+              "on_screen": "Insurance"
+            }
+          ]
+        },
+        {
+          "narration": "Think of a household that's paid at the start of the month but pays its bills at the end. For a few weeks, it holds money that's already spoken for. An insurance company does the same on a giant scale, sometimes for years. Buffett became a master at investing that money.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Float: money held before it's paid out",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "coins in glass jar on table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Buffett's argument goes like this. If he had never bought control of the textile company, he would have put the insurance business, and everything that grew from it, into a company that his partnership owned outright. Instead, he built it inside Berkshire Hathaway, a company that also had other shareholders, and a failing textile business dragging on it for years.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The best business, inside the worst one",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In a 2010 interview with CNBC, he estimated that this cost about two hundred billion dollars in value that his partners and he might otherwise have owned. In his 2014 letter, he called the decision \"monumentally stupid\". Some reports of that letter put the cost at about one hundred billion dollars instead. Either way, these are his own rough estimates, not an exact calculation.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2010",
+              "on_screen": "\"$200 billion\" to CNBC"
+            },
+            {
+              "kind": "text",
+              "query": "2014",
+              "on_screen": "\"Monumentally stupid\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "There is an irony in all this. The company Buffett called a mistake became his life's work. Under his leadership, Berkshire Hathaway grew into a group that owns insurers, a railroad, energy companies, and dozens of other businesses, with large holdings in companies like Apple and Coca-Cola. In 2024, its stock market value passed one trillion dollars.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "freight train crossing plains",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "2024",
+              "on_screen": "Over $1 trillion"
+            }
+          ]
+        },
+        {
+          "narration": "He kept the name of the old textile mill the whole time. Every annual report still carries the name of a cloth company from New Bedford.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Berkshire Hathaway annual report cover",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "He kept the name",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Buffett also changed how he invests, partly because of lessons like this one. With his partner Charlie Munger, he moved away from cheap, struggling businesses, and towards buying excellent businesses at fair prices. He has said that the textile years taught him that even a good manager can't do much with a business in a bad industry.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Excellent businesses, at fair prices",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Warren Buffett Charlie Munger annual meeting",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2025, at ninety-four, Buffett announced that he would step down as chief executive at the end of the year, handing the role to Greg Abel. The company he had taken over in anger had become his legacy.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Berkshire Hathaway annual meeting Omaha",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "2025",
+              "on_screen": "Handing over"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "There are a few quiet lessons here. The first is about emotion. Buffett made one of his biggest decisions because he felt insulted over an eighth of a dollar per share. If the most disciplined investor alive can be pushed by spite, any of us can. When a money decision feels personal, it's worth waiting a day.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "If it feels personal, wait a day",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person pausing calmly at desk with coffee",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There's also a trap with a name: sunk cost. Once you've put money into something, it's tempting to keep putting more in, just to avoid admitting it was a mistake. Buffett spent around twenty years trying to keep the mills going before he let them go.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Sunk cost",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person looking at receipts thoughtfully",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The second is about where you put your best effort. Hard work poured into a shrinking business often goes less far than ordinary effort in a growing one. That's true of companies, and of careers and side projects too.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Where you put your best effort matters",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "seedling growing in soil",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the third is about honesty. Buffett has spent decades telling shareholders about his mistakes, in plain words. Admitting a mistake early is usually cheaper than defending it. This is not financial advice. But owning your errors is a habit worth building.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Own your mistakes early",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "A few cents, a bruised ego, and a company name he kept for sixty years. Build quietly. This is Quiet Wealth.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "calm lake at sunrise",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The eighth of a dollar",
+      "beats": [
+        {
+          "narration": "In 1964, Warren Buffett's partnership owned a big stake in a struggling textile company called Berkshire Hathaway. By Buffett's own account, its boss asked what price he'd sell his shares back for. Buffett said eleven dollars fifty, and the boss agreed. Then a letter arrived offering eleven and three-eighths, twelve and a half cents less. Buffett was so angry that instead of selling, he bought more shares and took control of the company. He later called it a \"monumentally stupid\" decision, and said it cost him a fortune. Have you ever made a money decision out of anger? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "$11.50 vs $11 3/8",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old typewritten business letter envelope",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Buffett's $200 billion estimate",
+      "beats": [
+        {
+          "narration": "In 2010, Warren Buffett told CNBC that buying Berkshire Hathaway, a failing textile company, cost him about two hundred billion dollars. Here's why. After taking control, he used it to buy an insurance company, then many other businesses. If he'd built all that in a company his partnership owned outright, he says, he'd have kept far more of the value. Instead, it grew inside a company with other shareholders and a struggling mill business. It's his own rough estimate, not an exact figure. But he's told it as a lesson for decades: don't let a bruised ego make a big decision. Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "About $200 billion",
+              "on_screen": "His own estimate"
+            },
+            {
+              "kind": "archival",
+              "query": "Berkshire Hathaway New Bedford textile mill",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Berkshire Hathaway has that name",
+      "beats": [
+        {
+          "narration": "Ever wondered why the company of the world's most famous investor sounds like a cloth maker? Because it was one. Berkshire Hathaway was a textile company in New Bedford, Massachusetts, formed in 1955. Warren Buffett took control of it in 1965, then used it to buy insurers, a railroad and many other businesses. The textile mills closed in 1985. But he kept the name. Today, one of the biggest companies in the world still carries the name of an old New England cloth mill. Its stock market value passed one trillion dollars in 2024. Did you know where the name came from? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Berkshire Hathaway New Bedford textile mill",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1955",
+              "on_screen": "A cloth company"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Berkshire Hathaway was formed in 1955 from Berkshire Fine Spinning Associates and Hathaway Manufacturing, with mills in New Bedford, Massachusetts.",
+    "Buffett's partnership began buying Berkshire shares in 1962 at around $7.50.",
+    "By Buffett's 2014 account, Seabury Stanton agreed to buy his shares at $11.50, then the tender offer came at $11 3/8; angered, Buffett bought control in 1965.",
+    "Berkshire Hathaway exited textiles in 1985.",
+    "In 1967 Berkshire bought National Indemnity, an Omaha insurer.",
+    "Buffett told CNBC in 2010 that buying Berkshire cost about $200 billion.",
+    "The cost of the decision is $200 billion (2010) or $100 billion (2015 reports of the 2014 letter).",
+    "Berkshire Hathaway's market value passed $1 trillion in 2024.",
+    "Buffett announced in May 2025, aged 94, that he would step down as CEO at year end, with Greg Abel succeeding him.",
+    "Buffett has said he would have sold had Stanton kept to $11.50."
+  ]
+}

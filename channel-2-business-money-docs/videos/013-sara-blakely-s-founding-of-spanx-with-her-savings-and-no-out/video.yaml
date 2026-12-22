@@ -1,5 +1,5 @@
 topic: Sara Blakely's founding of Spanx with her savings and no outside investors
-status: idea
+status: scripted
 created: '2026-12-11'
 title: How Sara Blakely Turned $5,000 Into Spanx
 title_options:
@@ -7,7 +7,12 @@ title_options:
 hook: She sold fax machines door to door. Then she cut the feet off her tights.
 publish_at: '2027-02-04T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Sara_Blakely
+- https://www.gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast
+- https://en.wikipedia.org/wiki/Spanx
+- https://fortune.com/2024/02/27/sara-blakely-spanx-billion-dollar-idea-oprah-5000-savings-billionaire/
+- https://www.entrepreneur.com/article/238846
 ai_imagery_realistic: false
 reviewed_by: null
 angle: No investors, no business degree, and keeping 100 percent for 12 years
@@ -23,3 +28,10 @@ shorts_publish_at:
 planned_for: '2027-02-04'
 planned_title: How Sara Blakely Turned $5,000 Into Spanx
 launch: false
+factcheck:
+  supported: 9
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1274
+est_minutes: 8.8
