@@ -121,7 +121,9 @@ def cmd_approve(a):
               "Add sources to video.yaml before publishing.")
     if isinstance(m.get("factcheck"), dict) and m["factcheck"].get("contested"):
         print(f"NOTE: {m['factcheck']['contested']} contested claims. See factcheck.md.")
-    m.update(status="approved", reviewed_by=a.reviewer)
+    m["reviewed_by"] = a.reviewer
+    if video.STATUSES.index(m["status"]) < video.STATUSES.index("approved"):
+        m["status"] = "approved"          # never move a video further along back to "approved"
     video.write_meta(d, m)
     print(f"Approved {d.name} (reviewed by {a.reviewer})")
 
