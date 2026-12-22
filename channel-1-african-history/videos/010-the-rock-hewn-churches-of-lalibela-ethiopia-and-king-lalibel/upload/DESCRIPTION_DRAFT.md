@@ -66,3 +66,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #Lalibela #Ethiopia #AfricanHistory
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+King Lalibela finishing every church in his lifetime, and the angels who carved at night, come from tradition, and we told them as tradition. Archaeologists still debate whether the complex was cut in several phases, some of it before his reign. Sources are in the description.
+
+Have you visited Lalibela, or celebrated Genna there? What would you most like to see in person?
+```
