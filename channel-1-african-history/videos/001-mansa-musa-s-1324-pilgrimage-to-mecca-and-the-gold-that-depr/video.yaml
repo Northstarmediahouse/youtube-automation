@@ -1,6 +1,6 @@
 topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in
   Cairo
-status: approved
+status: voiced
 created: '2026-12-11'
 title: The Richest Man Who Ever Lived Crashed an Economy
 title_options:
@@ -138,3 +138,5 @@ cards:
   video: african-history 9
   teaser: Saving Timbuktu's books
   from: '2027-01-27'
+duration_seconds: 501.1
+voice_provider: vidiq
