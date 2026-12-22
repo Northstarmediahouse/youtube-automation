@@ -1,7 +1,7 @@
 # Carousel, Thu 7 Jan 2027, 8:30pm: "Make a Freedom List"
 
 A Word from Papi · TEACH · from `calendar/plan-2027-01-04.md`. Written with `/ig-carousel` on
-2026-12-22. **Copy for Chol to approve; the slide files get built after that.** It teaches the
+2026-12-22. **Slides built 2026-12-22** (see "Slide files" below). It teaches the
 method Chol really used for his 2027 plan, with none of his own amounts, dates or places.
 Nothing is posted.
 
@@ -48,6 +48,17 @@ can't cut it. Same look as the 28 Dec carousel, so the two read as a series.
 
 **Alt text (cover):** "Carousel cover: Skip resolutions. Make a Freedom List. 5 steps for any
 family, any income."
+
+## Slide files
+
+- **Design:** [`carousels/2027-01-07-freedom-list.html`](carousels/2027-01-07-freedom-list.html),
+  using the shared look in [`../brand/carousel.css`](../brand/carousel.css).
+- **Images:** `big-chocolate-papi/media/carousels/2027-01-07/slide-01.png` to `slide-09.png`
+  (1080×1350). The media folder isn't saved to git, so keep a copy in cloud storage.
+- **To change a word and rebuild:** edit the HTML file, then run
+  `node big-chocolate-papi/brand/render-carousel.js big-chocolate-papi/scripts/carousels/2027-01-07-freedom-list.html big-chocolate-papi/media/carousels/2027-01-07`
+  (it needs Node.js and Playwright installed).
+- **Checked:** all text sits at least 120 px from every edge, so the grid crop can't cut it.
 
 ## Caption (Job B: the caption works, because the cover used its six words)
 

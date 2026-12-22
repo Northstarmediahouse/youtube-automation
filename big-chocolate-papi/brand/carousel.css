@@ -1,0 +1,30 @@
+/* Big Chocolate Papi carousel look: one slide per <section class="slide">, 1080x1350 (4:5). */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #111; }
+.slide {
+  width: 1080px; height: 1350px; position: relative; overflow: hidden;
+  background: #1d1511; color: #fff;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  /* everything sits at least 120px from the edge, so the grid crop never cuts it */
+  padding: 150px 120px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.slide::before { /* warm glow behind the text */
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0;
+  background: radial-gradient(circle at 80% 15%, rgba(200,135,90,.22), transparent 55%);
+}
+.slide > * { position: relative; }
+.num { font-size: 220px; font-weight: 900; line-height: .9; color: #c8875a; margin-bottom: 30px; }
+h1 { font-size: 104px; font-weight: 900; line-height: 1.02; letter-spacing: -2px; text-transform: uppercase; }
+h1 .accent { color: #c8875a; }
+p { font-size: 46px; line-height: 1.3; margin-top: 44px; color: #f1e6dc; }
+.cover h1 { font-size: 106px; }
+.cover p { font-size: 50px; }
+.rule { width: 140px; height: 10px; background: #c8875a; border-radius: 5px; margin-bottom: 50px; }
+ol.recap { list-style: none; margin-top: 50px; }
+ol.recap li { font-size: 52px; font-weight: 700; padding: 22px 0; border-bottom: 2px solid rgba(255,255,255,.15); }
+ol.recap li b { color: #c8875a; display: inline-block; width: 80px; }
+.sign { font-size: 40px; font-style: italic; color: #c8875a; margin-top: 60px; }
+.handle, .count { position: absolute; bottom: 130px; font-size: 32px; color: rgba(255,255,255,.7); }
+.handle { left: 120px; }
+.count { right: 120px; }
