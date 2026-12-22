@@ -122,3 +122,16 @@ pinned_comment: 'The story that Sony turned down most of Marvel''s heroes for ab
 
   What''s something you''ve built that you''d rather own than rent out? (Not financial
   advice, just a question worth asking.)'
+end_screen:
+  launch: business-money-docs 2
+  later:
+  - from: '2027-01-28'
+    video: business-money-docs 10
+    why: 'Toys R Us: another giant weighed down by debt'
+cards:
+- anchor: The first is about debt
+  video: business-money-docs 10
+  teaser: Debt sank Toys R Us too
+- anchor: Then the bubble burst
+  video: business-money-docs 4
+  teaser: Newton lost in a bubble too

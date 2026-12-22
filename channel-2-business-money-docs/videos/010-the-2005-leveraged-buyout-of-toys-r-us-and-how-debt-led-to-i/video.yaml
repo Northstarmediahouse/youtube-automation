@@ -120,3 +120,13 @@ pinned_comment: 'The interest figure differs by source: about $400 million a yea
 
   Did you have a Toys R Us near you growing up? Which debt in your own life takes
   away the most room to change course? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 9
+  later: []
+cards:
+- anchor: Online shopping was a real threat
+  video: business-money-docs 3
+  teaser: Blockbuster blamed Netflix
+- anchor: Toys R Us carried around five billion dollars of debt
+  video: business-money-docs 9
+  teaser: Marvel's debt crisis

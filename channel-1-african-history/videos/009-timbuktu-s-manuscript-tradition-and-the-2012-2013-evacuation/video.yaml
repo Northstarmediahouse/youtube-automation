@@ -128,3 +128,16 @@ pinned_comment: 'How many manuscripts left Timbuktu in 2012 and 2013 is debated.
 
   Had you heard of Timbuktu''s libraries before? Does your family keep any old letters,
   books or records?'
+end_screen:
+  launch: african-history 1
+  later:
+  - from: '2027-01-29'
+    video: african-history 10
+    why: the outro promises Lalibela next
+cards:
+- anchor: The Djinguereber mosque has a link to a story
+  video: african-history 1
+  teaser: Mansa Musa's famous journey
+- anchor: under the Mali and then the Songhay empires
+  video: african-history 12
+  teaser: How the Mali Empire began
