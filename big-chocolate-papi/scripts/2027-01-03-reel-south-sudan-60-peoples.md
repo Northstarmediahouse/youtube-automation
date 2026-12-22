@@ -90,6 +90,30 @@ On-screen text: keep cards inside the safe area (nothing in the top 230 px or bo
 | Will the audience enjoy it? | 5/5 | Teaches something most viewers don't know; South Sudanese viewers will share it widely. |
 | Sponsorship-worthy? | 4/5 | Positive, cultural, educational; fits heritage, travel and education brands. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-22)
 
-Not written yet. Say "write the caption" once you've OK'd the script.
+Paste this as it is, once you've OK'd the script. Nothing is posted.
+
+```
+Follow for more from our family to yours. 🤎
+
+South Sudan is home to more than 60 ethnic groups. Most people have never heard that.
+
+Dinka. Nuer. Shilluk. Azande. Mundari. Toposa. And dozens more, each with its own language and its own story.
+
+Our family's roots are there, and our kids carry them. What we teach them is what holds South Sudanese culture together for us: community, hospitality, and respect for elders.
+
+One country. More than 60 peoples. One more family carrying it forward.
+
+#southsudan #southsudanese #africanculture #heritage
+```
+
+- **Job A:** the Reel carries the hook; line 1 is the ask (same as the Reel's last line).
+- **Visible before "… more":** the ask, whole (43 characters).
+- **Ask:** one (follow). This is a reach post for new viewers.
+- **Search terms:** "South Sudan", "ethnic groups", "South Sudanese culture".
+- **Hashtags:** 4 topic labels.
+- **Facts:** same as the script ("more than 60", spellings checked, no ranking).
+- **If you name your family's people in the Reel,** add it to the fourth paragraph too:
+  "Our family is {{people}}, and our kids carry it."
+- **Linter:** READY. **Human score:** 70.9, PASS.
