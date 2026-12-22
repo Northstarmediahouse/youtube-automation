@@ -39,3 +39,20 @@ factcheck:
   incorrect: 0
 words: 1185
 est_minutes: 8.2
+thumbnail_texts:
+- text: IT WASN'T THE GOATS
+  accent_word: GOATS
+- text: COFFEE IS AFRICAN
+  accent_word: AFRICAN
+- text: LEGEND VS. EVIDENCE
+  accent_word: EVIDENCE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: IT WASN'T THE GOATS
+  B:
+    file: thumbnails/B.jpg
+    text: COFFEE IS AFRICAN
+  C:
+    file: thumbnails/C.jpg
+    text: LEGEND VS. EVIDENCE
