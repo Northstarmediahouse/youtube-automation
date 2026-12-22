@@ -35,7 +35,8 @@ def list_videos(ch: Channel) -> list[Path]:
 
 
 def create_video(ch: Channel, topic: str) -> Path:
-    n = len(list_videos(ch)) + 1
+    # next after the highest number, so a deleted folder's number is never reused
+    n = max((int(p.name[:3]) for p in ch.videos_dir.iterdir() if p.name[:3].isdigit()), default=0) + 1
     d = ch.videos_dir / f"{n:03d}-{slugify(topic)}"
     for sub in ("audio", "assets", "render"):
         (d / sub).mkdir(parents=True, exist_ok=True)
