@@ -127,3 +127,16 @@ pinned_comment: 'Estimates of how many objects were taken from Benin City in 189
 
 
   Where do you think the Benin Bronzes belong today? Have you seen one in a museum?'
+end_screen:
+  launch: african-history 8
+  later:
+  - from: '2027-02-03'
+    video: african-history 12
+    why: the outro promises the founder of the Mali Empire next
+cards:
+- anchor: Portuguese traders began arriving on the coast
+  video: african-history 3
+  teaser: The queen who fought Portugal
+- anchor: In February 1897, a force of about twelve hundred
+  video: african-history 8
+  teaser: Asante's war with Britain

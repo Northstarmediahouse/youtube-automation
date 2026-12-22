@@ -124,3 +124,13 @@ pinned_comment: 'Prices of around 5,000 guilders were real, but only for the rar
 
   Where have you heard "tulip mania" used to describe something new? Was the comparison
   fair? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later: []
+cards:
+- anchor: In that sense, there was a bubble
+  video: business-money-docs 4
+  teaser: Newton's South Sea bubble
+- anchor: from internet shares in the late 1990s
+  video: business-money-docs 3
+  teaser: Netflix in the dot-com crash

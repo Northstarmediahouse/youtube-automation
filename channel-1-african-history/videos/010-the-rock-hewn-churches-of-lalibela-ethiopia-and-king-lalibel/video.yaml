@@ -123,3 +123,16 @@ pinned_comment: 'King Lalibela finishing every church in his lifetime, and the a
 
   Have you visited Lalibela, or celebrated Genna there? What would you most like to
   see in person?'
+end_screen:
+  launch: african-history 9
+  later:
+  - from: '2027-02-01'
+    video: african-history 11
+    why: the outro promises the Benin Bronzes next
+cards:
+- anchor: In the fourth century, the kingdom of Aksum
+  video: african-history 14
+  teaser: 'Aksum: Ethiopia''s old empire'
+- anchor: The work was done with simple iron tools
+  video: african-history 2
+  teaser: Another African stone city
