@@ -140,3 +140,22 @@ cards:
   from: '2027-01-27'
 duration_seconds: 501.1
 voice_provider: vidiq
+render:
+  long:
+    file: final.mp4
+    seconds: 522.6
+    captions: 253
+  shorts:
+  - file: short_1.mp4
+    seconds: 45.4
+    captions: 32
+    title: The king who made gold cheap
+  - file: short_2.mp4
+    seconds: 47.2
+    captions: 34
+    title: He refused to bow
+  - file: short_3.mp4
+    seconds: 43.8
+    captions: 33
+    title: The king on the map
+  music: 01-warm-documentary.mp3
