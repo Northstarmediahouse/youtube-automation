@@ -1,6 +1,6 @@
 topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in
   Cairo
-status: voiced
+status: visuals
 created: '2026-12-11'
 title: The Richest Man Who Ever Lived Crashed an Economy
 title_options:
@@ -17,7 +17,7 @@ sources:
 - https://en.wikipedia.org/wiki/Catalan_Atlas
 - https://en.wikipedia.org/wiki/Sundiata_Keita
 - https://whc.unesco.org/en/list/119/
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: Chol
 angle: One journey, so much gold that Cairo's gold market was still down years later
 pillar: heroes_and_rulers
