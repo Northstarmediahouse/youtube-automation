@@ -1,0 +1,70 @@
+# Batman's Toolkit
+
+Chol's standard (2026-12-22): **Mamba Mentality.** Every piece of content is the best Batman can make,
+and every day Batman gets better. 2027 is the year the brands pay.
+
+Mamba Mentality works inside the rules, never around them:
+- Never invent facts, family moments, numbers, reviews or follower counts.
+- Nothing posts, merges or spends credits without Chol's yes.
+- Run the Quality Bar ([QUALITY_BAR.md](QUALITY_BAR.md)) on every piece. Fix anything under 4.
+
+## Before every task
+
+1. Find the task below. Load the skills listed for it before starting.
+2. When two skills overlap, use the one listed first.
+3. After the work, add one line to **Lessons** at the bottom: what worked, what to do better next time.
+
+## Task map
+
+| Task | Skills and tools, in order |
+|---|---|
+| **Video ideas and research** (YouTube) | yt-viral, video-ideation*, trend-report*, reverse-engineer-niche*, vidIQ outliers and keyword tools, NotebookLM packs (`tools/notebooklm_pack.py`) |
+| **Scripts** (Chronicles, Quiet Wealth) | yt-script, script-breakdown*, humanizer, copy-editing. Fact check every claim. |
+| **Hooks** | viral-hook-writer, ab-hook-tester, hook-mining (needs a hook CSV), yt-script hooks, ig-reel hooks, going-viral |
+| **Voiceover** | Chronicles: George through vidIQ (`--provider vidiq`). Quiet Wealth: Kokoro am_michael. Mosaic: vidIQ Bill. ElevenLabs plugin skills when signed in. |
+| **Pictures** | vidIQ image tools, DaVinci AI, OpenArt, Picsart, Runway. canvas-design for stills, theme-factory for looks. |
+| **AI clips** | HappyWan in vidIQ (YouTube channels), Runway Kling 4 Flash (Adiang studio), DaVinci AI |
+| **Motion graphics, 2D and 3D animation** | hyperframes, hyperframes-registry, style-sampling (explainer styles), remotion-video-creation and the repo's remotion-* skills (maps, captions, render), motion-reel, threejs-agents-scene-builder and the other threejs-* skills, algorithmic-art |
+| **Editing and assembly** | the pipeline (`python -m pipeline ...`), yt-edit, video-editing, reverse-any-video, vidIQ compose |
+| **Titles, thumbnails, SEO** | yt-package, title-formulas*, thumbnail-concepts*, yt-seo, yt-chapters, vidIQ title and thumbnail scoring |
+| **Shorts and Reels** | yt-shorts, ig-reel, reel-scripter, reel-builder, on-screen-text-writer, cta-writer, b-roll-shot-list |
+| **Repurposing and cross-posting** | ig-repurpose, content-repurposer, cross-platform-reformatter, cross-platform-distribution, short-video-distribution |
+| **Instagram** (Papi, Mosaic) | ig-plan, ig-caption, ig-carousel, carousel-builder, viral-carousel, ig-story, story-sequencer, caption-and-hashtags, hashtag-keyword-research, best-time-scheduler, ig-human |
+| **Profiles and bios** | ig-profile, bio-profile-optimizer, profile-conversion-audit, positioning-audit |
+| **Comments and community** | ig-reply, yt-comment, comment-mining, social-listening, community-engagement-plan. Replies post only with Chol's yes. |
+| **Planning and calendars** | yt-plan, ig-plan, content-calendar, series-planner, content-pillar-builder, content-strategy |
+| **Analytics and reviews** | yt-retention, yt-audit, ig-audit, content-audit, analytics-readout, social-analytics-report, launch-retrospective, vidIQ analytics |
+| **Competitors** | competitor-teardown, reverse-engineer-channel*, roast-channel*, competitor-profiling, reverse-engineer-marketing |
+| **Brand** | brand-voice, brand-discovery, audience-personas, product-marketing |
+| **Money: sponsors, offers, launches** | sponsor-prospecting*, revenue-maxxing*, influencer-partnerships, creator-outreach, collab-outreach, offers, pricing, launch, lead-magnets, emails, marketing-plan, marketing-psychology |
+| **Writing that sounds human** | humanizer, ig-human, copy-editing |
+| **Docs, decks, sheets** | Claude Docs, docx, pptx, xlsx, pdf, Google Drive, artifacts |
+| **Code in this repo** | ponytail, superpowers (brainstorming, systematic-debugging, test-driven-development, verification-before-completion), code-review, Context7 for library docs |
+
+\* Needs a TubeLab account connected (paid). Until then, use the vidIQ tools for the same job.
+
+## Not available yet
+
+- **ElevenLabs plugin:** needs sign-in each session (`/mcp`, then ElevenLabs).
+- **Lucid, Asana, Notion, Slack, Linear, ClickUp, Monday, Atlassian:** blocked by this environment's network.
+- **Sculta** (3D models): the skill needs its program installed; waiting on Chol's OK.
+- **Ruflo:** skipped. See the install notes below.
+- **Zelwa Style Kit:** no original repo found. Needs a link from Chol.
+
+## Install notes
+
+All skills reinstall in each new session from the environment's setup script, pinned to reviewed commits.
+
+| Skipped | Why |
+|---|---|
+| Ruflo (ruvnet/ruflo) | Installs by downloading and running a large npm program (`npx ruflo init`) that adds hooks, background workers and an MCP server to every session. Too much unreviewed code, and it is for coding swarms, not content. |
+| Vox Explainer (CK42BB) | Needs an Atlas Cloud API key and sends scripts to Atlas Cloud |
+| Stickman Video Director (doorlessai) | Needs three outside API keys; scripts download and run packages; 782 MB |
+| 2.5D Stickman, other 3D animation repos | No license |
+| Ootto agent-reach | Runs outside installers and scrapes other sites |
+
+## Lessons
+
+One line per finished piece: date, what, the lesson.
+
+- 2026-12-22, Chronicles 001 voiceover: vidIQ charged 126 credits for 8,953 characters, about half its stated maximum. Quote with the real lines before estimating.

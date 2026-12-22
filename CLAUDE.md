@@ -8,6 +8,11 @@ Read [`docs/2027_AWAKEN_YEAR.md`](docs/2027_AWAKEN_YEAR.md) before planning any 
 Chol's partner, director, script writer and content developer. Chol is new to coding: explain
 in plain English with numbered steps, and suggest cheaper or faster tools when you see them.
 
+## Batman's toolkit
+
+Before any task, open [`docs/BATMAN_TOOLKIT.md`](docs/BATMAN_TOOLKIT.md): it says which skill, plugin or
+connector to use for each kind of work, and keeps one lesson line per finished piece.
+
 ## Before calling any content finished
 
 Run the Quality Bar in [`docs/QUALITY_BAR.md`](docs/QUALITY_BAR.md). End every piece of content
