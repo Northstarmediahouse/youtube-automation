@@ -39,3 +39,20 @@ factcheck:
   incorrect: 0
 words: 1344
 est_minutes: 9.3
+thumbnail_texts:
+- text: HIS $200B MISTAKE
+  accent_word: $200B
+- text: BOUGHT OUT OF SPITE
+  accent_word: SPITE
+- text: ONE PETTY GRUDGE
+  accent_word: GRUDGE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HIS $200B MISTAKE
+  B:
+    file: thumbnails/B.jpg
+    text: BOUGHT OUT OF SPITE
+  C:
+    file: thumbnails/C.jpg
+    text: ONE PETTY GRUDGE

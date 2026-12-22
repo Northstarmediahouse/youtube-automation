@@ -42,3 +42,20 @@ factcheck:
   incorrect: 0
 words: 1230
 est_minutes: 8.5
+thumbnail_texts:
+- text: HE COULD NOT WALK
+  accent_word: WALK
+- text: THE LION PRINCE
+  accent_word: LION
+- text: KEPT BY GRIOTS
+  accent_word: GRIOTS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HE COULD NOT WALK
+  B:
+    file: thumbnails/B.jpg
+    text: THE LION PRINCE
+  C:
+    file: thumbnails/C.jpg
+    text: KEPT BY GRIOTS

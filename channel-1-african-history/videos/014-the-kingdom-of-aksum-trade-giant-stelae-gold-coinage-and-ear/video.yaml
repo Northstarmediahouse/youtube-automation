@@ -46,3 +46,20 @@ factcheck:
   incorrect: 0
 words: 1196
 est_minutes: 8.2
+thumbnail_texts:
+- text: IT MINTED ITS OWN GOLD
+  accent_word: GOLD
+- text: ONE OF THE BIG FOUR
+  accent_word: FOUR
+- text: THE FORGOTTEN EMPIRE
+  accent_word: FORGOTTEN
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: IT MINTED ITS OWN GOLD
+  B:
+    file: thumbnails/B.jpg
+    text: ONE OF THE BIG FOUR
+  C:
+    file: thumbnails/C.jpg
+    text: THE FORGOTTEN EMPIRE

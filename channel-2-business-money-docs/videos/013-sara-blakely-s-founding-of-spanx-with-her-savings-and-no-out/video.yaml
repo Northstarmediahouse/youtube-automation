@@ -35,3 +35,20 @@ factcheck:
   incorrect: 0
 words: 1274
 est_minutes: 8.8
+thumbnail_texts:
+- text: $5,000 TO $1.2B
+  accent_word: $1.2B
+- text: SHE CUT HER TIGHTS
+  accent_word: TIGHTS
+- text: 20 YEARS, NO INVESTORS
+  accent_word: INVESTORS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $5,000 TO $1.2B
+  B:
+    file: thumbnails/B.jpg
+    text: SHE CUT HER TIGHTS
+  C:
+    file: thumbnails/C.jpg
+    text: 20 YEARS, NO INVESTORS
