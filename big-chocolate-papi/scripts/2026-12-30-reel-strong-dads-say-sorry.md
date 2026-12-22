@@ -73,6 +73,38 @@ On-screen text: keep cards inside the safe area (nothing in the top 230 px or bo
 | Will the audience enjoy it? | 4/5 | Opinion posts get comments; dads send this to each other. |
 | Sponsorship-worthy? | 4/5 | Warm, family-safe, positive fatherhood. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-22): fill in the three lines first
 
-Not written yet. Written once the moment is in.
+Paste this once the three `{{}}` lines hold the real moment (the same moment as the Reel,
+lines 2–5). Nothing is posted.
+
+```
+Share this with a dad who isn't afraid to say sorry. 🤎
+
+I grew up thinking a strong dad never backs down. 3 kids changed my mind.
+
+{{one line: what happened, from your side, with one real detail: the day, the time, or the thing}}
+
+{{one line: what you said to make it right, in your own words}}
+
+{{one line: what your kid did next, kept gentle}}
+
+Being a strong father doesn't mean you're always right. It means you own it when you're not. Our kids learn how to apologize by watching us do it, at the kitchen table, in the car, at 9pm when everyone's tired.
+
+Dad life is full of mistakes. Mine too.
+
+Saying sorry doesn't make you weak. It shows them what strong looks like.
+
+#dadlife #fatherhood #parenting #dadsofinstagram
+```
+
+- **Job A:** the Reel carries the hook; line 1 is the ask (same as the Reel's last line).
+- **Visible before "… more":** the ask, whole (51 characters).
+- **Ask:** one (share with a dad).
+- **Search terms:** "strong father", "apologize", "dad life".
+- **Hashtags:** 4 topic labels.
+- **Linter:** READY.
+- **Human score:** 53 (REVIEW) when tested with stand-in lines. Its weakest signal is specificity:
+  the caption needs real details, and only your moment can give them. Put one real detail
+  (the day, the time, the thing that happened) in your first line and it climbs.
+  Score it again once the lines are in.
