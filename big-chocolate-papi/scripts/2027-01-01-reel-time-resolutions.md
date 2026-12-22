@@ -73,6 +73,34 @@ On-screen text: keep cards inside the safe area (nothing in the top 230 px or bo
 | Will the audience enjoy it? | 4/5 | New Year's Day is resolution day; this one stands out from the money and gym posts. Comments come easily. |
 | Sponsorship-worthy? | 4/5 | Family-first and positive; fits family travel, calendars/planners, kids' sports brands. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-22)
 
-Not written yet. Say "write the caption" once you've OK'd the script.
+Paste this as it is, once you've OK'd sharing the four goals. Nothing is posted.
+
+```
+Comment PAPI with one goal for 2027 that isn't about money. 🤎
+
+Money's on my list too. I'm not pretending it isn't. But money is the tool, not the goal.
+
+Here's what it's for this year:
+More of Kamau's games.
+More date nights with my wife.
+More trips to see my parents and my sisters.
+More weekends away with all three kids.
+
+Most New Year's resolutions are about earning more. Or the gym. Mine aren't. My family goals for 2027 are about time, because that's the thing I can't buy back.
+
+Write down what the money is for. Then guard that time like a bill you have to pay.
+
+Happy New Year from our family to yours.
+
+#newyearsresolution #dadlife #familygoals #fatherhood
+```
+
+- **Job A:** the Reel carries the hook; line 1 is the ask (same as the Reel's last line).
+- **Visible before "… more":** the ask, whole (61 characters).
+- **Ask:** one (comment PAPI). The Friday story's question box asks the same question.
+- **Search terms:** "New Year's resolutions", "family goals", "2027".
+- **Hashtags:** 4 topic labels.
+- **Privacy:** no amounts, places or dates. ✓
+- **Linter:** READY. **Human score:** in the REVIEW band, with no AI fingerprints.
