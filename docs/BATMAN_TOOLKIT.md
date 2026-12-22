@@ -24,7 +24,7 @@ Mamba Mentality works inside the rules, never around them:
 | **Voiceover** | Chronicles: George through vidIQ (`--provider vidiq`). Quiet Wealth: Kokoro am_michael. Mosaic: vidIQ Bill. ElevenLabs plugin skills when signed in. |
 | **Pictures** | vidIQ image tools, DaVinci AI, OpenArt, Picsart, Runway. canvas-design for stills, theme-factory for looks. |
 | **AI clips** | HappyWan in vidIQ (YouTube channels), Runway Kling 4 Flash (Adiang studio), DaVinci AI |
-| **Motion graphics, 2D and 3D animation** | hyperframes, hyperframes-registry, style-sampling (explainer styles), remotion-video-creation and the repo's remotion-* skills (maps, captions, render), motion-reel, threejs-agents-scene-builder and the other threejs-* skills, algorithmic-art |
+| **Motion graphics, 2D and 3D animation** | hyperframes, hyperframes-registry, style-sampling (explainer styles), remotion-video-creation and the repo's remotion-* skills (maps, captions, render), motion-reel, threejs-agents-scene-builder and the other threejs-* skills, sculta (3D props and objects as .glb for Three.js scenes), algorithmic-art |
 | **Editing and assembly** | the pipeline (`python -m pipeline ...`), yt-edit, video-editing, reverse-any-video, vidIQ compose |
 | **Titles, thumbnails, SEO** | yt-package, title-formulas*, thumbnail-concepts*, yt-seo, yt-chapters, vidIQ title and thumbnail scoring |
 | **Shorts and Reels** | yt-shorts, ig-reel, reel-scripter, reel-builder, on-screen-text-writer, cta-writer, b-roll-shot-list |
@@ -47,7 +47,6 @@ Mamba Mentality works inside the rules, never around them:
 
 - **ElevenLabs plugin:** needs sign-in each session (`/mcp`, then ElevenLabs).
 - **Lucid, Asana, Notion, Slack, Linear, ClickUp, Monday, Atlassian:** blocked by this environment's network.
-- **Sculta** (3D models): the skill needs its program installed; waiting on Chol's OK.
 - **Ruflo:** skipped. See the install notes below.
 - **Zelwa Style Kit:** no original repo found. Needs a link from Chol.
 
