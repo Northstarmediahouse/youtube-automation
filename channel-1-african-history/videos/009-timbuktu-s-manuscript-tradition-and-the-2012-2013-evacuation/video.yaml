@@ -63,3 +63,61 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE SECRET RESCUE
+youtube_text:
+  summary: 'In 2012, armed militants took Timbuktu, in northern Mali. Librarians and
+    families began moving the city''s old manuscripts out in secret, in metal trunks
+    and rice sacks, by car and by boat down the Niger River to Bamako. This is the
+    story of Timbuktu''s centuries of written scholarship: the Sankore scholars, Ahmad
+    Baba''s lost library, family collections hidden in walls, and the rescue that
+    saved most of the books before part of a library was burned in 2013. How many
+    manuscripts were moved is debated, and we explain why.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A city of scholars
+    ACT 1: Family libraries
+    ACT 2: Armed men take Timbuktu
+    ACT 3: The secret evacuation
+    PAYOFF: The trial, and what survived
+    TAKEAWAY: Africa wrote its history
+    OUTRO: Coming up next
+  tags:
+  - Timbuktu
+  - Timbuktu manuscripts
+  - Timbuktu librarians
+  - Mali history
+  - Ahmed Baba Institute
+  - Ahmad Baba
+  - Sankore
+  - Mali manuscripts evacuation
+  - Abdel Kader Haidara
+  - Niger River
+  - Mali Empire
+  - African history
+  - African written history
+  - African history documentary
+  hashtags:
+  - '#Timbuktu'
+  - '#AfricanHistory'
+  - '#Mali'
+  shorts:
+  - title: Books hidden in rice sacks
+    description: In 2012, librarians smuggled Timbuktu's old manuscripts past armed
+      checkpoints. Had you heard this story?
+    hashtags:
+    - '#Timbuktu'
+    - '#Mali'
+    - '#AfricanHistory'
+  - title: What's in Timbuktu's manuscripts?
+    description: Mathematics, astronomy, medicine, law and poetry, written in Africa
+      for centuries. Which subject surprised you?
+    hashtags:
+    - '#Timbuktu'
+    - '#AfricanHistory'
+    - '#Manuscripts'
+  - title: The scholar who lost 1,600 books
+    description: Ahmad Baba lost his library when Timbuktu fell in 1591, and said
+      it was the smallest in his family. Have you heard of him?
+    hashtags:
+    - '#Timbuktu'
+    - '#AhmadBaba'
+    - '#AfricanHistory'

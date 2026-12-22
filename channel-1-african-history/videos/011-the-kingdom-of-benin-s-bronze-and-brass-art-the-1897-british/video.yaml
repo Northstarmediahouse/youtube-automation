@@ -63,3 +63,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: SOME CAME HOME
+youtube_text:
+  summary: 'In 1897, British forces took Benin City, in what is now southern Nigeria
+    (not the Republic of Benin), and carried away thousands of works of royal art.
+    This is the story of the Benin Bronzes: the Oba''s brass casters'' guild, lost-wax
+    casting, Portuguese brass manillas, the Idia mask, the 1897 expedition and Oba
+    Ovonramwen''s exile, and the long fight to bring the art home. Returns are still
+    happening and the situation keeps changing, so the video dates each step.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Kingdom of Benin and the Oba
+    ACT 1: Lost-wax casting and brass from Europe
+    ACT 2: A history in metal, and the road to 1897
+    ACT 3: The expedition and the looting
+    PAYOFF: Returns, and what remains in London
+    TAKEAWAY: Who tells their story?
+    OUTRO: Coming up next
+  tags:
+  - Benin Bronzes
+  - Kingdom of Benin
+  - Benin City
+  - Edo people
+  - Oba of Benin
+  - 1897 Benin Expedition
+  - Oba Ovonramwen
+  - Queen Idia mask
+  - lost-wax casting
+  - Benin Bronzes returned
+  - British Museum Benin Bronzes
+  - Nigeria history
+  - African history
+  - African history documentary
+  hashtags:
+  - '#BeninBronzes'
+  - '#AfricanHistory'
+  - '#Nigeria'
+  shorts:
+  - title: Most Benin Bronzes aren't bronze
+    description: Many are brass, and much of the metal came from Europe as bracelets
+      called manillas. Did you know?
+    hashtags:
+    - '#BeninBronzes'
+    - '#Nigeria'
+    - '#AfricanHistory'
+  - title: The mask a museum wouldn't lend
+    description: In 1977, Nigeria asked to borrow the Idia mask for its own festival.
+      The answer was no. Should it go home?
+    hashtags:
+    - '#BeninBronzes'
+    - '#FESTAC77'
+    - '#AfricanHistory'
+  - title: Benin City is in Nigeria
+    description: The Benin Bronzes come from the Kingdom of Benin, in southern Nigeria,
+      not the country called Benin. Did you mix them up?
+    hashtags:
+    - '#BeninBronzes'
+    - '#Nigeria'
+    - '#AfricanHistory'
