@@ -41,3 +41,20 @@ factcheck:
   incorrect: 0
 words: 1268
 est_minutes: 8.7
+thumbnail_texts:
+- text: NO BANK NEEDED
+  accent_word: BANK
+- text: TEN FRIENDS. ONE POT.
+  accent_word: POT
+- text: THE SAVINGS CIRCLE
+  accent_word: CIRCLE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: NO BANK NEEDED
+  B:
+    file: thumbnails/B.jpg
+    text: TEN FRIENDS. ONE POT.
+  C:
+    file: thumbnails/C.jpg
+    text: THE SAVINGS CIRCLE
