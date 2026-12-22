@@ -67,3 +67,4 @@ All skills reinstall in each new session from the environment's setup script, pi
 One line per finished piece: date, what, the lesson.
 
 - 2026-12-22, Chronicles 001 voiceover: vidIQ charged 126 credits for 8,953 characters, about half its stated maximum. Quote with the real lines before estimating.
+- 2026-12-22, Chronicles 001 visuals: Commons search fails when busy and image downloads get a 10-minute block after about 10 files. List pictures by category, pick by hand, space downloads 20 s apart, and look at the picks: very wide pictures (the whole Catalan Atlas) show as a thin strip, worst in Shorts.
