@@ -71,3 +71,13 @@ Not financial advice.
 
 #shorts #Marvel #BusinessHistory #QuietWealth
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+The story that Sony turned down most of Marvel's heroes for about $25 million in 1998 is widely reported but can't be fully confirmed, so we said so in the video. Sources are in the description.
+
+What's something you've built that you'd rather own than rent out? (Not financial advice, just a question worth asking.)
+```

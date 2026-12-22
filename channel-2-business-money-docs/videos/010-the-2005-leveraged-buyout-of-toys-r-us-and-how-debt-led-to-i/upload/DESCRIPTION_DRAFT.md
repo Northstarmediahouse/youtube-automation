@@ -73,3 +73,13 @@ Not financial advice.
 
 #shorts #ToysRUs #BusinessHistory #PrivateEquity
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+The interest figure differs by source: about $400 million a year is the most-reported number, and some estimates put it near half a billion in some years. We gave the range. Sources are in the description.
+
+Did you have a Toys R Us near you growing up? Which debt in your own life takes away the most room to change course? (Not financial advice.)
+```

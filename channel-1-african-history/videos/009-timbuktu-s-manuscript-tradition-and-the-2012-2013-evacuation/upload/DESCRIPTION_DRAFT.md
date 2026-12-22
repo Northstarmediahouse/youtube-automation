@@ -68,3 +68,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #Timbuktu #AfricanHistory #Mali
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+How many manuscripts left Timbuktu in 2012 and 2013 is debated. The organisers say hundreds of thousands (350,000 is often quoted); other researchers question that, so we didn't give one number as fact. Sources are in the description.
+
+Had you heard of Timbuktu's libraries before? Does your family keep any old letters, books or records?
+```

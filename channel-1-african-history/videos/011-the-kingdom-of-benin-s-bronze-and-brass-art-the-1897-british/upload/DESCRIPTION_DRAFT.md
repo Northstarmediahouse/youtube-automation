@@ -68,3 +68,13 @@ Full story: {FULL_VIDEO}
 
 #shorts #BeninBronzes #AfricanHistory #Nigeria
 ```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+Estimates of how many objects were taken from Benin City in 1897 range from about 3,000 to 10,000, so we gave the range. Returns are still happening, and the situation keeps changing; the dates in the video are as they stood when we made it. Sources are in the description.
+
+Where do you think the Benin Bronzes belong today? Have you seen one in a museum?
+```
