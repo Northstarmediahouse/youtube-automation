@@ -59,3 +59,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: KEPT BY GRIOTS
+youtube_text:
+  summary: 'As a child, Sundiata Keita could not walk. The griots, West Africa''s
+    hereditary historians, say he stood up on an iron bar that bent under him, went
+    into exile, came home to defeat the sorcerer-king Sumanguru of the Sosso, and
+    founded the Mali Empire. This is the Epic of Sundiata as griots tell it: Sogolon
+    and her son, the years in Mema, the rooster''s spur, the battle of Kirina, and
+    the Kurukan Fuga assembly. Then we check the epic against the written record,
+    from Ibn Khaldun''s Mari Jata to what historians still debate.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Who are the griots?
+    ACT 1: The boy who could not walk
+    ACT 2: Exile, and the sorcerer-king
+    ACT 3: Kirina and Kurukan Fuga
+    PAYOFF: How much is history?
+    TAKEAWAY: History kept in memory
+    OUTRO: Coming up next
+  tags:
+  - Sundiata Keita
+  - Epic of Sundiata
+  - Sundiata
+  - Mali Empire
+  - founder of the Mali Empire
+  - griots
+  - griot
+  - Battle of Kirina
+  - Sumanguru Kante
+  - Kurukan Fuga
+  - Manden Charter
+  - Mande history
+  - kora
+  - Mansa Musa
+  - West African history
+  - African history documentary
+  hashtags:
+  - '#Sundiata'
+  - '#MaliEmpire'
+  - '#AfricanHistory'
+  shorts:
+  - title: The boy who could not walk
+    description: The griots say Sundiata stood on an iron bar so heavy it bent. Then
+      he founded the Mali Empire. Had you heard his story?
+    hashtags:
+    - '#Sundiata'
+    - '#MaliEmpire'
+    - '#AfricanHistory'
+  - title: 'Griots: Africa''s living historians'
+    description: Historians, storytellers and advisers to kings, with the history
+      kept in memory and music. Are there griots in your family's tradition?
+    hashtags:
+    - '#Griot'
+    - '#AfricanHistory'
+    - '#Kora'
+  - title: The arrow with a rooster's spur
+    description: In the epic, Sumanguru's magic had one weakness, and his own wife
+      revealed it. Which version of the story do you know?
+    hashtags:
+    - '#Sundiata'
+    - '#MaliEmpire'
+    - '#AfricanHistory'

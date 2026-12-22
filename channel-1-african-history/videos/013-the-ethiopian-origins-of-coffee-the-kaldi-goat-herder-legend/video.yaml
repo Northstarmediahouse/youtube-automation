@@ -56,3 +56,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: LEGEND VS. EVIDENCE
+youtube_text:
+  summary: 'Dancing goats, a curious herder named Kaldi, and the discovery of coffee.
+    It''s a lovely story, but it was first written down in Rome in 1671, centuries
+    after it was supposed to have happened. This is what historians can actually show:
+    wild arabica coffee in the forests of southwestern Ethiopia, the first solid evidence
+    of coffee drinking among Sufis in Yemen in the 1400s, coffee houses from Mecca
+    and Cairo to London, the plantations and their dark side, and the Ethiopian coffee
+    ceremony that still brings neighbours together today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The coffee plant
+    ACT 1: Where the goat story comes from
+    ACT 2: Coffee crosses to Yemen
+    ACT 3: Coffee conquers the world
+    PAYOFF: The Ethiopian coffee ceremony
+    TAKEAWAY: Legend vs. evidence
+    OUTRO: Coming up next
+  tags:
+  - history of coffee
+  - origin of coffee
+  - where does coffee come from
+  - Ethiopian coffee
+  - Kaldi
+  - Kaldi and the dancing goats
+  - coffee legend
+  - Ethiopian coffee ceremony
+  - jebena
+  - Coffea arabica
+  - Yemen coffee history
+  - Mocha
+  - Ethiopia history
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Coffee'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: The goat story is probably a legend
+    description: Kaldi and his dancing goats appear in no early source. The story
+      was first written down in Rome in 1671. Did you believe it?
+    hashtags:
+    - '#Coffee'
+    - '#Ethiopia'
+    - '#AfricanHistory'
+  - title: Where coffee really comes from
+    description: Arabica coffee still grows wild in the forests of southwestern Ethiopia.
+      Do you know where your coffee was grown?
+    hashtags:
+    - '#Coffee'
+    - '#Ethiopia'
+    - '#History'
+  - title: The Ethiopian coffee ceremony
+    description: Roasted in a pan, brewed in a jebena, served in three rounds. Have
+      you ever been to a coffee ceremony?
+    hashtags:
+    - '#CoffeeCeremony'
+    - '#Ethiopia'
+    - '#Buna'

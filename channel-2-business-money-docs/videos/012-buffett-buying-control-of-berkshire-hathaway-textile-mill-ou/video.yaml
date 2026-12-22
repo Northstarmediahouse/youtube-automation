@@ -56,3 +56,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: ONE PETTY GRUDGE
+youtube_text:
+  summary: 'Warren Buffett has called buying Berkshire Hathaway one of the worst decisions
+    he ever made, and in a 2010 interview he put the cost at about two hundred billion
+    dollars. It started with a failing New England textile mill, a cheap ''cigar butt''
+    stock, and a buyback offer that came in twelve and a half cents lower than the
+    price he says he had agreed. This is the story, in Buffett''s own words: Seabury
+    Stanton, the takeover out of spite, twenty years of keeping the mills going, the
+    insurance float that built an empire, and the lessons about emotion, sunk costs
+    and owning your mistakes.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A dying textile mill
+    ACT 1: The $11.50 handshake
+    ACT 2: Bought out of spite
+    ACT 3: Where $200 billion comes from
+    PAYOFF: The mistake that became a legacy
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Warren Buffett
+  - Berkshire Hathaway
+  - Warren Buffett biggest mistake
+  - Buffett $200 billion mistake
+  - Berkshire Hathaway history
+  - Berkshire Hathaway textile mill
+  - Seabury Stanton
+  - cigar butt investing
+  - insurance float
+  - sunk cost fallacy
+  - investing mistakes
+  - business documentary
+  - Charlie Munger
+  - value investing
+  hashtags:
+  - '#WarrenBuffett'
+  - '#BusinessHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: The eighth of a dollar
+    description: Buffett expected $11.50 a share. The offer came in at $11 3/8, and
+      he bought the company instead. Have you ever made a money decision out of pride?
+    hashtags:
+    - '#WarrenBuffett'
+    - '#Investing'
+    - '#BusinessHistory'
+  - title: Buffett's $200 billion estimate
+    description: His own rough estimate of what buying a failing textile mill cost
+      him. Can one bad decision really cost that much?
+    hashtags:
+    - '#WarrenBuffett'
+    - '#BerkshireHathaway'
+    - '#Investing'
+  - title: Why Berkshire Hathaway has that name
+    description: A trillion-dollar company still carries the name of a cloth mill
+      from New Bedford. Did you know where the name came from?
+    hashtags:
+    - '#BerkshireHathaway'
+    - '#WarrenBuffett'
+    - '#BusinessHistory'
