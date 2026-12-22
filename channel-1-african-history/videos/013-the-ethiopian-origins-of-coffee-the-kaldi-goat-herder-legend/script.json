@@ -1,0 +1,527 @@
+{
+  "title": "Coffee's African Origin Story: Legend vs Evidence",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "A goat herder in the hills of Ethiopia notices his goats dancing. They've been eating red berries from a bush. He tries the berries himself, feels a rush of energy, and coffee is born. You'll find this story on coffee bags and café walls all over the world.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic shot of goats moving among wild coffee shrubs with bright red cherries on a misty Ethiopian hillside forest, morning light, no people",
+              "on_screen": "The dancing goats"
+            },
+            {
+              "kind": "ai",
+              "query": "a young goat herder in the Ethiopian highlands watching his goats leap around a bush with red berries, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It's probably not true. Or at least, there's no early evidence for it. But the real story of coffee's African origins is better than the legend. This is where coffee comes from, and what historians can actually show.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Legend vs evidence",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "coffee cherries on branch close up",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Start with the plant. Coffee comes from the seeds of a shrub. The most prized species, Coffea arabica, which gives us most of the world's quality coffee, is native to the forests of southwestern Ethiopia. It still grows wild there, in the shade of taller trees.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "southwestern Ethiopia Kaffa forest coffee",
+              "on_screen": "Where wild coffee grows"
+            },
+            {
+              "kind": "stock",
+              "query": "wild coffee plant forest shade",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the wild, the coffee shrub grows in the cool, shaded understorey of mountain forests. Its fruits, called coffee cherries, turn red when they ripen. Inside each cherry are usually two seeds. Those seeds are what we roast and call coffee beans.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "ripe red coffee cherries close up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Two seeds in every cherry",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Ethiopia's forests hold far more genetic variety of arabica coffee than anywhere else on Earth. That's what scientists expect at a plant's place of origin. The coffee grown in Brazil, Colombia or Vietnam today traces back, through long journeys, to plants from this part of Africa.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The birthplace of arabica",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "rows of coffee plants plantation",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The name of one Ethiopian region, Kaffa, is often linked to the word \"coffee\". That's a popular idea, but most experts trace the word through Arabic qahwa, then Turkish kahve, then Italian caffè. The true origin of the word is still debated.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Kaffa? Or qahwa?",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Kaffa region Ethiopia",
+              "on_screen": "Kaffa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "So where does the goat story come from? The legend of the goat herder, often named Kaldi, is usually set in Ethiopia more than a thousand years ago. But it does not appear in any early source. As far as historians can tell, it was first written down in 1671, in Rome.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "First written: 1671",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "De saluberrima potione cahue Nairone 1671",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The writer was Antoine Faustus Nairone, a Maronite scholar who taught languages in Rome. He wrote one of the first printed books about coffee, in Latin. In his telling, a herder took his strange news to the monks of a monastery in Arabia, and the monks used the drink to stay awake at night prayers. Later tellings set the story in Ethiopia and gave the herder his name.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a 17th-century scholar writing by candlelight in a Roman study, books and a small cup on the desk, painterly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Antoine Faustus Nairone",
+              "on_screen": "Rome"
+            }
+          ]
+        },
+        {
+          "narration": "There's another famous story, set in Yemen, about a Sufi holy man named Omar who was exiled to the mountains and survived by boiling coffee berries. It, too, was written down long after the events it describes. Coffee, it seems, attracts legends.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a lone holy man in rough robes boiling berries in a small pot over a fire in a rocky Yemeni mountain landscape, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Another legend: Omar of Mocha",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So the Kaldi story was first recorded around eight centuries after it was supposed to have happened, by a writer in Europe. It's a lovely legend. But it is a legend.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A legend, not a record",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "None of this means the people of Ethiopia didn't know coffee early. They almost certainly did, long before anyone wrote about it. It means the famous story of one herder and his goats isn't a record. It's a story told later, by others.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Known early. Written late.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Ethiopian highland village landscape",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "What do we actually know? The earliest solid written evidence of people drinking coffee comes from across the Red Sea, in Yemen, in the fifteenth century. There, members of Sufi religious orders drank it to stay alert during long night-time prayers and devotions.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Ethiopia Red Sea Yemen",
+              "on_screen": "Across the Red Sea"
+            },
+            {
+              "kind": "ai",
+              "query": "Sufi worshippers in 15th-century Yemen sharing small cups of coffee by lamplight in a courtyard at night, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Arabic writers of the sixteenth century traced coffee drinking in Yemen back to Sufi scholars of the century before. The drink's name, qahwa, was an older Arabic word that had also been used for wine.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Arabic manuscript on coffee 16th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Qahwa",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The beans, or the plants, almost certainly reached Yemen from Ethiopia, across a narrow sea that people had crossed for trade for thousands of years. Exactly when that happened, no one can say for sure.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a wooden trading boat crossing the Red Sea at dawn, sacks of goods on deck, painterly",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Before it became a drink, coffee may have been used in other ways in Ethiopia. Some accounts describe people chewing the leaves or eating the berries, or mixing ground coffee with butter as a food for long journeys. Those traditions are reported, but they are hard to date.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chewed, eaten, then brewed?",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "roasted coffee beans and butter",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "From Yemen, the drink spread fast. The port of Mocha gave its name to a style of coffee. By the early 1500s, coffee houses had appeared in Mecca and Cairo. They became places to talk, listen to music and play games, and not everyone approved. In 1511, the governor of Mecca banned coffee, though the ban didn't last.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Mocha Yemen port old illustration",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1511",
+              "on_screen": "Banned in Mecca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "From the Ottoman world, coffee reached Europe in the 1600s. Coffee houses opened in Venice, London, Paris and Vienna. Merchants did business in them, newspapers were read in them, and some of the world's great financial institutions began as conversations over coffee.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "17th century London coffee house engraving",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1600s",
+              "on_screen": "Europe's coffee houses"
+            }
+          ]
+        },
+        {
+          "narration": "Not everyone welcomed it. Some European critics called it a foreign drink, or worse. A popular story says that Pope Clement the Eighth tasted coffee around 1600 and gave it his blessing. But like the dancing goats, that story is hard to confirm.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a Renaissance-era churchman in red robes examining a small cup of dark coffee in a candlelit Roman chamber, painterly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Another story that's hard to confirm",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For a long time, Yemen controlled the trade. Then European powers took coffee plants to their colonies in Asia and the Americas, where huge plantations were built. Many of those plantations were worked by enslaved people. Coffee's journey around the world has a dark side, and it's part of the story too.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "coffee spread Yemen Java Caribbean Brazil",
+              "on_screen": "Coffee goes global"
+            },
+            {
+              "kind": "archival",
+              "query": "19th century coffee plantation workers",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "By the 1700s, coffee was being grown in Java, in the Caribbean and in South America. In the 1800s, Brazil became the world's biggest coffee producer, a position it still holds today.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "coffee growing regions world Brazil Java Caribbean",
+              "on_screen": "The coffee belt"
+            },
+            {
+              "kind": "text",
+              "query": "Brazil",
+              "on_screen": "The world's biggest grower"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "And in Ethiopia, coffee never left. Today, Ethiopia is one of the world's largest coffee producers, and coffee is still at the heart of daily life there.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ethiopian coffee farmer harvesting red cherries",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ethiopia",
+              "on_screen": "Coffee never left"
+            }
+          ]
+        },
+        {
+          "narration": "The heart of that culture is the coffee ceremony. Green beans are washed and roasted in a pan over hot coals, and the smoke is wafted towards the guests. The beans are ground by hand, then brewed in a clay pot called a jebena, and poured into small cups, often with incense burning nearby.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ethiopian coffee ceremony jebena pouring",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The jebena",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In Amharic, coffee is called buna. In many Ethiopian homes, the ceremony is part of everyday life, and being invited is a sign of welcome. Popcorn or roasted barley is often served alongside.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ethiopian coffee ceremony popcorn",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Buna",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Coffee is often served in three rounds, and the third is sometimes called baraka, meaning blessing. A ceremony can take an hour or more. It isn't really about caffeine. It's about time together: neighbours, news and hospitality.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "small coffee cups on tray with incense smoke",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Three rounds",
+              "on_screen": "The last is a blessing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "The Kaldi legend gets one thing right: coffee comes from Ethiopia. But the legend makes the discovery a single lucky moment. The evidence points to something slower and richer: a wild plant in African forests, used by people over a long time, carried across the sea, and turned into a drink that changed the world.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Not one moment. A long history.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "misty Ethiopian highland forest",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And much of Ethiopia's coffee is still grown by small farmers, on family plots and in forest gardens, with some gathered from wild and semi-wild plants in the forests where coffee began.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ethiopian smallholder coffee farmer forest",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Where coffee began",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So the next time you see the dancing goats on a coffee bag, enjoy the story. Just remember that the real history is older, and it starts with the people of Ethiopia.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "coffee cup steam on wooden table",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next time, we go north in Ethiopia, to an ancient kingdom that minted its own gold coins and raised giant stone towers: Aksum. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksum stelae Ethiopia",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The goat story is probably a legend",
+      "beats": [
+        {
+          "narration": "You've probably heard it: a goat herder named Kaldi sees his goats dancing after eating red berries, tries them himself, and discovers coffee. It's on coffee bags all over the world. But there's no early record of it. As far as historians can tell, the story was first written down in 1671, in Rome, more than eight hundred years after it supposedly happened. The earliest solid evidence of coffee drinking comes from Yemen, in the 1400s. What is true is that the coffee plant itself comes from the forests of Ethiopia, where it still grows wild. Did you believe the goat story? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a young goat herder in the Ethiopian highlands watching his goats leap around a bush with red berries, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "First written: 1671",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where coffee really comes from",
+      "beats": [
+        {
+          "narration": "The coffee plant behind most of the world's quality coffee, Coffea arabica, is native to the forests of southwestern Ethiopia. It still grows wild there, in the shade of taller trees. Ethiopia's forests hold more genetic variety of arabica than anywhere else on Earth, which is what scientists expect at a plant's place of origin. From there, coffee crossed the Red Sea to Yemen, where people were drinking it by the fifteenth century. Today, coffee grown in Brazil, Colombia and Vietnam traces back to plants from this corner of Africa. So every cup has an African origin story. Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "wild coffee plant forest shade",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The birthplace of arabica",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Ethiopian coffee ceremony",
+      "beats": [
+        {
+          "narration": "In Ethiopia, coffee isn't grabbed on the go. In a traditional coffee ceremony, green beans are washed and roasted in a pan over hot coals, and the smoke is wafted towards the guests. The beans are ground by hand and brewed in a clay pot called a jebena. Then the coffee is poured into small cups, often with incense burning nearby. It's usually served in three rounds, and the last is sometimes called baraka, meaning blessing. A ceremony can take an hour or more, because it's really about time spent together, with family, neighbours and guests. The full story of coffee's origins is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ethiopian coffee ceremony jebena pouring",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Three rounds",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Coffea arabica is native to the forests of southwestern Ethiopia, which hold the greatest genetic diversity of arabica.",
+    "The word 'coffee' is usually traced through Arabic qahwa, Turkish kahve and Italian caffè; the link to Kaffa is popular but debated.",
+    "The Kaldi goat-herder legend is first recorded in 1671 by Antoine Faustus Nairone, a Maronite scholar in Rome, in a version set at a monastery in Arabia.",
+    "The earliest credible evidence of coffee drinking comes from Sufi circles in Yemen in the 15th century.",
+    "Earlier Ethiopian uses (chewing beans or leaves, mixing coffee with butter) are reported but hard to date.",
+    "Coffee houses appeared in Mecca and Cairo by the early 1500s; Mecca's governor Khair Beg banned coffee in 1511, and the ban did not last.",
+    "Coffee reached Europe in the 1600s, and European powers later spread it to colonial plantations, many worked by enslaved people.",
+    "Ethiopia is one of the world's largest coffee producers.",
+    "The Ethiopian coffee ceremony roasts green beans, brews in a clay jebena, and serves three rounds, the third often called baraka.",
+    "A Yemeni legend tells of Sheikh Omar, exiled, surviving on boiled coffee berries.",
+    "The Arabic word qahwa was earlier used for wine.",
+    "Brazil became the world's largest coffee producer in the 19th century and remains so.",
+    "Pope Clement VIII reportedly approved coffee around 1600."
+  ]
+}

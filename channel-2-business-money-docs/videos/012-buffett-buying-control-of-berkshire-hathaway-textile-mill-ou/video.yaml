@@ -1,6 +1,6 @@
 topic: Buffett buying control of Berkshire Hathaway textile mill out of spite in the
   1960s, and his own estimate of the cost
-status: idea
+status: scripted
 created: '2026-12-11'
 title: Warren Buffett's $200 Billion Mistake
 title_options:
@@ -9,7 +9,13 @@ hook: Warren Buffett once bought a company because its boss annoyed him. He says
   cost him two hundred billion dollars.
 publish_at: '2027-02-02T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Berkshire_Hathaway
+- https://www.fool.com/investing/2018/12/12/how-warren-buffett-found-berkshire-hathaway-a-56-y.aspx
+- https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html
+- https://en.wikipedia.org/wiki/Seabury_Stanton
+- https://en.wikipedia.org/wiki/Warren_Buffett
+- https://en.wikipedia.org/wiki/Greg_Abel
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The greatest investor alive calls the name of his company his worst decision
@@ -26,3 +32,10 @@ shorts_publish_at:
 planned_for: '2027-02-02'
 planned_title: Warren Buffett's $200 Billion Mistake
 launch: false
+factcheck:
+  supported: 9
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1344
+est_minutes: 9.3

@@ -1,6 +1,6 @@
 topic: Rotating savings clubs (susu, esusu, tontine, partner hand) from West Africa
   and the Caribbean to the diaspora
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'Susu: The Savings Circle That Built Immigrant Wealth'
 title_options:
@@ -8,7 +8,16 @@ title_options:
 hook: No bank, no interest, no paperwork. Just ten friends and a promise.
 publish_at: '2027-02-06T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Rotating_savings_and_credit_association
+- https://en.wikipedia.org/wiki/Susu_(informal_loan_club)
+- https://www.taylorfrancis.com/books/9780203794050/chapters/10.4324/9780203794050-6
+- https://en.wikipedia.org/wiki/Osusu
+- https://en.wikipedia.org/wiki/Susu_collectors
+- https://www.cbc.ca/radio/thecurrent/remaking-a-living-surviving-the-covid-19-economy-a-special-edition-of-the-current-1.5781493/how-an-old-tradition-is-helping-people-weather-the-pandemic-s-financial-storm-1.5781670
+- https://re.public.polimi.it/bitstream/11311/1100012/1/Enforcement_Roscas_EJDR_Feb2019_pre-print.pdf
+- https://en.wikipedia.org/wiki/Tontine
+- https://www.missionassetfund.org/lending-circles/
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A savings system older than banks that still funds homes and businesses
@@ -25,3 +34,10 @@ shorts_publish_at:
 planned_for: '2027-02-06'
 planned_title: 'Susu: The Savings Circle That Built Immigrant Wealth'
 launch: false
+factcheck:
+  supported: 10
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1268
+est_minutes: 8.7

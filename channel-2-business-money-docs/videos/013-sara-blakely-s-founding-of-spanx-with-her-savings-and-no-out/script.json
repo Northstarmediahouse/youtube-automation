@@ -1,0 +1,560 @@
+{
+  "title": "How Sara Blakely Turned $5,000 Into Spanx",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1998, a woman in Atlanta was getting ready for a party. She had a pair of cream-coloured trousers she liked, but she didn't like how they looked. So she took a pair of tights, cut the feet off with scissors, and wore them underneath.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "close cinematic shot of scissors cutting through sheer nude tights on a bedroom dresser, soft evening lamp light, a pair of cream trousers folded nearby, no faces",
+              "on_screen": "1998"
+            },
+            {
+              "kind": "text",
+              "query": "1998",
+              "on_screen": "A pair of scissors"
+            }
+          ]
+        },
+        {
+          "narration": "Her name was Sara Blakely. At the time, she was selling fax machines door to door. Two years later, she launched a company called Spanx, with five thousand dollars of her own savings. She never took money from outside investors. More than twenty years later, a deal valued the company at one point two billion dollars. This is how she did it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "$5,000",
+              "on_screen": "No investors"
+            },
+            {
+              "kind": "stock",
+              "query": "woman entrepreneur working late at kitchen table laptop",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Sara Blakely grew up in Clearwater, Florida. She had planned to become a lawyer, like her father, but she didn't get the score she needed on the law school entrance exam. So she took a job she later described as one of the hardest sales jobs there is.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Clearwater Florida",
+              "on_screen": "Clearwater, Florida"
+            },
+            {
+              "kind": "text",
+              "query": "Plan A didn't work",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For about seven years, she sold fax machines for an office supply company called Danka, going from office to office, often cold-calling. Most people said no. Many doors were shut in her face. She has said that those years taught her not to fear rejection, which later turned out to be her most useful skill.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "vintage fax machine office",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Seven years of hearing no",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She tried other paths too. For a while she worked at Walt Disney World, and she tried her hand at stand-up comedy. Nothing seemed to stick, and she was still selling fax machines in her mid-twenties.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "theme park entrance crowd",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Still looking for her thing",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She has also told a story about her father. At the dinner table, he would ask his children what they had failed at that week. If they had nothing to report, he was disappointed. In her telling, it taught her that failing meant not trying, not a bad outcome.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "family dinner table warm light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"What did you fail at this week?\"",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "After the night with the scissors, Blakely saw a gap. Women wanted a smooth line under their clothes, but the options were either thick and uncomfortable, or tights that came with feet, which didn't work with sandals or open shoes. She decided to make a better version.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A gap in the market",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "hosiery display store",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She had no background in fashion, no business degree, and no investors. What she had was five thousand dollars in savings. She kept her day job and worked on the idea at night and at weekends.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "$5,000",
+              "on_screen": "Nights and weekends"
+            },
+            {
+              "kind": "stock",
+              "query": "desk lamp at night notebook",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She also kept the idea to herself. By her own account, she didn't tell friends or family what she was working on for about a year, because she didn't want their doubts to stop her before she had started.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A year of keeping quiet",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "woman writing in notebook alone at cafe",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She researched patents herself, to save on legal costs, and later paid a lawyer to help finish the application. She came up with the name Spanx, partly because she believed a strong \"k\" sound made brand names memorable, and changed the spelling to an \"x\" so it could be trademarked.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Spanks? Spanx.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "patent documents on desk",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then she needed someone to make it. She called and visited hosiery mills, many in North Carolina, which was a centre of the industry. By her account, nearly all of them turned her down. One mill owner later called her back. He said his daughters thought the idea was good, so he would make it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "textile knitting machine factory hosiery",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Almost every mill said no",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She designed the packaging herself, in bright red with illustrations, so it would stand out from the plain beige boxes on hosiery shelves.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "bright red product packaging on store shelf",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bright red, on purpose",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "In 2000, Spanx was ready. Blakely still needed shops to stock it. She got a meeting with a buyer at the department store Neiman Marcus. By her own telling, she took the buyer to the ladies' room, changed into the product, and showed the before and after. The buyer agreed to stock it in several stores.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2000",
+              "on_screen": "Neiman Marcus says yes"
+            },
+            {
+              "kind": "stock",
+              "query": "upscale department store interior",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That same year came a huge break. Blakely had sent a gift basket of the product to Oprah Winfrey's team. In November 2000, Oprah named Spanx one of her \"Favorite Things\" on her television show. Sales jumped. Around that time, Blakely finally quit her job selling fax machines.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "November 2000",
+              "on_screen": "\"Favorite Things\""
+            },
+            {
+              "kind": "stock",
+              "query": "television studio lights audience",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At first, she ran the business from her apartment, with a tiny team. She later went on the shopping channel QVC, where Spanx reportedly sold thousands of units in a matter of minutes.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "small apartment home office boxes",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Run from an apartment",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the early years, Blakely did much of the work herself. With little money for advertising, she went to stores, stood beside her products and talked to shoppers. She even moved the product herself from the back of the shop to the checkout area. The company grew by word of mouth and repeat customers.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "woman talking to customers in clothing store",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No ads. Just showing up.",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Here's the part that makes Spanx unusual. Most fast-growing companies raise money from outside investors, and give up part of the company in return. Blakely didn't. She used her own savings, then the company's own profits, to grow. For about twenty years, she owned all of Spanx.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "No outside investors",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "woman signing business paperwork",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "This is rare among famous brands. Many fast-growing companies raise money in rounds from investors, and give away a larger share each time. By the time they become household names, their founders often own only a small part.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Most founders give most of it away",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "business meeting investors table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That came with real trade-offs. Without investors, growth had to be paid for out of sales. Every bad decision came out of her own pocket. And it only worked because the product made money early, and kept selling.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The trade-off: grow from sales",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But it also meant she kept control. She decided what to make, how to sell it and when to grow. As Spanx expanded into new products, from leggings to clothing for men, she kept the whole company, and the whole of its value.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "clothing rack leggings store display",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "She kept control",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Success also brought competition. Other brands copied the idea, shapewear became a crowded market, and Spanx had to keep making new products to stay ahead.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "women's clothing store shapewear display",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Then came the copycats",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2012, Forbes put Sara Blakely on its list of billionaires. She was in her early forties, and she had built the company without a single outside investor.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2012",
+              "on_screen": "A billionaire, on her own terms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "In 2021, Blakely sold a majority stake in Spanx to the investment firm Blackstone. The deal valued the company at about one point two billion dollars. She stayed on as executive chair, and kept a large stake.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2021",
+              "on_screen": "Valued at $1.2 billion"
+            },
+            {
+              "kind": "stock",
+              "query": "city office towers glass",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She also made headlines for what she did next. According to widely reported accounts, she told her employees that each of them would receive two first-class plane tickets to anywhere in the world, and ten thousand dollars to spend on the trip.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "airplane window view clouds",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$10,000 and two tickets, each",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2013, she signed the Giving Pledge, a promise by some of the world's richest people to give away at least half of their wealth.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2013",
+              "on_screen": "The Giving Pledge"
+            }
+          ]
+        },
+        {
+          "narration": "From a pair of tights cut with scissors, and five thousand dollars of savings, she had built one of the best-known brands in clothing.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "From $5,000 to $1.2 billion",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "There are a few quiet lessons here. The first is about rejection. Blakely's years of being told no, selling fax machines, prepared her for the mills, the buyers and the doubters. Many people never start because they're afraid of hearing no. Practice at hearing it makes it smaller.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Practise hearing no",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person knocking on office door",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The second is about ownership. Outside money can help a business grow faster, but it costs a share of the future. Starting small, with money you can afford to lose, and growing from real sales, is slower. But what you build stays yours.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Small, slow, and yours",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "small shop owner unlocking door morning",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It also started with a problem she had herself. She was her own first customer. Many lasting businesses begin this way: someone is annoyed by something, fixes it for themselves, and realises other people have the same problem.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Be your own first customer",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "woman trying on clothes in mirror",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the third: Blakely kept her job while she tested the idea. She didn't bet everything on day one. This is not financial advice. But keeping your income while you test a new idea is often the quiet, smart way to start.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Keep your income while you test",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "A pair of scissors, five thousand dollars, and a lot of people saying no. Build quietly. This is Quiet Wealth.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "scissors on wooden table soft light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "She cut the feet off her tights",
+      "beats": [
+        {
+          "narration": "In 1998, Sara Blakely was selling fax machines door to door. Getting ready for a party, she cut the feet off a pair of tights to wear under cream trousers. It worked better than anything she could buy. So she took five thousand dollars of her savings, kept her day job, and spent nights and weekends turning the idea into a product. Almost every hosiery mill turned her down. One finally said yes. In 2000, she launched Spanx. In 2021, a deal valued it at one point two billion dollars. She never took money from outside investors. Would you have kept going? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "1998",
+              "on_screen": "A pair of scissors"
+            },
+            {
+              "kind": "stock",
+              "query": "woman entrepreneur working late at kitchen table laptop",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "No investors for twenty years",
+      "beats": [
+        {
+          "narration": "Most fast-growing companies sell part of themselves to investors to raise money. Sara Blakely didn't. She started Spanx in 2000 with five thousand dollars of her own savings, and grew it using the company's own profits. For about twenty years, she owned all of it. That meant slower growth and more personal risk, but it also meant she kept control, and all the value. In 2021, she sold a majority stake to Blackstone in a deal that valued Spanx at about one point two billion dollars. She stayed on as executive chair. Would you rather grow fast or keep control? Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "No outside investors",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "woman signing business paperwork",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The pitch in the ladies' room",
+      "beats": [
+        {
+          "narration": "In 2000, Sara Blakely had a meeting with a buyer from the department store Neiman Marcus. She had a new product, Spanx, and ten minutes to sell it. So, by her own telling, she asked the buyer to come with her to the ladies' room. She changed into the product there and showed the before and after. The buyer agreed to stock it. Months later, Oprah Winfrey named Spanx one of her \"Favorite Things\", and sales took off. Sometimes the best pitch isn't a presentation. It's a demonstration. Have you ever had to prove something works? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "upscale department store interior",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Show, don't tell",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Sara Blakely grew up in Clearwater, Florida, did poorly on the LSAT, and sold fax machines for Danka for about seven years.",
+    "In 1998 she cut the feet off control-top pantyhose to wear under cream trousers.",
+    "She started Spanx with $5,000 of savings and no outside investors.",
+    "Most hosiery mills refused; one mill owner agreed after his daughters liked the idea (her account).",
+    "Neiman Marcus placed the first big order in 2000 after a demonstration in the restroom (her account).",
+    "Oprah named Spanx a 'Favorite Thing' in November 2000, and Blakely left Danka around then.",
+    "Forbes listed Blakely as a billionaire in 2012.",
+    "In October 2021 Blackstone bought a majority stake valuing Spanx at about $1.2 billion; Blakely stayed as executive chair.",
+    "Blakely gave each employee two first-class tickets and $10,000 after the Blackstone deal.",
+    "Blakely worked at Walt Disney World and tried stand-up comedy; she kept the idea secret for about a year; she signed the Giving Pledge in 2013.",
+    "Spanx sold thousands of units within minutes on QVC."
+  ]
+}

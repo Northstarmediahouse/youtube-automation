@@ -1,0 +1,533 @@
+{
+  "title": "Aksum: The African Empire That Minted Its Own Gold",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In the third century, a Persian prophet named Mani looked out at the world and listed its four great kingdoms. The first was Persia. Another was Rome. A third was probably China. And one of the four was in Africa.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic push-in on tall carved granite stelae standing in a dry Ethiopian highland field at sunrise, long shadows, mist, no people",
+              "on_screen": "Aksum"
+            },
+            {
+              "kind": "text",
+              "query": "The four great kingdoms",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It was Aksum, a kingdom in the highlands of what is now northern Ethiopia and Eritrea. Aksum traded with Rome and India, minted its own coins in gold, raised some of the tallest stone monuments of the ancient world, and became one of the first states anywhere to adopt Christianity. This is the story of Aksum.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Aksum northern Ethiopia Eritrea Red Sea",
+              "on_screen": "Aksum"
+            },
+            {
+              "kind": "archival",
+              "query": "Aksumite gold coin",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Aksum grew up in the first centuries after Christ, on a high plateau about two thousand metres above sea level. The land was good for farming, and the rains were reliable. But Aksum's real wealth came from its position.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ethiopian highlands plateau farmland",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1st century AD",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The city of Aksum became the capital. Its kings built large stone palaces, and its builders used a style of layered stone and wooden beams that later Ethiopian churches still echo.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a large Aksumite stone palace with layered stone walls and protruding wooden beam ends, highland landscape, painterly, historically grounded",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The capital: Aksum",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "To the east lay the Red Sea, one of the busiest trade routes of the ancient world. Ships sailed between Roman Egypt, Arabia and India. Aksum controlled a port on that coast called Adulis, and caravans linked the port to the capital in the highlands.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Adulis Red Sea trade routes Rome India",
+              "on_screen": "Adulis"
+            },
+            {
+              "kind": "ai",
+              "query": "an ancient Red Sea port with wooden trading ships, merchants unloading goods, camels waiting on the shore, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "A Greek guidebook for sea traders, written in the first century and known as the Periplus of the Erythraean Sea, describes Adulis and the goods that flowed through it. From the African interior came ivory, tortoiseshell and other luxuries. Coming in were cloth, glass, metal goods and wine.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Periplus of the Erythraean Sea manuscript",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ivory out, cloth and glass in",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "As trade grew, Aksum's kings did something very few African states had done before them. They began to mint their own coins. From around the late third century, Aksum issued coins in gold, silver and bronze.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksumite coin Endubis",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Late 3rd century",
+              "on_screen": "Its own coins"
+            }
+          ]
+        },
+        {
+          "narration": "The gold coins carried inscriptions in Greek, the language of international trade in the region. They showed the king's head and name. They were made for foreign merchants, to be used across the Red Sea world. Many of the smaller coins, for use at home, carried inscriptions in Ge'ez, Aksum's own language.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksumite gold coin Greek inscription",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Greek for trade, Ge'ez at home",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Coins are a message. They say: this is a state, with a king, a treasury and a place among the powers of the world. Aksum is thought to be the first kingdom in Africa south of Egypt to issue its own coinage.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A state among the powers of the world",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Aksum also developed its own writing. Ge'ez was written in a script that grew out of older South Arabian letters, and over time it added marks for vowels. That script is the ancestor of the writing used for Amharic and Tigrinya today.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Ge'ez script inscription stone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ge'ez",
+              "on_screen": "A script still in use"
+            }
+          ]
+        },
+        {
+          "narration": "Aksum also grew by force. Its kings fought neighbouring peoples and, at times, ruled lands across the Red Sea in southern Arabia. Their own inscriptions, carved in stone, boast of these campaigns.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Aksum and southern Arabia Yemen",
+              "on_screen": "Across the Red Sea"
+            },
+            {
+              "kind": "archival",
+              "query": "Ezana stone inscription Aksum",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The most famous sight at Aksum today is its stelae: tall, carved stone pillars that marked the tombs of its elite. Many were carved from single blocks of granite. The grandest are carved to look like tall buildings, with false doors, windows and floors cut into the stone.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksum stelae field Ethiopia",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Stone towers for the dead",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The largest of all, now called the Great Stele, was about thirty-three metres long and weighed around five hundred tonnes. It is thought to be one of the largest single stones ever moved and raised in the ancient world. It now lies broken on the ground. Historians think it fell, perhaps while it was being raised or not long after.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Stele Aksum fallen broken",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "About 33 metres",
+              "on_screen": "The Great Stele"
+            }
+          ]
+        },
+        {
+          "narration": "Another stele, about twenty-four metres tall, has a modern story. In 1937, during Italy's occupation of Ethiopia, it was taken to Rome on Mussolini's orders and set up in the city. Ethiopia asked for it back for decades. It was finally returned in 2005, and raised again at Aksum in 2008.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Obelisk of Axum Rome 1937",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Taken 1937, returned 2005",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Moving and raising stones like these needed planning, skilled workers and the power to organise them. The stelae are a statement in granite of how rich and organised Aksum was.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "hundreds of workers using ropes, levers and wooden ramps to move a huge carved granite stele on rollers, Ethiopian highlands, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "In the fourth century, Aksum changed in a way that still shapes Ethiopia today. King Ezana became a Christian, probably around the 330s or 340s.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "King Ezana Aksum coin cross",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "King Ezana",
+              "on_screen": "Around the 330s"
+            }
+          ]
+        },
+        {
+          "narration": "An ancient church historian tells how this happened. Two young Christians from Syria were shipwrecked on the Red Sea coast and taken to the Aksumite court. One of them, Frumentius, rose to a high position and taught the young prince. He later travelled to Alexandria and returned as Aksum's first bishop.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "a young Syrian man teaching a young African prince in a royal Aksumite court with stone walls, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The coins tell the story too. Before Ezana's change, they carried the symbol of a crescent and a disc, from older gods. After it, they carried the cross. That makes Aksum one of the first states in the world to put the Christian cross on its coins.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksumite coin cross Ezana",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "From crescent to cross",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the sixth century, the Aksumite king Kaleb sent an army across the Red Sea to Yemen, in the 520s, after Christians there were persecuted. For a time, Aksum's power reached into Arabia once more.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Aksum Kaleb expedition Yemen 520s",
+              "on_screen": "Across the sea again"
+            },
+            {
+              "kind": "text",
+              "query": "King Kaleb",
+              "on_screen": "The 520s"
+            }
+          ]
+        },
+        {
+          "narration": "Christianity in Ethiopia grew from these roots. The Ethiopian Orthodox Church, with its ancient language of worship, Ge'ez, is one of the oldest churches in the world. Aksum is still its holiest city. Tradition holds that the Ark of the Covenant is kept in a chapel there, guarded by a single monk. That is a matter of faith, and no outsider is allowed to see it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Church of Our Lady Mary of Zion Aksum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A tradition of faith",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Later Ethiopian tradition, set down in a book called the Kebra Nagast, links Ethiopia's royal line to the Queen of Sheba and King Solomon. Historians treat it as a national epic composed long after Aksum's time, but it shaped how Ethiopia saw itself for centuries.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Kebra Nagast manuscript",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Kebra Nagast",
+              "on_screen": "A national epic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "So why did Aksum fade? Over the sixth and seventh centuries, the Red Sea trade changed. New powers rose, and with the spread of Islam, trade routes shifted. Aksum stopped minting coins. Historians also point to strain on the land, from farming and cutting timber over centuries.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Red Sea trade 7th century shift",
+              "on_screen": "The trade moves"
+            },
+            {
+              "kind": "text",
+              "query": "6th and 7th centuries",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Early Islamic tradition also remembers Aksum. Around 615, some of the first followers of the Prophet Muhammad fled persecution in Mecca and found refuge with Aksum's Christian king.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Mecca to Aksum across Red Sea",
+              "on_screen": "A place of refuge"
+            },
+            {
+              "kind": "text",
+              "query": "Around 615",
+              "on_screen": "A refuge"
+            }
+          ]
+        },
+        {
+          "narration": "The centre of power moved south, deeper into the highlands. But Aksum's legacy didn't vanish. Its church, its script and its idea of kingship carried on into later Ethiopian kingdoms, including the Zagwe kings who carved the rock churches of Lalibela.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lalibela rock church",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The legacy carried on",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1980, the ruins of Aksum were added to UNESCO's World Heritage list. Pilgrims still come to the city, and the stelae still stand in the fields.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksum stelae park",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1980",
+              "on_screen": "World Heritage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Aksum is a reminder that Africa was part of the ancient world's great network of trade and ideas, not on the edge of it. An African kingdom traded with Rome and India, minted gold, raised giant monuments, and took part in one of the biggest religious changes in history.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "At the centre, not the edge",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "sunrise over Ethiopian highlands",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Walk through the stelae field at Aksum today and you can still see the false doors and windows carved into the granite around seventeen centuries ago.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksum stele carved false door detail",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "When a prophet in Persia listed the great powers of his day, he put an African kingdom among them. Most history books took a lot longer to notice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "One of the four",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "Next time, we travel to South Sudan, for the story the Dinka and the Nuer tell about their beginnings, when they were brothers. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "South Sudan cattle herders landscape",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "One of the four great kingdoms",
+      "beats": [
+        {
+          "narration": "In the third century, the Persian prophet Mani described the four great kingdoms of his world. One was Persia. Another was Rome. A third was probably China. The fourth was Aksum, in what is now northern Ethiopia and Eritrea. Aksum controlled a busy Red Sea port called Adulis and traded ivory and other goods with Roman Egypt, Arabia and India. Its kings minted their own coins, including coins in gold, and raised giant stone monuments. Its giant stone monuments still stand in the fields today. Most people have never heard of it. Had you? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksum stelae field Ethiopia",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "One of the four",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The coins that changed from moon to cross",
+      "beats": [
+        {
+          "narration": "Aksum, an ancient kingdom in what is now Ethiopia and Eritrea, minted its own coins from around the late third century, including coins in gold. Early coins showed a crescent and a disc, symbols of older gods. Then, in the fourth century, King Ezana became a Christian. The symbol on the coins changed to a cross. That made Aksum one of the first states in the world to put the Christian cross on its money. The Ethiopian Orthodox Church grew from those roots, and Aksum is still its holiest city. Have you heard of King Ezana? Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Aksumite coin cross Ezana",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "From crescent to cross",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The obelisk that went to Rome and came back",
+      "beats": [
+        {
+          "narration": "In 1937, during Italy's occupation of Ethiopia, a twenty-four-metre stone stele from the ancient city of Aksum was taken to Rome on Mussolini's orders. It stood in the Italian capital for decades. Ethiopia asked for it back again and again. Finally, in 2005, it was flown home in pieces, and in 2008 it was raised again at Aksum, among the other ancient stelae. It is around seventeen hundred years old, carved from a single block of granite to look like a tall building, with false doors and windows. The full story of Aksum is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Obelisk of Axum Rome 1937",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Taken 1937, returned 2005",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "The prophet Mani, in the 3rd century, listed Aksum among the four great kingdoms of the world, with Persia, Rome and (probably) China.",
+    "Aksum's Red Sea port was Adulis, described in the 1st-century Periplus of the Erythraean Sea.",
+    "Aksum minted coins in gold, silver and bronze from the late 3rd century, gold with Greek inscriptions; it is thought to be the first sub-Saharan state to issue coinage.",
+    "The Great Stele is about 33 m long and around 500 tonnes, and lies broken, probably having fallen during or soon after erection.",
+    "The roughly 24 m Obelisk of Axum was taken to Rome in 1937, returned in 2005 and re-erected in 2008.",
+    "King Ezana converted to Christianity around the 330s–340s; Rufinus records that Frumentius, a shipwrecked Syrian Christian, taught at court and became Aksum's first bishop.",
+    "After Ezana's conversion, the crescent-and-disc on Aksumite coins was replaced by the cross.",
+    "Ethiopian Orthodox tradition holds that the Ark of the Covenant is kept at Aksum, guarded by one monk.",
+    "Aksum declined in the 6th–7th centuries as Red Sea trade shifted; environmental strain is also suggested.",
+    "Aksum's archaeological sites were inscribed as a UNESCO World Heritage Site in 1980.",
+    "The Ge'ez script derives from South Arabian script, added vowel marks, and is the ancestor of the Amharic and Tigrinya scripts.",
+    "King Kaleb invaded Yemen in the 520s after the persecution of Christians there.",
+    "The Kebra Nagast links the Ethiopian royal line to the Queen of Sheba and Solomon; it was composed long after Aksum.",
+    "Around 615, early Muslims fled Mecca and found refuge with Aksum's king (the first hijra)."
+  ]
+}

@@ -1,6 +1,6 @@
 topic: The Ethiopian origins of coffee, the Kaldi goat-herder legend, and what historians
   can actually show
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'Coffee''s African Origin Story: Legend vs Evidence'
 title_options:
@@ -8,7 +8,14 @@ title_options:
 hook: Every coffee shop tells the story of the dancing goats. It's probably not true.
 publish_at: '2027-02-05T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Coffea_arabica
+- https://en.wikipedia.org/wiki/History_of_coffee
+- https://en.wikipedia.org/wiki/Kaldi
+- https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia
+- https://en.wikipedia.org/wiki/Coffee_ceremony
+- https://en.wikipedia.org/wiki/Coffee
+- https://en.wikipedia.org/wiki/Coffee_production_in_Brazil
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The goats story is everywhere. The evidence tells a different, better story
@@ -25,3 +32,10 @@ shorts_publish_at:
 planned_for: '2027-02-05'
 planned_title: 'Coffee''s African Origin Story: Legend vs Evidence'
 launch: false
+factcheck:
+  supported: 10
+  contested: 3
+  unsupported: 0
+  incorrect: 0
+words: 1185
+est_minutes: 8.2

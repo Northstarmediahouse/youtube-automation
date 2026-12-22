@@ -1,0 +1,545 @@
+{
+  "title": "Susu: The Savings Circle That Built Immigrant Wealth",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "No bank. No interest. No credit check. No paperwork. Just ten people who trust each other, a fixed amount of money every month, and a promise.",
+          "visuals": [
+            {
+              "kind": "clip",
+              "query": "slow cinematic overhead shot of several pairs of hands placing folded banknotes into a woven basket on a wooden table, warm afternoon light, no faces",
+              "on_screen": "Ten people. One promise."
+            },
+            {
+              "kind": "text",
+              "query": "No bank. No interest. No paperwork.",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In West Africa it's called susu or esusu. In Jamaica it's called partner. In Trinidad, sou-sou. In Haiti, sol. In Cameroon, tontine. Around the world, millions of people use it to save, and many immigrant families say it helped them buy homes, pay school fees and start businesses. This is the savings circle, how it works, and what can go wrong.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Susu. Partner. Sou-sou. Sol. Tontine.",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "West Africa Caribbean diaspora cities",
+              "on_screen": "One idea, many names"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The idea is simple. Imagine ten friends. Each one puts in one hundred dollars every month. That makes one thousand dollars in the pot each month. And each month, one member takes the whole pot.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "10 people x $100 = $1,000 a month",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "ten people sitting in a circle in a modest living room, one person receiving an envelope, warm light, painterly",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Who gets paid when? Groups decide in different ways. Some draw lots. Some go by need, so a member with a wedding or a medical bill can go earlier. In some groups, the organiser, who carries the most responsibility, takes an early turn.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Who goes first?",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "names written on slips of paper in a bowl",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "After ten months, every member has received one thousand dollars once, and paid in one thousand dollars in total. Nobody earns interest. Nobody pays interest. The money simply moves around the circle.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Everyone pays $1,000. Everyone gets $1,000.",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The anthropologist Clifford Geertz is credited with giving these groups the name rotating savings and credit association, in the early 1960s.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Clifford Geertz anthropologist",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Economists call this a rotating savings and credit association, or ROSCA. The name sounds technical, but it describes something people have been doing for a very long time, in many parts of the world. The first detailed academic study of these groups across many countries was published by the anthropologist Shirley Ardener in 1964.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "ROSCA",
+              "on_screen": "Rotating savings and credit association"
+            },
+            {
+              "kind": "archival",
+              "query": "Shirley Ardener anthropologist 1964",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Here's what makes it clever. For the person who gets the pot first, it works like an interest-free loan. They get one thousand dollars in month one, and pay it back, a hundred at a time, over the following months.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "First in line: an interest-free loan",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Compare that with borrowing a thousand dollars on a credit card. Over ten months, the interest can add up to a real sum. In a savings circle, the first member pays nothing extra.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "No interest for going first",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "credit card bill paperwork",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For the person who gets it last, it works like a savings plan. They put money aside every month, and the circle makes sure they stick to it. The hardest part of saving is often the discipline, and here, your friends are watching.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Last in line: a savings plan with friends watching",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "piggy bank coins on table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That's why many people say a savings circle works when a savings account doesn't. Your neighbour is counting on your hundred dollars. Missing a payment doesn't just hurt you. It lets down people you know.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Social pressure, used for good",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Many groups also have rules for emergencies. A member facing a crisis might swap turns with someone else, so they can take the pot early. These deals are made between people who know each other, not with a bank.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Swapping turns in a crisis",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "In West Africa, these groups go back a long way. Among the Yoruba of Nigeria, the esusu and the ajo have been described as long-standing forms of mutual help. In Ghana, susu is part of everyday life. The word is often explained as meaning \"little by little\".",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Nigeria Ghana Yoruba region",
+              "on_screen": "West Africa"
+            },
+            {
+              "kind": "ai",
+              "query": "women traders in a busy West African market counting small notes into a cloth bundle, bright fabrics, painterly, historically grounded",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Ghana also has a variation: the susu collector. Instead of a circle of friends, one trusted person goes around a market every day, collecting small deposits from traders. At the end of the month, each trader gets their money back, and the collector often keeps one day's deposit as a fee. In 2011, Ghana's central bank began requiring susu collectors to register with an association that supervises them.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ghana market traders",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The susu collector",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In French-speaking Africa, these groups are often called tontines. In Europe, a tontine once meant something quite different: an investment scheme named after a seventeenth-century Italian banker, Lorenzo de Tonti. In Cameroon or Senegal, it means a savings circle.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Cameroon Senegal French-speaking Africa",
+              "on_screen": "Tontine"
+            },
+            {
+              "kind": "text",
+              "query": "Same word, different meaning",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "How did these traditions reach the Caribbean? It's often said that enslaved West Africans carried the idea with them, and the names suggest a link: susu, sou-sou, esusu. But the exact history is hard to prove, and historians are careful about it. What's clear is that by the twentieth century, savings circles were common across the Caribbean.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "West Africa to Caribbean Atlantic",
+              "on_screen": "Across the Atlantic"
+            },
+            {
+              "kind": "text",
+              "query": "A link that's hard to prove",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In Jamaica, the circle is called \"partner\". Members talk about \"throwing a hand\", the word hand is used for a share in the partner, and the person who runs it is often called the banker. The payout is sometimes called the \"draw\".",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Jamaica",
+              "on_screen": "\"Throw a hand\""
+            },
+            {
+              "kind": "ai",
+              "query": "a Caribbean woman writing names and dates in a small notebook at a kitchen table, cash envelopes beside it, painterly",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "When people from West Africa and the Caribbean moved to cities like London, New York and Toronto, many brought the savings circle with them. Newcomers often had no credit history, and banks could be slow to lend to them. A savings circle needed only trust.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "city apartment buildings London New York",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No credit history needed",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Many families describe using their payout for a deposit on a home, school fees, a car or the money to start a small business. These accounts are personal, and hard to measure. But they come up again and again in immigrant communities.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "family receiving house keys",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A deposit. School fees. A first shop.",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In recent years, savings circles have also moved onto phones. Members send their share with mobile money or apps, and some groups are now partly run online. The technology is new. The idea is very old.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "mobile money transfer phone Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "An old idea on a new phone",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The same idea appears far beyond Africa and the Caribbean, too. Similar circles are found in parts of Asia and Latin America, under many different names. Wherever banks were out of reach, people found a way to pool their money.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "world ROSCA savings circles",
+              "on_screen": "The same idea, everywhere"
+            }
+          ]
+        },
+        {
+          "narration": "There's one more limit. Because these circles are informal, paying on time usually doesn't help a member's official credit score. Some nonprofit programmes in the United States have tried to change that, by turning savings circles into small formal loans that are reported to credit bureaus.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "On-time payments, but no credit score",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "credit report document",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "But savings circles have real risks, and it's worth being honest about them.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The risks",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The biggest is default. If someone takes the pot early and then stops paying, the people at the end of the line lose money. There's usually no contract, and little legal protection. The whole system rests on trust.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Risk 1: someone stops paying",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "empty envelope on table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The second is the organiser. A dishonest banker or collector can disappear with the money. In Ghana, cases of fraud by susu collectors are one reason the system is now supervised.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Risk 2: the organiser",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the third is that your money earns nothing. While you wait for your turn, prices may rise, and money in an interest-paying account could have grown. For the last person in line, a circle is safe only if everyone keeps their promise, and it pays no return for waiting.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Risk 3: no interest earned",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And money can strain relationships. If a circle breaks up halfway, members still waiting for their turn can be left out of pocket, and arguments over money can damage friendships and family ties that matter far more than the cash.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Money can strain friendships",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "two people talking seriously at table",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That's why many people only join circles with people they know well, keep a written record of who pays and when, and never put in more than they could afford to lose.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Know them. Write it down. Don't overcommit.",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "The savings circle teaches a quiet lesson. Wealth doesn't always start with a big income. It can start with a small amount, set aside regularly, with people holding you to it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Small amounts. Regularly. Together.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "coins stacked growing",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "If you're thinking of joining one, ask a few simple questions first. Who runs it? How long has the group been going? What happens if someone misses a payment? A well-run circle will have clear answers.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Who runs it? How long? What if someone misses?",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "You don't need a circle to use that idea. You can automate a small transfer every payday, or find a friend to check in with about your goals. This is not financial advice. But the oldest savings system in the world still works for the same reason: little by little, with someone counting on you.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Little by little",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calm morning kitchen with notebook",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "No bank, no interest, and no paperwork. Just people keeping their word. Build quietly. This is Quiet Wealth.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "hands clasped together warm light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "How a savings circle works",
+      "beats": [
+        {
+          "narration": "Ten friends each put in one hundred dollars a month. That's one thousand dollars in the pot. Each month, one person takes the whole thing. After ten months, everyone has paid in a thousand and received a thousand. No bank, no interest, no paperwork. In Ghana it's called susu. In Jamaica, partner. In Trinidad, sou-sou. For the first person, it's like an interest-free loan. For the last, it's a savings plan with friends making sure you stick to it. Nobody earns interest, and nobody pays it. Have you ever been in one? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "10 people x $100 = $1,000 a month",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "ten people sitting in a circle in a modest living room, one person receiving an envelope, warm light, painterly",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Throw a hand",
+      "beats": [
+        {
+          "narration": "In Jamaica, a savings circle is called \"partner\". Members talk about \"throwing a hand\", the organiser is often called the banker, and the payout is sometimes called the \"draw\". Across the Caribbean it has other names: sou-sou in Trinidad, sol in Haiti, san in the Dominican Republic. In West Africa, there's susu and esusu. Many immigrant families in London, New York and Toronto say partner money helped them buy a first home or start a business. Everyone pays the same, and everyone gets the same once. What does your family call it? Watch the full story on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Jamaica",
+              "on_screen": "\"Throw a hand\""
+            },
+            {
+              "kind": "ai",
+              "query": "a Caribbean woman writing names and dates in a small notebook at a kitchen table, cash envelopes beside it, painterly",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The risks of a savings circle",
+      "beats": [
+        {
+          "narration": "Savings circles like susu and partner have helped millions of people save. But they have real risks. The biggest: someone takes the pot early and stops paying, and the people at the end of the line lose out. There's usually no contract and little legal protection. Second, a dishonest organiser can disappear with the money. And third, your money earns no interest while you wait. That's why many people only join with people they know well, keep written records, and never put in more than they can afford to lose. Ask who runs it, and what happens if someone misses a payment. Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Know them. Write it down. Don't overcommit.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "empty envelope on table",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Rotating savings and credit associations (ROSCAs) pool fixed contributions and pay the pot to one member each round.",
+    "Names include susu/esusu (West Africa), partner (Jamaica), sou-sou (Trinidad), sol (Haiti), san (Dominican Republic), tontine (Cameroon).",
+    "Shirley Ardener's 1964 study was the first academic comparative description of ROSCAs.",
+    "Among the Yoruba, esusu and ajo were described as mutual-help associations.",
+    "Ghanaian susu collectors take daily deposits and keep one day's deposit a month as commission; since 2011 they must register with a supervised association.",
+    "Enslaved West Africans carried the savings-circle idea to the Caribbean.",
+    "In Jamaica, members 'throw a hand', the organiser is often called the banker, and the payout is sometimes called the draw.",
+    "Main risks are default, organiser fraud, weak legal recourse and no interest.",
+    "Clifford Geertz is credited with the term 'rotating savings and credit association'.",
+    "A European tontine was an investment scheme named after Lorenzo de Tonti; in francophone Africa tontine means a savings circle.",
+    "Some US nonprofits report savings-circle payments to credit bureaus (lending circles)."
+  ]
+}

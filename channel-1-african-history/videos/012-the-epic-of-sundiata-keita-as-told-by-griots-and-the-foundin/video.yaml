@@ -1,6 +1,6 @@
 topic: The Epic of Sundiata Keita as told by griots, and the founding of the Mali
   Empire
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Lion Prince Who Founded the Mali Empire
 title_options:
@@ -9,7 +9,14 @@ hook: He couldn't walk until he was seven. He grew up to found one of the greate
   empires on Earth.
 publish_at: '2027-02-03T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Griot
+- https://en.wikipedia.org/wiki/Epic_of_Sundiata
+- https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic
+- https://en.wikipedia.org/wiki/Sundiata_Keita
+- https://ich.unesco.org/en/RL/manden-charter-proclaimed-in-kurukan-fuga-00290
+- https://en.wikipedia.org/wiki/Kouroukan_Fouga
+- https://en.wikipedia.org/wiki/Mansa_Musa
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A boy who could not walk becomes the founder of an empire, and griots kept
@@ -28,3 +35,10 @@ shorts_publish_at:
 planned_for: '2027-02-03'
 planned_title: The Lion Prince Who Founded the Mali Empire
 launch: false
+factcheck:
+  supported: 9
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1230
+est_minutes: 8.5
