@@ -59,3 +59,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: NOBODY WENT BROKE
+youtube_text:
+  summary: A single tulip bulb for the price of a house, and a whole country ruined.
+    That's the famous story of Dutch tulip mania in 1636 and 1637. The records say
+    something else. This documentary looks at broken tulips and the virus behind them,
+    bulbs traded as promises in taverns, the February 1637 crash, Charles Mackay's
+    1841 legend and the moral pamphlets it came from, and historian Anne Goldgar's
+    research in the Dutch archives. A real bubble, but a much smaller one.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Tulips and the Dutch Golden Age
+    ACT 1: Broken tulips and trading promises
+    ACT 2: The crash, and the legend
+    ACT 3: What the archives show
+    PAYOFF: The real damage was trust
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - tulip mania
+  - Dutch tulip mania
+  - tulip mania myth
+  - tulip bubble
+  - economic bubbles
+  - Anne Goldgar
+  - Charles Mackay
+  - Extraordinary Popular Delusions
+  - Semper Augustus
+  - Dutch Golden Age
+  - market bubble history
+  - business documentary
+  - financial history
+  - speculation
+  hashtags:
+  - '#TulipMania'
+  - '#FinancialHistory'
+  - '#Bubbles'
+  shorts:
+  - title: The tulip mania myth
+    description: A historian went back to the Dutch archives and found no one who
+      went bankrupt over tulips. Surprised?
+    hashtags:
+    - '#TulipMania'
+    - '#FinancialHistory'
+    - '#Myths'
+  - title: The sailor who ate a tulip
+    description: The famous story of a sailor eating a priceless bulb has no evidence
+      behind it. Had you heard it?
+    hashtags:
+    - '#TulipMania'
+    - '#History'
+    - '#Myths'
+  - title: Why broken tulips cost so much
+    description: The most prized tulips of the 1630s were striped by a virus. Did
+      you know?
+    hashtags:
+    - '#TulipMania'
+    - '#Tulips'
+    - '#FinancialHistory'

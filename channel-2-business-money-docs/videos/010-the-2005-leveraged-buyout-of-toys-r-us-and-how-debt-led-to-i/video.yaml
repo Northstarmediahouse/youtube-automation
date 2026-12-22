@@ -56,3 +56,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: BOUGHT WITH DEBT
+youtube_text:
+  summary: 'When Toys R Us closed its American stores in 2018, most people blamed
+    Amazon. The bigger problem was a loan. This documentary tells the story: Charles
+    Lazarus''s toy supermarket, the rise of Walmart and Target, the ten-year Amazon
+    deal and the lawsuit that ended it, the 2005 leveraged buyout by Bain Capital,
+    KKR and Vornado, the roughly five billion dollars of debt it left behind, and
+    the 2017 bankruptcy. A calm lesson about how debt takes away room to adapt.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The toy supermarket
+    ACT 1: Walmart, Target and the Amazon deal
+    ACT 2: The 2005 leveraged buyout
+    ACT 3: Paying the lenders first
+    PAYOFF: So did Amazon kill it?
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Toys R Us
+  - what happened to Toys R Us
+  - why Toys R Us failed
+  - Toys R Us bankruptcy
+  - leveraged buyout
+  - leveraged buyout explained
+  - private equity
+  - Bain Capital KKR
+  - Toys R Us Amazon
+  - retail apocalypse
+  - business documentary
+  - business failure case study
+  - debt lessons
+  - Geoffrey the giraffe
+  hashtags:
+  - '#ToysRUs'
+  - '#BusinessHistory'
+  - '#PrivateEquity'
+  shorts:
+  - title: It wasn't just Amazon
+    description: A 2005 buyout left Toys R Us with about five billion dollars of debt.
+      Who did you blame when it closed?
+    hashtags:
+    - '#ToysRUs'
+    - '#BusinessHistory'
+    - '#Debt'
+  - title: The deal with Amazon
+    description: For ten years, Toys R Us sold online through Amazon's website. Would
+      you have taken that shortcut?
+    hashtags:
+    - '#ToysRUs'
+    - '#Amazon'
+    - '#BusinessLessons'
+  - title: What is a leveraged buyout?
+    description: Buying a company mostly with borrowed money, then putting the debt
+      on the company. Had you heard the term?
+    hashtags:
+    - '#PrivateEquity'
+    - '#ToysRUs'
+    - '#MoneyExplained'

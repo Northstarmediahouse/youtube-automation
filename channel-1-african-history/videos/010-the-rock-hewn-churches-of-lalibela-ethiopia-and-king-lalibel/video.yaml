@@ -58,3 +58,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: ONE SOLID ROCK
+youtube_text:
+  summary: 'In the highlands of Ethiopia, eleven churches were not built but carved,
+    downward, out of solid volcanic rock. This is the story of Lalibela: King Lalibela
+    of the Zagwe dynasty and his New Jerusalem, how workers cut trenches and shaped
+    each church from the roof down, the cross-shaped Bete Giyorgis, the drainage that
+    keeps them standing, and the priests and pilgrims who still pray there today.
+    The dates and the angels who helped, by legend, are told as tradition.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Ethiopia's ancient Christianity
+    ACT 1: King Lalibela's New Jerusalem
+    ACT 2: Carving from the top down
+    ACT 3: What archaeologists found
+    PAYOFF: A living place of prayer
+    TAKEAWAY: Built to last
+    OUTRO: Coming up next
+  tags:
+  - Lalibela
+  - Lalibela churches
+  - rock-hewn churches
+  - Bete Giyorgis
+  - Church of Saint George Lalibela
+  - King Lalibela
+  - Zagwe dynasty
+  - Ethiopian Orthodox Church
+  - Ethiopia history
+  - New Jerusalem Ethiopia
+  - UNESCO World Heritage Ethiopia
+  - African history
+  - African architecture
+  - African history documentary
+  hashtags:
+  - '#Lalibela'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: Carved down, not built up
+    description: Eleven churches cut from a single mass of rock, from the roof down,
+      with no room for mistakes. How do you think they did it?
+    hashtags:
+    - '#Lalibela'
+    - '#Ethiopia'
+    - '#AfricanHistory'
+  - title: The church shaped like a cross
+    description: Bete Giyorgis drops about twelve metres into the rock, carved from
+      one block of stone. Would you visit?
+    hashtags:
+    - '#Lalibela'
+    - '#Ethiopia'
+    - '#Architecture'
+  - title: Ethiopia's New Jerusalem
+    description: Tradition says King Lalibela built a New Jerusalem in the mountains
+      of Ethiopia. Did you know this place existed?
+    hashtags:
+    - '#Lalibela'
+    - '#Ethiopia'
+    - '#AfricanHistory'

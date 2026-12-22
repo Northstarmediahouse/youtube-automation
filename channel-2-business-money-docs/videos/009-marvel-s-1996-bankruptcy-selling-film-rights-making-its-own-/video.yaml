@@ -58,3 +58,60 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: OWN WHAT YOU MAKE
+youtube_text:
+  summary: 'In 1996, Marvel filed for bankruptcy. Thirteen years later, Disney agreed
+    to buy it for about four billion dollars. This documentary tells how: the comics
+    speculation bubble, the debt behind Marvel''s buying spree, the fight between
+    Ron Perelman and Carl Icahn, years of licensing its heroes to other studios, the
+    2005 Merrill Lynch loan backed by the heroes'' film rights, Iron Man, and the
+    Disney deal. A calm story about debt, ownership and risk.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Marvel before the movies
+    ACT 1: The comics bubble and bankruptcy
+    ACT 2: Toy Biz and licensing the heroes
+    ACT 3: The loan that bet the heroes
+    PAYOFF: Disney's $4 billion deal
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Marvel bankruptcy
+  - Marvel comeback
+  - Marvel 1996 bankruptcy
+  - how Marvel was saved
+  - Disney buys Marvel
+  - Marvel Studios history
+  - Iron Man 2008
+  - Merrill Lynch Marvel loan
+  - Ron Perelman Marvel
+  - Toy Biz
+  - Kevin Feige
+  - business documentary
+  - business comeback story
+  - licensing vs owning
+  hashtags:
+  - '#Marvel'
+  - '#BusinessHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: Marvel was bankrupt in 1996
+    description: Debt, a burst comics bubble, then one of the great comebacks in business.
+      Did you know Marvel went bankrupt?
+    hashtags:
+    - '#Marvel'
+    - '#BusinessHistory'
+    - '#Comeback'
+  - title: The loan that bet the heroes
+    description: In 2005, Marvel borrowed against the film rights to its own heroes.
+      Would you have taken that bet?
+    hashtags:
+    - '#Marvel'
+    - '#IronMan'
+    - '#BusinessHistory'
+  - title: Licensing vs. owning
+    description: Spider-Man made over $800 million in 2002, and Marvel got a small
+      share. Who owns what you're building?
+    hashtags:
+    - '#Marvel'
+    - '#BusinessLessons'
+    - '#Ownership'
