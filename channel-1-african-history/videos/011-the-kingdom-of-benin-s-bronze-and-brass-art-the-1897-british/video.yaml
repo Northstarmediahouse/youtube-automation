@@ -44,3 +44,22 @@ factcheck:
   incorrect: 0
 words: 1251
 est_minutes: 8.6
+thumbnail_texts:
+- text: TAKEN IN 1897
+  accent_word: '1897'
+- text: WHO OWNS THEM?
+  accent_word: OWNS
+- text: SOME CAME HOME
+  accent_word: HOME
+thumbnail_credit: '"Head of an Oba MET DT9876" by The Metropolitan Museum of Art,
+  CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Head_of_an_Oba_MET_DT9876.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: TAKEN IN 1897
+  B:
+    file: thumbnails/B.jpg
+    text: WHO OWNS THEM?
+  C:
+    file: thumbnails/C.jpg
+    text: SOME CAME HOME

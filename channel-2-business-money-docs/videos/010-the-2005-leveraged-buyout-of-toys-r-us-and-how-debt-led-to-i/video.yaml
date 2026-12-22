@@ -37,3 +37,22 @@ factcheck:
   incorrect: 0
 words: 1459
 est_minutes: 10.1
+thumbnail_texts:
+- text: IT WASN'T AMAZON
+  accent_word: AMAZON
+- text: BLAME THE LOAN
+  accent_word: LOAN
+- text: BOUGHT WITH DEBT
+  accent_word: DEBT
+thumbnail_credit: '"Toys "R" Us Store Closing 01" by Talor Berthelson, CC BY 2.0,
+  via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_Store_Closing_01.jpg)'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: IT WASN'T AMAZON
+  B:
+    file: thumbnails/B.jpg
+    text: BLAME THE LOAN
+  C:
+    file: thumbnails/C.jpg
+    text: BOUGHT WITH DEBT

@@ -41,3 +41,20 @@ factcheck:
   incorrect: 0
 words: 1487
 est_minutes: 10.3
+thumbnail_texts:
+- text: BANKRUPT TO $4B
+  accent_word: $4B
+- text: THEY BET THE HEROES
+  accent_word: HEROES
+- text: OWN WHAT YOU MAKE
+  accent_word: OWN
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BANKRUPT TO $4B
+  B:
+    file: thumbnails/B.jpg
+    text: THEY BET THE HEROES
+  C:
+    file: thumbnails/C.jpg
+    text: OWN WHAT YOU MAKE
