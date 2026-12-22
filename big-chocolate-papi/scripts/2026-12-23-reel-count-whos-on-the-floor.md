@@ -1,4 +1,6 @@
-# Reel, Tue 22 Dec 2026, 8:30pm: "Count who's on the floor"
+# Reel, Wed 23 Dec 2026, 8:30pm: "Count who's on the floor"
+
+*Moved from Tue 22 Dec (2026-12-22): the real moment wasn't ready. Still before Christmas, so the gift angle holds.*
 
 Dad to Dads · OPINION · hook #2 Negative Command · from `calendar/plan-2026-12-21.md`.
 Written with `/ig-reel` on 2026-12-15. **Not ready to shoot until you fill in your real moment
