@@ -3,7 +3,7 @@
 *Moved from Tue 22 Dec (2026-12-22): the real moment wasn't ready. Still before Christmas, so the gift angle holds.*
 
 Dad to Dads · OPINION · hook #2 Negative Command · from `calendar/plan-2026-12-21.md`.
-Written with `/ig-reel` on 2026-12-15. **Ready to film.** Real moment added 2026-12-22 from Chol's own evening. Nothing is posted.
+Written with `/ig-reel` on 2026-12-15. **Ready to film.** Real moment added 2026-12-22 from Chol's own evening. Script and Kamau's name approved by Chol 2026-12-22. Nothing is posted.
 
 **Position:** paying the bills is only part of providing. Time and presence count too.
 
@@ -90,6 +90,33 @@ evening, shown again), and use the park shots only if you filmed them.
 | Will the audience enjoy it? | 4/5 | Relatable gift pressure, warm payoff, loops. |
 | Sponsorship-worthy? | 4/5 | Family-safe, warm, positive. A natural fit for family brands (games, cocoa, blocks), and nothing paid is in it. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-22)
 
-Not written yet: run `/ig-caption` next, or ask me to.
+Paste this as it is. Nothing is posted.
+
+```
+Share this with a dad who's stressing about gifts this week. 🤎
+
+Christmas with kids comes with pressure, and with three of my own I feel it too. Paying for it is providing. I'm not knocking that. It's half the job.
+
+I took the kids to the park while Kamau had flag football practice. The little ones hit the slides and swings.
+
+Back home it was blocks on the living room floor, then a movie and hot cocoa. A great family night.
+
+Family time at Christmas isn't measured under the tree. It's who's down on the floor with them.
+
+Dad life gets busy. Get on the floor anyway.
+
+#dadlife #fatherhood #familytime #christmaswithkids
+```
+
+- **Job A:** the Reel carries the hook, so the caption's job is the ask, the context and the search words.
+- **Visible before "… more":** the ask lands whole (62 characters).
+- **Ask:** one: share it with a dad (the same ask as the Reel's last lines).
+- **Search terms:** "Christmas with kids" (visible), "family time at Christmas", "dad life".
+- **Hashtags:** 4 topic labels (Instagram allows up to 5).
+- **Linter:** REVIEW. One warning, kept on purpose: "no number or name before the cut". The Reel's
+  hook already does that job, so the first line stays the ask.
+- **Human score:** 54, REVIEW. No AI fingerprints; held back only by "specificity" (numbers),
+  and we don't add numbers that didn't happen.
+- **Only real details:** park, flag football practice, slides and swings, blocks, movie, hot cocoa.
