@@ -58,3 +58,61 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE SAVINGS CIRCLE
+youtube_text:
+  summary: 'No bank, no interest, no credit check. Just a group of people who trust
+    each other, a fixed amount every month, and a promise. In Ghana it''s susu, among
+    the Yoruba esusu, in Jamaica partner, in Trinidad sou-sou, in Haiti sol, in Cameroon
+    tontine. This is the rotating savings circle: how the pot moves round, why it
+    works like an interest-free loan for the first member and a savings plan for the
+    last, the susu collectors of Ghana''s markets, how the circles travelled to London,
+    New York and Toronto, and the real risks, from default to dishonest organisers.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: How a savings circle works
+    ACT 1: A loan for some, savings for others
+    ACT 2: Susu, esusu, partner and tontine
+    ACT 3: From village to city to app
+    PAYOFF: The risks
+    TAKEAWAY: Little by little
+    OUTRO: Outro
+  tags:
+  - susu
+  - esusu
+  - sou-sou
+  - partner hand
+  - Jamaican partner
+  - tontine
+  - savings circle
+  - rotating savings club
+  - ROSCA
+  - susu collector
+  - how to save money
+  - saving money without a bank
+  - immigrant wealth
+  - personal finance documentary
+  hashtags:
+  - '#Susu'
+  - '#SavingMoney'
+  - '#QuietWealth'
+  shorts:
+  - title: How a savings circle works
+    description: Ten people, a hundred dollars each a month, and one person takes
+      the whole pot each month. Have you ever been in one?
+    hashtags:
+    - '#Susu'
+    - '#SavingMoney'
+    - '#PersonalFinance'
+  - title: Throw a hand
+    description: In Jamaica, the savings circle is called partner, and members throw
+      a hand. What's it called where you're from?
+    hashtags:
+    - '#Partner'
+    - '#Jamaica'
+    - '#Susu'
+  - title: The risks of a savings circle
+    description: Default, a dishonest organiser, and money that earns nothing while
+      you wait. What rules would you want before joining?
+    hashtags:
+    - '#Susu'
+    - '#SavingMoney'
+    - '#PersonalFinance'

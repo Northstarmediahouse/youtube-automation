@@ -63,3 +63,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE FORGOTTEN EMPIRE
+youtube_text:
+  summary: 'In the third century, the Persian prophet Mani listed the four great kingdoms
+    of his world, and one of them was in Africa: Aksum, in what is now northern Ethiopia
+    and Eritrea. This is the story of a kingdom that traded with Rome and India through
+    the Red Sea port of Adulis, minted its own coins in gold, wrote in its own Ge''ez
+    script, raised giant granite stelae, and under King Ezana became one of the first
+    states to adopt Christianity. Plus the stele taken to Rome in 1937 and returned
+    in 2005, and why Aksum faded.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Red Sea trade and Adulis
+    ACT 1: Gold coins and Ge'ez
+    ACT 2: The giant stelae
+    ACT 3: King Ezana and the cross
+    PAYOFF: Why Aksum faded
+    TAKEAWAY: Africa in the ancient world
+    OUTRO: Coming up next
+  tags:
+  - Aksum
+  - Axum
+  - Kingdom of Aksum
+  - Aksumite Empire
+  - Aksum stelae
+  - Obelisk of Axum
+  - King Ezana
+  - Aksumite coins
+  - Ge'ez
+  - Adulis
+  - ancient Ethiopia
+  - Ethiopia history
+  - Eritrea history
+  - ancient African kingdoms
+  - African history documentary
+  hashtags:
+  - '#Aksum'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: One of the four great kingdoms
+    description: Persia, Rome, probably China, and Aksum. In the third century, Mani
+      put an African kingdom among the world's great powers. Had you heard of Aksum?
+    hashtags:
+    - '#Aksum'
+    - '#AncientHistory'
+    - '#AfricanHistory'
+  - title: The coins that changed from moon to cross
+    description: When King Ezana became a Christian, Aksum's coins swapped the crescent
+      and disc for the cross. Did you know Aksum minted gold?
+    hashtags:
+    - '#Aksum'
+    - '#Ethiopia'
+    - '#AfricanHistory'
+  - title: The obelisk that went to Rome and came back
+    description: Taken to Rome in 1937, returned in 2005, raised again at Aksum in
+      2008. Should every looted monument go home?
+    hashtags:
+    - '#Aksum'
+    - '#Ethiopia'
+    - '#AfricanHistory'

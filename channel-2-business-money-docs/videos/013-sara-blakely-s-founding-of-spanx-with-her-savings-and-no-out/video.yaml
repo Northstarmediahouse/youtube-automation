@@ -52,3 +52,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: 20 YEARS, NO INVESTORS
+youtube_text:
+  summary: 'In 1998, Sara Blakely cut the feet off a pair of tights before a party.
+    She was selling fax machines door to door. Two years later she launched Spanx
+    with five thousand dollars of her own savings, and for about twenty years she
+    owned all of it, with no outside investors. This is how she did it: writing her
+    own patent research, the mills that said no, the pitch in a Neiman Marcus ladies''
+    room, Oprah''s Favorite Things, and the 2021 Blackstone deal that valued Spanx
+    at about $1.2 billion. Plus quiet lessons on rejection, ownership and keeping
+    your day job while you test an idea.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Seven years selling fax machines
+    ACT 1: Building Spanx on $5,000
+    ACT 2: Neiman Marcus and Oprah
+    ACT 3: Twenty years, no investors
+    PAYOFF: The $1.2 billion deal
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Sara Blakely
+  - Spanx
+  - Spanx story
+  - how Sara Blakely started Spanx
+  - Sara Blakely $5000
+  - bootstrapping
+  - bootstrapped business
+  - no outside investors
+  - self-made billionaire
+  - female founder
+  - Blackstone Spanx
+  - startup story
+  - business documentary
+  - side hustle to business
+  hashtags:
+  - '#SaraBlakely'
+  - '#Entrepreneur'
+  - '#QuietWealth'
+  shorts:
+  - title: She cut the feet off her tights
+    description: A pair of scissors before a party in 1998, and the idea for Spanx.
+      What problem of your own could you solve?
+    hashtags:
+    - '#SaraBlakely'
+    - '#Spanx'
+    - '#Entrepreneur'
+  - title: No investors for twenty years
+    description: Sara Blakely grew Spanx from her own savings and its own profits,
+      and kept the whole company. Would you rather grow fast or keep control?
+    hashtags:
+    - '#SaraBlakely'
+    - '#Bootstrapping'
+    - '#BusinessLessons'
+  - title: The pitch in the ladies' room
+    description: To win over a Neiman Marcus buyer, she showed the before and after
+      herself. What's the boldest pitch you've ever made?
+    hashtags:
+    - '#SaraBlakely'
+    - '#Spanx'
+    - '#Sales'
