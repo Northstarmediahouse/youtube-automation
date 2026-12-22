@@ -125,3 +125,20 @@ def test_kokoro_explains_missing_model(monkeypatch, tmp_path):
     assert tts.kokoro_files() is None
     with pytest.raises(tts.TTSError, match="kokoro-setup|pip install kokoro-onnx"):
         tts.kokoro("Hello")
+
+
+def test_vidiq_lists_missing_lines_then_uses_saved_mp3s(setup):
+    ch, d, sent = setup
+    approve(d)
+    with pytest.raises(SystemExit, match="4 lines"):
+        vo.run(ch, d, provider="vidiq")
+    req = json.loads((d / "audio" / "vidiq_lines.json").read_text())
+    assert req["voice_id"] == "test-voice"
+    assert any("Mahn-sah" in x["text"] for x in req["lines"])            # pronunciations applied
+    for x in req["lines"]:                                              # what Claude saves from vidIQ
+        (d / "audio" / x["file"]).write_bytes(fake_mp3(x["text"]))
+    r = vo.run(ch, d, provider="vidiq")
+    assert not sent and r["shorts"] == 1
+    tl = json.loads((d / "audio" / "timeline.json").read_text())
+    assert tl["voice"] == {"provider": "vidiq", "voice": "test-voice"}
+    assert audio.duration(d / "audio" / "narration.wav") == pytest.approx(tl["beats"][-1]["end"], abs=0.1)

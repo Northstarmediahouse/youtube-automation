@@ -9,7 +9,7 @@ format:
 audience: Diaspora and history fans in US/UK/CA/NG/GH/ZA/KE, ages 18-44
 pillars: [empires_and_kingdoms, heroes_and_rulers, folklore_and_myth, food_origins, music_and_instruments, traditions]
 voice:
-  provider: elevenlabs   # Chol confirmed George on 2026-12-22; never change after launch
+  provider: vidiq   # George, made through vidIQ (Chol, 2026-12-22); never change voice after launch
   voice_id: JBFqnCBsd6RMkjVDRZzb   # George (ElevenLabs premade), the channel's narrator
   model: eleven_multilingual_v2
   settings: {stability: 0.5, similarity_boost: 0.75, style: 0.0, use_speaker_boost: true}

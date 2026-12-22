@@ -44,6 +44,8 @@ class Voice:
             self.voice, self.model, self.settings = k["voice"], "kokoro-v1.0", {"speed": k["speed"],
                                                                                  "lang": k["lang"]}
             self.ext, self.free = "wav", True
+        elif self.provider == "vidiq":   # same ElevenLabs voice id, made through vidIQ by Claude
+            self.voice, self.model, self.settings = v["voice_id"], "vidiq", None
         elif self.provider == "elevenlabs":
             if v.get("voice_id") in (None, "TBD"):
                 raise SystemExit("No voice chosen yet: set voice.voice_id in channel.yaml "
@@ -62,6 +64,8 @@ class Voice:
             return tts.kokoro(text, self.voice, self.settings["speed"], self.settings["lang"])
         if self.provider == "elevenlabs":
             return tts.elevenlabs(text, self.voice, self.model, self.settings, prev, nxt)
+        if self.provider == "vidiq":
+            raise tts.TTSError("a vidIQ line is missing: run the voice stage again to list it")
         return tts.openai(text, self.voice, self.model, self.instructions)
 
 
@@ -75,6 +79,11 @@ def render_beats(voice: Voice, texts: list[str], cache: Path) -> tuple[list[Path
         wav = cache / f"{k}.wav"
         if not wav.exists():
             raw = cache / f"{k}.raw.{voice.ext}"
+            if raw.exists():   # made outside the pipeline (vidIQ)
+                audio.to_wav(raw, wav)
+                billed += 0 if voice.free else len(text)
+                wavs.append(wav)
+                continue
             prev = texts[i - 1] if i else ""
             nxt = texts[i + 1] if i + 1 < len(texts) else ""
             raw.write_bytes(voice.synth(text, prev, nxt))
@@ -122,6 +131,19 @@ def run(channel: Channel, video_dir: Path, provider: str | None = None, **_):
     out_dir = video_dir / "audio"
     out_dir.mkdir(exist_ok=True)
     total_billed = 0
+    if voice.provider == "vidiq":
+        texts = [spoken(b["narration"], prons) for s in script["sections"] + script["shorts"]
+                 for b in s["beats"]]
+        todo = [{"file": f"beats/{voice.key(t)}.raw.mp3", "text": t} for t in dict.fromkeys(texts)
+                if not (out_dir / "beats" / f"{voice.key(t)}.wav").exists()
+                and not (out_dir / "beats" / f"{voice.key(t)}.raw.mp3").exists()]
+        if todo:
+            (out_dir / "beats").mkdir(exist_ok=True)
+            (out_dir / "vidiq_lines.json").write_text(json.dumps(
+                {"voice_id": voice.voice, "lines": todo}, indent=2, ensure_ascii=False))
+            raise SystemExit(f"{len(todo)} lines ({sum(len(x['text']) for x in todo):,} characters) "
+                             f"need making in vidIQ: see {out_dir / 'vidiq_lines.json'}. "
+                             "Save each line's MP3 at its 'file' path, then run this again.")
 
     def voice_groups(groups_src, out_path):
         nonlocal total_billed

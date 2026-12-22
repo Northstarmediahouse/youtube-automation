@@ -7,7 +7,7 @@
   research <channel> [--count N] [--no-youtube]   find outliers, rank new ideas
   pick <channel> <n> [<n> ...]   turn ideas from the latest research into video folders
   script <channel> <NNN> [--minutes M] [--no-factcheck] [--force]   write + fact-check a script
-  voice <channel> <NNN> [--provider openai|kokoro]   voice the approved script.md (kokoro: free)
+  voice <channel> <NNN> [--provider vidiq|openai|kokoro]   voice the approved script.md (kokoro: free)
   visuals <channel> <NNN>        fetch/generate an image or clip for every visual cue
   assemble <channel> <NNN> [--no-shorts]   render final.mp4 + Shorts with captions and music
   thumbnail <channel> <NNN> [--text "..." x3] [--from-video] [--draft]   3 thumbnail versions (A/B/C)
@@ -87,7 +87,7 @@ def cmd_doctor(_):
     print("Channels")
     for ch in all_channels():
         missing = [k for k in ("name", "handle") if ch.cfg.get(k) in (None, "TBD")]
-        if ch.cfg["voice"]["provider"] == "elevenlabs" and ch.cfg["voice"].get("voice_id") in (None, "TBD"):
+        if ch.cfg["voice"]["provider"] in ("elevenlabs", "vidiq") and ch.cfg["voice"].get("voice_id") in (None, "TBD"):
             missing.append("voice_id")
         n = len(video.list_videos(ch))
         status = "ready" if not missing else "TBD: " + ", ".join(missing)
@@ -333,7 +333,7 @@ def main():
     sc.add_argument("--force", action="store_true", help="rewrite an approved script (clears approval)")
     sc.set_defaults(fn=cmd_script)
     vo = sub.add_parser("voice"); vo.add_argument("channel"); vo.add_argument("number")
-    vo.add_argument("--provider", choices=["elevenlabs", "openai", "kokoro"],
+    vo.add_argument("--provider", choices=["elevenlabs", "vidiq", "openai", "kokoro"],
                     help="override the channel voice (whole video only; never mixed)")
     vo.set_defaults(fn=cmd_voice)
     vl = sub.add_parser("voices"); vl.add_argument("--provider", choices=["elevenlabs", "kokoro"],

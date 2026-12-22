@@ -26,6 +26,9 @@ Where the details live:
   - Quiet Wealth: **done**. Free Kokoro voice `am_michael` (chosen 2026-12-20). On your computer, run `pip install kokoro-onnx` and `python -m pipeline kokoro-setup` once.
   - Chronicles of MotherLand: **done**. ElevenLabs George (`JBFqnCBsd6RMkjVDRZzb`), confirmed by Chol 2026-12-22 over the Kokoro `bm_lewis` trial.
     Videos 006, 015 and 016 are already voiced with George. Every other video is voiced with George after its script is approved.
+    George is made through vidIQ (no ElevenLabs key needed): `python -m pipeline voice african-history <NNN>` lists the
+    lines in `audio/vidiq_lines.json`; Claude makes them in vidIQ in one job (about 250 credits per video, quoted first),
+    saves each MP3 at its `file` path, then runs the same command again to build the narration.
 - [ ] **Music:** put licensed tracks (for example, from the YouTube Audio Library) in `channel-1-african-history/music/` and `channel-2-business-money-docs/music/`. Without them, videos have no music bed.
 - [ ] **Optional:** the Google Cloud setup in `docs/YOUTUBE_API_SETUP.md`. The launch is uploaded by hand, so this can wait.
 
