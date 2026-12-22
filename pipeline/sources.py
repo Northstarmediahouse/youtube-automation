@@ -50,12 +50,20 @@ def _polite_get(url: str, **kw) -> requests.Response:
 
 
 def commons_search(query: str, limit: int = 12, min_width: int = 1000) -> list[dict]:
-    r = _polite_get("https://commons.wikimedia.org/w/api.php", timeout=30, params={
+    params = {
         "action": "query", "format": "json", "generator": "search",
         "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": limit,
         "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1920,
-    })
-    r.raise_for_status()
+    }
+    for wait in (5, 20, 60, None):   # "too busy" comes back as HTTP 200 with an error body
+        r = _polite_get("https://commons.wikimedia.org/w/api.php", timeout=30, params=params)
+        r.raise_for_status()
+        err = r.json().get("error")
+        if not err:
+            break
+        if wait is None:
+            raise SourceError(f"Wikimedia Commons: {err.get('code')}: {err.get('info', '')[:120]}")
+        time.sleep(wait)
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     out = []
     for p in pages:

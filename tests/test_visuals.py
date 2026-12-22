@@ -234,3 +234,18 @@ def test_clip_seconds_is_rounded_up_and_bounded():
     assert vi.clip_seconds({"start": 0, "end": 1.2}) == 4
     assert vi.clip_seconds({"start": 3, "end": 9.1}) == 7
     assert vi.clip_seconds({"start": 0, "end": 40}) == 15
+
+
+def test_commons_busy_is_retried_then_reported(monkeypatch):
+    class R:
+        def __init__(self, body): self.body = body
+        def raise_for_status(self): pass
+        def json(self): return self.body
+    busy = {"error": {"code": "cirrussearch-too-busy-error", "info": "busy"}}
+    replies = [R(busy), R({"query": {"pages": {}}})]
+    monkeypatch.setattr(sources, "_polite_get", lambda *a, **k: replies.pop(0))
+    monkeypatch.setattr(sources.time, "sleep", lambda s: None)
+    assert sources.commons_search("x") == []                     # busy once, then answered
+    monkeypatch.setattr(sources, "_polite_get", lambda *a, **k: R(busy))
+    with pytest.raises(sources.SourceError, match="too-busy"):
+        sources.commons_search("x")                              # still busy: said, not silent
