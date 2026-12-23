@@ -92,6 +92,30 @@ frame. Burn in captions, because the joke has to work with the sound off.
 | Will the audience enjoy it? | 5/5 | Every parent knows this line, and it's easy to send to someone. |
 | Sponsorship-worthy? | 4/5 | Clean family comedy. Shows brands you can act as well as talk. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-23)
 
-Not written yet.
+Ready to paste. Nothing is posted.
+
+```
+Send this to the "five more minutes" person in your house. 😂
+
+I made a chart for tired parents:
+
+5 more minutes at bedtime = 1 whole movie
+5 more minutes at the park = sunset
+5 more minutes of getting shoes on = 1 shoe
+Dad resting his eyes for 5 more minutes = see you tomorrow
+
+I don't make the rules. I sleep through them.
+
+#dadhumor #dadlife #parentinghumor #funnydad
+```
+
+- **Its own joke:** the chart adds new laughs instead of explaining the Reel, and the reveal stays below
+  "… more".
+- **Ask:** one (send this to someone). The linter says "no call to action" only because its list doesn't
+  include this wording; everything else passes.
+- **It's a joke chart, not family facts.** Swap in what really happens at your house if it's funnier.
+- **Human score:** 61.6 REVIEW. It loses points for even rhythm, which is what a chart is. Kept on
+  purpose, with nothing flagged as AI wording.
+- **Pinned comment idea:** "Add yours: 5 more minutes at ___ = ___"
