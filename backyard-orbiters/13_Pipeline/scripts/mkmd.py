@@ -1,5 +1,8 @@
 import json
-P=json.load(open('kf3_prompts.json')); S=json.load(open('/home/user/adiang/episode3/shotlist.json'))
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]  # the Backyard_Orbiters folder
+E3=ROOT/'06_Video_Production/Ep03_Comet_Trail_Obstacle_Course'
+P=json.load(open(ROOT/'13_Pipeline/data/kf3_prompts.json')); S=json.load(open(E3/'shotlist.json'))
 fix={23:"Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot of Kamau crouching alone on the grass beside an orange cone he has just set back upright, kind calm smile looking off-screen toward his little brother. Kamau is the only person in the frame.",
 28:"Medium shot on the grass beside the low wooden patio bench: Maria and Kamau both stand on the grass facing each other; Maria hands a soft orange foam ball to Kamau, a small round silver stopwatch hanging from a red wrist strap on her wrist; the empty shallow cardboard tray sits on the bench behind them. Kamau's head is level with Maria's eyes. Nobody stands on the bench.",
 30:"Waist-up framing, the speaking character's face large, clear and well lit, turned three-quarters toward camera, mouth gently closed. Medium shot of Kamau standing on the lawn holding up a soft orange foam ball, excited grin, looking down toward the pups off-screen. Camera faces the brick house exactly as in @course. No animals in frame.",
@@ -19,5 +22,5 @@ for s in S:
     n=s['shot']; lip=' 🎙' if s['lip'] else ''
     c=lambda t:t.replace('|','/').replace('\n',' ')
     L.append(f"| {s['scene']} | **{n:02d}**{lip} · {s['tc']} | {c(action(n))} | {c(s['camera'])} | {c(s['dialogue'])} | {c(s['sfx'])} |")
-open('/home/user/adiang/episode3/Ep03_shotlist.md','w').write('\n'.join(L)+'\n')
+open(E3/'Ep03_shotlist.md','w').write('\n'.join(L)+'\n')
 print(len(L))

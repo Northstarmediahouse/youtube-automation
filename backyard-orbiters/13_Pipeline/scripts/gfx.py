@@ -1,6 +1,8 @@
 import math, os, random
 from PIL import Image, ImageDraw, ImageFilter
-S = '/tmp/claude-0/s/804626795225/scratchpad/gfx/'
+# Run in the work folder used for the build; frames are written to gfx/ inside it.
+S = os.getcwd() + '/gfx/'
+LOGO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../04_Branding/backyard_orbiters_official_logo.png')
 W, H, FPS = 1920, 1080, 24
 YEL = (255, 213, 74)
 
@@ -66,7 +68,7 @@ def wipe():
 # 3) logo scale-in for the end card (shot 42, 147.0 -> 150.0, 72 frames)
 def logo(opt=2):
     os.makedirs(S + 'logo', exist_ok=True)
-    src = Image.open(f'/home/user/adiang/branding/backyard_orbiters_official_logo.png').convert('RGBA')
+    src = Image.open(LOGO).convert('RGBA')
     src = src.crop(src.split()[3].point(lambda v: 255 if v > 8 else 0).getbbox())
     tw = 640; base = src.resize((tw, int(src.height * tw / src.width)), Image.LANCZOS)
     cx, top = 1550, 14

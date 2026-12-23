@@ -1,7 +1,10 @@
 import json,subprocess,os,sys
 from concurrent.futures import ThreadPoolExecutor
-S='/tmp/claude-0/s/804626795225/scratchpad/'; A1='/home/user/adiang/episode1_audio/'; A2='/home/user/adiang/episode2_audio/'
-E=json.load(open(S+'ep2_build_edl.json')); OUT=sys.argv[1] if len(sys.argv)>1 else S+'ep2_pre.mp4'
+# Run in a work folder that holds gfx/wipe and gfx/logo (made by gfx.py); all output is written there.
+S=os.getcwd()+'/'; P=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../..'))+'/'
+E1=P+'06_Video_Production/Ep01_The_Great_Backyard_Orbit/'; E2=P+'06_Video_Production/Ep02_The_Cardboard_Starship/'; A1=E1+'audio/'; A2=E2+'audio/'
+E=json.loads(open(P+'13_Pipeline/data/ep2_build_edl.json').read().replace('/home/user/adiang/episode2_clips/',E2+'clips/').replace('/home/user/adiang/episode2_audio/',A2))   # the edit list still holds the old folders
+OUT=sys.argv[1] if len(sys.argv)>1 else S+'ep2_pre.mp4'
 def dur(p): return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout)
 st={s['n']:s['start'] for s in E}; du={s['n']:s['dur'] for s in E}
 FONT='/usr/share/fonts/opentype/inter/InterDisplay-Black.otf'
