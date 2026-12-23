@@ -1,7 +1,7 @@
 # Reel, Thu 24 Dec 2026, 7:00pm: "A Christmas like ours"
 
 Dad to the World · STORY · from `calendar/plan-2026-12-21.md`. Written with `/ig-reel` on 2026-12-22.
-**Ready for Chol's review.** Traditions added 2026-12-22 from Chol's own answers. Nothing is posted.
+**Ready to film.** Corrected 2026-12-23 from Chol's answers. Nothing is posted.
 
 **Angle:** what the Christmas season looks like in a family with South Sudanese and Mexican roots.
 The objects carry it (food, music, a Guadalupe image); the words sit on top as captions.
@@ -23,22 +23,25 @@ and still scores STRONG. The first on-screen card carries the specifics:
 
 ```
 You've never seen a Christmas like ours.
-Our family has South Sudanese and Mexican roots, and the season gets both.
-From South Sudan: asida and molokhia on the table, and Junubi playing.
+South Sudanese and Mexican roots, under one roof.
+The lights go up right after Thanksgiving.
+Then it's December 12th, the Feast of Our Lady of Guadalupe.
+That one's personal. My mother-in-law's name is Guadalupe.
+From South Sudan: asida and molokhia.
+It's not a Christmas tradition. We just love it.
 And the way we live it: community, hospitality, elders first.
-From Mexico: our season starts December 12th, the Feast of Our Lady of Guadalupe.
-It's personal. My mother-in-law's name is Guadalupe.
 Two sides of the world. One living room.
 Comment PAPI with one tradition from your Christmas.
 ```
 
 "Christmas" comes back in the last line, so a replay loops onto the hook.
 
-**Check before filming (only Chol knows):**
-1. Line 3 says asida, molokhia and Junubi are part of your **Christmas**. If they're everyday or
-   all-year, change it to "From South Sudan, all year: asida and molokhia, and Junubi playing."
-2. Line 5 says your season starts on 12 December. If that's not how your family thinks of it, say
-   "From Mexico: the Feast of Our Lady of Guadalupe, every December 12th."
+**Confirmed by Chol, 2026-12-23:**
+- Asida and molokhia are a meal the family enjoys, **not** a Christmas tradition. The script says so.
+- The season starts with the lights, right after Thanksgiving, not on 12 December.
+- Ms. Lupe is OK with her name being used.
+
+**Junubi** is out of the words, because we don't know it's part of your Christmas. It can still be the music.
 
 **Left out on purpose:** Día de los Muertos. The kids love it, but it's on 1–2 November, so it
 doesn't belong in a Christmas Reel. It's a strong "Dad to the World" post for next autumn.
@@ -54,19 +57,21 @@ another track.
 
 | Time | Line | On screen (6 words max) | Shot idea |
 |---|---|---|---|
-| 0:00 | You've never seen a Christmas like ours. | **SOUTH SUDANESE + MEXICAN CHRISTMAS** (up on frame 1) | Fast push-in on the table or the tree: motion in the first frame |
-| 0:03 | Our family has South Sudanese and Mexican roots… | **TWO SIDES. ONE FAMILY.** | Two quick shots, one from each side: the South Sudan flag, then a Guadalupe image (cut halfway) |
-| 0:07 | From South Sudan: asida and molokhia… | **ASIDA + MOLOKHIA** | Close-up of the asida and molokhia, then hands serving (cut halfway) |
-| 0:12 | And the way we live it… | **COMMUNITY. HOSPITALITY. ELDERS FIRST.** | An elder being served first, or the door opening to guests (only if true, and with their OK) |
-| 0:15 | From Mexico: our season starts December 12th… | **DEC 12: OUR LADY OF GUADALUPE** | The Guadalupe image or altar, candles, roses; then a second angle |
-| 0:20 | It's personal. My mother-in-law's name is Guadalupe. | **FOR GRANDMA GUADALUPE 🤎** | A photo of her, or her hands, only with her OK |
-| 0:23 | Two sides of the world. One living room. | **ONE LIVING ROOM** | Wide shot of the room, lights on, the family together |
-| 0:26 | Comment PAPI with one tradition… | **COMMENT "PAPI"** | You to camera, smiling |
+| 0:00 | You've never seen a Christmas like ours. | **SOUTH SUDANESE + MEXICAN CHRISTMAS** (up on frame 1) | Fast push-in on the lit tree: motion in the first frame |
+| 0:03 | South Sudanese and Mexican roots… | **TWO SIDES. ONE FAMILY.** | South Sudan flag, then a Guadalupe image |
+| 0:05 | The lights go up right after Thanksgiving. | **LIGHTS UP AFTER THANKSGIVING** | Your Christmas lights, switched on in shot |
+| 0:08 | Then it's December 12th… | **DEC 12: OUR LADY OF GUADALUPE** | The Guadalupe image, candles or roses; second angle halfway |
+| 0:12 | That one's personal… | **FOR MS. LUPE 🤎** | Close-up of the image, or you to camera |
+| 0:15 | From South Sudan: asida and molokhia. | **ASIDA + MOLOKHIA** | Close-up of the food |
+| 0:17 | It's not a Christmas tradition… | **WE JUST LOVE IT** | Hands serving, or a first bite |
+| 0:20 | And the way we live it… | **COMMUNITY. HOSPITALITY. ELDERS FIRST.** | An elder served first, or the door opening to guests (only if true, and with their OK) |
+| 0:24 | Two sides of the world… | **ONE LIVING ROOM** | Wide shot of the room, lights on |
+| 0:27 | Comment PAPI with one tradition… | **COMMENT "PAPI"** | You to camera, smiling |
 
-**Length:** about 29 seconds. Three lines run past 4 seconds, so cut to a second shot inside each.
+**Length:** about 30 seconds. No asida on hand? Use an older clip or photo of your own.
 
-**Before filming, ask:** your mother-in-law, if her name, photo or hands appear, and any elders who
-appear on screen. Kids' faces only if you're comfortable.
+**Before filming, ask:** Ms. Lupe's OK covers her name. Ask again before showing her face, photo or
+hands, and ask any elders who appear. Kids' faces only if you're comfortable.
 
 **On-screen text rules:** keep cards inside the safe area (nothing in the top 230 px or the bottom
 480 px of a 1080×1920 frame, right 230 px clear); hook card up from frame 1; burn in captions.
@@ -75,9 +80,8 @@ appear on screen. Kids' faces only if you're comfortable.
 ## Checks
 
 - **Hook:** 77.8 STRONG.
-- **Timing:** 2.5 s hook, about 29 s total, loop ✓ ("Christmas").
-- **Humanizer:** 70.8, REVIEW (specificity 100, voice 100). Weakest signal: rhythm. Saying it in
-  your own natural pace fixes most of that.
+- **Timing:** 2.5 s hook, about 30 s total, no line over 4 s, loop ✓ ("Christmas").
+- **Humanizer:** 64.8, REVIEW. Saying it at your own natural pace helps the rhythm.
 - **Respect:** both cultures named accurately, shown only through the family's own traditions.
   Nothing general is claimed about what all South Sudanese or Mexican families do.
 - **Voice file:** warm, proud; one ask (comment PAPI, the voice file's keyword). ✓
@@ -87,22 +91,22 @@ appear on screen. Kids' faces only if you're comfortable.
 | Question | Score | Why |
 |---|---|---|
 | The best content I could make? | 4/5 | Real traditions, honest framing, strong hook. A 5 needs real footage of the food and the Guadalupe image. |
-| Will Chol be happy with it? | 4/5 | His family's own traditions and his mother-in-law. Still needs his OK on lines 3 and 5. |
+| Will Chol be happy with it? | 5/5 | Every line now matches what he told us, and Ms. Lupe's name is approved. |
 | Will the audience enjoy it? | 5/5 | Food, culture and family at Christmas, plus a personal twist (Guadalupe). Made for saves and comments. |
 | Sponsorship-worthy? | 4/5 | Family-safe, positive, cultural. Respectful of faith; no paid content in it. |
 
-## Caption (written with `/ig-caption`, 2026-12-22)
+## Caption (written with `/ig-caption`, corrected 2026-12-23)
 
 Paste this as it is. Nothing is posted.
 
 ```
 Comment PAPI with one tradition from your family's Christmas. 🤎
 
-Our family has South Sudanese and Mexican roots, so the season gets both.
+Our family has South Sudanese and Mexican roots, so this house gets both.
 
-From South Sudan: asida and molokhia, Junubi playing, and the values that hold it all together. Community. Hospitality. Respect for elders.
+The lights go up right after Thanksgiving. Then comes December 12, the Feast of Our Lady of Guadalupe. It means a lot in our house, because my mother-in-law's name is Guadalupe.
 
-From Mexico: our season starts on December 12, the Feast of Our Lady of Guadalupe. It means a lot in our house, because my mother-in-law's name is Guadalupe.
+From South Sudan: asida and molokhia. It's not a Christmas tradition. We just love it. And the values that hold it all together: community, hospitality, respect for elders.
 
 South Sudanese food, Mexican Christmas traditions, one living room. That's what our kids are growing up with.
 
@@ -116,4 +120,4 @@ Merry Christmas from our family to yours.
 - **Ask:** one (comment PAPI).
 - **Search terms:** "South Sudanese food", "Mexican Christmas traditions", "Our Lady of Guadalupe".
 - **Hashtags:** 4 topic labels.
-- **Linter:** READY. **Human score:** 71, REVIEW. No AI fingerprints.
+- **Linter:** READY. **Human score:** 64.8, REVIEW.
