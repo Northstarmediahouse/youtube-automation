@@ -94,6 +94,34 @@ to ask. It suits game, tea and snack brands later. Nothing here is sponsored, so
 | Will the audience enjoy it? | 5/5 | Couples can copy it tonight for free, and "10pm" is easy to send. |
 | Sponsorship-worthy? | 5/5 | Warm and repeatable: games, tea, snacks, home. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-23)
 
-Not written yet.
+**Don't paste it until Maria has read it and said yes.** Nothing is posted.
+
+```
+Send this to your wife with one word: 10pm. 🤎
+
+She'll figure out the rest.
+
+Maria and I have 3 kids, and our date night at home starts at 10pm. We've done games, movies, stand-up on Netflix, wine and cheese. Some nights we just make tea and talk.
+
+If you want to try it, here's an easy first week:
+
+Night 1: tea, with both phones in another room
+Night 2: one card game, loser does the dishes
+Night 3: one movie, and she picks
+
+I love being Dad. I was her date first.
+
+#datenightathome #marriage #dadlife #marriedwithkids
+```
+
+- **Job A:** the Reel carries the hook, so line 1 is the ask (same as the Reel's last line).
+- **Ask:** one (send this to your wife). The linter says "no call to action" only because its list
+  doesn't include this wording; everything else passes.
+- **The three nights are suggestions for viewers,** not claims about what you and Maria do.
+- **"I was her date first"** answers the hook, "I stop being Dad". Keep it as the last line.
+- **Different from 28 December on purpose:** that caption lists five ideas; this one gives a first week to try.
+- **Search terms:** "date night at home", "marriage", "3 kids".
+- **Human score:** 66.3, REVIEW. No AI wording flagged; the short list keeps the rhythm even.
+- **Pinned comment idea:** "What's your 10pm? Games, a movie or just talking?"
