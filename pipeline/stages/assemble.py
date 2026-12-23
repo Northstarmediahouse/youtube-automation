@@ -118,6 +118,9 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         st = (assets / a["file"]).stat()
         src_stamp = [st.st_size, int(st.st_mtime)]
     backdrop = shot.get("backdrop") if kind == "text" else None
+    if backdrop and (assets / backdrop).exists():
+        st = (assets / backdrop).stat()
+        src_stamp = [st.st_size, int(st.st_mtime)]
     key = hashlib.sha256(json.dumps(["v2", kind, a.get("file"), src_stamp, backdrop, caption, n_frames, idx % 4, sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
