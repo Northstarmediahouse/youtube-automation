@@ -97,6 +97,32 @@ Keep text out of the top 230 px, bottom 480 px and right 230 px of the 1080×192
 | Will the audience enjoy it? | 3/5 | Creators and dads starting out will like it; other followers may care less. The lesson has to carry it. |
 | Sponsorship-worthy? | 4/5 | Shows a creator who tracks and shares honest results. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-23)
 
-Not written yet. It needs the real numbers and the lesson.
+**Don't paste it yet:** fill every `{{gap}}` with the same real numbers as the script first.
+
+```
+Follow me to see if my next Instagram numbers go up. 🤎
+
+I'm a dad of 3. For two weeks I've been posting on a schedule, and these are my real Instagram insights, straight from the app:
+
+{{posts}} posts
+{{views}} views
+{{saves}} saves
+{{shares}} shares
+{{new followers}} new followers
+
+You shared {{which post}} the most. {{the lesson, in one line}}
+
+If you're a content creator with kids at home, your numbers count too. Even the small ones.
+
+#dadlife #contentcreator #instagraminsights #dadsofinstagram
+```
+
+- **Job A:** the Reel carries the hook, so line 1 is the ask (same as the Reel's last line).
+- **Ask:** one (follow). No "comment PAPI" here, because two asks compete.
+- **The numbers must match** the script and the Insights screenshots exactly.
+- **"Two weeks" and "on a schedule":** true only if the posts went out as planned. If not, change them.
+- **Which post:** if the most-shared one is about Maria or the kids, that's fine to say, warmly.
+- **Search terms:** "Instagram insights", "dad of 3", "content creator".
+- **Linter:** READY. **Human score:** 89, PASS. Both with stand-in numbers; run them again with the real ones.
