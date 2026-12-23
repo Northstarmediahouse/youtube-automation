@@ -1,0 +1,37 @@
+# Episode 1: upload by hand (The Great Backyard Orbit)
+
+Channel: **Star Explorers** (@StarExplorersNSMH). Check the channel name in the top-right corner of YouTube Studio first.
+Dates below are proposals until Chol approves them.
+
+## Files (in the Adiang studio session, `Ep01_*/final/` and `shorts/`)
+
+| File | Check |
+|---|---|
+| `Backyard_Orbiters_Ep01_The_Great_Backyard_Orbit.mp4` | 137.8 MB, 2:30, 1920x1080 |
+| `Ep01_Thumbnail_FINAL.jpg` | Maria in green |
+| `Backyard_Orbiters_Ep01_The_Great_Backyard_Orbit.en.srt` | Google Drive > Backyard Orbiters > Episode 1 |
+| 3 Shorts | 0:38, 0:45 and 0:19, 1080x1920 |
+
+## Episode
+
+1. Watch the master once, start to finish. The family should say "Backyard Orbiters, blast off!" and the end logo should read BACKYARD ORBITERS.
+2. studio.youtube.com > **Create** > **Upload videos** > choose the master.
+3. Paste the title and description from `YouTube_Metadata/Ep01_YouTube_Metadata.txt`.
+4. Upload the thumbnail.
+5. Audience: **Yes, it's made for kids**.
+6. **Show more**: Altered content **Yes**. Paste the tags. Language English. Category Education.
+7. Subtitles: **Add** > **Upload file** > **With timing** > the `.srt`.
+8. Checks: wait for the copyright check to finish clean.
+9. Visibility: **Schedule** > Thursday, Dec 24, 2026, 9:00 AM Pacific (proposed).
+
+## Shorts (text in `YouTube_Metadata/Shorts_Ep01_Ep02_Metadata.txt`)
+
+Same audience and altered-content answers. Set **Related video** to Episode 1 once it is public.
+
+| Short | Proposed |
+|---|---|
+| What Is an Orbit? | Sat, Dec 26, 9:00 AM PT |
+| Space Pups Fetch | Mon, Dec 28, 9:00 AM PT |
+| Orbit Quiz | Wed, Dec 30, 9:00 AM PT |
+
+Episode 2 follows on Thursday, Dec 31 (proposed).
