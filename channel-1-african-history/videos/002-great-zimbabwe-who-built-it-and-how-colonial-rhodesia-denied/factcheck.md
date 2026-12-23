@@ -38,6 +38,24 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Gold working, iron/copper smelting, spindle whorls and cattle at the site
   - https://whc.unesco.org/en/list/364/
 
+## Second review (Dec 23, 2026)
+
+- **FIXED** The flag's bird is not from the Hill Complex. It is the only one of the eight found off the hill, removed from the valley (Philips Ruins) by R. N. Hall in 1903.
+  - https://piano-corn-b69n.squarespace.com/s/SAFA2006Dewey-e38y.pdf
+  - https://www.gutenberg.org/files/62501/62501-h/62501-h.htm
+- **FIXED** "Most birds returned" was out of date. The last one, Rhodes's, was handed over in April 2026. SAHRA calls it a temporary relocation until South African law changes, so the script says "came home", not "ownership returned".
+  - https://www.sahra.org.za/exile-repatriation/zimbabwe-soapstone-bird/
+  - https://www.gov.za/news/speeches/minister-minister-gayton-mckenzie-receiving-ceremony-sacred-bird-15-apr-2026
+- **REMOVED** "Several archaeologists followed him into exile or silence": no source found. Replaced with Roger Summers's conflict with the government.
+  - https://en.wikipedia.org/wiki/Roger_Summers
+- **REMOVED** "Unlike anything else in Africa": no source.
+- **FIXED** Censorship dates: 1965 to 1980, not only the 1970s. Garlake resigned in 1970.
+  - https://www.iccrom.org/sites/default/files/publications/2019-11/iccrom_ics04_zimbabwe_en.pdf
+  - https://www.thestandard.co.zw/2011/12/31/obituary-peter-garlake-1934-2011
+- **FIXED** Population: older estimates up to 20,000; a 2017 study says no more than about 10,000.
+  - https://pubmed.ncbi.nlm.nih.gov/28614397
+- **VISUALS** An AI wall labelled "Great Zimbabwe" and three stock shots of other stonework were replaced with cues for real pictures of the site.
+
 ## All pages the search found
 
 - [https://whc.unesco.org/en/list/364/](https://whc.unesco.org/en/list/364/)

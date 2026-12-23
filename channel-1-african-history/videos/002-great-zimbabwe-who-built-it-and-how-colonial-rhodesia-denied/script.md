@@ -1,17 +1,17 @@
 # The Stone City They Said Africans Couldn't Build
 
-<!-- Topic: Great Zimbabwe, who built it, and how colonial Rhodesia denied its African origins | about 1183 words, about 8.2 min at 145 wpm.
+<!-- Topic: Great Zimbabwe, who built it, and how colonial Rhodesia denied its African origins | about 1249 words, about 8.6 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In southern Africa stands a city of stone. Its walls rise as high as a four-storey building, curved and smooth, fitted together without a drop of mortar. For more than a hundred years, outsiders told the world that Africans could not have built it.
+This wall is eleven metres high, and there isn't a drop of mortar in it. Africans built it. For about a hundred years, outsiders told the world they couldn't have.
 
 > VISUAL: archival | Great Zimbabwe Great Enclosure wall
-> VISUAL: clip | slow drone-style shot gliding along a towering curved dry-stone wall in green hills at sunrise, mist, cinematic, no people | Great Zimbabwe
+> VISUAL: archival | Great Zimbabwe Great Enclosure outer wall | Great Zimbabwe
 
-They credited the Queen of Sheba, the Phoenicians, lost travellers from the north. Anyone but the people who lived there. And in the 1970s, a government pressured archaeologists and guides to stay vague about who the builders were. This is the story of Great Zimbabwe, and of the long fight over the truth.
+They credited the Queen of Sheba, the Phoenicians, lost travellers from the north. Anyone but the people who lived there. And in the 1960s and 70s, a government leaned on archaeologists and guidebooks to stay vague about who the builders were. This is the story of Great Zimbabwe, and of the long fight over the truth.
 
 > VISUAL: text | "Anyone but Africans" | A century of denial
 > VISUAL: archival | Great Zimbabwe conical tower
@@ -23,7 +23,7 @@ Great Zimbabwe lies near the modern town of Masvingo, in the country that now ca
 > VISUAL: map | Great Zimbabwe location Masvingo Zimbabwe | Masvingo, Zimbabwe
 > VISUAL: archival | Great Zimbabwe aerial view
 
-The builders were the ancestors of the Shona people, who still live in the region today. The name is usually explained from Shona, as dzimba dza mabwe: houses of stone. The site covers hundreds of hectares. Estimates of how many people lived there at its peak vary widely, from several thousand to perhaps more than ten thousand.
+The builders were the ancestors of the Shona people, who still live in the region today. The name is usually explained from Shona, as dzimba dza mabwe: houses of stone. The site covers hundreds of hectares. How many people lived there is still argued over. Older estimates went as high as twenty thousand. A 2017 study said it probably never passed ten thousand.
 
 > VISUAL: text | dzimba dza mabwe = houses of stone
 > VISUAL: archival | Great Zimbabwe Hill Complex
@@ -46,18 +46,18 @@ Walk through it and you see why it amazed outsiders. The largest structure, call
 
 > VISUAL: archival | Great Zimbabwe Great Enclosure interior
 > VISUAL: text | About 250 m long. Up to about 11 m high. | The Great Enclosure
-> VISUAL: stock | granite stone wall close up
+> VISUAL: archival | Great Zimbabwe dry stone wall close up
 
 Inside stands a solid conical tower, about nine metres tall. Nobody knows for certain what it was for. A granary symbol, a sign of royal power, a religious marker: archaeologists have argued over all of them. Above the valley, on a granite hill, stands the Hill Complex, where many believe the kings lived.
 
 > VISUAL: archival | Great Zimbabwe conical tower close
 > VISUAL: archival | Great Zimbabwe Hill Complex walls
 
-And on that hill, people found carved birds. Soapstone birds, perched on tall columns, unlike anything else in Africa. Those birds would end up at the centre of the fight over who built this place.
+And here, people found carved birds. Soapstone birds, perched on tall columns. Those birds would end up at the centre of the fight over who built this place.
 
 > VISUAL: archival | Zimbabwe Bird soapstone carving | The Zimbabwe Birds
 
-Eight of these birds were found. Each stands on top of a column more than a metre tall, and each is slightly different, part bird and part something else, with human-like feet in some of them. Many scholars think they stood for royal ancestors, watching over the kingdom. They are the most famous objects ever made at Great Zimbabwe.
+Eight of these birds are known. Seven came from the hill, and one from the valley below. Remember that one. Each stands on top of a column more than a metre tall, and each is slightly different, part bird and part something else, with human-like feet in some of them. Many scholars think they stood for royal ancestors, watching over the kingdom. They are the most famous objects ever made at Great Zimbabwe.
 
 > VISUAL: archival | Zimbabwe Bird column Great Zimbabwe
 > VISUAL: text | Eight birds | Royal ancestors?
@@ -69,7 +69,7 @@ The first European to publicise the ruins was a German geologist, Karl Mauch, wh
 > VISUAL: archival | Karl Mauch
 > VISUAL: text | 1871: "The Queen of Sheba's palace" | Karl Mauch
 
-The idea caught on, because it suited the people arriving. In 1890, Cecil Rhodes's British South Africa Company moved into the region, which was soon named Rhodesia. A story that Africans had not built the greatest monument in the land helped justify taking it. Rhodes himself acquired one of the carved birds for his house in Cape Town.
+The idea caught on, because it suited the people arriving. In 1890, Cecil Rhodes's British South Africa Company moved into the region, which was soon named Rhodesia. A story that Africans had not built the greatest monument in the land helped justify taking it. Rhodes himself bought one of the carved birds, cut from its column in 1889 while local people protested. He kept it in his house in Cape Town.
 
 > VISUAL: archival | Cecil Rhodes
 > VISUAL: archival | British South Africa Company 1890s
@@ -95,10 +95,10 @@ Science had answered the question. Politics had not. In 1965, Rhodesia's white m
 > VISUAL: archival | Rhodesia 1965 unilateral declaration of independence
 > VISUAL: archival | Great Zimbabwe ruins 1960s
 
-Accounts from the period describe pressure on archaeologists and on official guidebooks to stay vague about who built the city, or to present the foreign theories as equally likely. Peter Garlake, the government's Inspector of Monuments, refused to go along. He left the post, and the country, around 1970. Several archaeologists followed him into exile or silence.
+Official guidebooks and displays were controlled, and archaeologists were pressed to treat the foreign theories as equally likely. Peter Garlake, the government's own Inspector of Monuments, refused to go along. In 1970 he gave up the post and left the country. Another archaeologist, Roger Summers, clashed with the government over the same question.
 
 > VISUAL: archival | Peter Garlake archaeologist
-> VISUAL: text | Archaeologists pushed out | Around 1970
+> VISUAL: text | Garlake leaves Rhodesia | 1970
 
 Meanwhile, the people fighting for majority rule knew exactly who had built the city. Nationalist movements in the 1960s and 70s used its name for the free country they wanted. To them, Great Zimbabwe was proof of what Africans had built before colonial rule, and of what they could build again. The government's silence only made the symbol stronger.
 
@@ -107,10 +107,11 @@ Meanwhile, the people fighting for majority rule knew exactly who had built the 
 
 ## PAYOFF
 
-In 1980, the war for independence ended and a new nation was born. Its leaders chose its name from the stone city: Zimbabwe. On the new national flag, they placed one of the soapstone birds from the Hill Complex. Over the following years, most of the birds taken abroad were returned.
+In 1980, the war for independence ended and a new nation was born. Its leaders chose its name from the stone city: Zimbabwe. And on the new national flag, they put a soapstone bird. It's the one from the valley, dug up in 1903 by Richard Hall, the same man who threw the evidence away. Rhodesia had used that bird as its emblem too. Now it belonged to the people whose ancestors carved it. The birds taken abroad came back slowly. The last one, the bird Rhodes kept in Cape Town, came home in April 2026. It had been gone for a hundred and thirty-seven years.
 
 > VISUAL: archival | flag of Zimbabwe
 > VISUAL: archival | Zimbabwe Bird national emblem | Zimbabwe, 1980
+> VISUAL: text | Home after 137 years | April 2026
 
 The city outsiders said Africans couldn't build became the name and the symbol of an African nation. In 1986, Great Zimbabwe was listed as a UNESCO World Heritage Site.
 
@@ -131,7 +132,7 @@ Great Zimbabwe was largely abandoned in the fifteenth century. Historians still 
 
 What happened next is a reminder that history is not just what happened, but who gets to tell it. The evidence was there in 1905. It took until 1980 for the country the city stood in to tell the story honestly. You can visit today and walk between those walls. They are still standing, without mortar, after six hundred years.
 
-> VISUAL: stock | tourists walking ancient stone ruins
+> VISUAL: archival | Great Zimbabwe visitors
 > VISUAL: text | Who gets to tell the story?
 
 ## OUTRO
@@ -155,12 +156,12 @@ In 1871, a German geologist decided a beam of wood proved Africans didn't build 
 These walls have stood for around six hundred years, and there is no mortar holding them together. This is the Great Enclosure at Great Zimbabwe, in southern Africa. Its granite wall runs for about two hundred and fifty metres and rises in places to around eleven metres. The builders split stone from the nearby hills, shaped it, and laid it in neat courses. Weight and precision did the rest. Inside stands a solid stone tower about nine metres tall, and archaeologists still argue about what it meant. For a century, outsiders claimed Africans couldn't have built this. The skill is still visible in every course of stone. Find out who said so, and why, on the channel.
 
 > VISUAL: archival | Great Zimbabwe Great Enclosure wall
-> VISUAL: stock | granite stone close up
+> VISUAL: archival | Great Zimbabwe dry stone wall close up
 > VISUAL: archival | Great Zimbabwe conical tower
 
 ## The bird on the flag
 
-The bird on Zimbabwe's flag was carved from soapstone, centuries ago, on a hilltop. Archaeologists found a set of eight of these birds at Great Zimbabwe, the stone city that was the capital of a powerful southern African state. In the colonial era, several were carried off. Cecil Rhodes himself acquired one for his house in Cape Town. When Zimbabwe became independent in 1980, the new nation took its name from the stone city and put the bird on its flag. Most of the birds taken abroad were later returned to Zimbabwe. The story of the city, and the people who tried to deny who built it, is on the channel.
+One of Zimbabwe's stolen birds only came home in 2026. It had been gone for a hundred and thirty-seven years. It's one of eight soapstone birds known from Great Zimbabwe, the stone city that was the capital of a powerful southern African state. In 1889, a hunter cut it from its column while local people protested. Cecil Rhodes bought it and kept it in his house in Cape Town. When Zimbabwe became independent in 1980, the new nation took its name from the stone city and put one of the other birds on its flag. The missing birds came back slowly, and Rhodes's bird was the last. The story of the city, and the people who tried to deny who built it, is on the channel.
 
 > VISUAL: archival | Zimbabwe Bird soapstone
 > VISUAL: archival | flag of Zimbabwe
