@@ -79,6 +79,32 @@ Voiceover over photos or animation, as the plan says. No need for faces unless M
 | Will the audience enjoy it? | 4/5 | "Dad to Moms" pride posts get tagged and shared; moms tag moms. |
 | Sponsorship-worthy? | 4/5 | Family-safe, positive, celebrates education. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-23)
 
-Not written yet. Written once the moments are in and Maria has said yes.
+**Don't paste it yet:** Maria reads it and says yes, and both `{{gaps}}` get filled with real details.
+
+```
+Tag a mom you're proud of. 🤎
+
+This is about my wife, Maria. She went after her Master's in Public Health while raising three kids with me.
+
+{{one real moment, in a line or two}}
+
+{{status line}}
+
+Maria, I saw how hard you worked for this. I'm proud of you. Our kids have a mom who went for it.
+
+And to every mom studying after bedtime: it counts. Keep going.
+
+#momlife #mastersdegree #publichealth #proudhusband
+```
+
+- **Moment:** use one the Reel doesn't already tell in full, or add a detail to it.
+- **Status line, pick the true one:** "She finished in {{month}}." / "She graduates in {{month}}." /
+  "She's still going, and she's almost there." If she's still studying, also change "worked" to "work".
+- **Job A:** the Reel carries the hook, so line 1 is the ask (same as the Reel's last line).
+- **Ask:** one (tag a mom). The linter says "no call to action" only because its list doesn't include
+  "tag"; everything else passes.
+- **Search terms:** "Master's in Public Health", "raising three kids", "mom studying".
+- **Tagging:** tag Maria's account only if she wants that. No school name or work details without her OK.
+- **Human score:** 77.5 PASS, with stand-in details. Run it again with the real ones.
