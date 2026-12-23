@@ -43,7 +43,6 @@ A camel ride in the Sahara Desert.jpg by Carosaun, CC BY-SA 4.0, via Wikimedia C
 Al-Tabbakh Mosque, Cairo 05.jpg by ولاء, Public domain, via Wikimedia Commons
 Annual repair of the world's largest mud brick building the Great Mosque of Djenné in Mali. (32088227574).jpg by Ralf Steinberger from Northern Italy and Berlin, CC BY 2.0, via Wikimedia Commons
 Barth 1858 Timbuktu from terrace.jpg by Drawn by Martin Bernatz (1802–1878) after a sketch by Heinrich Barth (1821-1865). The lithograph was produced and printed by M. & N. Hanhart, Public domain, via Wikimedia Commons
-Caravane sur la Route de la soie - Atlas catalan.jpg by Cresques Abraham, Public domain, via Wikimedia Commons
 Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg by attributed to Abraham Cresques, Public domain, via Wikimedia Commons
 Catalan Atlas BNF Sheet 6 Mansa Musa.jpg by attributed to Abraham Cresques, Public domain, via Wikimedia Commons
 Coucher de soleil sur le fleuve Niger (8439407856).jpg by Jeanne Menjoulet from Paris, France, CC BY 2.0, via Wikimedia Commons
@@ -65,6 +64,7 @@ Mopti sel.jpg by Taguelmoust at French Wikipedia, CC BY-SA 3.0, via Wikimedia Co
 Ta'rikh al-Fattash Mamma Haidara Library 34122 n01.jpg by Marie-Lan Nguyen, Public domain, via Wikimedia Commons
 Timbuktu-139071.jpg by UNESCO Bureau of Mali, CC BY-SA 3.0 igo, via Wikimedia Commons
 Timbuktu-manuscripts-astronomy-mathematics.jpg by Elias Altmimi, Public domain, via Wikimedia Commons
+Tombouctou-Arrivée d'une caravane de sel (AOF).jpg by François-Edmond Fortier (1862-1928), Public domain, via Wikimedia Commons
 Thumbnail: "Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)" by attributed to Abraham Cresques, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg)
 
 #MansaMusa #AfricanHistory #MaliEmpire
