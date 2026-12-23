@@ -25,6 +25,10 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** One Blockbuster store survives, in Bend, Oregon
   - https://www.nbcsandiego.com/news/business/money-report/netflix-didnt-kill-blockbuster-how-netflix-almost-lost-the-movie-rental-wars/2493680/?amp=1
 
+## Second review (Dec 23, 2026)
+
+- No fact changed; three stock phrases cut
+
 ## All pages the search found
 
 - [https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html](https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html)

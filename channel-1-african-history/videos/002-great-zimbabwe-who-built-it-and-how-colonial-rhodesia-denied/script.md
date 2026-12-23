@@ -159,7 +159,7 @@ These walls have stood for around six hundred years, and there is no mortar hold
 > VISUAL: archival | Great Zimbabwe dry stone wall close up
 > VISUAL: archival | Great Zimbabwe conical tower
 
-## The bird on the flag
+## The stolen bird
 
 One of Zimbabwe's stolen birds only came home in 2026. It had been gone for a hundred and thirty-seven years. It's one of eight soapstone birds known from Great Zimbabwe, the stone city that was the capital of a powerful southern African state. In 1889, a hunter cut it from its column while local people protested. Cecil Rhodes bought it and kept it in his house in Cape Town. When Zimbabwe became independent in 1980, the new nation took its name from the stone city and put one of the other birds on its flag. The missing birds came back slowly, and Rhodes's bird was the last. The story of the city, and the people who tried to deny who built it, is on the channel.
 

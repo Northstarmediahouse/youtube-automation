@@ -30,6 +30,11 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Saint-Louis: island settlement, first French settlement in West Africa (1659), long capital of French West Africa
   - https://whc.unesco.org/en/list/956/
 
+## Second review (Dec 23, 2026)
+
+- "Presidents have been asked" removed: no source
+- The spread is debated: McCann doubts a simple spread from Senegal and proposes Djula traders: https://en.wikipedia.org/wiki/Jollof_rice
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Jolof_Empire](https://en.wikipedia.org/wiki/Jolof_Empire)

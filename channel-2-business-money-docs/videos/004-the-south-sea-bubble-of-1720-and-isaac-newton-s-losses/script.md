@@ -6,7 +6,7 @@
 
 ## HOOK
 
-He worked out the laws of gravity. He explained why the planets move the way they do. He invented a whole new branch of mathematics. And in 1720, by the most famous account, Isaac Newton lost a fortune on the stock market. He could calculate the heavens. He could not work out when to sell.
+He worked out the laws of gravity. He explained why the planets move the way they do. He helped invent a whole new branch of mathematics. And in 1720, by the most famous account, Isaac Newton lost a fortune on the stock market. He could calculate the heavens. He could not work out when to sell.
 
 > VISUAL: archival | Isaac Newton portrait Kneller
 > VISUAL: text | 1720: Newton and the South Sea Bubble

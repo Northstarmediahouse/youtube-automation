@@ -66,7 +66,7 @@ In 1624, her brother died. How he died is uncertain. Some sources suggest illnes
 > VISUAL: text | 1624: Nzinga takes power
 > VISUAL: archival | Queen Nzinga portrait
 
-Some Mbundu nobles said a woman could not rule. The Portuguese seized the moment. They backed a rival, Hari a Kiluanji, and crowned him king of Ndongo instead. Then they attacked. In 1626, Nzinga was driven from her capital.
+Some Mbundu nobles said a woman could not rule. The Portuguese seized the moment. They backed a rival, Hari a Kiluanji, as king of Ndongo instead, and in 1626 they declared war. When he died that same year, they crowned his brother, Ngola Hari. Nzinga was driven from her capital.
 
 > VISUAL: ai | a royal palisade town in flames at night, figures fleeing into forest, painterly, 17th century Central Africa, no gore
 > VISUAL: text | 1626: forced from her capital
@@ -81,13 +81,13 @@ With them, around 1631, she conquered the neighbouring kingdom of Matamba and ma
 > VISUAL: map | Matamba kingdom Angola | Matamba, c. 1631
 > VISUAL: text | A refuge for the escaped
 
-But she needed something no African kingdom had yet managed: a European ally against Portugal. In 1641, one arrived by sea.
+But she needed a European ally against Portugal. The neighbouring kingdom of Kongo had been courting the Dutch since the 1620s. In 1641, they arrived by sea.
 
 > VISUAL: archival | Dutch West India Company ships 17th century
 
 ## ACT 3
 
-That year, the Dutch, Portugal's rivals, captured Luanda. Nzinga made an alliance with them at once. Together, they fought the Portuguese across the interior, and in the mid-1640s her armies won major battles. For a moment, it looked as if Portugal might be pushed out of Angola altogether.
+That year, the Dutch, Portugal's rivals, captured Luanda. Nzinga made an alliance with them. Together, they fought the Portuguese across the interior, and in the mid-1640s her armies won major battles. For a moment, it looked as if Portugal might be pushed out of Angola altogether.
 
 > VISUAL: archival | Dutch capture of Luanda 1641
 > VISUAL: text | 1641: the Dutch take Luanda
@@ -104,7 +104,7 @@ Some of the most remarkable evidence of her from these years is in her own words
 
 So she changed weapons once more: from war back to diplomacy. Over years of letters and talks, she negotiated with the Portuguese and with the Church. In 1656, she signed a peace treaty. Matamba kept its independence, and her sister, who had been held captive by the Portuguese for years, came home.
 
-> VISUAL: archival | 17th century treaty document
+> VISUAL: archival | Queen Nzinga Cavazzi drawing
 > VISUAL: text | 1656: peace, on her terms
 
 In her last years, she rebuilt her kingdom in peace. She welcomed Capuchin missionaries, built churches, and set rules for the succession, hoping to make sure that her sister, and not a Portuguese puppet, would rule after her. She had spent her life fighting for a seat at the table. Now she was arranging who would sit there after she was gone.

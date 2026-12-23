@@ -29,6 +29,10 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - https://Www.Wikipedia.org/wiki/South_Sea_Bubble
   - https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble
 
+## Second review (Dec 23, 2026)
+
+- Calculus was developed independently by Newton and Leibniz, so "helped invent"
+
 ## All pages the search found
 
 - [https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble](https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble)

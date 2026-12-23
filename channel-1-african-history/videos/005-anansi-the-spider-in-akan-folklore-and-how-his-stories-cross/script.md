@@ -11,7 +11,7 @@ Once, all the stories in the world belonged to the sky god. He kept them locked 
 > VISUAL: clip | a tiny spider climbing a single glowing silk thread up into a vast starry sky toward golden clouds, magical, painterly, cinematic | Once upon a time
 > VISUAL: text | All the stories in the world
 
-The spider's name was Anansi. He is small, greedy, lazy, clever and impossible to beat. He comes from the Akan people of Ghana. And he survived one of the greatest crimes in history, crossing the Atlantic Ocean in the memories of people in chains, to become a hero on three continents. This is his story.
+The spider's name was Anansi. He is small, greedy, lazy, clever and very hard to beat. He comes from the Akan people of Ghana. And he survived one of the greatest crimes in history, crossing the Atlantic Ocean in the memories of people in chains, to become a hero on three continents. This is his story.
 
 > VISUAL: map | Ghana Akan region | The Akan of Ghana
 > VISUAL: map | Atlantic Ocean Ghana to Caribbean
@@ -87,7 +87,7 @@ That's Anansi: clever enough to beat a leopard, foolish enough to be beaten by h
 
 > VISUAL: text | Clever. Greedy. Human.
 
-Then came the Atlantic slave trade. From the 1600s onward, millions of people were taken from West Africa, many from the Gold Coast, the region of the Akan. They were stripped of their names, their families and their freedom. But they could not be stripped of their stories. And Anansi crossed the ocean with them.
+Then came the Atlantic slave trade. Over more than three centuries, millions of people were taken from West Africa, many of them from the Gold Coast, the region of the Akan. They were stripped of their names, their families and their freedom. But they could not be stripped of their stories. And Anansi crossed the ocean with them.
 
 > VISUAL: archival | Cape Coast Castle Ghana
 > VISUAL: archival | Elmina Castle door of no return

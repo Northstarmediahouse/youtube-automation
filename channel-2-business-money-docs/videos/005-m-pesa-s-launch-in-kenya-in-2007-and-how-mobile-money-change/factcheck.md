@@ -26,6 +26,16 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **CONTESTED** Vodafone's M-Pesa in South Africa closed; M-Shwari launched 2012
   - Correction: From my knowledge (South Africa closure 2016); please check.
 
+## Second review (Dec 23, 2026)
+
+- Registration requires ID, so "no identity checks" was wrong: https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/m-pesa-customer-terms-conditions
+- The 2006 figure (18.9%) covers all formal financial services, not only banks: https://www.bsg.ox.ac.uk/sites/default/files/2018-06/2017-07-M-Pesa-Practitioners-Insight.pdf
+- 1.1 million registered within eight months: https://www.nber.org/system/files/working_papers/w17129/w17129.pdf
+- Post-election use: https://microsoft.com/en-us/research/wp-content/uploads/2016/08/olgamorawczynski.pdf
+- South Africa closed 30 June 2016: https://techcentral.co.za/vodacom-sa-pulls-plug-on-m-pesa/65103/
+- "More money than the banks" removed: no source
+- M-Shwari 2012 was not confirmed by this search
+
 ## All pages the search found
 
 - [https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun](https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun)

@@ -33,6 +33,10 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Anansi stories traditionally told at Jamaican wakes
   - https://en.wikipedia.org/wiki/Anansi
 
+## Second review (Dec 23, 2026)
+
+- The slave trade from West Africa began before the 1600s; the line now covers the whole period. "Impossible to beat" contradicted Act 3
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Anansi](https://en.wikipedia.org/wiki/Anansi)

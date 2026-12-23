@@ -35,6 +35,11 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Nzinga's dictated letters survive; she welcomed Capuchin missionaries in her last years
   - https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
 
+## Second review (Dec 23, 2026)
+
+- Kongo proposed a Dutch alliance in the 1620s, so "no African kingdom had yet managed" was wrong: https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/reinterpretation-of-the-kongoportuguese-war-of-1622-according-to-new-documentary-evidence/56228DC3571CEB9C7BF1B86D052E49B2
+- Hari a Kiluanji died in 1626; the Portuguese crowned his brother Ngola Hari on 12 Oct 1626: https://en.wikipedia.org/wiki/Hari_a_Kiluanje
+
 ## All pages the search found
 
 - [https://blackpast.org/gah/queen-nzinga-1583-1663](https://blackpast.org/gah/queen-nzinga-1583-1663)

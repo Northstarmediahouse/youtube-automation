@@ -74,7 +74,7 @@ What happened next, we mostly know from Marc Randolph. In his memoir, he describ
 > VISUAL: ai | a corporate boardroom table with one chair turned away, dramatic gold light, editorial illustration
 > VISUAL: text | Blockbuster said no
 
-And honestly? In 2000, it wasn't a crazy decision. Netflix was a tiny, loss-making company in a market that had just crashed. Blockbuster was making billions in revenue. Most customers still wanted a movie tonight, not in three days. From inside that big building, Netflix looked like a niche service for people who planned ahead.
+In 2000, it wasn't a crazy decision. Netflix was a tiny, loss-making company in a market that had just crashed. Blockbuster was making billions in revenue. Most customers still wanted a movie tonight, not in three days. From inside that big building, Netflix looked like a niche service for people who planned ahead.
 
 > VISUAL: text | 2000: a niche, money-losing website
 
@@ -102,7 +102,7 @@ Notice what Netflix was doing while it waited. It wasn't trying to beat Blockbus
 
 ## ACT 3
 
-Now here's the part of the story most people leave out. Blockbuster did eventually fight back, and for a while it nearly worked.
+Blockbuster did eventually fight back, and for a while it nearly worked.
 
 > VISUAL: text | The part people leave out
 
@@ -177,7 +177,7 @@ Blockbuster made a fortune from late fees. Press reports from the time put the n
 
 ## Blockbuster almost won
 
-Here's the part of the Netflix story nobody tells. Blockbuster nearly won. In 2004, it launched its own online rentals. In 2005, it scrapped late fees. Then it offered something Netflix couldn't: rent by mail, and swap your disc at any store. Subscribers poured in, and Netflix's own leaders have admitted they were worried. Then the boardroom turned. An activist investor opposed the spending, the chief executive left in 2007, and his successor refocused on the stores. That same year, Netflix started streaming. Blockbuster filed for bankruptcy in 2010. It didn't lose because it couldn't see the future. It lost because it stepped back from it. Follow Quiet Wealth for more.
+Blockbuster nearly beat Netflix. In 2004, it launched its own online rentals. In 2005, it scrapped late fees. Then it offered something Netflix couldn't: rent by mail, and swap your disc at any store. Subscribers poured in, and Netflix's own leaders have admitted they were worried. Then the boardroom turned. An activist investor opposed the spending, the chief executive left in 2007, and his successor refocused on the stores. That same year, Netflix started streaming. Blockbuster filed for bankruptcy in 2010. It didn't lose because it couldn't see the future. It lost because it stepped back from it. Follow Quiet Wealth for more.
 
 > VISUAL: stock | DVD returned at store counter
 > VISUAL: text | 2007: Antioco steps away

@@ -6,12 +6,12 @@
 
 ## HOOK
 
-Every year, Nigerians and Ghanaians argue about it online like it's a football final. Whose jollof rice is the best? Whose is the original? Families have opinions. Chefs have opinions. Presidents have been asked.
+Every year, Nigerians and Ghanaians argue about it online like it's a football final. Whose jollof rice is the best? Whose is the original? Families have opinions. Chefs have opinions. Nobody backs down.
 
 > VISUAL: stock | jollof rice pot close up steam
 > VISUAL: text | Nigeria vs Ghana | The Jollof Wars
 
-But the name itself tells you neither of them invented it. Jollof comes from Jolof, an empire that once ruled the land that is now Senegal and the Gambia. Most people eating the dish have never heard of it. So where did jollof really come from, and how did a one-pot rice from Senegal become the taste of all of West Africa?
+But the name itself points somewhere else. Jollof comes from Jolof, an empire that once ruled the land that is now Senegal and the Gambia. Most people eating the dish have never heard of it. So where did jollof really come from, and how did a one-pot rice from Senegal become the taste of all of West Africa?
 
 > VISUAL: map | Jolof Empire Senegal Gambia 15th century | The Jolof Empire
 > VISUAL: text | Jollof = Jolof
@@ -103,13 +103,13 @@ And in Senegal, how you eat it matters as much as what you eat. Ceebu jën is tr
 
 > VISUAL: text | One bowl. Everyone eats.
 
-From Senegal, the idea of a one-pot rice cooked in a tomato sauce spread across West Africa, carried by traders, travellers and migration. Every place made it its own. In the Gambia, it is called benachin, Wolof for one pot. In Nigeria, cooks often use long-grain parboiled rice, thyme, curry powder and bay leaves. Many prize the smoky, slightly burnt rice at the bottom of a big party pot. In Ghana, many cooks prefer fragrant rice and serve it with the hot pepper sauce called shito. Sierra Leone, Liberia, Cameroon and others all have their own versions too.
+How the dish spread across West Africa is still debated. The historian James McCann doubts it simply travelled out of Senegal. He points to the Djula, the merchants of the Mali Empire, who settled in market towns across the region. Every place made it its own. In the Gambia, it is called benachin, Wolof for one pot. In Nigeria, cooks often use long-grain parboiled rice, thyme, curry powder and bay leaves. Many prize the smoky, slightly burnt rice at the bottom of a big party pot. In Ghana, many cooks prefer fragrant rice and serve it with the hot pepper sauce called shito. Sierra Leone, Liberia, Cameroon and others all have their own versions too.
 
 > VISUAL: stock | Nigerian party jollof rice
 > VISUAL: stock | Ghana jollof rice shito
 > VISUAL: text | Benachin = one pot | The Gambia
 
-So when Nigeria and Ghana argue about who makes the best jollof, they are arguing about two branches of the same family tree. The trunk is in Senegal.
+So when Nigeria and Ghana argue about who makes the best jollof, they are arguing about two branches of the same family tree. And most accounts put its roots in Senegal and the Gambia.
 
 > VISUAL: text | Two branches. One family tree.
 
@@ -120,7 +120,7 @@ The name on every plate is a memory of an empire. Jolof rose six centuries ago b
 > VISUAL: map | Jolof Empire to the world
 > VISUAL: stock | jollof rice served at a party
 
-The dish we eat is younger than the empire, shaped by African rice farmers, American tomatoes, colonial trade and generations of cooks. That's not a weakness in the story. It's the story.
+The dish we eat is younger than the empire, shaped by African rice farmers, American tomatoes, colonial trade and generations of cooks. That mix is what makes it West African.
 
 > VISUAL: text | African rice. American tomatoes. West African genius.
 
@@ -131,7 +131,7 @@ Food carries history better than most textbooks. In one pot of jollof there are 
 > VISUAL: stock | cooking jollof rice in a big pot outdoors
 > VISUAL: text | History, in one pot
 
-So the next time the jollof debate starts, you can bring something new to the table. You don't have to pick a side. Just say: let's all thank Senegal.
+So the next time the jollof debate starts, you can bring something new to the table. You don't have to pick a side. Just ask what the name means.
 
 > VISUAL: text | Thank you, Senegal
 
@@ -145,7 +145,7 @@ Next, the spider who stole every story in the world from the sky god. This has b
 
 ## Jollof is named after an empire
 
-The word jollof is actually the name of a lost African empire. The Jolof, or Wolof, Empire ruled the land between the Senegal and Gambia rivers from the fourteenth century into the sixteenth. It was a federation of kingdoms of the Wolof people, and Wolof is still the most widely spoken language in Senegal today. The famous one-pot rice dish is named after it, and its roots are usually traced to Senegal's national dish, ceebu jën, rice and fish. So when Nigeria and Ghana argue about whose jollof is best, neither one gets to claim the original. That honour really belongs to Senegal. The full story is on the channel.
+The word jollof is actually the name of a lost African empire. The Jolof, or Wolof, Empire ruled the land between the Senegal and Gambia rivers from the fourteenth century into the sixteenth. It was a federation of kingdoms of the Wolof people, and Wolof is still the most widely spoken language in Senegal today. The famous one-pot rice dish is named after it, and its roots are usually traced to Senegal's national dish, ceebu jën, rice and fish. So when Nigeria and Ghana argue about whose jollof is best, the name points to neither one. Most accounts trace the dish to Senegal and the Gambia. The full story is on the channel.
 
 > VISUAL: map | Jolof Empire Senegal Gambia
 > VISUAL: stock | jollof rice pot
