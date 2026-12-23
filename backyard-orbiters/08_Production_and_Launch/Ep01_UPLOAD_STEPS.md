@@ -1,7 +1,7 @@
 # Episode 1: upload by hand (The Great Backyard Orbit)
 
 Channel: **Star Explorers** (@StarExplorersNSMH). Check the channel name in the top-right corner of YouTube Studio first.
-Dates below are proposals until Chol approves them.
+**Approved by Chol on 2026-12-23:** Episode 1 and its three Shorts, on the dates below, with the titles and descriptions in `YouTube_Metadata/`. Episode 2 is not approved yet.
 
 ## Files (in the Adiang studio session, `Ep01_*/final/` and `shorts/`)
 
@@ -22,13 +22,13 @@ Dates below are proposals until Chol approves them.
 6. **Show more**: Altered content **Yes**. Paste the tags. Language English. Category Education.
 7. Subtitles: **Add** > **Upload file** > **With timing** > the `.srt`.
 8. Checks: wait for the copyright check to finish clean.
-9. Visibility: **Schedule** > Thursday, Dec 24, 2026, 9:00 AM Pacific (proposed).
+9. Visibility: **Schedule** > Thursday, Dec 24, 2026, 9:00 AM Pacific.
 
 ## Shorts (text in `YouTube_Metadata/Shorts_Ep01_Ep02_Metadata.txt`)
 
 Same audience and altered-content answers. Set **Related video** to Episode 1 once it is public.
 
-| Short | Proposed |
+| Short | Approved time |
 |---|---|
 | What Is an Orbit? | Sat, Dec 26, 9:00 AM PT |
 | Space Pups Fetch | Mon, Dec 28, 9:00 AM PT |
