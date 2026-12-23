@@ -1,6 +1,6 @@
 topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened
   next
-status: approved
+status: voiced
 created: '2026-12-11'
 title: The $50 Million Deal Blockbuster Laughed Off
 title_options:
@@ -133,3 +133,5 @@ cards:
   video: business-money-docs 1
   teaser: Nokia fell the same way
   from: '2027-01-10'
+duration_seconds: 562.2
+voice_provider: kokoro

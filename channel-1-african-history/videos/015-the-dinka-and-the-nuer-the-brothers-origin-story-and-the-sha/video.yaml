@@ -1,6 +1,6 @@
 topic: 'The Dinka and the Nuer: the brothers'' origin story and the shared roots of
   two Nilotic peoples'
-status: visuals
+status: rendered
 created: '2026-12-17'
 title: When the Dinka and the Nuer Were Brothers
 title_options:
@@ -24,3 +24,22 @@ angle: The oral tradition that the Dinka and Nuer began as brothers, and the his
 pillar: folklore_and_myth
 duration_seconds: 482.6
 voice_provider: elevenlabs
+render:
+  long:
+    file: final.mp4
+    seconds: 504.1
+    captions: 248
+  shorts:
+  - file: short_1.mp4
+    seconds: 40.9
+    captions: 31
+    title: The stolen calf
+  - file: short_2.mp4
+    seconds: 34.6
+    captions: 26
+    title: Named after an ox
+  - file: short_3.mp4
+    seconds: 40.8
+    captions: 29
+    title: What language says about two brothers
+  music: 03-hopeful-percussive.mp3

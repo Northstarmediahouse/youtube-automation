@@ -1,6 +1,6 @@
 topic: 'The long road to South Sudan''s independence: the Anyanya war, the Addis Ababa
   peace, the SPLA, the 2005 peace deal and the 2011 referendum'
-status: visuals
+status: rendered
 created: '2026-12-17'
 title: The Long Road to Independence
 title_options:
@@ -29,3 +29,22 @@ angle: South Sudan from the Torit mutiny (1955) to independence (9 July 2011), t
   through people, with care on the 1991 split
 duration_seconds: 496.0
 voice_provider: elevenlabs
+render:
+  long:
+    file: final.mp4
+    seconds: 517.5
+    captions: 250
+  shorts:
+  - file: short_1.mp4
+    seconds: 36.8
+    captions: 25
+    title: 98.83 percent
+  - file: short_2.mp4
+    seconds: 37.9
+    captions: 26
+    title: Torit, 1955
+  - file: short_3.mp4
+    seconds: 35.4
+    captions: 24
+    title: The Lost Boys
+  music: 01-warm-documentary.mp3
