@@ -1,6 +1,6 @@
 topic: Anansi the spider in Akan folklore and how his stories crossed the Atlantic
   to the Caribbean and the Americas
-status: approved
+status: voiced
 created: '2026-12-11'
 title: How a Spider Became Africa's Greatest Trickster
 title_options:
@@ -135,3 +135,5 @@ cards:
   video: african-history 4
   teaser: What else crossed the Atlantic
   from: '2027-01-15'
+duration_seconds: 460.8
+voice_provider: vidiq

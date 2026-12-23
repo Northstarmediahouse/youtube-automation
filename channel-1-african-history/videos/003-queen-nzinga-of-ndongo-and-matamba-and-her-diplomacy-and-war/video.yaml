@@ -1,5 +1,5 @@
 topic: Queen Nzinga of Ndongo and Matamba and her diplomacy and wars against Portugal
-status: approved
+status: voiced
 created: '2026-12-11'
 title: The Queen Who Outplayed Portugal for 40 Years
 title_options:
@@ -134,3 +134,5 @@ cards:
   video: african-history 8
   teaser: Another queen who went to war
   from: '2027-01-25'
+duration_seconds: 477.9
+voice_provider: vidiq

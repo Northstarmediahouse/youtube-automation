@@ -1,6 +1,6 @@
 topic: Great Zimbabwe, who built it, and how colonial Rhodesia denied its African
   origins
-status: approved
+status: voiced
 created: '2026-12-11'
 title: The Stone City They Said Africans Couldn't Build
 title_options:
@@ -134,3 +134,5 @@ cards:
   video: african-history 3
   teaser: 'Watch: the queen vs Portugal'
   from: '2027-01-13'
+duration_seconds: 506.2
+voice_provider: vidiq
