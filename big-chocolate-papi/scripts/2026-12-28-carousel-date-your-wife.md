@@ -39,15 +39,17 @@ Number 4 costs nothing."
 ```
 Three kids taught me dating your wife doesn't happen by accident. You plan it, or it doesn't happen.
 
-The holidays make it harder. Practices, family visits, a full calendar. So here are 5 ways to date your wife when the calendar is full, from small to big.
+The holidays make it harder. Practices, family visits, a full calendar, and by the time the house is quiet you're both half asleep on the couch.
 
-Number 4 costs nothing and takes ten seconds. It might be the one she remembers most.
+So here are 5 ways to date your wife anyway.
 
 Number 3 is one Maria and I really do. {{one sentence on why it works for you two}}
 
-Date night with kids isn't about the money or the place. It's about her knowing she still comes first.
+Number 4 is free. It takes ten seconds, and it might be the one she remembers.
 
-Save this for January, when the chaos calms down and you've got no excuse left.
+You don't need a fancy place for date night with kids at home. She just needs to know she still comes first.
+
+Save this for January. No excuses. 🤎
 
 #datenight #marriage #dadlife #marriedlife
 ```
@@ -56,8 +58,9 @@ Save this for January, when the chaos calms down and you've got no excuse left.
 - **Ask:** one (save).
 - **Search terms:** "date your wife", "date night with kids", "marriage".
 - **Hashtags:** 4 topic labels.
-- **Linter:** READY. **Human score:** 63, REVIEW (no AI fingerprints). Fill in the `{{}}` line
-  in your own words before posting.
+- **Linter:** READY. **Human score:** 75.6, PASS, with a stand-in for the `{{}}` line (was 63 before
+  the 2026-12-23 rewrite). Fill that line in your own words before posting.
+- **Check it's true:** "half asleep on the couch" is a general picture. Cut it if it isn't you two.
 
 ## Quality Bar (`docs/QUALITY_BAR.md`)
 
