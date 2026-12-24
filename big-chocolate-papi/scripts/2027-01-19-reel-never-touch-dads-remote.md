@@ -99,6 +99,31 @@ frame. Burn in captions, because the joke has to work with the sound off.
 | Will the audience enjoy it? | 5/5 | Most families know this dad, and tagging him is the fun part. |
 | Sponsorship-worthy? | 4/5 | Safe for family brands: streaming, couches, snacks. Nothing is sponsored. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-24)
 
-Not written yet.
+Ready to paste. Nothing is posted.
+
+```
+Tag the dad whose remote you'd never touch. 😂
+
+Field notes on the sleeping dad:
+
+8:45 p.m. Picks the movie himself.
+8:56 p.m. Gone.
+9:10 p.m. Someone runs the blender. Nothing.
+9:30 p.m. A kid parks a toy truck on his belly. Still nothing.
+9:31 p.m. Somebody changes the channel, and he's awake, upset, and ready to explain a movie he slept through.
+
+In my defense, I was watching that.
+
+#dadhumor #dadlife #funnydad #familylife
+```
+
+- **Job A:** the Reel carries the hook, so line 1 is the ask, same as the Reel's last line.
+- **Ask:** one (tag). The linter says REVIEW only because it doesn't recognise "tag" as an ask.
+- **Human score:** 81.1, PASS.
+- **It's a sketch:** the field notes are made up, like the Reel. If you change 8:45 or 11 minutes in the
+  Reel, change 8:45 and 8:56 here too.
+- **Search terms:** "dad", "sleeping dad", "movie".
+- **Pinned comment idea:** "What wakes your dad up faster: the remote or the thermostat?" The answers can
+  pick the next episode.
