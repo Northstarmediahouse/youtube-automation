@@ -21,7 +21,8 @@ ai_imagery_realistic: true
 reviewed_by: owner
 video_approved_by: owner
 video_approved_on: '2026-12-21'
-video_approval_note: Owner approved the cut on Dec 21; the only later change is the music bed (03-hopeful-percussive).
+video_approval_note: Owner approved the cut on Dec 21; the only later change is the
+  music bed (03-hopeful-percussive).
 angle: The African kingdom south of Egypt that conquered it and ruled as pharaohs
 pillar: empires_and_kingdoms
 idea:
@@ -143,3 +144,22 @@ cards:
   from: '2027-02-08'
 duration_seconds: 527.7
 voice_provider: elevenlabs
+render:
+  long:
+    file: final.mp4
+    seconds: 549.2
+    captions: 257
+  shorts:
+  - file: short_1.mp4
+    seconds: 45.5
+    captions: 35
+    title: Sudan has more pyramids than Egypt
+  - file: short_2.mp4
+    seconds: 47.4
+    captions: 31
+    title: The king who cared about the horses
+  - file: short_3.mp4
+    seconds: 48.7
+    captions: 31
+    title: The statues buried in a pit
+  music: 03-hopeful-percussive.mp3
