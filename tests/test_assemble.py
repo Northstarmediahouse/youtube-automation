@@ -214,3 +214,20 @@ def test_card_waits_for_its_cue():
              {"kind": "text", "query": "2 million", "on_screen": "", "start": 8.0, "cue": 15.0}]
     out = asm.pace(asm.with_backdrops(shots), 30.0)
     assert [(s["kind"], s["start"]) for s in out[:4]] == [("ai", 0.0), ("ai", 8.0), ("text", 15.0), ("ai", 21.0)]
+
+
+def test_wide_close_ups_keep_the_top_of_the_picture(tmp_path):
+    """A head at the very top of a picture stays in frame, for wide and upright pictures."""
+    from PIL import Image
+    sty = SimpleNamespace(w=320, h=180, vertical=False, bg="#111111", accent="#FFCC00", title_font="x")
+    for name, size in (("wide", (640, 360)), ("tall", (400, 600))):
+        im = Image.new("RGB", size, "blue")
+        im.paste("red", (0, int(size[1] * 0.06), size[0], int(size[1] * 0.12)))
+        im.save(tmp_path / f"{name}.png")
+        shot = {"kind": "ai", "close": True, "asset": {"file": f"{name}.png", "media_type": "image"}}
+        for idx in range(4):
+            seg = asm.render_shot(shot, 10, idx, sty, tmp_path, tmp_path)
+            for frame in (0, 9):
+                ff("-i", str(seg), "-vf", f"select=eq(n\\,{frame})", "-frames:v", "1", str(tmp_path / "f.png"))
+                px = Image.open(tmp_path / "f.png").convert("RGB")
+                assert any(r > 150 and b < 90 for r, _, b in (px.getpixel((160, y)) for y in range(30)))

@@ -153,6 +153,12 @@ def card_lines(shot: dict) -> tuple[str, str]:
     return title, "" if sub.lower() in title.lower() else sub
 
 
+def _size(path: Path) -> tuple[int, int]:
+    from PIL import Image
+    with Image.open(path) as im:
+        return im.size
+
+
 def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, out: Path) -> Path:
     a = shot.get("asset") or {}
     kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
@@ -161,6 +167,12 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     low_map = shot["kind"] == "map" and not sty.vertical      # keep the bottom clear for captions
     if low_map:
         move = ("1+0.03*on/{n}", "iw/2-(iw/zoom/2)", "0")
+    elif not sty.vertical:                                    # zoom towards the top: heads stay in frame
+        move = (*move[:2], "(ih-ih/zoom)*0.1")
+    upright = False
+    if shot.get("close") and not sty.vertical and kind == "image":
+        w, h = _size(assets / a["file"])
+        upright = w < h * 1.4
     src_stamp = None  # a picture replaced under the same name must be drawn again
     if a.get("file") and (assets / a["file"]).exists():
         st = (assets / a["file"]).stat()
@@ -170,7 +182,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         st = (assets / backdrop).stat()
         src_stamp = [st.st_size, int(st.st_mtime)]
     key = hashlib.sha256(json.dumps(["v3", kind, a.get("file"), src_stamp, backdrop, caption,
-                                     card_lines(shot) + ("w2",) if kind == "text" else "", "c2" if shot.get("close") else "m1" if low_map else False, n_frames, idx % 4, sty.w, sty.h,
+                                     card_lines(shot) + ("w3",) if kind == "text" else "", "c2" if shot.get("close") else "m1" if low_map else False, n_frames, idx % 4, shot.get("label"), "u1" if upright else "", "t1" if kind == "image" and not sty.vertical and not low_map else "", sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
@@ -183,22 +195,24 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
     if kind in ("text", "missing"):
         words, sub = card_lines(shot) if kind == "text" else (caption, "")
+        mid = 0.42 if sty.vertical else 0.5      # Shorts captions sit at two thirds: keep long titles above them
         words, size = _fit(words, int(H * (0.07 if sty.vertical else 0.1)), W)
         txt.write_text(words)
         vf = f"format=yuv420p"
         if words:
             vf = _drawtext(txt, sty.title_font, size, sty.accent,
-                           "h*0.52-text_h" if sub else "(h-text_h)/2", box=False, fade=False) + "," + vf
+                           f"h*{mid + 0.02}-text_h" if sub else f"h*{mid}-text_h/2", box=False, fade=False) + "," + vf
         if sub:
             sub, size = _fit(sub, int(H * (0.035 if sty.vertical else 0.055)), W)
             sub_txt = out / f"{key}.sub.txt"
             sub_txt.write_text(sub)
-            vf = _drawtext(sub_txt, sty.title_font, size, "white", "h*0.56", box=False, fade=False) + "," + vf
+            vf = _drawtext(sub_txt, sty.title_font, size, "white", f"h*{mid + 0.06}", box=False, fade=False) + "," + vf
         if backdrop and (assets / backdrop).exists():
             if words:
                 vf = vf.replace("text_align=C", "text_align=C:shadowcolor=black@0.7:shadowx=4:shadowy=4")
             vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-                  f"boxblur=12:2,eq=brightness=-0.30:saturation=0.8,setsar=1," + vf)
+                  f"boxblur=12:2,eq=brightness=-0.30:saturation=0.8,"
+                  f"lutyuv=y='if(gt(val,60),60+(val-60)*0.35,val)',setsar=1," + vf)   # pale pictures stay dark enough for gold words
             audio.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS),
                        "-i", str(assets / backdrop), "-vf", vf, *enc])
             return part.replace(seg)
@@ -211,7 +225,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         caption, size = _fit(caption, int(H * (0.045 if sty.vertical else 0.06)), W)
         txt.write_text(caption)
         overlay = "," + _drawtext(txt, sty.title_font, size,
-                                  "white", "h*0.12", box=True, fade=True)
+                                  "white", "h*0.72" if shot.get("label") == "low" else "h*0.12", box=True, fade=True)
     src = assets / a["file"]
     if kind == "video":
         vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
@@ -221,9 +235,14 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
     W2, H2 = W * 2, H * 2          # work at 2x so the slow zoom stays smooth
     z, x, y = (e.format(n=n_frames) for e in move)
-    if shot.get("close") and not sty.vertical:      # heads sit near the top, so crop mostly from below
+    if upright:                                     # filling the width would cut heads and pages in half
+        frame = (f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},"
+                 f"boxblur=40:4,eq=brightness=-0.10[bg];"
+                 f"[0:v]scale=-2:{int(H2 * 1.25)},crop='min(iw,{W2})':{H2}:(iw-ow)/2:(ih-oh)*0.08[fg];"
+                 f"[bg][fg]overlay=(W-w)/2:0,setsar=1,")
+    elif shot.get("close") and not sty.vertical:    # heads sit near the top, so crop mostly from below
         frame = (f"[0:v]scale={int(W2 * 1.3)}:{int(H2 * 1.3)}:force_original_aspect_ratio=increase,"
-                 f"crop={W2}:{H2}:(iw-ow)/2:(ih-oh)*0.08,setsar=1,")
+                 f"crop={W2}:{H2}:(iw-ow)/2:(ih-oh)*0.02,setsar=1,")
     elif low_map:                                   # margin takes the map's own corner colour
         frame = (f"[0:v]crop=iw/50:ih/50:0:0,scale={W2}:{H2},boxblur=40:4[bg];"
                  f"[0:v]scale={W2}:{int(H2 * 0.84)}:force_original_aspect_ratio=decrease[fg];"
