@@ -44,3 +44,20 @@ factcheck:
   incorrect: 0
 words: 1175
 est_minutes: 8.1
+thumbnail_texts:
+- text: 50% IN 45 DAYS
+  accent_word: 50%
+- text: TOO GOOD TO BE TRUE
+  accent_word: 'TRUE'
+- text: THE ORIGINAL SCHEME
+  accent_word: ORIGINAL
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 50% IN 45 DAYS
+  B:
+    file: thumbnails/B.jpg
+    text: TOO GOOD TO BE TRUE
+  C:
+    file: thumbnails/C.jpg
+    text: THE ORIGINAL SCHEME

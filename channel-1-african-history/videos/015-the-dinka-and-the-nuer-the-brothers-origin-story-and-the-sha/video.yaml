@@ -24,3 +24,20 @@ angle: The oral tradition that the Dinka and Nuer began as brothers, and the his
 pillar: folklore_and_myth
 duration_seconds: 482.6
 voice_provider: elevenlabs
+thumbnail_texts:
+- text: WHEN THEY WERE BROTHERS
+  accent_word: BROTHERS
+- text: ONE COW, ONE CALF
+  accent_word: CALF
+- text: TWO PEOPLES, ONE ROOT
+  accent_word: ROOT
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: WHEN THEY WERE BROTHERS
+  B:
+    file: thumbnails/B.jpg
+    text: ONE COW, ONE CALF
+  C:
+    file: thumbnails/C.jpg
+    text: TWO PEOPLES, ONE ROOT
