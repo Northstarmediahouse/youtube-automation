@@ -34,7 +34,7 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - Post-election use: https://microsoft.com/en-us/research/wp-content/uploads/2016/08/olgamorawczynski.pdf
 - South Africa closed 30 June 2016: https://techcentral.co.za/vodacom-sa-pulls-plug-on-m-pesa/65103/
 - "More money than the banks" removed: no source
-- M-Shwari 2012 was not confirmed by this search
+- M-Shwari launched 27 November 2012, confirmed Dec 24, 2026: https://www.safaricom.co.ke/media-center-landing/press-releases/cba-partners-with-safaricom-to-launch-m-shwari and https://www.bloomberg.com/news/articles/2012-11-27/safaricom-commercial-bank-africa-start-mobile-loan-service-1-
 
 ## All pages the search found
 
