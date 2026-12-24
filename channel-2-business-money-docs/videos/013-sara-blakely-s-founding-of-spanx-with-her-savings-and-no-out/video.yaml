@@ -119,3 +119,13 @@ pinned_comment: 'Some sources describe a later Oprah endorsement in 2006; we use
 
   What''s a problem in your own life you''ve thought about solving? Would you keep
   your job while you tried it? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 7
+  later: []
+cards:
+- anchor: Most fast-growing companies raise money from outside investors
+  video: business-money-docs 9
+  teaser: Why Marvel fought to own
+- anchor: Spanx had to keep making new products to stay ahead
+  video: business-money-docs 2
+  teaser: How LEGO nearly went broke

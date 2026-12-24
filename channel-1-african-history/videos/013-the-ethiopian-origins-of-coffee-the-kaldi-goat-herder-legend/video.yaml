@@ -122,3 +122,17 @@ pinned_comment: 'The Kaldi story first appears in writing in 1671, so we told it
 
 
   How is coffee served in your home? Have you ever been to an Ethiopian coffee ceremony?'
+end_screen:
+  launch: african-history 10
+  later:
+  - from: '2027-02-08'
+    video: african-history 14
+    why: the outro promises Aksum next
+cards:
+- anchor: across a narrow sea that people had crossed for trade
+  video: african-history 14
+  teaser: Aksum ruled this sea trade
+  from: '2027-02-08'
+- anchor: And in Ethiopia, coffee never left
+  video: african-history 10
+  teaser: Ethiopia's rock-cut churches

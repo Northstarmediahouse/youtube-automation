@@ -128,3 +128,16 @@ pinned_comment: 'Every griot tells the Epic of Sundiata a little differently, an
 
   Which version of Sundiata''s story did you grow up with? Is there a griot, or a
   family storyteller, in your family''s tradition?'
+end_screen:
+  launch: african-history 1
+  later:
+  - from: '2027-02-05'
+    video: african-history 13
+    why: the outro promises coffee and the dancing goats next
+cards:
+- anchor: In the Mande world of West Africa, a griot
+  video: african-history 7
+  teaser: The drum that could talk
+- anchor: his successor Mansa Musa made his famous pilgrimage
+  video: african-history 1
+  teaser: Mansa Musa's famous journey
