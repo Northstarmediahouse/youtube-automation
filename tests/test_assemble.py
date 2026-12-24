@@ -1,5 +1,7 @@
 import json
 import subprocess
+from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -155,3 +157,27 @@ def test_title_cards_prefer_a_scene_to_a_map():
     assert out[2]["backdrop"] == "scene.jpg"
     out = with_backdrops([pic("map", "map.png"), {"kind": "text", "query": "T"}])
     assert out[1]["backdrop"] == "map.png"
+
+
+def test_interrupted_render_leaves_no_shot_to_reuse(tmp_path, monkeypatch):
+    sty = SimpleNamespace(w=1920, h=1080, vertical=False, bg="black", accent="white", title_font="f")
+    shot = {"kind": "text", "query": "", "on_screen": ""}
+
+    def stopped(cmd):
+        Path(cmd[-1]).write_bytes(b"half")
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(asm.audio, "run", stopped)
+    with pytest.raises(KeyboardInterrupt):
+        asm.render_shot(shot, 25, 0, sty, tmp_path, tmp_path)
+    monkeypatch.setattr(asm.audio, "run", lambda cmd: Path(cmd[-1]).write_bytes(b"whole"))
+    assert asm.render_shot(shot, 25, 0, sty, tmp_path, tmp_path).read_bytes() == b"whole"
+
+
+def test_build_refuses_pictures_shorter_than_sound(tmp_path, monkeypatch):
+    lengths = {"voice.wav": 10.0, "silent.mp4": 3.0}
+    monkeypatch.setattr(asm, "Style", lambda ch, vertical: None)
+    monkeypatch.setattr(asm, "render_track", lambda *a: Path("silent.mp4"))
+    monkeypatch.setattr(asm.audio, "duration", lambda p: lengths[Path(p).name])
+    with pytest.raises(RuntimeError, match="pictures run 3.0s"):
+        asm.build(None, [], Path("voice.wav"), [], None, True, tmp_path, tmp_path, "short_1")

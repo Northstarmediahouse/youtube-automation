@@ -68,3 +68,5 @@ One line per finished piece: date, what, the lesson.
 
 - 2026-12-22, Chronicles 001 voiceover: vidIQ charged 126 credits for 8,953 characters, about half its stated maximum. Quote with the real lines before estimating.
 - 2026-12-22, Chronicles 001 visuals: Commons search fails when busy and image downloads get a 10-minute block after about 10 files. List pictures by category, pick by hand, space downloads 20 s apart, and look at the picks: very wide pictures (the whole Catalan Atlas) show as a thin strip, worst in Shorts.
+- 2026-12-24, Chronicles 016 (South Sudan Part 2): a stopped render left half-written shots that the next render reused, so the pictures ran 17 s ahead of George. Compare timestamped frames with the captions on the finished file; the assembler now refuses to finish when picture and sound lengths differ.
+- 2026-12-24, Backyard Orbiters Episode 2: sent for review after only a "the files play" check, and Chol said it needs more work. Run the whole watch-through in QUALITY_BAR.md first. Chol's exact notes still to be added.

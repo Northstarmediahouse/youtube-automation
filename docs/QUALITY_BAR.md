@@ -36,6 +36,22 @@ line of why. Anything under 4 gets fixed before it's shown as finished, or the g
 | Disclosures in place | "Paid partnership" / #ad, affiliate note, AI disclosure where needed | Any sponsored, affiliate or AI-made content |
 | Rights cleared | Music licensed, images credited, kids' faces only with Chol's OK | Everything |
 
+## Watch-through before Chol sees it (Chol's rule, 2026-12-24)
+
+Every video, Reel and Short, on the **finished file**, not the parts:
+
+1. **Plays whole:** picture and sound are the same length; no black, frozen or missing shots.
+2. **Picture fits the words:** lay frames with timestamps next to the captions. Each picture shows what the voice is saying at that moment.
+3. **Animation:** hands, faces, outfits and props stay the same from shot to shot and match the character sheets.
+4. **Voices:** transcribe the final audio and compare it with the script. Right speaker, right names, lips match.
+5. **Flow:** no dead air, rushed lines or dragging parts; music sits under the voice; cuts land on the beat of the story.
+6. **Words on screen:** spelling, safe zone, captions not covering anything. No flags, real likenesses or stray writing.
+
+Say which of these were checked and which need Chol's eyes or ears. "The file plays" is not a check of 2 to 5.
+
+**When Chol gives feedback:** fix it, then add one line to Lessons in [`BATMAN_TOOLKIT.md`](BATMAN_TOOLKIT.md)
+and, where it can be automated, a check or test in the pipeline, so it can't happen twice.
+
 ## Getting better every week
 
 Every Sunday, Claude names:

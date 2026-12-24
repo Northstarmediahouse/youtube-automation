@@ -126,10 +126,11 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     seg = out / f"{key}.mp4"
     if seg.exists():
         return seg
+    part = out / f"{key}.part.mp4"  # renamed when complete, so a stopped render leaves no half shot to reuse
     txt = out / f"{key}.txt"
     W, H = sty.w, sty.h
     enc = ["-frames:v", str(n_frames), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
-           "-crf", "16", "-pix_fmt", "yuv420p", "-an", "-threads", "2", str(seg)]
+           "-crf", "16", "-pix_fmt", "yuv420p", "-an", "-threads", "2", str(part)]
 
     if kind in ("text", "missing"):
         words = caption or (shot["query"] if kind == "text" else "")
@@ -146,10 +147,10 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
                   f"boxblur=12:2,eq=brightness=-0.30:saturation=0.8,setsar=1," + vf)
             audio.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS),
                        "-i", str(assets / backdrop), "-vf", vf, *enc])
-            return seg
+            return part.replace(seg)
         audio.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
                    f"color=c={sty.bg}:s={W}x{H}:r={FPS}", "-vf", vf, *enc])
-        return seg
+        return part.replace(seg)
 
     overlay = ""
     if caption:
@@ -162,7 +163,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
               f"setsar=1{overlay},format=yuv420p")
         audio.run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(src), "-vf", vf, *enc])
-        return seg
+        return part.replace(seg)
 
     W2, H2 = W * 2, H * 2          # work at 2x so the slow zoom stays smooth
     z, x, y = (e.format(n=n_frames) for e in move)
@@ -172,7 +173,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
           f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
           f"zoompan=z='{z}':x='{x}':y='{y}':d={n_frames}:s={W}x{H}:fps={FPS}{overlay},format=yuv420p[v]")
     audio.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-filter_complex", fc, "-map", "[v]", *enc])
-    return seg
+    return part.replace(seg)
 
 
 def render_track(shots: list[dict], total: float, sty: Style, assets: Path, work: Path) -> Path:
@@ -222,6 +223,9 @@ def build(ch: Channel, shots: list[dict], voice: Path, texts: list[str], music: 
         shots = shots + [{"kind": "text", "query": "", "on_screen": "", "start": total}]
         total += hold
     silent = render_track(shots, total, sty, assets, render / "_segments")
+    if abs(audio.duration(silent) - total) > 0.2:
+        raise RuntimeError(f"{name}: pictures run {audio.duration(silent):.1f}s but the sound runs {total:.1f}s. "
+                           "A shot in render/_segments is broken: delete the short one and assemble again.")
     words = captions.align_to_script(captions.transcribe(voice, captions.names_hint(texts)), texts)
     caps = captions.lines(words, sty.max_words)
     captions.write_srt(caps, render / f"{name}.srt")
