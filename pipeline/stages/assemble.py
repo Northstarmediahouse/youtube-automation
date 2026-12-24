@@ -82,7 +82,7 @@ def _fit(text: str, size: int, width: int) -> tuple[str, int]:
         per_line = max(1, int(width * 0.86 / (size * 0.6)))
         if max((len(w) for w in text.split()), default=0) <= per_line:
             n = len(textwrap.wrap(text, per_line)) or 1
-            width = -(-len(text) // n)            # balance the lines: narrowest wrap that
+            width = max(-(-len(text) // n), max(len(w) for w in text.split()))  # never split a word; balance the lines: narrowest wrap that
             while len(textwrap.wrap(text, width)) > n:   # still needs only n lines
                 width += 1
             return "\n".join(textwrap.wrap(text, width)) or text, size
@@ -161,7 +161,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         st = (assets / backdrop).stat()
         src_stamp = [st.st_size, int(st.st_mtime)]
     key = hashlib.sha256(json.dumps(["v3", kind, a.get("file"), src_stamp, backdrop, caption,
-                                     card_lines(shot) if kind == "text" else "", bool(shot.get("close")), n_frames, idx % 4, sty.w, sty.h,
+                                     card_lines(shot) + ("w2",) if kind == "text" else "", "c2" if shot.get("close") else False, n_frames, idx % 4, sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
@@ -212,14 +212,14 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
     W2, H2 = W * 2, H * 2          # work at 2x so the slow zoom stays smooth
     z, x, y = (e.format(n=n_frames) for e in move)
-    if shot.get("close"):          # fills the frame; wide video also moves in, a little above centre
-        zoom = 1.0 if sty.vertical else 1.3
-        frame = (f"[0:v]scale={int(W2 * zoom)}:{int(H2 * zoom)}:force_original_aspect_ratio=increase,"
-                 f"crop={W2}:{H2}:(iw-ow)/2:(ih-oh)*0.35,setsar=1,")
+    if shot.get("close") and not sty.vertical:      # heads sit near the top, so crop mostly from below
+        frame = (f"[0:v]scale={int(W2 * 1.3)}:{int(H2 * 1.3)}:force_original_aspect_ratio=increase,"
+                 f"crop={W2}:{H2}:(iw-ow)/2:(ih-oh)*0.08,setsar=1,")
     else:
         frame = (f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},"
                  f"boxblur=40:4,eq=brightness=-0.10[bg];"
-                 f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=decrease[fg];"
+                 f"[0:v]scale={int(W2 * (1.5 if shot.get('close') else 1))}:{H2}:"
+                 f"force_original_aspect_ratio=decrease[fg];"      # upright: larger, sides trimmed, full height kept
                  f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,")
     fc = (frame +
           f"zoompan=z='{z}':x='{x}':y='{y}':d={n_frames}:s={W}x{H}:fps={FPS}{overlay},format=yuv420p[v]")

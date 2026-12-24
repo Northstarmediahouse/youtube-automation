@@ -201,3 +201,9 @@ def test_title_cards_keep_both_lines():
     assert asm.card_lines({"query": "98.83%", "on_screen": "for independence"}) == ("98.83%", "for independence")
     assert asm.card_lines({"query": "Mansa Musa, ruler of Mali", "on_screen": "Mansa Musa"})[1] == ""
     assert asm.card_lines({"query": "", "on_screen": "Only"}) == ("Only", "")
+
+
+def test_wrapped_titles_never_split_a_word():
+    for words in ("Two languages, one root", "Comprehensive Peace Agreement"):
+        text, _ = asm._fit(words, 134, 1080)
+        assert text.split() == words.split()
