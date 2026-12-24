@@ -130,3 +130,13 @@ pinned_comment: 'In Mani''s list of the four great kingdoms, the third is usuall
 
   Have you visited Aksum, or seen the stelae? Which ancient African kingdom should
   we cover next?'
+end_screen:
+  launch: african-history 10
+  later: []
+cards:
+- anchor: To the east lay the Red Sea
+  video: african-history 13
+  teaser: Coffee crossed this sea too
+- anchor: the first kingdom in Africa south of Egypt to issue its own coinage
+  video: african-history 6
+  teaser: When Kush ruled Egypt

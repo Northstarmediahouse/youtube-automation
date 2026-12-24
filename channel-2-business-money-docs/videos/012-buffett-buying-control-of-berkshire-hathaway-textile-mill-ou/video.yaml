@@ -123,3 +123,13 @@ pinned_comment: 'The $200 billion figure is Buffett''s own rough estimate, from 
 
   Have you ever made a money decision because you felt insulted or cheated? How did
   it turn out? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later: []
+cards:
+- anchor: It was a business in decline
+  video: business-money-docs 6
+  teaser: Kodak's own slow decline
+- anchor: If the most disciplined investor alive can be pushed by spite
+  video: business-money-docs 4
+  teaser: Newton lost money too

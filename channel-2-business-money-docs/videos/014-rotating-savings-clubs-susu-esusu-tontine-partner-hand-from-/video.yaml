@@ -123,3 +123,13 @@ pinned_comment: 'It''s often said that enslaved West Africans carried the saving
 
   What''s the savings circle called where you or your family are from: susu, partner,
   sou-sou, sol, tontine? Has one ever helped you? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 5
+  later: []
+cards:
+- anchor: Compare that with borrowing a thousand dollars on a credit card
+  video: business-money-docs 10
+  teaser: What debt did to Toys R Us
+- anchor: It can start with a small amount, set aside regularly
+  video: business-money-docs 13
+  teaser: Spanx began with $5,000
