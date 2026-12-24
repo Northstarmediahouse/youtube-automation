@@ -20,7 +20,7 @@ def ch(tmp_path):
 def test_real_plans_cover_30_days():
     for c in config.all_channels():
         items = plan.load(c)
-        assert len(items) == 14 and items[0]["date"] == date(2027, 1, 10)
+        assert len(items) >= 14 and items[0]["date"] == date(2027, 1, 10)   # first 30 days, then more
         assert sum(bool(i.get("launch")) for i in items) == 5
         assert all(i["title"] and i["topic"] and i["hook"] for i in items)
 
@@ -40,13 +40,13 @@ def test_shorts_spread_and_after_long_video(ch):
 def test_deadlines(ch):
     items = plan.load(ch)
     assert items[0]["deadlines"]["script approved"] == date(2026, 12, 31)
-    later = items[-1]
+    later = items[13]                                           # last of the first 30 days
     assert later["deadlines"]["rendered"] == date(2027, 2, 4)
 
 
 def test_create_is_idempotent_and_feeds_upload(ch):
     made = plan.create(ch)
-    assert len(made) == 14 and plan.create(ch) == []
+    assert len(made) == len(plan.load(ch)) and plan.create(ch) == []
     m = video.read_meta(made[0])
     assert m["publish_at"] == "2027-01-10T17:00:00Z" and len(m["shorts_publish_at"]) == 3
     assert m["idea"]["accuracy_notes"].startswith("'Richest ever'")

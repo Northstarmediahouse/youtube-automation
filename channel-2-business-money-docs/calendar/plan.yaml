@@ -109,3 +109,24 @@ videos:
     angle: "A savings system older than banks that still funds homes and businesses"
     hook: "No bank, no interest, no paperwork. Just ten friends and a promise."
     accuracy: "Names and origins of each tradition need sources; note the risks honestly."
+  - date: 2027-02-09
+    pillar: company_collapses
+    title: "Sears Was Amazon Before Amazon. Here's What Happened."
+    topic: "Sears from 1886 watch seller and mail-order catalog to America's biggest retailer, its decline, the Kmart merger and the 2018 bankruptcy"
+    angle: "It invented shopping from home a century early, then missed the internet"
+    hook: "A hundred years before Amazon, Americans could order almost anything from one catalog, even a house."
+    accuracy: "Dates differ by source (Walmart passing Sears 1990/1991; Kmart deal announced 2004, closed 2005). Avoid blaming one person as fact."
+  - date: 2027-02-11
+    pillar: comeback_stories
+    title: "Apple Was 90 Days From Running Out of Money"
+    topic: "Apple's 1997 crisis, Steve Jobs's return, the Microsoft investment, cutting the product line, and the iMac comeback"
+    angle: "The comeback started with saying no"
+    hook: "In 1997, Apple lost about a billion dollars in a single year. Its old rival Microsoft helped keep it going."
+    accuracy: "'90 days' is Jobs's own later account; attribute it. Microsoft's $150M was non-voting stock."
+  - date: 2027-02-13
+    pillar: scams_and_bubbles
+    title: "Charles Ponzi: The Man Behind the Name"
+    topic: "Charles Ponzi's 1920 postal reply coupon scheme in Boston, how it worked, how it collapsed, and why the name stuck"
+    angle: "The scheme was named after him, but the real lesson is why people believed"
+    hook: "In 1920, a man in Boston promised to pay you fifty percent interest in forty-five days. Thousands of people believed him."
+    accuracy: "Amounts taken vary widely by source ($7M to $15M); give a range. The coupon idea was real but impossible at scale."

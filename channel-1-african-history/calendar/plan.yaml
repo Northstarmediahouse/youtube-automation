@@ -108,3 +108,11 @@ videos:
     angle: "An African trading superpower that a 3rd-century writer ranked among the four great kingdoms of the world"
     hook: "A Persian prophet once listed the four great powers of the world. One of them was in Africa."
     accuracy: "The 'four kingdoms' list is attributed to Mani; cite carefully."
+  # Wed Feb 10 and Fri Feb 12 are left open for 015 (Dinka and Nuer) and 016 (independence), which have no date yet.
+  - date: 2027-02-15
+    pillar: traditions
+    title: "Kente: The Cloth Woven for Kings"
+    topic: "Kente cloth of the Asante and Ewe: the Bonwire spider legend, royal patterns, colours and names, and kente today"
+    angle: "A cloth where every pattern has a name and every name has a meaning"
+    hook: "Two young weavers, the story goes, learned their craft by watching a spider spin its web."
+    accuracy: "The spider story is legend; Asante and Ewe both have kente traditions and both claim a role in its origins. Pattern dates and name origins vary by source."

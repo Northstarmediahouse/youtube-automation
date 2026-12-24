@@ -1,0 +1,525 @@
+{
+  "title": "Charles Ponzi: The Man Behind the Name",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1920, a man in Boston made an offer that seemed too good to be true. Give him your savings, and in forty-five days he would pay you back, plus fifty percent. And for a while, he did. Crowds lined up outside his office to hand him their money.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "crowd outside Ponzi office Boston 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "50% in 45 days",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Within months, it was all gone. His name was Charles Ponzi, and today his name is attached to a kind of fraud that still costs people billions. This is how the original Ponzi scheme worked, why so many people believed it, and the warning signs that are still the same today.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Charles Ponzi portrait 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The man behind the name",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Charles Ponzi was born in Italy in 1882. He arrived in Boston in 1903, by his own account with just a couple of dollars in his pocket. He worked as a dishwasher and a waiter, and drifted from job to job.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Boston harbor immigrants 1900s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Boston, 1903",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His record wasn't clean. In Montreal, he worked at a bank that went under, and he was later jailed there for forgery. Back in the United States, he served time again, for helping to smuggle Italian immigrants across the border. By 1919, he was back in Boston, looking for his big idea.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "old Montreal street 1900s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A record already",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He found it in the post. One day, a letter arrived from Spain with something called an international reply coupon inside. These coupons let someone in one country prepay the stamp for a reply from another. You bought a coupon at a post office in one country, and the person receiving it could swap it for a stamp in theirs.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "international reply coupon 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "International reply coupon",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "The coupons were an old idea. They had been created in 1906 by the Universal Postal Union, the body that sets rules for post between countries. The price of a coupon was fixed in each country's own currency, and that was the gap Ponzi saw.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Universal Postal Union 1906",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1906",
+              "on_screen": "Universal Postal Union"
+            }
+          ]
+        },
+        {
+          "narration": "Ponzi noticed something. After the First World War, many European currencies had lost value. A coupon bought cheaply in a country like Italy or Spain could be swapped in America for stamps worth noticeably more. On paper, that was a real profit. Buy low in one country, redeem high in another.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Buy cheap in Europe",
+              "on_screen": "Redeem in America"
+            },
+            {
+              "kind": "stock",
+              "query": "old postage stamps close up",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So around the start of 1920, he set up the Securities Exchange Company. He offered investors fifty percent interest in forty-five days, or double their money in ninety. He said the profits came from trading the coupons.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Securities Exchange Company",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "50% in 45 days",
+              "on_screen": "100% in 90 days"
+            }
+          ]
+        },
+        {
+          "narration": "He didn't do it alone. He hired agents who went out and found investors, and paid them a commission on the money they brought in. Every agent had a reason to keep the money coming.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "vintage salesman handshake",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Agents paid on commission",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And at first, investors were paid. That was the key. Early investors got their returns, on time, and told their friends and family. Word spread through Boston's neighbourhoods. Soon, people were mortgaging homes and emptying savings to invest.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "people counting cash at kitchen table vintage",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The early investors were paid",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But the money paying the early investors wasn't coming from coupons. It was coming from the new investors. Each wave of money paid off the wave before it. As long as more money came in than went out, it looked like a brilliant business.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "New money pays old money",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "simple animated diagram of coins flowing from a large new group of people up to a smaller earlier group, clean flat style, dark background",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "By the summer of 1920, money was pouring in, reportedly at hundreds of thousands of dollars a week at its peak. Ponzi bought a mansion, expensive cars, and a controlling stake in a Boston bank, the Hanover Trust Company. Newspapers called him a financial genius.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Ponzi mansion Lexington Massachusetts",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A \"financial genius\"",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Not everyone was convinced. The Boston Post began to investigate. The financial writer Clarence Barron looked at the numbers and found the flaw. To back up the money Ponzi had taken in, he would have needed millions of reply coupons. But only a tiny fraction of that number were actually in circulation. The trade Ponzi described could never have worked at that size.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Boston Post newspaper 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The numbers didn't add up",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Even people close to him turned. Ponzi had hired a publicity agent, William McMasters, to polish his image. After looking at the books, McMasters went to the Boston Post and told them that Ponzi was hopelessly in debt.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Boston newspaper 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "His own publicist",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "When the Post published its doubts in late July 1920, frightened investors rushed to his office to get their money back. Ponzi paid them, calmly, handing out cash and even coffee to the waiting crowd. For a moment, it worked. Paying out made people trust him again.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "crowd outside Ponzi office Boston 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The run",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Then came two blows. An auditor examined the company's books and found it was deep in debt. And the Boston Post discovered his past: that he had been jailed for forgery in Montreal. The story ran on the front page.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Boston Post front page Ponzi",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "August 1920",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In August 1920, Ponzi was arrested. He had taken in millions of dollars from tens of thousands of people. Estimates of the total vary widely, from around seven million to fifteen million dollars, in money of the time. When investigators looked for the coupons that were supposed to back it all, they found almost none.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "$7–15 million",
+              "on_screen": "Estimates vary"
+            },
+            {
+              "kind": "stock",
+              "query": "empty safe open",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Several banks failed in the collapse, including the Hanover Trust. Many investors lost money they could not afford to lose. Ponzi pleaded guilty to mail fraud and went to federal prison, and later to a state prison too.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Charles Ponzi 1920 arrest",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Prison",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Even prison didn't stop him for long. In the mid-1920s, while out on bail, he turned up in Florida, selling land during a property boom. That scheme fell apart too, and he was sent back to prison.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Florida land boom 1920s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Florida, 1920s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1934, after his release, he was deported to Italy. He later moved to Brazil, and died poor in Rio de Janeiro in 1949.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Boston Italy Rio de Janeiro",
+              "on_screen": "Boston to Rio"
+            },
+            {
+              "kind": "text",
+              "query": "1949",
+              "on_screen": "Rio de Janeiro"
+            }
+          ]
+        },
+        {
+          "narration": "Ponzi didn't invent this kind of fraud. Others had run similar schemes before him, including in Boston itself. But his was so big and so famous that it took his name. Ever since, a Ponzi scheme has meant any investment that pays old investors with new investors' money.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Ponzi scheme",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "dictionary page close up",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And they never stopped. The biggest of all was run by Bernie Madoff, a respected figure on Wall Street, whose scheme collapsed in 2008, many decades later and many times larger. The method was the same. Steady, generous returns, paid with money from the next investor.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "2008",
+              "on_screen": "Bernie Madoff"
+            },
+            {
+              "kind": "stock",
+              "query": "Wall Street street sign",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "There are a few quiet lessons here. The first is about returns. Real investments go up and down. Returns that are very high and arrive like clockwork, every time, are a warning sign, not a reason to relax.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Too smooth is a warning",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calm lake water surface",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Ask, too, how you'd get your money out. In a Ponzi scheme, everything looks fine until many people ask for their money at once. Find out what happens if you want to withdraw, and how quickly.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "How do I get my money out?",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "bank counter vintage",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The second is to ask a simple question: where does the money actually come from? If no one can explain it clearly, or the explanation falls apart when you check the numbers, walk away. Clarence Barron didn't need secret information. He just did the arithmetic.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Where does the money come from?",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "calculator and notebook on desk",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the third is about friends. Ponzi schemes spread through trust, from family to neighbours to friends. Being paid yourself, or seeing a friend get paid, proves nothing. This is not financial advice. But when an opportunity feels urgent and everyone you know is in, that's the moment to slow down.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Slow down",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "people talking at a community gathering",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "A postage coupon, a promise of fifty percent, and a name the world still uses. Build quietly. This is Quiet Wealth.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Build quietly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "50% in 45 days",
+      "beats": [
+        {
+          "narration": "In 1920, Charles Ponzi promised investors in Boston fifty percent interest in forty-five days. He said the profit came from trading international reply coupons, which could be bought cheaply in Europe and swapped for stamps worth more in America. And early investors really were paid. But the money came from new investors, not coupons. In August 1920, it collapsed. Estimates of what he took in range from about seven to fifteen million dollars, from tens of thousands of people. Several banks failed. Would you have invested? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "crowd outside Ponzi office Boston 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "50% in 45 days",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "He just did the arithmetic",
+      "beats": [
+        {
+          "narration": "In 1920, everyone in Boston was talking about Charles Ponzi and his fifty percent returns. Then a financial writer named Clarence Barron looked at the numbers. To back the money Ponzi had taken in, he'd have needed millions of international reply coupons. Only a tiny fraction of that number existed. The Boston Post published his doubts, an audit found the company deep in debt, and within weeks the scheme fell apart. Barron didn't have secret information. He just did the maths. Do you check the numbers before you invest? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Boston Post newspaper 1920",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "He did the maths",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How a Ponzi scheme works",
+      "beats": [
+        {
+          "narration": "A Ponzi scheme pays old investors with new investors' money. Early investors get high returns, on time, so they tell their friends. More money comes in, and pays off the people before. It looks like a brilliant business, until new money slows down. Then it collapses, and the people who joined last lose the most. Agents who bring in new money are often paid well to keep it coming. It's named after Charles Ponzi, whose scheme fell apart in Boston in 1920. Have you ever been offered a deal that seemed too good to be true? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "simple animated diagram of coins flowing from a large new group of people up to a smaller earlier group, clean flat style, dark background",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "New money pays old money",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Charles Ponzi was born in Italy in 1882 and arrived in Boston in 1903, by his account with a couple of dollars.",
+    "He was jailed for forgery in Montreal and later imprisoned in the US for smuggling Italian immigrants.",
+    "International reply coupons were created by the Universal Postal Union in 1906; postwar currency changes made a paper arbitrage.",
+    "Around the start of 1920 he set up the Securities Exchange Company promising 50% in 45 days or 100% in 90 days.",
+    "Ponzi used agents who were paid a commission on money they brought in.",
+    "At its peak money poured in, reportedly hundreds of thousands of dollars a week; he bought a mansion and control of Hanover Trust.",
+    "Clarence Barron showed far more coupons would be needed than existed; the Boston Post published doubts in late July 1920, causing a run that Ponzi paid out.",
+    "His publicist William McMasters told the Post Ponzi was hopelessly in debt; an audit and the Post's report on his Montreal record followed; he was arrested in August 1920.",
+    "Estimates of the total taken range from about $7 million to $15 million from tens of thousands of investors; several banks failed.",
+    "He pleaded guilty to mail fraud, served federal then state time, was involved in a Florida land scheme in the 1920s, was deported to Italy in 1934 and died poor in Rio de Janeiro in 1949.",
+    "Similar schemes existed before Ponzi, including in Boston; Bernie Madoff's scheme collapsed in 2008."
+  ]
+}

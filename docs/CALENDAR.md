@@ -3,7 +3,7 @@
 Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. Edit the plan, not this file. Times are UTC.
 
 - **Chronicles of MotherLand**: 14 long videos and 36 Shorts in the 30 days, at 17:00 UTC.
-- **Quiet Wealth**: 14 long videos and 38 Shorts in the 30 days, at 15:00 UTC.
+- **Quiet Wealth**: 14 long videos and 40 Shorts in the 30 days, at 15:00 UTC.
 
 ## Day by day
 
@@ -36,9 +36,9 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | Wed Feb 3 | **The Lion Prince Who Founded the Mali Empire** | 2 Shorts |
 | Thu Feb 4 | 2 Shorts | **How Sara Blakely Turned $5,000 Into Spanx** |
 | Fri Feb 5 | **Coffee's African Origin Story: Legend vs Evidence**<br>1 Short | 2 Shorts |
-| Sat Feb 6 | 2 Shorts | **Susu: The Savings Circle That Built Immigrant Wealth** |
+| Sat Feb 6 | 2 Shorts | **Susu: The Savings Circle That Built Immigrant Wealth**<br>1 Short |
 | Sun Feb 7 | 1 Short | 2 Shorts |
-| Mon Feb 8 | **Aksum: The African Empire That Minted Its Own Gold** | 1 Short |
+| Mon Feb 8 | **Aksum: The African Empire That Minted Its Own Gold** | 2 Shorts |
 
 ## Chronicles of MotherLand: videos and deadlines
 
@@ -58,6 +58,7 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 12 | Wed Feb 3 | The Lion Prince Who Founded the Mali Empire | folklore and myth | Feb 4, Feb 5, Feb 9 | Wed Jan 27 | Sat Jan 30 | Mon Feb 1 |
 | 13 | Fri Feb 5 | Coffee's African Origin Story: Legend vs Evidence | food origins | Feb 6, Feb 10, Feb 11 | Fri Jan 29 | Mon Feb 1 | Wed Feb 3 |
 | 14 | Mon Feb 8 | Aksum: The African Empire That Minted Its Own Gold | empires and kingdoms | Feb 12, Feb 13, Feb 14 | Mon Feb 1 | Thu Feb 4 | Sat Feb 6 |
+| 15 | Mon Feb 15 | Kente: The Cloth Woven for Kings | traditions | Feb 16, Feb 17, Feb 18 | Mon Feb 8 | Thu Feb 11 | Sat Feb 13 |
 
 ## Quiet Wealth: videos and deadlines
 
@@ -75,8 +76,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 10 | Thu Jan 28 | It Wasn't Amazon That Killed Toys R Us | company collapses | Jan 29, Jan 30, Feb 3 | Thu Jan 21 | Sun Jan 24 | Tue Jan 26 |
 | 11 | Sat Jan 30 | Tulip Mania: The Bubble That Wasn't What You Heard | scams and bubbles | Jan 31, Feb 1, Feb 5 | Sat Jan 23 | Tue Jan 26 | Thu Jan 28 |
 | 12 | Tue Feb 2 | Warren Buffett's $200 Billion Mistake | wild deals | Feb 3, Feb 7, Feb 8 | Tue Jan 26 | Fri Jan 29 | Sun Jan 31 |
-| 13 | Thu Feb 4 | How Sara Blakely Turned $5,000 Into Spanx | billionaire origins | Feb 5, Feb 9, Feb 10 | Thu Jan 28 | Sun Jan 31 | Tue Feb 2 |
-| 14 | Sat Feb 6 | Susu: The Savings Circle That Built Immigrant Wealth | diaspora money | Feb 7, Feb 11, Feb 12 | Sat Jan 30 | Tue Feb 2 | Thu Feb 4 |
+| 13 | Thu Feb 4 | How Sara Blakely Turned $5,000 Into Spanx | billionaire origins | Feb 5, Feb 6, Feb 10 | Thu Jan 28 | Sun Jan 31 | Tue Feb 2 |
+| 14 | Sat Feb 6 | Susu: The Savings Circle That Built Immigrant Wealth | diaspora money | Feb 7, Feb 8, Feb 12 | Sat Jan 30 | Tue Feb 2 | Thu Feb 4 |
+| 15 | Tue Feb 9 | Sears Was Amazon Before Amazon. Here's What Happened. | company collapses | Feb 10, Feb 14, Feb 15 | Tue Feb 2 | Fri Feb 5 | Sun Feb 7 |
+| 16 | Thu Feb 11 | Apple Was 90 Days From Running Out of Money | comeback stories | Feb 12, Feb 16, Feb 17 | Thu Feb 4 | Sun Feb 7 | Tue Feb 9 |
+| 17 | Sat Feb 13 | Charles Ponzi: The Man Behind the Name | scams and bubbles | Feb 14, Feb 18, Feb 19 | Sat Feb 6 | Tue Feb 9 | Thu Feb 11 |
 
 ## How the weeks run
 
