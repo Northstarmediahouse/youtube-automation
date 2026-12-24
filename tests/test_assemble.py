@@ -207,3 +207,10 @@ def test_wrapped_titles_never_split_a_word():
     for words in ("Two languages, one root", "Comprehensive Peace Agreement"):
         text, _ = asm._fit(words, 134, 1080)
         assert text.split() == words.split()
+
+
+def test_card_waits_for_its_cue():
+    shots = [{"kind": "ai", "query": "q", "start": 0.0, "asset": {"file": "a.jpg", "media_type": "image"}},
+             {"kind": "text", "query": "2 million", "on_screen": "", "start": 8.0, "cue": 15.0}]
+    out = asm.pace(asm.with_backdrops(shots), 30.0)
+    assert [(s["kind"], s["start"]) for s in out[:4]] == [("ai", 0.0), ("ai", 8.0), ("text", 15.0), ("ai", 21.0)]

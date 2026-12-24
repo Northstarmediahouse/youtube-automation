@@ -113,13 +113,19 @@ def with_backdrops(shots: list[dict]) -> list[dict]:
 
 def pace(shots: list[dict], total: float) -> list[dict]:
     """Keep the picture moving: long title cards give way to the picture behind them, and long
-    stills alternate between the full picture and a closer view. Maps are never cropped."""
+    stills alternate between the full picture and a closer view. Maps are never cropped.
+    A card with a "cue" (seconds) waits for George to say it: the picture behind it plays first."""
     out = []
     ends = [s["start"] for s in shots[1:]] + [total]
     for i, (s, end) in enumerate(zip(shots, ends)):
         start = 0.0 if i == 0 else s["start"]
         asset = s.get("asset") or {}
         is_card = s["kind"] == "text" and not asset.get("file")
+        if is_card and s.get("backdrop") and s.get("cue", 0) > start + 1:
+            out.append({"kind": s.get("backdrop_kind", "ai"), "query": "", "on_screen": "", "start": start,
+                        "asset": {"file": s["backdrop"], "media_type": "image"}, "close": s.get("backdrop_kind") != "map"})
+            start = s["cue"]
+            s = {**s, "start": start}
         if is_card and s.get("backdrop") and card_lines(s)[0] and end - start > CARD_SECONDS + 2:
             out.append(s)
             start += CARD_SECONDS
@@ -152,6 +158,9 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
     caption = (shot.get("on_screen") or "").strip()
     move = MOVES[idx % len(MOVES)]
+    low_map = shot["kind"] == "map" and not sty.vertical      # keep the bottom clear for captions
+    if low_map:
+        move = ("1+0.03*on/{n}", "iw/2-(iw/zoom/2)", "0")
     src_stamp = None  # a picture replaced under the same name must be drawn again
     if a.get("file") and (assets / a["file"]).exists():
         st = (assets / a["file"]).stat()
@@ -161,7 +170,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         st = (assets / backdrop).stat()
         src_stamp = [st.st_size, int(st.st_mtime)]
     key = hashlib.sha256(json.dumps(["v3", kind, a.get("file"), src_stamp, backdrop, caption,
-                                     card_lines(shot) + ("w2",) if kind == "text" else "", "c2" if shot.get("close") else False, n_frames, idx % 4, sty.w, sty.h,
+                                     card_lines(shot) + ("w2",) if kind == "text" else "", "c2" if shot.get("close") else "m1" if low_map else False, n_frames, idx % 4, sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
@@ -215,6 +224,10 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     if shot.get("close") and not sty.vertical:      # heads sit near the top, so crop mostly from below
         frame = (f"[0:v]scale={int(W2 * 1.3)}:{int(H2 * 1.3)}:force_original_aspect_ratio=increase,"
                  f"crop={W2}:{H2}:(iw-ow)/2:(ih-oh)*0.08,setsar=1,")
+    elif low_map:                                   # margin takes the map's own corner colour
+        frame = (f"[0:v]crop=iw/50:ih/50:0:0,scale={W2}:{H2},boxblur=40:4[bg];"
+                 f"[0:v]scale={W2}:{int(H2 * 0.84)}:force_original_aspect_ratio=decrease[fg];"
+                 f"[bg][fg]overlay=(W-w)/2:{int(H2 * 0.01)},setsar=1,")
     else:
         frame = (f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},"
                  f"boxblur=40:4,eq=brightness=-0.10[bg];"
