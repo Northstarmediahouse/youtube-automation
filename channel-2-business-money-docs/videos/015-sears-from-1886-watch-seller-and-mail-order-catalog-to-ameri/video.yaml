@@ -48,3 +48,20 @@ factcheck:
   incorrect: 0
 words: 1249
 est_minutes: 8.6
+thumbnail_texts:
+- text: AMAZON BEFORE AMAZON
+  accent_word: BEFORE
+- text: A HOUSE BY MAIL
+  accent_word: MAIL
+- text: IT QUIT IN 1993
+  accent_word: '1993'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: AMAZON BEFORE AMAZON
+  B:
+    file: thumbnails/B.jpg
+    text: A HOUSE BY MAIL
+  C:
+    file: thumbnails/C.jpg
+    text: IT QUIT IN 1993

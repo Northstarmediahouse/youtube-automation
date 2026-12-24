@@ -29,3 +29,20 @@ angle: South Sudan from the Torit mutiny (1955) to independence (9 July 2011), t
   through people, with care on the 1991 split
 duration_seconds: 496.0
 voice_provider: elevenlabs
+thumbnail_texts:
+- text: 98.83% SAID YES
+  accent_word: 'YES'
+- text: 56 YEARS TO FREEDOM
+  accent_word: FREEDOM
+- text: A NATION IS BORN
+  accent_word: BORN
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 98.83% SAID YES
+  B:
+    file: thumbnails/B.jpg
+    text: 56 YEARS TO FREEDOM
+  C:
+    file: thumbnails/C.jpg
+    text: A NATION IS BORN

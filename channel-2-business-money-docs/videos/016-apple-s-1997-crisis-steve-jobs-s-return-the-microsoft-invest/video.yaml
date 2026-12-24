@@ -52,3 +52,20 @@ factcheck:
   incorrect: 0
 words: 1170
 est_minutes: 8.1
+thumbnail_texts:
+- text: JUST FOUR PRODUCTS
+  accent_word: FOUR
+- text: SAVED BY SAYING NO
+  accent_word: 'NO'
+- text: HELP FROM A RIVAL
+  accent_word: RIVAL
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: JUST FOUR PRODUCTS
+  B:
+    file: thumbnails/B.jpg
+    text: SAVED BY SAYING NO
+  C:
+    file: thumbnails/C.jpg
+    text: HELP FROM A RIVAL

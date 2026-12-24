@@ -45,3 +45,20 @@ factcheck:
   incorrect: 0
 words: 1205
 est_minutes: 8.3
+thumbnail_texts:
+- text: EVERY PATTERN SPEAKS
+  accent_word: SPEAKS
+- text: WOVEN FOR KINGS
+  accent_word: KINGS
+- text: LEARNED FROM A SPIDER?
+  accent_word: SPIDER
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: EVERY PATTERN SPEAKS
+  B:
+    file: thumbnails/B.jpg
+    text: WOVEN FOR KINGS
+  C:
+    file: thumbnails/C.jpg
+    text: LEARNED FROM A SPIDER?
