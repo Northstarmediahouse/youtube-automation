@@ -2,6 +2,7 @@
 
 Channel: **Star Explorers** (@StarExplorersNSMH). Check the channel name in the top-right corner of YouTube Studio first.
 **Approved by Chol on 2026-12-23:** Episode 1 and its three Shorts, on the dates below, with the titles and descriptions in `YouTube_Metadata/`. Episode 2 is not approved yet.
+**Status 2026-12-24:** Chol uploaded and scheduled Episode 1. Link and exact time still to be logged. Shorts not confirmed yet.
 
 ## Files (in the Adiang studio session, `Ep01_*/final/` and `shorts/`)
 
