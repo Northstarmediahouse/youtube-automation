@@ -1,7 +1,7 @@
 # Carousel, Thu 21 Jan 2027, 8:30pm: "You only need 10 minutes"
 
 A Word from Papi · TEACH · from `calendar/plan-2027-01-18.md`. Written with `/ig-carousel` on
-2026-12-24. **Copy ready for Chol's review. Slides not built yet.** Nothing is posted.
+2026-12-24. **Slides built the same day, for Chol's review.** Nothing is posted.
 
 **Position:** your time and presence count too (number 1 in `brand/voice.md`).
 
@@ -32,7 +32,10 @@ version, three and a half weeks later.
 **Make it yours (optional):** swap any idea for something your kids really ask for. Nothing on the slides
 claims your family does all five.
 
-**Look:** same as 14 January (`brand/carousel.css`).
+**Look:** same as 14 January (`brand/carousel.css`). All ten slides measured: text stays inside the safe area.
+
+**Files:** `scripts/carousels/2027-01-21-show-up-in-10-minutes.html`. To make the images again:
+`node big-chocolate-papi/brand/render-carousel.js big-chocolate-papi/scripts/carousels/2027-01-21-show-up-in-10-minutes.html big-chocolate-papi/media/carousels/2027-01-21`
 
 **Alt text (cover):** "Carousel cover: Stop waiting for a free weekend. You only need 10 minutes."
 
