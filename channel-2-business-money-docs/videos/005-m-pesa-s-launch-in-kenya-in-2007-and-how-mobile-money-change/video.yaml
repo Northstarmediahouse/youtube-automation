@@ -1,6 +1,6 @@
 topic: M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending
   money
-status: approved
+status: voiced
 created: '2026-12-11'
 title: How a Text Message Became Kenya's Bank
 title_options:
@@ -139,3 +139,5 @@ cards:
   video: business-money-docs 14
   teaser: The savings circle
   from: '2027-02-06'
+duration_seconds: 572.9
+voice_provider: kokoro
