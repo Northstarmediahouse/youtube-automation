@@ -181,3 +181,23 @@ def test_build_refuses_pictures_shorter_than_sound(tmp_path, monkeypatch):
     monkeypatch.setattr(asm.audio, "duration", lambda p: lengths[Path(p).name])
     with pytest.raises(RuntimeError, match="pictures run 3.0s"):
         asm.build(None, [], Path("voice.wav"), [], None, True, tmp_path, tmp_path, "short_1")
+
+
+def test_pace_shortens_cards_and_reframes_long_stills():
+    img = {"file": "a.jpg", "media_type": "image"}
+    shots = [{"kind": "ai", "query": "q", "on_screen": "Cap", "start": 0.4, "asset": img},
+             {"kind": "text", "query": "Title", "on_screen": "Sub", "start": 20.0},
+             {"kind": "map", "query": "m", "start": 42.0, "asset": {"file": "m.png", "media_type": "image"}},
+             {"kind": "text", "query": "", "on_screen": "", "start": 70.0}]
+    out = asm.pace(asm.with_backdrops(shots), 90.0)
+    assert [(s["kind"], round(s["start"], 1), s.get("close", False)) for s in out] == [
+        ("ai", 0.0, False), ("ai", 10.0, True), ("text", 20.0, False), ("ai", 26.0, True), ("ai", 34.0, False),
+        ("map", 42.0, False), ("text", 70.0, False)]
+    assert [s.get("on_screen") for s in out[:2]] == ["Cap", ""]      # caption shows once
+    assert sum(asm.frame_spans(out, 90.0)) == 90 * asm.FPS
+
+
+def test_title_cards_keep_both_lines():
+    assert asm.card_lines({"query": "98.83%", "on_screen": "for independence"}) == ("98.83%", "for independence")
+    assert asm.card_lines({"query": "Mansa Musa, ruler of Mali", "on_screen": "Mansa Musa"})[1] == ""
+    assert asm.card_lines({"query": "", "on_screen": "Only"}) == ("Only", "")

@@ -29,6 +29,8 @@ from ..config import ROOT, Channel
 FPS = 30
 TAIL = 1.5            # seconds of picture after the last word
 END_SCREEN = 20.0     # long video only: brand-colour hold under YouTube's end screen
+CARD_SECONDS = 6.0    # a title card stays up this long, then the picture behind it comes back
+STILL_SECONDS = 10.0  # a still picture gets a new framing about this often
 FONTS = ROOT / "shared" / "fonts"
 MOVES = [
     ("1+0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # slow zoom in
@@ -61,7 +63,7 @@ def frame_spans(shots: list[dict], total: float) -> list[int]:
 
 
 def _drawtext(text_file: Path, font: Path, size: int, color: str, y: str, box: bool, fade: bool) -> str:
-    s = (f"drawtext=fontfile={font}:textfile={text_file}:fontsize={size}:fontcolor={color}"
+    s = (f"drawtext=expansion=none:fontfile={font}:textfile={text_file}:fontsize={size}:fontcolor={color}"
          f":x=(w-text_w)/2:y={y}:line_spacing=12:text_align=C")
     if box:
         s += ":box=1:boxcolor=black@0.45:boxborderw=28"
@@ -103,9 +105,46 @@ def with_backdrops(shots: list[dict]) -> list[dict]:
             scene = [j for j in near if shots[j]["kind"] != "map" and abs(j - i) <= 3]
             file = still(shots[(scene or near)[0]]) if near else None
             if file:
-                s = {**s, "backdrop": file}
+                kind = next(x["kind"] for x in shots if still(x) == file)
+                s = {**s, "backdrop": file, "backdrop_kind": kind}
         out.append(s)
     return out
+
+
+def pace(shots: list[dict], total: float) -> list[dict]:
+    """Keep the picture moving: long title cards give way to the picture behind them, and long
+    stills alternate between the full picture and a closer view. Maps are never cropped."""
+    out = []
+    ends = [s["start"] for s in shots[1:]] + [total]
+    for i, (s, end) in enumerate(zip(shots, ends)):
+        start = 0.0 if i == 0 else s["start"]
+        asset = s.get("asset") or {}
+        is_card = s["kind"] == "text" and not asset.get("file")
+        if is_card and s.get("backdrop") and card_lines(s)[0] and end - start > CARD_SECONDS + 2:
+            out.append(s)
+            start += CARD_SECONDS
+            s = {"kind": s.get("backdrop_kind", "ai"), "query": "", "on_screen": "", "start": start,
+                 "asset": {"file": s["backdrop"], "media_type": "image"}}
+            close = True                     # the full picture was usually on screen just before the card
+        elif asset.get("file") and asset.get("media_type") == "image":
+            close = False
+        else:
+            out.append(s)
+            continue
+        n = 1 if s["kind"] == "map" else max(1, round((end - start) / STILL_SECONDS))
+        for k in range(n):
+            out.append({**s, "start": start + k * (end - start) / n,
+                        "on_screen": s.get("on_screen", "") if k == 0 else "",
+                        "close": s["kind"] != "map" and close != bool(k % 2)})
+    return out
+
+
+def card_lines(shot: dict) -> tuple[str, str]:
+    """A title card's big line and its smaller second line (empty when it only repeats the first)."""
+    title, sub = (shot.get("query") or "").strip(), (shot.get("on_screen") or "").strip()
+    if not title:
+        return sub, ""
+    return title, "" if sub.lower() in title.lower() else sub
 
 
 def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, out: Path) -> Path:
@@ -121,7 +160,8 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     if backdrop and (assets / backdrop).exists():
         st = (assets / backdrop).stat()
         src_stamp = [st.st_size, int(st.st_mtime)]
-    key = hashlib.sha256(json.dumps(["v2", kind, a.get("file"), src_stamp, backdrop, caption, n_frames, idx % 4, sty.w, sty.h,
+    key = hashlib.sha256(json.dumps(["v3", kind, a.get("file"), src_stamp, backdrop, caption,
+                                     card_lines(shot) if kind == "text" else "", bool(shot.get("close")), n_frames, idx % 4, sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
@@ -133,16 +173,21 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
            "-crf", "16", "-pix_fmt", "yuv420p", "-an", "-threads", "2", str(part)]
 
     if kind in ("text", "missing"):
-        words = caption or (shot["query"] if kind == "text" else "")
+        words, sub = card_lines(shot) if kind == "text" else (caption, "")
         words, size = _fit(words, int(H * (0.07 if sty.vertical else 0.1)), W)
         txt.write_text(words)
         vf = f"format=yuv420p"
         if words:
-            vf = _drawtext(txt, sty.title_font, size,
-                           sty.accent, "(h-text_h)/2", box=False, fade=False) + "," + vf
+            vf = _drawtext(txt, sty.title_font, size, sty.accent,
+                           "h*0.52-text_h" if sub else "(h-text_h)/2", box=False, fade=False) + "," + vf
+        if sub:
+            sub, size = _fit(sub, int(H * (0.035 if sty.vertical else 0.055)), W)
+            sub_txt = out / f"{key}.sub.txt"
+            sub_txt.write_text(sub)
+            vf = _drawtext(sub_txt, sty.title_font, size, "white", "h*0.56", box=False, fade=False) + "," + vf
         if backdrop and (assets / backdrop).exists():
             if words:
-                vf = vf.replace("text_align=C", "text_align=C:shadowcolor=black@0.7:shadowx=4:shadowy=4", 1)
+                vf = vf.replace("text_align=C", "text_align=C:shadowcolor=black@0.7:shadowx=4:shadowy=4")
             vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                   f"boxblur=12:2,eq=brightness=-0.30:saturation=0.8,setsar=1," + vf)
             audio.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS),
@@ -167,10 +212,16 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
     W2, H2 = W * 2, H * 2          # work at 2x so the slow zoom stays smooth
     z, x, y = (e.format(n=n_frames) for e in move)
-    fc = (f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},"
-          f"boxblur=40:4,eq=brightness=-0.10[bg];"
-          f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=decrease[fg];"
-          f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
+    if shot.get("close"):          # fills the frame; wide video also moves in, a little above centre
+        zoom = 1.0 if sty.vertical else 1.3
+        frame = (f"[0:v]scale={int(W2 * zoom)}:{int(H2 * zoom)}:force_original_aspect_ratio=increase,"
+                 f"crop={W2}:{H2}:(iw-ow)/2:(ih-oh)*0.35,setsar=1,")
+    else:
+        frame = (f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},"
+                 f"boxblur=40:4,eq=brightness=-0.10[bg];"
+                 f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=decrease[fg];"
+                 f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,")
+    fc = (frame +
           f"zoompan=z='{z}':x='{x}':y='{y}':d={n_frames}:s={W}x{H}:fps={FPS}{overlay},format=yuv420p[v]")
     audio.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-filter_complex", fc, "-map", "[v]", *enc])
     return part.replace(seg)
@@ -178,7 +229,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
 
 def render_track(shots: list[dict], total: float, sty: Style, assets: Path, work: Path) -> Path:
     work.mkdir(parents=True, exist_ok=True)
-    shots = with_backdrops(shots)
+    shots = pace(with_backdrops(shots), total)
     spans = frame_spans(shots, total)
     workers = max(1, (os.cpu_count() or 2) // 2)
     with ThreadPoolExecutor(workers) as pool:
