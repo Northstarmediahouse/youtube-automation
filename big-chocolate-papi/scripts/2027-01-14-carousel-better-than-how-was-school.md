@@ -1,7 +1,7 @@
 # Carousel, Thu 14 Jan 2027, 8:30pm: "Stop asking 'how was school?'"
 
 A Word from Papi · TEACH · from `calendar/plan-2027-01-11.md`. Written with `/ig-carousel` on
-2026-12-24. **Copy ready for Chol's review. Slides not built yet.** Nothing is posted.
+2026-12-24. **Slides built the same day, for Chol's review.** Nothing is posted.
 
 **Position:** your time and presence count too (number 1 in `brand/voice.md`).
 
@@ -25,7 +25,7 @@ Slide 9 is the one people screenshot and send, so it reads on its own.
 **Cover score (`hookscore.py`):** 94.8 STRONG for the two cover lines together. The headline alone
 scores 51, so keep "Ask these 5 questions instead" large on the cover.
 
-## Before the slides are built
+## To swap in your kids' winner (optional)
 
 1. Try the questions with your kids. School holidays? Swap "school" and "lunch" for "today" and "dinner".
 2. Tell Claude which one got the best answer: **{{the winning question}}**. The cover line then becomes
@@ -37,7 +37,10 @@ No answer by 12 January? The copy works as it is, because nothing in it claims t
 **Keep private:** the kids' actual answers, unless one is light and that child is OK with it. No school
 names, teachers, classmates or pick-up times.
 
-**Look:** same as 28 December (`brand/carousel.css`). Slide 7's headline is the longest, so check its fit.
+**Look:** same as 28 December (`brand/carousel.css`). All ten slides measured: text stays inside the safe area.
+
+**Files:** `scripts/carousels/2027-01-14-better-than-how-was-school.html`. To make the images again:
+`node big-chocolate-papi/brand/render-carousel.js big-chocolate-papi/scripts/carousels/2027-01-14-better-than-how-was-school.html big-chocolate-papi/media/carousels/2027-01-14`
 
 **Alt text (cover):** "Carousel cover: Stop asking 'how was school?' Ask these 5 questions instead."
 
