@@ -105,6 +105,32 @@ frame. Burn in captions.
 | Will the audience enjoy it? | 4/5 | Food, sound and an easy question to answer. |
 | Sponsorship-worthy? | 5/5 | Shows how he'd film for cookware and grocery brands. Nothing is sponsored. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-24)
 
-Not written yet.
+**Works as it is.** Nothing is posted.
+
+```
+Comment the dinner your house never gets tired of. 🤎
+
+One of ours is asida and molokhia.
+
+New to South Sudanese food? Asida is flour and water, stirred until it's thick and smooth and your arm wants a break. Molokhia is a green, leafy stew. You put the two together, and that's dinner.
+
+No holiday needed.
+
+My 3 kids have South Sudanese and Mexican roots, and I love that a regular weeknight can taste like where part of our family comes from.
+
+If you grew up on asida, I want to know what your family eats it with.
+
+#southsudanesefood #asida #molokhia #familydinner
+```
+
+- **Job A:** the Reel carries the hook, so line 1 is the ask (same as the Reel's last line).
+- **Ask:** one (comment). The asida line near the end invites the same thing: a comment.
+- **Linter:** READY. **Human score:** 79.4, PASS.
+- **Chol to check:** the two food descriptions, and "I love that…", which is Claude's wording for him.
+- **If the recipe detail comes in,** put it in place of "No holiday needed.":
+  "This recipe came from {{person}}." Ask them first.
+- **Search terms:** "South Sudanese food", "asida", "molokhia", "dinner".
+- **Pinned comment idea:** "Asida people: what's on your table with it?"
+- **Reply to every comment that names a dish.** Those are people from many homes telling you about theirs.
