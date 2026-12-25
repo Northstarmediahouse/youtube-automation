@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 1149
 est_minutes: 7.9
+thumbnail_texts:
+- text: BIGGER THAN AID
+  accent_word: AID
+- text: THE HIDDEN FEE
+  accent_word: HIDDEN
+- text: $685 BILLION SENT HOME
+  accent_word: HOME
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BIGGER THAN AID
+  B:
+    file: thumbnails/B.jpg
+    text: THE HIDDEN FEE
+  C:
+    file: thumbnails/C.jpg
+    text: $685 BILLION SENT HOME

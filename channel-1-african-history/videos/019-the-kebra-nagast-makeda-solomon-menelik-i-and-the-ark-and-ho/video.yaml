@@ -45,3 +45,20 @@ factcheck:
   incorrect: 0
 words: 1193
 est_minutes: 8.2
+thumbnail_texts:
+- text: THE QUEEN OF SHEBA
+  accent_word: SHEBA
+- text: 700 YEARS OF KINGS
+  accent_word: '700'
+- text: WHERE IS THE ARK?
+  accent_word: ARK?
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE QUEEN OF SHEBA
+  B:
+    file: thumbnails/B.jpg
+    text: 700 YEARS OF KINGS
+  C:
+    file: thumbnails/C.jpg
+    text: WHERE IS THE ARK?

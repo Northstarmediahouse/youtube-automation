@@ -47,3 +47,20 @@ factcheck:
   incorrect: 0
 words: 1134
 est_minutes: 7.8
+thumbnail_texts:
+- text: 2 CENTS AN ACRE
+  accent_word: 2 CENTS
+- text: SIGNED AT 4 A.M.
+  accent_word: 4 A.M.
+- text: THE FOLLY MYTH
+  accent_word: MYTH
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 2 CENTS AN ACRE
+  B:
+    file: thumbnails/B.jpg
+    text: SIGNED AT 4 A.M.
+  C:
+    file: thumbnails/C.jpg
+    text: THE FOLLY MYTH

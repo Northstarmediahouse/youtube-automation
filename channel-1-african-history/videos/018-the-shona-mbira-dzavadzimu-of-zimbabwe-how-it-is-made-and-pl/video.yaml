@@ -47,3 +47,20 @@ factcheck:
   incorrect: 0
 words: 1196
 est_minutes: 8.2
+thumbnail_texts:
+- text: THE MBIRA OF THE ANCESTORS
+  accent_word: ANCESTORS
+- text: MUSIC UNTIL DAWN
+  accent_word: DAWN
+- text: IT SANG FOR FREEDOM
+  accent_word: FREEDOM
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE MBIRA OF THE ANCESTORS
+  B:
+    file: thumbnails/B.jpg
+    text: MUSIC UNTIL DAWN
+  C:
+    file: thumbnails/C.jpg
+    text: IT SANG FOR FREEDOM
