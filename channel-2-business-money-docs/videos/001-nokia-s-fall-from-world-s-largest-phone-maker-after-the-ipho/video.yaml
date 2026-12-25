@@ -144,3 +144,5 @@ cards:
   from: '2027-01-19'
 duration_seconds: 596.1
 voice_provider: kokoro
+voice_approved_by: owner
+voice_approved_on: '2026-12-24'

@@ -1,6 +1,6 @@
 topic: 'The Dinka and the Nuer: the brothers'' origin story and the shared roots of
   two Nilotic peoples'
-status: rendered
+status: thumbnail
 created: '2026-12-17'
 title: When the Dinka and the Nuer Were Brothers
 title_options:
@@ -43,3 +43,87 @@ render:
     captions: 29
     title: What language says about two brothers
   music: 03-hopeful-percussive.mp3
+video_approved_by: owner
+video_approved_on: '2026-12-24'
+video_approval_note: Owner approved the Dec 24 cut and its three Shorts.
+thumbnail_texts:
+- text: ONE STOLEN CALF
+  accent_word: STOLEN
+- text: TWO SONS, ONE ROOT
+  accent_word: ROOT
+- text: WHO TOOK THE CALF?
+  accent_word: CALF
+youtube_text:
+  summary: 'The Dinka and the Nuer of South Sudan share an old story: they began as
+    two brothers, and quarrelled over a stolen calf. This is that oral tradition,
+    as it was written down in the 1930s, and what language, culture and history say
+    about how two peoples of the Nile are bound together. Part 1 of 2.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Cattle, river and the Sudd
+    ACT 1: The story of the stolen calf
+    ACT 2: Is there truth in the story?
+    ACT 3: Raids, marriages and peacemakers
+    PAYOFF: Brothers who quarrelled
+    TAKEAWAY: A story still being told
+    OUTRO: 'Next: the road to independence'
+  tags:
+  - Dinka and Nuer
+  - Dinka people
+  - Nuer people
+  - South Sudan history
+  - South Sudan
+  - Dinka and Nuer brothers
+  - Jieng
+  - Naath
+  - Nilotic peoples
+  - African oral tradition
+  - African folklore
+  - Evans-Pritchard
+  - African history
+  - African history documentary
+  hashtags:
+  - '#SouthSudan'
+  - '#Dinka'
+  - '#Nuer'
+  shorts:
+  - title: 'The stolen calf: a story from South Sudan'
+    description: Two brothers, an old cow and a calf taken in the night. This is oral
+      tradition, and it is told in more than one way. How does your family tell it?
+    hashtags:
+    - '#SouthSudan'
+    - '#Dinka'
+    - '#Nuer'
+  - title: Why a young man takes the name of an ox
+    description: Among the Dinka and the Nuer, a young man may be known by the name
+      of his favourite ox. Does your family keep ox names?
+    hashtags:
+    - '#SouthSudan'
+    - '#Dinka'
+    - '#Nuer'
+  - title: Were the Dinka and the Nuer really brothers?
+    description: An old story says so. Their languages are close relatives too. Which
+      words do you know that sound alike in both?
+    hashtags:
+    - '#SouthSudan'
+    - '#AfricanLanguages'
+    - '#Nilotic'
+pinned_comment: 'The brothers story is oral tradition, and it is told in more than
+  one way. We followed the version written down in the 1930s by E. E. Evans-Pritchard,
+  who worked for the colonial government of the Sudan. Scholars still disagree about
+  how the two peoples began. Sources are in the description.
+
+
+  If your family tells this story, how does your version go? We would love to read
+  it.'
+thumbnail_credit: AI-generated illustration
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: ONE STOLEN CALF
+  B:
+    file: thumbnails/B.jpg
+    text: TWO SONS, ONE ROOT
+  C:
+    file: thumbnails/C.jpg
+    text: WHO TOOK THE CALF?

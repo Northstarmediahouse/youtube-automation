@@ -1,6 +1,6 @@
 topic: 'The long road to South Sudan''s independence: the Anyanya war, the Addis Ababa
   peace, the SPLA, the 2005 peace deal and the 2011 referendum'
-status: rendered
+status: thumbnail
 created: '2026-12-17'
 title: The Long Road to Independence
 title_options:
@@ -48,3 +48,88 @@ render:
     captions: 24
     title: The Lost Boys
   music: 01-warm-documentary.mp3
+video_approved_by: owner
+video_approved_on: '2026-12-24'
+video_approval_note: Owner approved the Dec 24 cut and its three Shorts.
+thumbnail_texts:
+- text: TWO WARS, ONE VOTE
+  accent_word: VOTE
+- text: 98.83% SAID YES
+  accent_word: 98.83%
+- text: 56 YEARS TO FREEDOM
+  accent_word: FREEDOM
+youtube_text:
+  summary: South Sudan's road to independence took fifty-six years, from the Torit
+    mutiny of 1955 to the new flag over Juba on 9 July 2011. This is the story of
+    two civil wars, two peace agreements, the hard chapter of 1991, and the vote in
+    which 98.83 percent chose independence. Part 2 of 2. It includes accounts of war
+    and famine.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: One Sudan, ruled as two
+    ACT 1: Torit and the first war
+    ACT 2: Eleven years of peace
+    ACT 3: The second war and 1991
+    ACT 4: Peace, the vote and the flag
+    PAYOFF: The people who paid for it
+    OUTRO: Tell your family's story
+  tags:
+  - South Sudan
+  - South Sudan independence
+  - South Sudan history
+  - Sudan civil war
+  - Torit mutiny 1955
+  - Anyanya
+  - SPLA
+  - John Garang
+  - Lost Boys of Sudan
+  - South Sudan referendum 2011
+  - Addis Ababa Agreement
+  - Juba
+  - African history
+  - African history documentary
+  hashtags:
+  - '#SouthSudan'
+  - '#AfricanHistory'
+  - '#Juba'
+  shorts:
+  - title: 98.83 percent voted for independence
+    description: In January 2011, southern Sudanese stood in line to answer one question.
+      Did you or your family vote? Where were you?
+    hashtags:
+    - '#SouthSudan'
+    - '#Juba'
+    - '#AfricanHistory'
+  - title: 'Torit, 1955: where the long road began'
+    description: Months before Sudan became independent, southern soldiers at Torit
+      refused their orders. Had you heard of Torit?
+    hashtags:
+    - '#SouthSudan'
+    - '#AfricanHistory'
+    - '#Sudan'
+  - title: The Lost Boys of Sudan
+    description: Thousands of children walked hundreds of miles to safety. Many did
+      not survive. If this is your family's story, you are welcome to share it.
+    hashtags:
+    - '#SouthSudan'
+    - '#LostBoysOfSudan'
+    - '#AfricanHistory'
+pinned_comment: 'A note on the numbers: counts of the dead in both wars, and at Bor
+  in 1991, are estimates and vary by source, so we gave ranges or said "about". The
+  war of 1991 was fought between commanders and their forces, not chosen by the Dinka
+  or the Nuer as peoples. Sources are in the description.
+
+
+  If your family walked this road, tell their story here. Please be kind to one another
+  in the replies.'
+thumbnail_credit: AI-generated illustration
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: TWO WARS, ONE VOTE
+  B:
+    file: thumbnails/B.jpg
+    text: 98.83% SAID YES
+  C:
+    file: thumbnails/C.jpg
+    text: 56 YEARS TO FREEDOM

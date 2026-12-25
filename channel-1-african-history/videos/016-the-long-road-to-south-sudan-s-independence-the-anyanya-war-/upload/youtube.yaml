@@ -1,0 +1,80 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: The Long Road to Independence
+  description: |-
+    South Sudan's road to independence took fifty-six years, from the Torit mutiny of 1955 to the new flag over Juba on 9 July 2011. This is the story of two civil wars, two peace agreements, the hard chapter of 1991, and the vote in which 98.83 percent chose independence. Part 2 of 2. It includes accounts of war and famine.
+
+    Chapters
+    0:00 Intro
+    0:38 One Sudan, ruled as two
+    1:39 Torit and the first war
+    2:54 Eleven years of peace
+    3:37 The second war and 1991
+    6:06 Peace, the vote and the flag
+    7:23 The people who paid for it
+    8:06 Tell your family's story
+
+    Sources
+    - https://en.wikipedia.org/wiki/Torit_mutiny
+    - https://en.wikipedia.org/wiki/Juba_Conference_(1947)
+    - https://www.globalsecurity.org/military/world/para/anya-nya.htm
+    - https://www.globalsecurity.org/military/world/para/spla-1.htm
+    - https://en.wikipedia.org/wiki/Bor_massacre
+    - https://sudantribune.com/article/41540
+    - https://www.cfr.org/backgrounders/sudan-john-garangs-death
+    - https://www.aljazeera.com/news/2011/2/7/south-sudan-votes-to-secede
+    - https://peaceaccords.nd.edu/implementation/independence-referendum-2011-2
+
+    Some scenes are AI-generated illustrations, not historical photographs.
+
+    Image and footage credits:
+    Map drawn from Natural Earth data (public domain)
+    Thumbnail: AI-generated illustration
+
+    #SouthSudan #AfricanHistory #Juba
+  tags:
+  - South Sudan
+  - South Sudan independence
+  - South Sudan history
+  - Sudan civil war
+  - Torit mutiny 1955
+  - Anyanya
+  - SPLA
+  - John Garang
+  - Lost Boys of Sudan
+  - South Sudan referendum 2011
+  - Addis Ababa Agreement
+  - Juba
+  - African history
+  - African history documentary
+  thumbnail: A
+  pinned_comment: |-
+    A note on the numbers: counts of the dead in both wars, and at Bor in 1991, are estimates and vary by source, so we gave ranges or said "about". The war of 1991 was fought between commanders and their forces, not chosen by the Dinka or the Nuer as peoples. Sources are in the description.
+
+    If your family walked this road, tell their story here. Please be kind to one another in the replies.
+shorts:
+- file: short_1.mp4
+  title: 98.83 percent voted for independence
+  description: |-
+    In January 2011, southern Sudanese stood in line to answer one question. Did you or your family vote? Where were you?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #SouthSudan #Juba #AfricanHistory
+- file: short_2.mp4
+  title: 'Torit, 1955: where the long road began'
+  description: |-
+    Months before Sudan became independent, southern soldiers at Torit refused their orders. Had you heard of Torit?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #SouthSudan #AfricanHistory #Sudan
+- file: short_3.mp4
+  title: The Lost Boys of Sudan
+  description: |-
+    Thousands of children walked hundreds of miles to safety. Many did not survive. If this is your family's story, you are welcome to share it.
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #SouthSudan #LostBoysOfSudan #AfricanHistory
