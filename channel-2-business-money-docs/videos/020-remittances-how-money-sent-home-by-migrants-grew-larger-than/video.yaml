@@ -60,3 +60,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: $685 BILLION SENT HOME
+youtube_text:
+  summary: 'Every year, migrants send money home to their families, and in 2024 the
+    World Bank estimates it came to about $685 billion for low- and middle-income
+    countries. That is more than foreign direct investment, and by some analyses more
+    than aid and investment combined. This is the story of remittances: why this money
+    matters so much, why it holds up in hard times, why sending money to Sub-Saharan
+    Africa costs the most of any region, the hidden cost in the exchange rate, and
+    four habits that help more of your money reach home.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: What is a remittance?
+    ACT 1: Bigger than aid
+    ACT 2: Why it matters
+    ACT 3: The hidden cost
+    PAYOFF: Not charity, family
+    TAKEAWAY: How to send smarter
+    OUTRO: Outro
+  tags:
+  - remittances
+  - sending money home
+  - money transfer fees
+  - diaspora money
+  - African diaspora
+  - remittances to Africa
+  - cost of sending money to Africa
+  - exchange rate fees
+  - mobile money
+  - World Bank remittances
+  - foreign aid vs remittances
+  - migrant workers
+  - personal finance
+  - money tips
+  - diaspora finance
+  - Quiet Wealth
+  hashtags:
+  - '#Remittances'
+  - '#Diaspora'
+  - '#QuietWealth'
+  shorts:
+  - title: Bigger than foreign aid
+    description: About $685 billion sent home in 2024, by the World Bank's estimate.
+      Do you send money home?
+    hashtags:
+    - '#Remittances'
+    - '#Diaspora'
+    - '#Money'
+  - title: The hidden cost of sending money
+    description: The fee is only half the cost. The other half hides in the exchange
+      rate. Compare what your family actually receives.
+    hashtags:
+    - '#Remittances'
+    - '#MoneyTips'
+    - '#Diaspora'
+  - title: Africa pays the most
+    description: Sending money to Sub-Saharan Africa costs more than to any other
+      region, around 8% in 2024. How much do you pay?
+    hashtags:
+    - '#Remittances'
+    - '#Africa'
+    - '#Diaspora'

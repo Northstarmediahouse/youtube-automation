@@ -64,3 +64,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: IT SANG FOR FREEDOM
+youtube_text:
+  summary: 'On some nights in Zimbabwe, families gather until dawn and play music
+    to call their ancestors home. At the heart of it is the mbira, a small wooden
+    board of metal keys, plucked with the thumbs and often set inside a gourd. This
+    is the story of the Shona mbira dzavadzimu: how it is made and played, the all-night
+    bira ceremony, the two interlocking parts that make the music spin, Thomas Mapfumo
+    carrying mbira patterns onto electric guitar during the liberation war, and UNESCO''s
+    recognition of the mbira in 2020.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: What is an mbira?
+    ACT 1: The bira ceremony
+    ACT 2: Two players, one pattern
+    ACT 3: Chimurenga and the struggle
+    PAYOFF: The mbira today
+    TAKEAWAY: How a tradition survives
+    OUTRO: Outro
+  tags:
+  - mbira
+  - mbira dzavadzimu
+  - Shona music
+  - thumb piano
+  - Zimbabwe history
+  - Zimbabwean culture
+  - bira ceremony
+  - Thomas Mapfumo
+  - chimurenga music
+  - kalimba
+  - African instruments
+  - African music history
+  - Shona people
+  - UNESCO intangible heritage
+  - Southern African history
+  - African history documentary
+  hashtags:
+  - '#Mbira'
+  - '#Zimbabwe'
+  - '#AfricanHistory'
+  shorts:
+  - title: The mbira of the ancestors
+    description: A small board of metal keys, played all night to call the ancestors.
+      Have you ever heard the mbira?
+    hashtags:
+    - '#Mbira'
+    - '#Zimbabwe'
+    - '#AfricanMusic'
+  - title: Two players, one pattern
+    description: Two interlocking parts, kushaura and kutsinhira, make mbira music
+      spin. Could you keep it going until dawn?
+    hashtags:
+    - '#Mbira'
+    - '#AfricanMusic'
+    - '#Zimbabwe'
+  - title: Mbira on electric guitar
+    description: Thomas Mapfumo played mbira patterns on electric guitar during Zimbabwe's
+      liberation war. Some songs were banned from the radio.
+    hashtags:
+    - '#Mbira'
+    - '#Chimurenga'
+    - '#Zimbabwe'

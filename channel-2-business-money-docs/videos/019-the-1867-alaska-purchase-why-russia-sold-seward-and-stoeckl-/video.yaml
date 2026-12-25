@@ -64,3 +64,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE FOLLY MYTH
+youtube_text:
+  summary: 'In 1867, the United States bought Alaska from Russia for $7.2 million,
+    nearly 600,000 square miles at about two cents an acre. This is the story of the
+    deal: why Russia wanted to sell after the Crimean War, Seward and Stoeckl''s treaty
+    signed in the early hours, the ''Seward''s Folly'' jokes and why historians say
+    they are partly a myth, the gold rushes, Prudhoe Bay oil, the Alaska Permanent
+    Fund, and the 1971 settlement with Alaska Native peoples. Plus what the deal teaches
+    about value, headlines and thinking in decades.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Russian America
+    ACT 1: Why Russia sold
+    ACT 2: The midnight treaty
+    ACT 3: Seward's Folly and gold
+    PAYOFF: Oil and the Permanent Fund
+    TAKEAWAY: Think in decades
+    OUTRO: Outro
+  tags:
+  - Alaska Purchase
+  - Seward's Folly
+  - Alaska history
+  - William Seward
+  - Russia sold Alaska
+  - 1867 Alaska
+  - why did Russia sell Alaska
+  - best deals in history
+  - Klondike gold rush
+  - Nome gold rush
+  - Prudhoe Bay oil
+  - Alaska Permanent Fund
+  - wild deals
+  - business documentary
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#AlaskaPurchase'
+  - '#History'
+  - '#QuietWealth'
+  shorts:
+  - title: Two cents an acre
+    description: The US bought Alaska in 1867 for about two cents an acre. Then came
+      gold, and oil. Deal of the century?
+    hashtags:
+    - '#AlaskaPurchase'
+    - '#History'
+    - '#Shorts'
+  - title: Seward's Folly was a myth?
+    description: Did Americans really laugh at the Alaska deal? Historians say the
+      story is partly a myth.
+    hashtags:
+    - '#AlaskaPurchase'
+    - '#History'
+    - '#MythBusting'
+  - title: Signed at four in the morning
+    description: Why wait? As the story goes, Seward wanted the Alaska treaty signed
+      that night. Would you have signed?
+    hashtags:
+    - '#AlaskaPurchase'
+    - '#History'
+    - '#WildDeals'

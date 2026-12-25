@@ -62,3 +62,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE BANKS SAID NO
+youtube_text:
+  summary: 'When Mo Ibrahim set out to build mobile phone networks across Africa,
+    the big telecom companies thought he was wasting his time, and the banks would
+    not lend. Seven years later, Celtel had more than twenty million customers in
+    fourteen countries and sold for $3.4 billion. And Ibrahim says it never paid a
+    single bribe. This is how he did it: from engineer at Cellnet to MSI, building
+    Celtel country by country with prepaid phones and patient investors, and the Ibrahim
+    Prize for African leadership that is often not given at all.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The engineer from Sudan
+    ACT 1: Africa without phones
+    ACT 2: Rule one, no bribes
+    ACT 3: Sold for $3.4 billion
+    PAYOFF: The Ibrahim Prize
+    TAKEAWAY: Lessons for your business
+    OUTRO: Outro
+  tags:
+  - Mo Ibrahim
+  - Celtel
+  - Mo Ibrahim Foundation
+  - Ibrahim Prize
+  - African billionaire
+  - African entrepreneur
+  - mobile phones in Africa
+  - telecom history
+  - no bribes business
+  - corruption in business
+  - Zain
+  - billionaire origin story
+  - business documentary
+  - business lessons
+  - Africa business
+  - Quiet Wealth
+  hashtags:
+  - '#MoIbrahim'
+  - '#AfricaBusiness'
+  - '#QuietWealth'
+  shorts:
+  - title: Not a single dollar
+    description: Mo Ibrahim says his phone company never paid a single bribe, and
+      it still sold for $3.4 billion. Could you keep that rule?
+    hashtags:
+    - '#MoIbrahim'
+    - '#Entrepreneur'
+    - '#AfricaBusiness'
+  - title: The prize no one wins
+    description: $5 million for a great African leader, and in many years no one qualifies.
+      Who would you nominate?
+    hashtags:
+    - '#MoIbrahim'
+    - '#Leadership'
+    - '#Africa'
+  - title: Why the banks said no
+    description: Banks thought Africa was too risky for mobile phones. Mo Ibrahim
+      built the networks anyway. Where do you see a hidden opportunity?
+    hashtags:
+    - '#MoIbrahim'
+    - '#Entrepreneur'
+    - '#BusinessLessons'
