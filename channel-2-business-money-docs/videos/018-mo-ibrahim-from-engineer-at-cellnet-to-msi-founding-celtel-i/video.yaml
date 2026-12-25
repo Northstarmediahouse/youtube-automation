@@ -45,3 +45,20 @@ factcheck:
   incorrect: 0
 words: 1153
 est_minutes: 8.0
+thumbnail_texts:
+- text: NOT A SINGLE BRIBE
+  accent_word: BRIBE
+- text: SOLD FOR $3.4 BILLION
+  accent_word: $3.4
+- text: THE BANKS SAID NO
+  accent_word: 'NO'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: NOT A SINGLE BRIBE
+  B:
+    file: thumbnails/B.jpg
+    text: SOLD FOR $3.4 BILLION
+  C:
+    file: thumbnails/C.jpg
+    text: THE BANKS SAID NO

@@ -42,3 +42,20 @@ factcheck:
   incorrect: 0
 words: 1170
 est_minutes: 8.1
+thumbnail_texts:
+- text: AFRICA'S OWN RICE
+  accent_word: RICE
+- text: IT CROSSED THE OCEAN
+  accent_word: OCEAN
+- text: WHO KNEW HOW TO FARM?
+  accent_word: FARM?
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: AFRICA'S OWN RICE
+  B:
+    file: thumbnails/B.jpg
+    text: IT CROSSED THE OCEAN
+  C:
+    file: thumbnails/C.jpg
+    text: WHO KNEW HOW TO FARM?
