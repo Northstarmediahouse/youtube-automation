@@ -140,8 +140,8 @@ voice_approved_on: '2026-12-24'
 render:
   long:
     file: final.mp4
-    seconds: 583.7
-    captions: 301
+    seconds: 585.6
+    captions: 302
   shorts:
   - file: short_1.mp4
     seconds: 49.0
