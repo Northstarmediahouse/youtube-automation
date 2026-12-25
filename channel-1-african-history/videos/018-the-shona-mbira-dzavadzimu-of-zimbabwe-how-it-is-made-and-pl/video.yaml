@@ -132,3 +132,13 @@ pinned_comment: 'Nobody knows exactly how old the mbira is, so we didn''t give a
 
   Have you heard the mbira played live, or at a bira? Is there an instrument in your
   family''s tradition that carries this kind of meaning?'
+end_screen:
+  launch: african-history 2
+  later: []
+cards:
+- anchor: Instruments with plucked keys like this are found across much of Africa
+  video: african-history 7
+  teaser: The drum that could talk
+- anchor: Players learn these pieces by ear
+  video: african-history 12
+  teaser: History kept by griots

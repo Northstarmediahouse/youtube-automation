@@ -127,3 +127,13 @@ pinned_comment: 'All figures are World Bank estimates. The comparison with aid a
 
   Do you send money home? Which service do you use, and how much do you pay? Share
   your tips below. (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 5
+  later: []
+cards:
+- anchor: Remittances have paid for small shops
+  video: business-money-docs 14
+  teaser: 'Savings circles: susu'
+- anchor: Mobile money, apps and new payment systems
+  video: business-money-docs 18
+  teaser: Building Africa's phones

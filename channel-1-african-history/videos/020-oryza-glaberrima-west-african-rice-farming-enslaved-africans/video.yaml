@@ -127,3 +127,10 @@ pinned_comment: 'How much Carolina''s rice planters relied on African knowledge 
 
   What rice dish does your family make: jollof, red rice, waakye, thieboudienne, or
   something else?'
+end_screen:
+  launch: african-history 4
+  later: []
+cards:
+- anchor: most likely in the inland delta of the Niger River
+  video: african-history 1
+  teaser: Mali's golden king

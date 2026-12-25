@@ -131,3 +131,13 @@ pinned_comment: 'The story of Seward signing the treaty that same night is how i
 
 
   What do you think was the best deal in history? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 3
+  later: []
+cards:
+- anchor: Some accounts say Stoeckl helped things along
+  video: business-money-docs 18
+  teaser: He refused to pay bribes
+- anchor: the value of something is not always clear on the day you buy it
+  video: business-money-docs 12
+  teaser: Buffett's worst deal, he says
