@@ -1,7 +1,7 @@
 # Reel, Sun 27 Dec 2026, 7:30pm: "Watching your wife chase a Master's"
 
 Dad to Moms · PROOF · from `calendar/plan-2026-12-21.md`. Written with `/ig-reel` on 2026-12-22.
-**Not ready to film.** Two things first:
+**On hold.** Chol skipped the 27 December slot, and there's no new date. Before it can run:
 1. **Maria's OK.** It's her story. Show her the script and let her change anything.
 2. **Real moments from Chol** for lines 3–6. Nothing about Maria's journey is invented.
 

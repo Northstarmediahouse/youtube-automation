@@ -49,7 +49,7 @@ Set the dates to 23 Dec to 4 Jan, and copy the numbers exactly.
 |---|---|---|---|---|
 | Wed 23 Dec: Count who's on the floor | | | | |
 | Thu 24 Dec: A Christmas like ours | | | | |
-| Sun 27 Dec: Maria's Master's | | | | |
+| Sun 27 Dec: skipped | - | - | - | - |
 | Mon 28 Dec: Date your wife (carousel) | | | | |
 | Wed 30 Dec: Strong dads say sorry | | | | |
 | Fri 1 Jan: Make time resolutions | | | | |
