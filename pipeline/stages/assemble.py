@@ -91,11 +91,11 @@ def _fit(text: str, size: int, width: int) -> tuple[str, int]:
 
 
 def with_backdrops(shots: list[dict]) -> list[dict]:
-    """Title cards show their words over the nearest still picture (the one before, else the
-    one after), darkened and softened, instead of over a plain dark card."""
+    """Title cards show their words over the nearest picture or footage (the one before, else
+    the one after), darkened and softened, instead of over a plain dark card."""
     def still(s):
         a = s.get("asset") or {}
-        return a.get("file") if a.get("media_type") == "image" else None
+        return a.get("file") if a.get("media_type") in ("image", "video") else None
     out = []
     for i, s in enumerate(shots):
         if s["kind"] == "text" and not (s.get("asset") or {}).get("file"):
@@ -111,6 +111,10 @@ def with_backdrops(shots: list[dict]) -> list[dict]:
     return out
 
 
+def media_type(file: str) -> str:
+    return "video" if Path(file).suffix.lower() in (".mp4", ".mov", ".webm") else "image"
+
+
 def pace(shots: list[dict], total: float) -> list[dict]:
     """Keep the picture moving: long title cards give way to the picture behind them, and long
     stills alternate between the full picture and a closer view. Maps are never cropped.
@@ -123,14 +127,17 @@ def pace(shots: list[dict], total: float) -> list[dict]:
         is_card = s["kind"] == "text" and not asset.get("file")
         if is_card and s.get("backdrop") and s.get("cue", 0) > start + 1:
             out.append({"kind": s.get("backdrop_kind", "ai"), "query": "", "on_screen": "", "start": start,
-                        "asset": {"file": s["backdrop"], "media_type": "image"}, "close": s.get("backdrop_kind") != "map"})
+                        "asset": {"file": s["backdrop"], "media_type": media_type(s["backdrop"])}, "close": s.get("backdrop_kind") != "map"})
             start = s["cue"]
             s = {**s, "start": start}
         if is_card and s.get("backdrop") and card_lines(s)[0] and end - start > CARD_SECONDS + 2:
             out.append(s)
             start += CARD_SECONDS
             s = {"kind": s.get("backdrop_kind", "ai"), "query": "", "on_screen": "", "start": start,
-                 "asset": {"file": s["backdrop"], "media_type": "image"}}
+                 "asset": {"file": s["backdrop"], "media_type": media_type(s["backdrop"])}}
+            if s["asset"]["media_type"] == "video":
+                out.append(s)
+                continue
             close = True                     # the full picture was usually on screen just before the card
         elif asset.get("file") and asset.get("media_type") == "image":
             close = False
@@ -142,6 +149,19 @@ def pace(shots: list[dict], total: float) -> list[dict]:
             out.append({**s, "start": start + k * (end - start) / n,
                         "on_screen": s.get("on_screen", "") if k == 0 else "",
                         "close": s["kind"] != "map" and close != bool(k % 2)})
+    return out
+
+
+def seek_clips(shots: list[dict], spans: list[int], assets: Path) -> list[dict]:
+    """Footage used more than once carries on from where it stopped, instead of starting again."""
+    shown, lengths, out = {}, {}, []
+    for s, n in zip(shots, spans):
+        file = (s.get("asset") or {}).get("file") or s.get("backdrop")
+        if file and media_type(file) == "video" and (assets / file).exists():
+            length = lengths.setdefault(file, audio.duration(assets / file))
+            s = {**s, "seek": round(shown.get(file, 0.0) % max(length, 0.1), 2)}
+            shown[file] = shown.get(file, 0.0) + n / FPS
+        out.append(s)
     return out
 
 
@@ -183,7 +203,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         src_stamp = [st.st_size, int(st.st_mtime)]
     key = hashlib.sha256(json.dumps(["v3", kind, a.get("file"), src_stamp, backdrop, caption,
                                      card_lines(shot) + ("w3",) if kind == "text" else "", "c2" if shot.get("close") else "m1" if low_map else False, n_frames, idx % 4, shot.get("label"), "u1" if upright else "", "t1" if kind == "image" and not sty.vertical and not low_map else "", sty.w, sty.h,
-                                     sty.bg, sty.accent, str(sty.title_font)]).encode()).hexdigest()[:16]
+                                     sty.bg, sty.accent, str(sty.title_font)] + ([shot["seek"]] if shot.get("seek") else [])).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
         return seg
@@ -213,8 +233,9 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
             vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                   f"boxblur=12:2,eq=brightness=-0.30:saturation=0.8,"
                   f"lutyuv=y='if(gt(val,60),60+(val-60)*0.35,val)',setsar=1," + vf)   # pale pictures stay dark enough for gold words
-            audio.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS),
-                       "-i", str(assets / backdrop), "-vf", vf, *enc])
+            source = (["-ss", str(shot.get("seek", 0)), "-stream_loop", "-1"] if media_type(backdrop) == "video"
+                      else ["-loop", "1", "-framerate", str(FPS)])
+            audio.run(["ffmpeg", "-y", "-v", "error", *source, "-i", str(assets / backdrop), "-vf", vf, *enc])
             return part.replace(seg)
         audio.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
                    f"color=c={sty.bg}:s={W}x{H}:r={FPS}", "-vf", vf, *enc])
@@ -230,7 +251,8 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     if kind == "video":
         vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
               f"setsar=1{overlay},format=yuv420p")
-        audio.run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(src), "-vf", vf, *enc])
+        audio.run(["ffmpeg", "-y", "-v", "error", "-ss", str(shot.get("seek", 0)), "-stream_loop", "-1",
+                   "-i", str(src), "-vf", vf, *enc])
         return part.replace(seg)
 
     W2, H2 = W * 2, H * 2          # work at 2x so the slow zoom stays smooth
@@ -263,6 +285,7 @@ def render_track(shots: list[dict], total: float, sty: Style, assets: Path, work
     work.mkdir(parents=True, exist_ok=True)
     shots = pace(with_backdrops(shots), total)
     spans = frame_spans(shots, total)
+    shots = seek_clips(shots, spans, assets)
     workers = max(1, (os.cpu_count() or 2) // 2)
     with ThreadPoolExecutor(workers) as pool:
         segs = list(pool.map(lambda i: render_shot(shots[i], spans[i], i, sty, assets, work),

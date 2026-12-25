@@ -231,3 +231,18 @@ def test_wide_close_ups_keep_the_top_of_the_picture(tmp_path):
                 ff("-i", str(seg), "-vf", f"select=eq(n\\,{frame})", "-frames:v", "1", str(tmp_path / "f.png"))
                 px = Image.open(tmp_path / "f.png").convert("RGB")
                 assert any(r > 150 and b < 90 for r, _, b in (px.getpixel((160, y)) for y in range(30)))
+
+
+def test_cards_sit_over_footage_and_reused_clips_carry_on(tmp_path):
+    ff("-f", "lavfi", "-i", "color=red:s=320x180:r=30:d=10", str(tmp_path / "a.mp4"))
+    clip = {"file": "a.mp4", "media_type": "video"}
+    shots = [{"kind": "stock", "start": 0, "asset": clip},
+             {"kind": "text", "query": "2007", "on_screen": "", "start": 4, "asset": {"file": None}}]
+    paced = asm.pace(asm.with_backdrops(shots), 16)
+    assert [s["start"] for s in paced] == [0, 4, 10] and paced[1]["backdrop"] == "a.mp4"
+    out = asm.seek_clips(paced, asm.frame_spans(paced, 16), tmp_path)
+    assert [s["seek"] for s in out] == [0, 4, 0]      # 10 s in, a 10 s clip is back at its start
+    sty = SimpleNamespace(w=320, h=180, vertical=False, bg="#111111", accent="#FFCC00",
+                          title_font=asm.FONTS / "Inter-Bold.otf")
+    seg = asm.render_shot(out[1], 30, 1, sty, tmp_path, tmp_path)
+    assert abs(audio.duration(seg) - 1) < 0.1
