@@ -61,3 +61,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE ORIGINAL SCHEME
+youtube_text:
+  summary: Fifty percent in forty-five days. In 1920 thousands of people in Boston
+    handed their savings to Charles Ponzi, a man with a story about postal reply coupons.
+    This is how the scheme worked, why the idea sounded real, how new money paid old
+    investors, the reporter and the financial writer who did the arithmetic, the run
+    he paid out, the collapse that took banks with it, and what happened to Ponzi
+    after. Plus the warning signs that still tell you a scheme from an investment
+    today.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A man with a past
+    ACT 1: The coupon idea
+    ACT 2: 50% in 45 days
+    ACT 3: The arithmetic and the collapse
+    PAYOFF: The name that lived on
+    TAKEAWAY: How to spot a scheme
+    OUTRO: Outro
+  tags:
+  - Charles Ponzi
+  - Ponzi scheme
+  - what is a Ponzi scheme
+  - Ponzi scheme explained
+  - history of the Ponzi scheme
+  - international reply coupons
+  - Boston 1920
+  - financial fraud
+  - investment scams
+  - how to spot a scam
+  - Bernie Madoff
+  - scams and bubbles
+  - business documentary
+  - true crime finance
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#PonziScheme'
+  - '#Scams'
+  - '#QuietWealth'
+  shorts:
+  - title: 50% in 45 days
+    description: In 1920 Charles Ponzi promised 50% in 45 days, and thousands of people
+      believed him. Would you have?
+    hashtags:
+    - '#PonziScheme'
+    - '#Scams'
+    - '#Shorts'
+  - title: He just did the arithmetic
+    description: One financial writer looked at Ponzi's numbers and saw they could
+      not work. Here's the simple maths.
+    hashtags:
+    - '#PonziScheme'
+    - '#MoneyTips'
+    - '#Scams'
+  - title: How a Ponzi scheme works
+    description: New money pays old investors, until the new money stops. Here's the
+      whole scheme in under a minute.
+    hashtags:
+    - '#PonziScheme'
+    - '#Investing'
+    - '#Scams'

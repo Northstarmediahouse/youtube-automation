@@ -41,3 +41,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: TWO PEOPLES, ONE ROOT
+youtube_text:
+  summary: 'Two brothers, an old cow and her calf, and a trick in the dark. In one
+    of the oldest stories told in South Sudan, the brothers are the Dinka and the
+    Nuer. This is that story as E. E. Evans-Pritchard recorded it in the 1930s, and
+    what lies inside it: close Western Nilotic languages, a shared life built around
+    cattle and ox songs, the scholars'' debate over where the Nuer began, the 1800s
+    expansion east of the Nile, and the marriages, trade and peacemakers that always
+    crossed the line. Two peoples, one root.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The people of the cattle
+    ACT 1: The story of the stolen calf
+    ACT 2: What language and history say
+    ACT 3: Neighbours, raids and peacemakers
+    PAYOFF: Two sons of one father
+    TAKEAWAY: The story is still alive
+    OUTRO: Coming up next
+  tags:
+  - Dinka and Nuer
+  - Dinka
+  - Nuer
+  - Jieng
+  - Naath
+  - South Sudan history
+  - Dinka Nuer origin story
+  - Nilotic peoples
+  - cattle camp
+  - Evans-Pritchard
+  - White Nile
+  - Sudd
+  - South Sudan culture
+  - East African history
+  - African oral tradition
+  - African history documentary
+  hashtags:
+  - '#SouthSudan'
+  - '#Dinka'
+  - '#AfricanHistory'
+  shorts:
+  - title: The stolen calf
+    description: An old cow, her calf, and two brothers. One of the oldest stories
+      told in South Sudan. How does your family tell it?
+    hashtags:
+    - '#SouthSudan'
+    - '#Dinka'
+    - '#Nuer'
+  - title: Named after an ox
+    description: Among the Dinka and the Nuer, a young man may take his name from
+      his favourite ox and sing songs in its honour. Do you know your cattle name?
+    hashtags:
+    - '#SouthSudan'
+    - '#Dinka'
+    - '#Nuer'
+  - title: What language says about two brothers
+    description: Dinka and Nuer are close Western Nilotic languages, and many basic
+      words are alike. What does that tell us about the past?
+    hashtags:
+    - '#SouthSudan'
+    - '#AfricanHistory'
+    - '#Languages'

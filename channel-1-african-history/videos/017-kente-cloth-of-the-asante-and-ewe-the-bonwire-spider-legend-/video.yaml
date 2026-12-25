@@ -62,3 +62,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: LEARNED FROM A SPIDER?
+youtube_text:
+  summary: 'Kente is woven in narrow strips, a few inches wide, then sewn together
+    into cloth fit for a king. In Bonwire, weavers tell how two men learned the craft
+    by watching a spider spin its web. This is the story of kente: the much older
+    West African tradition of strip weaving, the Asante and Ewe weavers, the narrow
+    strip loom, the patterns once reserved for the Asantehene, names like Adwinasa
+    and Oyokoman, what the colours are said to mean, and how kente went from the royal
+    court to Ghana''s independence and to graduation stoles around the world.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Woven in narrow strips
+    ACT 1: The spider of Bonwire
+    ACT 2: Cloth for the Asantehene
+    ACT 3: Every pattern has a name
+    PAYOFF: From the palace to the world
+    TAKEAWAY: Cloth that speaks
+    OUTRO: Outro
+  tags:
+  - kente
+  - kente cloth
+  - history of kente
+  - Bonwire
+  - Asante
+  - Ashanti
+  - Ewe kente
+  - Asantehene
+  - Ghana history
+  - Ghanaian culture
+  - West African textiles
+  - strip weaving
+  - African fabric
+  - adinkra
+  - African traditions
+  - African history documentary
+  hashtags:
+  - '#Kente'
+  - '#Ghana'
+  - '#AfricanHistory'
+  shorts:
+  - title: Learned from a spider?
+    description: In Bonwire, weavers say two men learned to weave kente by watching
+      a spider spin its web. Had you heard this legend?
+    hashtags:
+    - '#Kente'
+    - '#Ghana'
+    - '#AfricanHistory'
+  - title: Every pattern has a name
+    description: Adwinasa, Oyokoman... every kente pattern has a name, and some were
+      once for the king alone. Which is your favourite?
+    hashtags:
+    - '#Kente'
+    - '#Ghana'
+    - '#AfricanCulture'
+  - title: Woven in narrow strips
+    description: A full kente cloth starts as narrow strips, woven one at a time and
+      sewn together. A large cloth can take weeks.
+    hashtags:
+    - '#Kente'
+    - '#Weaving'
+    - '#Ghana'

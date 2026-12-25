@@ -65,3 +65,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: IT QUIT IN 1993
+youtube_text:
+  summary: Long before Amazon, one American company sold almost everything by mail,
+    including whole houses. Sears started in 1886 with a box of watches, built a catalogue
+    that reached farms across America, sold tens of thousands of kit homes, opened
+    stores, built the Sears Tower, and even co-owned an early online service. Then
+    the catalogue stopped in 1993, just before online shopping took off. This is how
+    Sears rose, what it missed, the Kmart merger, the sale of its best brands, the
+    2018 bankruptcy, and the lessons for anyone building something to last.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A box of watches
+    ACT 1: The catalogue that reached every farm
+    ACT 2: Stores, insurance and a tower
+    ACT 3: Kmart, brands and the long decline
+    PAYOFF: Amazon before Amazon
+    TAKEAWAY: Lessons for your business
+    OUTRO: Outro
+  tags:
+  - Sears
+  - Sears history
+  - Sears bankruptcy
+  - what happened to Sears
+  - Sears catalog
+  - Sears kit homes
+  - Sears Roebuck
+  - Richard Sears
+  - Kmart
+  - Eddie Lampert
+  - retail collapse
+  - business documentary
+  - company collapse
+  - Amazon
+  - business lessons
+  - Quiet Wealth
+  hashtags:
+  - '#Sears'
+  - '#BusinessHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: A house from a catalogue
+    description: Sears once sold whole houses by mail. The parts arrived by train,
+      ready to build. Have you seen a Sears house?
+    hashtags:
+    - '#Sears'
+    - '#BusinessHistory'
+    - '#Shorts'
+  - title: The box of watches
+    description: In 1886 a railway station agent found a way to sell a box of watches.
+      That was the start of Sears.
+    hashtags:
+    - '#Sears'
+    - '#Entrepreneur'
+    - '#BusinessHistory'
+  - title: It stopped the catalogue in 1993
+    description: Sears ended its big catalogue in 1993, just before online shopping
+      took off. What would you have done?
+    hashtags:
+    - '#Sears'
+    - '#Amazon'
+    - '#BusinessHistory'

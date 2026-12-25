@@ -46,3 +46,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: A NATION IS BORN
+youtube_text:
+  summary: 'On 9 January 2011, people across southern Sudan stood in line before dawn
+    to answer one question: stay part of Sudan, or become a nation of their own. To
+    understand that line, we go back fifty-six years, to the Torit mutiny of 1955.
+    This is the long road to South Sudan''s independence: the Anyanya and the Addis
+    Ababa agreement of 1972, eleven years of peace, oil and the war that began in
+    1983, John Garang and the SPLM, the Lost Boys, the hardest chapter in 1991, the
+    2005 peace agreement, the 98.83% vote, and the flag raised in Juba on 9 July 2011.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: One country, two worlds
+    ACT 1: Torit and the first war
+    ACT 2: Peace, oil, and broken promises
+    ACT 3: The second war
+    ACT 4: The vote
+    PAYOFF: A nation is born
+    OUTRO: Outro
+  tags:
+  - South Sudan independence
+  - South Sudan history
+  - South Sudan
+  - 9 July 2011
+  - South Sudan referendum
+  - Sudan civil war
+  - Torit mutiny
+  - Anyanya
+  - Addis Ababa Agreement
+  - John Garang
+  - SPLM
+  - Comprehensive Peace Agreement
+  - Lost Boys of Sudan
+  - Juba
+  - East African history
+  - African history documentary
+  hashtags:
+  - '#SouthSudan'
+  - '#AfricanHistory'
+  - '#Independence'
+  shorts:
+  - title: 98.83 percent
+    description: In January 2011, southern Sudanese voted on their future. 98.83%
+      chose independence. Did your family vote?
+    hashtags:
+    - '#SouthSudan'
+    - '#Independence'
+    - '#AfricanHistory'
+  - title: Torit, 1955
+    description: In August 1955, southern soldiers at Torit mutinied. Many historians
+      mark it as the start of Sudan's first civil war.
+    hashtags:
+    - '#SouthSudan'
+    - '#AfricanHistory'
+    - '#Sudan'
+  - title: The Lost Boys
+    description: Thousands of children walked hundreds of miles to camps in Ethiopia
+      and Kenya. Many now live around the world. Do you know their story?
+    hashtags:
+    - '#SouthSudan'
+    - '#LostBoys'
+    - '#AfricanHistory'
