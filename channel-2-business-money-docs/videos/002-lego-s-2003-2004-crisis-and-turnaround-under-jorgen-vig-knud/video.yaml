@@ -1,5 +1,5 @@
 topic: LEGO's 2003-2004 crisis and turnaround under Jorgen Vig Knudstorp
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: How LEGO Came Back From the Edge of Bankruptcy
 title_options:
@@ -142,3 +142,22 @@ duration_seconds: 573.1
 voice_provider: kokoro
 voice_approved_by: owner
 voice_approved_on: '2026-12-24'
+render:
+  long:
+    file: final.mp4
+    seconds: 594.6
+    captions: 291
+  shorts:
+  - file: short_1.mp4
+    seconds: 47.3
+    captions: 31
+    title: LEGO almost ran out of money
+  - file: short_2.mp4
+    seconds: 46.0
+    captions: 29
+    title: Why every LEGO brick still fits
+  - file: short_3.mp4
+    seconds: 46.5
+    captions: 32
+    title: The piece budget
+  music: 02-warm-optimistic-piano.mp3
