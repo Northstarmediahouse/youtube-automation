@@ -116,3 +116,24 @@ videos:
     angle: "A cloth where every pattern has a name and every name has a meaning"
     hook: "Two young weavers, the story goes, learned their craft by watching a spider spin its web."
     accuracy: "The spider story is legend; Asante and Ewe both have kente traditions and both claim a role in its origins. Pattern dates and name origins vary by source."
+  - date: 2027-02-17
+    pillar: music_and_instruments
+    title: "The Mbira: The Instrument That Calls the Ancestors"
+    topic: "The Shona mbira dzavadzimu of Zimbabwe: how it is made and played, the bira ceremony, chimurenga music, and its UNESCO listing"
+    angle: "A small instrument of metal keys that carries a people's memory and helped carry a liberation struggle"
+    hook: "On some nights in Zimbabwe, families gather until dawn and play music to call their ancestors home."
+    accuracy: "The instrument's age is uncertain (estimates vary); describe the bira respectfully as living religious practice; Mapfumo's band first imitated mbira on guitar."
+  - date: 2027-02-19
+    pillar: folklore_and_myth
+    title: "The Queen of Sheba, Solomon, and the Kings of Ethiopia"
+    topic: "The Kebra Nagast: Makeda, Solomon, Menelik I and the Ark, and how the story legitimised Ethiopia's Solomonic dynasty from 1270 to 1974"
+    angle: "A story that kings ruled by for seven hundred years"
+    hook: "For seven hundred years, the emperors of Ethiopia said they descended from a queen and a king who met three thousand years ago."
+    accuracy: "Kebra Nagast is 14th-century; the descent is tradition, not evidence; Sheba's location (Ethiopia or Yemen) is debated; the Ark claim is faith."
+  - date: 2027-02-22
+    pillar: food_origins
+    title: "African Rice: The Grain That Crossed the Atlantic"
+    topic: "Oryza glaberrima, West African rice farming, enslaved Africans' knowledge in Carolina rice, and the Black Rice debate"
+    angle: "Africa domesticated its own rice, and its farmers' skill helped build a colony's wealth"
+    hook: "Long before Asian rice reached West Africa, farmers there had domesticated a rice of their own."
+    accuracy: "How much planters depended on African expertise is debated (Carney vs critics); keep the claim proportionate."
