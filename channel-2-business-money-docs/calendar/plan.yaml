@@ -130,3 +130,24 @@ videos:
     angle: "The scheme was named after him, but the real lesson is why people believed"
     hook: "In 1920, a man in Boston promised to pay you fifty percent interest in forty-five days. Thousands of people believed him."
     accuracy: "Amounts taken vary widely by source ($7M to $15M); give a range. The coupon idea was real but impossible at scale."
+  - date: 2027-02-16
+    pillar: billionaire_origins
+    title: "He Built Africa's Phone Network and Refused to Pay Bribes"
+    topic: "Mo Ibrahim: from engineer at Cellnet to MSI, founding Celtel in 1998, the 2005 sale for $3.4 billion, the no-bribes rule, and the Ibrahim Prize"
+    angle: "Proof you can build big in hard markets without cutting the corners everyone says you must"
+    hook: "When he started a phone company in Africa, people told him he'd have to pay bribes. He says he never paid a single dollar."
+    accuracy: "The no-bribes claim is Ibrahim's own; attribute it. His personal proceeds from the sale vary by source; avoid a figure."
+  - date: 2027-02-18
+    pillar: wild_deals
+    title: "America Paid 2 Cents an Acre for Alaska"
+    topic: "The 1867 Alaska Purchase: why Russia sold, Seward and Stoeckl's deal for $7.2 million, the 'Seward's Folly' myth, and gold and oil later"
+    angle: "The deal people supposedly laughed at, and why the laughing is partly a myth"
+    hook: "In 1867, the United States bought a piece of land twice the size of Texas for about two cents an acre."
+    accuracy: "How unpopular the deal was is debated; 'Seward's Folly' was a label used by critics, not majority opinion. Klondike gold was in Canada."
+  - date: 2027-02-20
+    pillar: diaspora_money
+    title: "The Money Sent Home Is Bigger Than Foreign Aid"
+    topic: "Remittances: how money sent home by migrants grew larger than aid and investment combined, what it costs to send, and how to send smarter"
+    angle: "The biggest flow of money into poorer countries is ordinary people sending a little at a time"
+    hook: "Every year, migrants send home more money than all the foreign aid in the world, several times over."
+    accuracy: "Use World Bank estimates and give years; costs are averages and vary by corridor."

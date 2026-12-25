@@ -58,7 +58,10 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 12 | Wed Feb 3 | The Lion Prince Who Founded the Mali Empire | folklore and myth | Feb 4, Feb 5, Feb 9 | Wed Jan 27 | Sat Jan 30 | Mon Feb 1 |
 | 13 | Fri Feb 5 | Coffee's African Origin Story: Legend vs Evidence | food origins | Feb 6, Feb 10, Feb 11 | Fri Jan 29 | Mon Feb 1 | Wed Feb 3 |
 | 14 | Mon Feb 8 | Aksum: The African Empire That Minted Its Own Gold | empires and kingdoms | Feb 12, Feb 13, Feb 14 | Mon Feb 1 | Thu Feb 4 | Sat Feb 6 |
-| 15 | Mon Feb 15 | Kente: The Cloth Woven for Kings | traditions | Feb 16, Feb 17, Feb 18 | Mon Feb 8 | Thu Feb 11 | Sat Feb 13 |
+| 15 | Mon Feb 15 | Kente: The Cloth Woven for Kings | traditions | Feb 16, Feb 18, Feb 20 | Mon Feb 8 | Thu Feb 11 | Sat Feb 13 |
+| 16 | Wed Feb 17 | The Mbira: The Instrument That Calls the Ancestors | music and instruments | Feb 18, Feb 21, Feb 23 | Wed Feb 10 | Sat Feb 13 | Mon Feb 15 |
+| 17 | Fri Feb 19 | The Queen of Sheba, Solomon, and the Kings of Ethiopia | folklore and myth | Feb 20, Feb 24, Feb 25 | Fri Feb 12 | Mon Feb 15 | Wed Feb 17 |
+| 18 | Mon Feb 22 | African Rice: The Grain That Crossed the Atlantic | food origins | Feb 26, Feb 27, Feb 28 | Mon Feb 15 | Thu Feb 18 | Sat Feb 20 |
 
 ## Quiet Wealth: videos and deadlines
 
@@ -79,8 +82,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 13 | Thu Feb 4 | How Sara Blakely Turned $5,000 Into Spanx | billionaire origins | Feb 5, Feb 6, Feb 10 | Thu Jan 28 | Sun Jan 31 | Tue Feb 2 |
 | 14 | Sat Feb 6 | Susu: The Savings Circle That Built Immigrant Wealth | diaspora money | Feb 7, Feb 8, Feb 12 | Sat Jan 30 | Tue Feb 2 | Thu Feb 4 |
 | 15 | Tue Feb 9 | Sears Was Amazon Before Amazon. Here's What Happened. | company collapses | Feb 10, Feb 14, Feb 15 | Tue Feb 2 | Fri Feb 5 | Sun Feb 7 |
-| 16 | Thu Feb 11 | Apple Was 90 Days From Running Out of Money | comeback stories | Feb 12, Feb 16, Feb 17 | Thu Feb 4 | Sun Feb 7 | Tue Feb 9 |
-| 17 | Sat Feb 13 | Charles Ponzi: The Man Behind the Name | scams and bubbles | Feb 14, Feb 18, Feb 19 | Sat Feb 6 | Tue Feb 9 | Thu Feb 11 |
+| 16 | Thu Feb 11 | Apple Was 90 Days From Running Out of Money | comeback stories | Feb 12, Feb 13, Feb 17 | Thu Feb 4 | Sun Feb 7 | Tue Feb 9 |
+| 17 | Sat Feb 13 | Charles Ponzi: The Man Behind the Name | scams and bubbles | Feb 14, Feb 15, Feb 19 | Sat Feb 6 | Tue Feb 9 | Thu Feb 11 |
+| 18 | Tue Feb 16 | He Built Africa's Phone Network and Refused to Pay Bribes | billionaire origins | Feb 17, Feb 21, Feb 22 | Tue Feb 9 | Fri Feb 12 | Sun Feb 14 |
+| 19 | Thu Feb 18 | America Paid 2 Cents an Acre for Alaska | wild deals | Feb 19, Feb 23, Feb 24 | Thu Feb 11 | Sun Feb 14 | Tue Feb 16 |
+| 20 | Sat Feb 20 | The Money Sent Home Is Bigger Than Foreign Aid | diaspora money | Feb 21, Feb 25, Feb 26 | Sat Feb 13 | Tue Feb 16 | Thu Feb 18 |
 
 ## How the weeks run
 

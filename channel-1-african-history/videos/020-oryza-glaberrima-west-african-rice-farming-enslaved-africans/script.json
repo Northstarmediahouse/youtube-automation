@@ -1,0 +1,430 @@
+{
+  "title": "African Rice: The Grain That Crossed the Atlantic",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Ask most people where rice comes from, and they will say Asia. They are partly right. But there is a second rice, a different species, that was domesticated not in Asia, but in West Africa. For centuries it fed great cities along the Niger River. And when Africans were carried across the Atlantic in chains, their knowledge of rice went with them.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "rice paddy West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Africa's own rice",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "This is the story of African rice: where it came from, the skill of the farmers who grew it, and a long argument among historians about what that skill built on the other side of the ocean.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Atlantic Ocean between West Africa and the Carolinas",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "African Rice",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Almost all the rice eaten in the world today is Asian rice, Oryza sativa. But West Africa has its own: Oryza glaberrima, African rice. It was domesticated from a wild African grass, most likely in the inland delta of the Niger River, in what is now Mali. Many scientists put its domestication at roughly three thousand years ago, though estimates vary.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "inner Niger Delta Mali",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Oryza glaberrima",
+              "on_screen": "domesticated in West Africa"
+            }
+          ]
+        },
+        {
+          "narration": "African rice is tough. It copes with poor soils, with dry spells, and on some farms with deep water. It competes well against weeds. Its yields are lower than Asian rice, and its grains break more easily when milled. But for a farmer who could not control the weather, it was a reliable friend.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "rice plants in a field Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Hardy, but lower yields",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Rice became a staple across a long stretch of the coast, from Senegal and the Gambia down to Sierra Leone and Liberia. Europeans who traded there came to call it the Rice Coast. When Asian rice arrived, especially after Europeans reached West Africa by sea, many farmers grew both.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "West African coast Senegal to Liberia",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Rice Coast",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Growing rice in West Africa was not one technique. It was many.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "West African rice farmers working in fields, painterly",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the uplands, farmers sowed rice with the rains. In inland valleys, they planted where water gathered. And along the coast, some peoples did something remarkable. In the tidal swamps where rivers meet the sea, they built earth banks to hold back salt water, let the rains wash the soil, and controlled the water with sluices so their rice could grow in fields reclaimed from the mangroves.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "mangrove rice fields Guinea-Bissau",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Rice from the mangrove swamps",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It took deep knowledge of tides, soil, and seasons, built up and passed down over generations. Farmers kept different kinds of seed for different fields, and knew which would survive a dry year and which a wet one. And much of the work, especially the processing, was done by women. Rice was pounded in a wooden mortar with a long pestle, just hard enough to remove the husk without breaking the grain. Then it was tossed in a wide, flat basket so the wind could carry away the chaff.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "woman pounding rice with mortar and pestle Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "winnowing rice with flat basket",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Those tools, the mortar, the pestle and the winnowing basket, would cross the ocean too.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Mortar, pestle, basket",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "In 1670, English colonists founded Carolina, on the coast of North America. Within a few decades, rice had become its most valuable crop, grown in the wetlands along the rivers. The kind grown for export was Asian rice, later famous as Carolina Gold. And the colony's planters grew rich.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "South Carolina rice plantation historical illustration",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Carolina, 1670",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The work was done by enslaved Africans. By the early 1700s, they outnumbered Europeans in the colony. Many were brought from the Rice Coast and from neighbouring regions of West Africa. They cleared swamps, built banks and ditches, and worked the fields in heat and disease. Many died. The wealth of Carolina's planters was built on their labour.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "enslaved people working in rice fields historical illustration",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Built on enslaved labour",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Rice crossed the ocean in another way too. Slave ships trading on the West African coast often bought rice as food for the captives during the crossing. The grain that West African farmers had grown fed the very people being taken from them.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "slave ship historical illustration",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Rice on the Middle Passage",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "On many plantations, the old tools appeared again. Enslaved women pounded rice in wooden mortars and winnowed it in wide coiled baskets. And the craft of those baskets survives. Gullah Geechee artists in the Lowcountry still make sweetgrass baskets that descend from that tradition.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Gullah sweetgrass baskets Charleston",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sweetgrass baskets",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "After slavery ended, the great rice plantations of Carolina declined. Freed people would no longer work the fields on the old terms, storms damaged the banks and fields, and rice growers in other states could farm more cheaply with machines. By the early twentieth century, Carolina's rice empire was gone. But the people, and their knowledge, remained.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "abandoned rice field South Carolina",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The end of Carolina rice",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Here is where historians disagree.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The debate",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For a long time, the story was told as if English planters worked out rice growing on their own. In 1974, the historian Peter Wood challenged that. He argued that the planters had little experience with rice, while many of the Africans they enslaved came from rice-growing societies. Others built on his work. In 2001, the geographer Judith Carney published a book called Black Rice. She argued that West African knowledge was central to how rice farming in Carolina developed, from water control to processing.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Black Rice book Judith Carney",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Peter Wood, 1974 · Judith Carney, 2001",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Other historians push back. They point out that the early records are thin. That the rice grown for export was Asian, not African. That the large tidal plantations came later and used methods developed in many places. And that it is hard to prove planters chose captives for their rice skills. In their view, many hands and many traditions built the system.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Critics: thin records, many influences",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The research has gone on. In 2008, the historian Edda Fields-Black published a study of rice farming on the West African coast itself, tracing how coastal peoples developed their skills over centuries. Much of the new work looks closely at Africa, not just at Carolina, which is where the story begins.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Edda Fields-Black, 2008",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Both sides agree on some things. Enslaved Africans did the work. Many of them came from places where rice was grown. And they brought skills and tools with them. The argument is over how much the planters depended on that knowledge.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "What both sides agree on",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The memory of African rice lives on in food. In the Lowcountry of South Carolina and Georgia, Gullah Geechee cooks still make red rice and hoppin' John, a dish of rice and peas. Across the Atlantic, rice is the heart of jollof, thieboudienne and countless family recipes.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "hoppin john dish",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "jollof rice",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "African rice itself nearly disappeared as farmers switched to higher-yielding Asian rice. But in the 1990s, scientists at the Africa Rice Center crossed the two species to create new varieties, known as NERICA, the New Rice for Africa, combining the toughness of African rice with the yields of Asian rice. One of the scientists who led that work, Monty Jones of Sierra Leone, won the World Food Prize in 2004.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "rice research field",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "NERICA: New Rice for Africa",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "History often remembers who owned the land, and forgets who knew how to farm it. The story of African rice is a reminder that knowledge is a kind of wealth, and that people who were treated as property carried that wealth with them across an ocean. When you eat a plate of rice, you are tasting the work of farmers who learned the land, the water and the seasons over many generations, on both sides of the Atlantic. Their names were rarely written down. Their knowledge was.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "hands holding grains of rice, warm light, painterly",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "What rice dish does your family make? Jollof, red rice, waakye, or something else? Tell us in the comments. This has been Chronicles of MotherLand.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "rice dish West African",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Africa's own rice",
+      "beats": [
+        {
+          "narration": "Most of the world's rice is Asian rice. But West Africa domesticated a rice of its own, a different species called Oryza glaberrima. It came from a wild African grass, most likely in the inland delta of the Niger River, many scientists say about three thousand years ago. It copes with poor soil, dry spells and weeds, though it yields less than Asian rice. Today scientists are crossing the two to make tougher rice for Africa. Had you heard of African rice? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "rice plants in a field Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Oryza glaberrima",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rice from the mangroves",
+      "beats": [
+        {
+          "narration": "Along the coast of West Africa, some farmers grew rice in tidal swamps where rivers meet the sea. They built earth banks to keep out salt water, let the rains wash the soil, and used sluices to control the water. It took deep knowledge of tides, soil and seasons. Europeans called this stretch of coast, from Senegal to Liberia, the Rice Coast. Many of those farming communities still grow rice the old way today. Does your family still farm rice? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "mangrove rice fields Guinea-Bissau",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Rice Coast",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The basket that crossed the ocean",
+      "beats": [
+        {
+          "narration": "In West Africa, rice was pounded in a wooden mortar and tossed in a wide, flat basket so the wind could carry the chaff away. Enslaved Africans in Carolina's rice fields did the same work with the same tools. Today, Gullah Geechee artists in the Lowcountry still make coiled sweetgrass baskets that descend from that tradition. The craft is passed down in families. Have you seen one made? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Gullah sweetgrass baskets Charleston",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sweetgrass baskets",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Oryza glaberrima was domesticated in West Africa, most likely the inner Niger Delta, roughly 3,000 years ago (estimates vary).",
+    "African rice tolerates poor soils, drought and weeds but yields less and its grain breaks more easily.",
+    "Coastal West African farmers grew rice in tidal mangrove swamps using dikes and sluices; the coast was called the Rice Coast.",
+    "Carolina was founded in 1670; rice became its main export; enslaved Africans were a majority by the early 1700s.",
+    "Carolina Gold export rice was Asian rice (O. sativa).",
+    "Slave ships bought rice to feed captives.",
+    "Gullah Geechee sweetgrass baskets descend from rice fanner baskets.",
+    "Peter Wood (1974) and Judith Carney (Black Rice, 2001) argued African knowledge was central; critics cite thin records, Asian rice and many influences.",
+    "Edda Fields-Black published Deep Roots (2008) on coastal West African rice farming.",
+    "Carolina rice planting declined after emancipation and had ended by the early 20th century.",
+    "NERICA was developed in the 1990s at the Africa Rice Center; Monty Jones won the 2004 World Food Prize."
+  ]
+}
