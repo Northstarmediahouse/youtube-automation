@@ -131,3 +131,14 @@ pinned_comment: 'The story of Makeda, Solomon and Menelik comes from the Kebra N
 
   How was the story of the Queen of Sheba told in your family? Do you know her as
   Makeda, or as Bilqis?'
+end_screen:
+  launch: african-history 3
+  later: []
+cards:
+- anchor: the kings who had built the rock churches of Lalibela
+  video: african-history 10
+  teaser: Lalibela's rock churches
+- anchor: the Ethiopian Orthodox Church teaches that the Ark rests in a chapel in
+    Aksum
+  video: african-history 14
+  teaser: Aksum minted its own gold

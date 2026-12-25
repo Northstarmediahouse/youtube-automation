@@ -130,3 +130,13 @@ pinned_comment: '"Not a single dollar" in bribes is Mo Ibrahim''s own account, w
 
   Have you ever had to choose between a shortcut and your own rules? What did you
   do? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 5
+  later: []
+cards:
+- anchor: Back then, a mobile phone was the size of a brick
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead
+- anchor: He had become one of the richest people born in Africa
+  video: business-money-docs 7
+  teaser: How Dangote built his empire
