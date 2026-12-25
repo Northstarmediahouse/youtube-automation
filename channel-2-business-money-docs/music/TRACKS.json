@@ -1,0 +1,7 @@
+{
+  "note": "MP3s are gitignored. Re-download with: curl -sfo <file> <url>. Generated with vidIQ music (instrumental), owned by the account.",
+  "tracks": [
+    {"file": "01-calm-piano-pads.mp3", "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/a7bdacf2-8240-460e-b2b2-e64e81d99b2b/830baf78-a9ab-42c7-a97e-55380b2c8585.mp3", "seconds": 177.8},
+    {"file": "02-warm-optimistic-piano.mp3", "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/a7bdacf2-8240-460e-b2b2-e64e81d99b2b/56b6dec1-ca23-4449-9716-e93f0cb6f498.mp3", "seconds": 164.8}
+  ]
+}
