@@ -1,0 +1,538 @@
+{
+  "title": "Lehman Brothers: From a Cotton Store to the Biggest Bankruptcy in US History",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "On Monday, the fifteenth of September, 2008, a firm that was more than a hundred and fifty years old filed for bankruptcy. It listed about six hundred and thirty-nine billion dollars in assets. It was the biggest bankruptcy in American history.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lehman Brothers headquarters New York September 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "September 15, 2008",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Employees walked out of the building carrying their things in cardboard boxes. Markets around the world went into freefall. The firm was Lehman Brothers. It had survived the Civil War and the Great Depression. This is how it went from a small store in Alabama to the centre of a global crisis, and what its fall teaches about borrowed money.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lehman employees carrying boxes 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Lehman Brothers",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The story starts in 1844, when Henry Lehman, a young immigrant from Bavaria in Germany, opened a small store in Montgomery, Alabama. His brothers Emanuel and Mayer followed him, and by 1850 the business was called Lehman Brothers.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Montgomery Alabama 1850s street",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Montgomery, 1844",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It sold dry goods: cloth, tools and supplies. Many farmers paid in cotton instead of cash, so the brothers began trading cotton itself. And we have to be honest about where that cotton came from. In Alabama at that time, it was grown and picked by enslaved people. Census records show Mayer Lehman owned enslaved people, and in 2003 the firm acknowledged its founders' ties to slavery. Its early fortune was tied to that system.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "cotton bales Alabama river 1850s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Cotton",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "During the Civil War, the firm's fortunes rose and fell with the South. After the war, the brothers moved their centre to New York, and in 1870 they helped found the New York Cotton Exchange.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "New York Cotton Exchange 1870s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "New York Cotton Exchange",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The firm opened an office in New York and moved into commodities, then into finance. Over the next century, Lehman helped raise money for growing companies, from retailers to airlines to film studios. It became one of the big names of Wall Street.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Wall Street New York early 1900s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Wall Street",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the twentieth century, a later generation, led by Robert Lehman, made it a major investment bank. It helped raise money for companies like Sears, Woolworth's and RCA, as well as early airlines.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Robert Lehman portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Robert Lehman",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It went through hard times and changes of owner. In 1984, it was bought by American Express. In 1994, it was spun off again as an independent company, led by a tough, competitive chief executive named Richard Fuld.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Richard Fuld Lehman CEO portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Richard Fuld",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Under Fuld, Lehman grew fast. In the 2000s, it went deep into the American housing market. It bought mortgage lenders, bundled home loans into investments, and held a lot of them itself. As long as house prices kept rising, it made huge profits.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "new suburban houses for sale sign",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Betting on housing",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Lehman was one of Wall Street's biggest packagers of mortgage investments. And in 2007, it reported record profits of more than four billion dollars.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Record profits, 2007",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "stack of hundred dollar bills",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "To buy all of this, Lehman borrowed heavily. Its own money was a thin slice compared with the size of its bets. Firms like this measure that with something called leverage. By 2007, Lehman had roughly thirty dollars of assets for every dollar of its own capital, by many estimates.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Leverage",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "tall tower of coins balanced on a tiny base",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Leverage works both ways. If your assets rise a little, your profits soar. But if they fall just a few percent, your own money can be wiped out.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A small fall, a big loss",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "falling stock chart red screen",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2007, house prices began to fall, and many borrowers stopped paying their mortgages. The investments built on those loans lost value, and Lehman was holding billions of them.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "foreclosure sign on house",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "2007",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Later, a court-appointed examiner found that Lehman had used an accounting move called Repo 105. Near the end of each quarter, it temporarily moved up to about fifty billion dollars of assets off its balance sheet, so its debts looked smaller in its reports. Then it brought them back. The examiner said this made the firm look healthier than it was.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Repo 105",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "accountant sliding papers off a desk into a drawer, dim office",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Even as problems grew, Lehman kept buying. In 2007, it put billions into commercial property, including a giant deal for an apartment company called Archstone, close to the top of the market.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "luxury apartment building exterior",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Archstone",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In March 2008, another investment bank, Bear Stearns, nearly collapsed and was rescued in a deal backed by the government. Everyone asked: who's next? All eyes turned to Lehman.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Bear Stearns building 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Who's next?",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In June 2008, Lehman reported a quarterly loss of almost three billion dollars, its first loss since becoming a public company again. Its shares kept falling all summer.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "First loss",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "red stock ticker board",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Lehman's share price slid. Customers and lenders began pulling away. Fuld looked for a rescuer, talking with banks in Korea, Britain and the United States. But no deal came through.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "stock price falling Lehman 2008 chart",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Searching for a buyer",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Some officials believed markets had had months to prepare for a Lehman failure, and that a rescue would encourage other firms to take reckless risks. Others later argued that letting it fail made the crisis far worse.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Treasury Federal Reserve officials 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Save it or not?",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "On the weekend of September thirteenth and fourteenth, top bankers and government officials met in New York. Bank of America chose to buy Merrill Lynch instead. The British bank Barclays was interested, but a deal fell through. And the government decided not to put its own money in.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Federal Reserve Bank of New York building",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The last weekend",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Staff spent that Sunday preparing for the worst. That night, its board voted to file.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Lehman office lights at night 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sunday night",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So early on Monday morning, Lehman Brothers filed for bankruptcy.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "news headline Lehman files for bankruptcy",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bankrupt",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The shock spread fast. Lenders everywhere stopped trusting each other. Within days, the government had to rescue the giant insurer AIG. Stock markets crashed, and the world fell into its worst downturn since the Great Depression. Millions of people lost jobs and homes.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "traders shocked stock exchange 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A global crisis",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Richard Fuld later told Congress he believed the firm's decisions were prudent, based on what it knew at the time. The examiner said there were possible legal claims against executives over Repo 105, but none of them faced criminal charges.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Richard Fuld congressional hearing 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No criminal charges",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Barclays bought Lehman's main American business within days. But the firm itself was gone. And the bankruptcy took more than a decade to wind down, as lawyers worked out who would get paid back what.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Barclays sign on former Lehman building",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Gone",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's the lesson for your own money. Borrowing makes good times better and bad times much worse. Lehman survived a civil war and a depression, but it couldn't survive its own debt. Know how much of what you own is really yours. And be wary of any plan that only works if prices keep going up. This is not financial advice, just history worth remembering.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Know what's really yours",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person reviewing household budget at table",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "And notice how trust works. Lehman didn't fail only because of its losses on paper. It failed because lenders and customers stopped believing it would be there tomorrow. In finance, confidence is a kind of money too.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Confidence is money",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "handshake close-up business",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "If you want another story of a giant that hid its problems, watch how Enron hid billions in plain sight. Subscribe for more stories about money and the people behind it. And tell me in the comments: did the 2008 crisis affect your family?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Enron headquarters",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "From a cotton store to Wall Street",
+      "beats": [
+        {
+          "narration": "In 1844, a young immigrant named Henry Lehman opened a small store in Montgomery, Alabama. Farmers paid in cotton, cotton picked by enslaved people, and the Lehman brothers began trading it. Over the next century, their firm became a giant of Wall Street. Then in 2008, Lehman Brothers filed the biggest bankruptcy in American history. Did you know where Lehman started? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Montgomery Alabama 1850s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Lehman Brothers",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thirty to one",
+      "beats": [
+        {
+          "narration": "By 2007, Lehman Brothers had roughly thirty dollars of assets for every dollar of its own money, by many estimates. That's leverage. When house prices rose, profits soared. But a fall of just a few percent could wipe out its own capital. And in 2008, that's what happened. Could your finances survive a small fall? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "tower of coins on tiny base",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "30 to 1",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The last weekend",
+      "beats": [
+        {
+          "narration": "In September 2008, bankers and officials spent a weekend trying to save Lehman Brothers. Bank of America bought Merrill Lynch instead. A deal with Barclays fell through. The government refused to put its own money in. Early on Monday morning, Lehman filed for bankruptcy, and markets around the world went into freefall. Should the government have saved it? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Federal Reserve Bank New York",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The last weekend",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Lehman filed for bankruptcy on 15 September 2008, listing about $639B in assets, the largest US bankruptcy.",
+    "Henry Lehman opened a store in Montgomery in 1844; by 1850 the firm was Lehman Brothers; it traded cotton.",
+    "Mayer Lehman owned enslaved people per the 1860 census; Lehman acknowledged founders' slavery ties in 2003.",
+    "Shearson/American Express bought Lehman in 1984; it was spun off in 1994.",
+    "Lehman's leverage was roughly 30 to 1 by 2007.",
+    "Repo 105 moved up to $50B off the balance sheet at quarter-ends, per the examiner.",
+    "Bear Stearns was rescued in March 2008; on the final weekend BofA bought Merrill and a Barclays deal fell through; Barclays later bought the US business; AIG was rescued days later.",
+    "Lehman reported record 2007 profit of about $4.2B and a $2.8B loss in June 2008, its first since its 1994 spin-off.",
+    "Lehman helped found the New York Cotton Exchange in 1870; Robert Lehman led it into investment banking; the 2007 Archstone deal."
+  ]
+}

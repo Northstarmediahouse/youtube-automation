@@ -1,0 +1,49 @@
+topic: 'Lehman Brothers: from an Alabama dry goods store in the 1840s to Wall Street
+  giant, the mortgage bet, Repo 105, the failed rescue talks, and the bankruptcy of
+  15 September 2008'
+status: scripted
+created: '2026-12-25'
+title: 'Lehman Brothers: From a Cotton Store to the Biggest Bankruptcy in US History'
+title_options:
+- 'Lehman Brothers: From a Cotton Store to the Biggest Bankruptcy in US History'
+hook: On a Monday morning in September 2008, a firm that was more than 150 years old
+  filed for the biggest bankruptcy in American history.
+publish_at: '2027-02-23T15:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers
+- https://www.library.hbs.edu/hc/lehman/Exhibition/General-Merchants-to-Commodities-Brokers
+- https://encyclopediaofalabama.org/article/lehman-brothers/
+- https://www.npr.org/2003/12/11/1543861/lehman-brothers-admits-past-ties-to-slavery
+- https://www.library.hbs.edu/hc/lehman/Exhibition/Leadership-Transitions
+- https://knowledge.wharton.upenn.edu/article/lehmans-demise-and-repo-105-no-accounting-for-deception/
+- https://www.sec.gov/Archives/edgar/data/806085/000110465908005476/a08-3530_110k.htm
+- https://www.sec.gov/Archives/edgar/data/0000806085/000110465908039972/a08-15739_14ex99d1.htm
+- https://www.library.hbs.edu/hc/lehman/Exhibition/Lehman-Brothers-Timeline
+ai_imagery_realistic: false
+reviewed_by: null
+angle: The firm survived the Civil War and the Great Depression, and borrowed its
+  way to collapse in under two years
+pillar: company_collapses
+idea:
+  angle: The firm survived the Civil War and the Great Depression, and borrowed its
+    way to collapse in under two years
+  accuracy_notes: Founding is dated 1844 (Henry's store) or 1850 (Lehman Brothers
+    name); say 'in the 1840s'. Leverage figures vary; Repo 105 figure is up to $50B
+    per the examiner.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-24T20:00:00Z'
+- '2027-02-28T15:00:00Z'
+- '2027-03-01T15:00:00Z'
+planned_for: '2027-02-23'
+planned_title: 'Lehman Brothers: From a Cotton Store to the Biggest Bankruptcy in
+  US History'
+launch: false
+factcheck:
+  supported: 8
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1091
+est_minutes: 7.5

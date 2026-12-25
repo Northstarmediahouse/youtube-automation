@@ -1,0 +1,522 @@
+{
+  "title": "Nintendo's Worst Console Led to Its Best One",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In January 2014, the president of Nintendo stood up and announced he was cutting his own pay in half. His company's new console wasn't selling, and he said the responsibility was his.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Satoru Iwata press conference 2014",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Pay cut in half",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That console was the Wii U, one of the worst-selling machines Nintendo ever made. Three years later, Nintendo launched another console that became one of the best-selling consoles of all time. This is the story of how a company turned its worst failure into its biggest comeback, and what any business can learn from it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nintendo Switch console handheld",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "From failure to comeback",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "To understand the fall, you need to know how high Nintendo had been. In 2006, it released the Wii, a console with a motion controller that you waved like a tennis racket. Grandparents played it. Families played it. It sold more than a hundred million units.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "family playing motion controller game living room",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Wii, 2006",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nintendo also sold the DS handheld, one of the best-selling game machines ever made. In the year to March 2009, Nintendo's profits hit record highs, and it was among the most valuable companies in Japan.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nintendo DS handheld",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Record profits",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The man behind that era was Satoru Iwata. He was a programmer who had become company president in 2002. He once described himself this way: \"On my business card, I am a corporate president. In my mind, I am a game developer. But in my heart, I am a gamer.\"",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Satoru Iwata Game Developers Conference 2005",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Satoru Iwata",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "In November 2012, Nintendo released the Wii's successor, the Wii U. Its big idea was a controller with a screen built in, so you could play on the TV and on the controller at the same time.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Wii U gamepad controller with screen",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Wii U, 2012",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "A year later, Sony and Microsoft launched the PlayStation 4 and the Xbox One, with more powerful hardware.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "game consoles on shelf store",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "New rivals",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But the idea was hard to explain. Many shoppers thought the Wii U was just a new controller for the old Wii. Its name didn't help. There weren't enough big games at launch, and many outside game makers stopped making games for it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "What is it?",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "confused shopper in electronics store looking at game boxes",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The pricing hurt too. At first, Nintendo sold the Wii U for less than it cost to make, planning to earn the money back on games. When the games didn't sell, that plan backfired.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Sold at a loss",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "price tag on game console box",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, the world was changing. Smartphones had arrived, and millions of casual players, the same people who had loved the Wii, were now playing free games on their phones.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "person playing game on smartphone on train",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Smartphones",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The numbers were brutal. In January 2014, Nintendo cut its Wii U sales forecast for the year from nine million units to just two point eight million. It was heading for a third straight yearly operating loss, something that had been unthinkable a few years before.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "9 million to 2.8 million",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "red falling chart on screen",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nintendo's shares fell, and some critics called for Iwata to step down.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Tokyo stock exchange board falling",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Pressure",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That's when Iwata cut his pay in half for several months. Other senior executives took cuts too. In Japan, this is a way for leaders to show they take responsibility. And instead of laying off staff, Iwata said, Nintendo would keep its people, because worried employees don't make great games.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Iwata bowing press conference",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Taking responsibility",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nintendo had something many companies don't: a large pile of cash saved from the good years. That bought it time to fix its mistakes without selling itself or borrowing heavily.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Cash from the good years",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Nintendo headquarters Kyoto",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Investors pushed Nintendo to put its famous characters, like Mario, on smartphones. For years, Iwata resisted, worried it would cheapen the brand. But in March 2015, Nintendo announced a partnership with the mobile company DeNA to make smartphone games. At the same event, Iwata mentioned a new console, codenamed NX.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Nintendo DeNA press conference 2015",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Project NX",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Iwata never saw it finished. In July 2015, he died of a bile duct growth, at just fifty-five years old. Fans around the world mourned him. Nintendo had to finish its comeback without the man who had planned it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "fans tribute Satoru Iwata 2015",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Satoru Iwata, 1959 to 2015",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Iwata had also changed how Nintendo spoke to its fans. In online video presentations called Nintendo Direct, he talked straight to players, and many felt they knew him.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Nintendo Direct Iwata presentation",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nintendo Direct",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Tatsumi Kimishima became president, and the team kept going. The lesson of the Wii U shaped the new console. Its idea had to be obvious in a single sentence. So the NX became the Nintendo Switch: a home console you can lift out of its dock and take with you as a handheld.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nintendo Switch sliding out of dock",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Home and handheld",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nintendo also learned from the Wii U's launch. It revealed the Switch with a short video that showed exactly how people would use it: on the sofa, on a plane, at a rooftop party. Anyone who saw it understood the idea in seconds.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "person playing handheld console on airplane",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Understood in seconds",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "On the third of March, 2017, the Switch launched. Alongside it came a new Zelda game, Breath of the Wild, one of the most praised games ever made. Weeks before, Nintendo had stopped making the Wii U. Within its first year, the Switch had already outsold the Wii U's whole lifetime.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Zelda Breath of the Wild landscape gameplay",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "March 3, 2017",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The Switch also brought game makers back. Small independent games found huge audiences on it, and big publishers returned with their own titles.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "indie video game on handheld",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Game makers return",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "By the end, the Wii U had sold about thirteen and a half million units. The Switch went on to sell well over a hundred and fifty million, making it Nintendo's best-selling home console ever, and one of the best-selling consoles in history. Nintendo's profits recovered, and its mobile games and films brought Mario to new audiences.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "13.56 million vs over 150 million",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Nintendo store Tokyo crowd",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nintendo's mobile games arrived too, with Super Mario Run in 2016. And in 2023, The Super Mario Bros. Movie became one of the biggest animated films ever.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Mario movie premiere poster",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mario everywhere",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And look closer at the Switch. The idea of playing on a second screen came from the Wii U's gamepad. The failure wasn't wasted. It was the rough draft.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Wii U gamepad and Switch side by side",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The rough draft",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's what any business can take from this. When something fails, keep the good idea and fix how you explain it. Protect the people who can build the next thing. And when you're the leader, take the blame out loud. Nintendo's worst console taught it how to make its best one.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Keep the idea, fix the message",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "small business team meeting whiteboard",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "And remember: a comeback rarely comes from one big idea. It comes from learning, protecting your strengths, and being honest about what went wrong.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Learn, protect, be honest",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "team celebrating in office",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "If you love comeback stories, watch how LEGO came back from the edge of bankruptcy. Subscribe for more stories about money and the people behind it. And tell me in the comments: did you own a Wii U, a Switch, or both?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "LEGO bricks pile",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "He cut his own pay in half",
+      "beats": [
+        {
+          "narration": "In January 2014, Nintendo's console, the Wii U, was flopping. So the company's president, Satoru Iwata, cut his own pay in half for several months. He said the responsibility was his. Instead of laying off staff, he kept his people, because worried employees don't make great games. Three years later, Nintendo launched the Switch. Would your boss do that? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Satoru Iwata press conference",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Pay cut in half",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The console nobody understood",
+      "beats": [
+        {
+          "narration": "The Wii U came out in 2012 with a controller that had a screen built in. But many shoppers thought it was just a new controller for the old Wii. Its name confused people, and it sold about thirteen and a half million units, one of Nintendo's worst. The lesson? If you can't explain it in one sentence, people won't buy it. Did you own a Wii U? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Wii U gamepad",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Wii U",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The failure was the rough draft",
+      "beats": [
+        {
+          "narration": "The Nintendo Switch launched in 2017 and sold well over a hundred and fifty million units. But its big idea, playing on a screen you hold in your hands, came from the Wii U, the console that flopped. Nintendo kept the good idea and fixed how it explained it. Its worst console became the rough draft for its best one. What failure taught you the most? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nintendo Switch handheld",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The rough draft",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "In January 2014 Iwata halved his pay for five months; other executives took cuts.",
+    "Nintendo cut its Wii U forecast from 9 million to 2.8 million units.",
+    "Nintendo posted operating losses three years running (to FY March 2014).",
+    "Iwata argued layoffs would hurt morale and game quality.",
+    "Iwata's 2005 GDC quote: business card / game developer / gamer.",
+    "NX was announced with DeNA in March 2015; Iwata died 11 July 2015 of a bile duct growth, aged 55.",
+    "Switch launched 3 March 2017; Wii U ended 31 Jan 2017; Switch passed Wii U lifetime within its first year.",
+    "Wii U lifetime 13.56M; Switch over 150M, Nintendo's best-selling home console."
+  ]
+}
