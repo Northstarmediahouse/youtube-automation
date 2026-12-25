@@ -24,6 +24,8 @@ args=['ffmpeg','-v','error','-y']; fc=[]
 for i,s in enumerate(E):
     n=s['n']; d=s['dur']; raw=s['avail']
     sc='scale=1920:1242,crop=1920:1080:0:70' if s['lip'] else 'scale=1920:1098,crop=1920:1080'
+    if n==5:   # Maria's mouth is closed while she speaks, so frame the blueprint and keep her mouth out of shot
+        k='min(on/51,1)'; sc=f"scale=3840:2196,crop=3840:2160,zoompan=z='1/(0.58+0.22*{k})':x='(iw-iw/zoom)/2':y='ih*(0.30-0.18*{k})':d=1:s=1920x1080:fps=24"
     if n in SLN:
         args+=['-i',S+f'slow2/{n:02d}.mkv']
         fc.append(f"[{i}:v]setpts=PTS-STARTPTS,fps=24,tpad=stop_mode=clone:stop_duration=0.2,trim=0:{d},setpts=PTS-STARTPTS,{sc},setsar=1[v{n}]"); continue
@@ -36,15 +38,17 @@ for k,name in enumerate(('wipe','logo')):
     OV[name]=len(E)+k; args+=['-framerate','24','-i',G+name+'/%03d.png']
 fc.append(''.join(f"[v{s['n']}]" for s in E)+f'concat=n={len(E)}:v=1:a=0[cat]')
 def alpha(t0,t1,f=0.35): return f"'if(lt(t,{t0:.3f}),0,if(lt(t,{t0+f:.3f}),(t-{t0:.3f})/{f},if(lt(t,{t1-f:.3f}),1,if(lt(t,{t1:.3f}),({t1:.3f}-t)/{f},0))))'"
-def txt(s,size,y,t0,t1,x='(w-tw)/2',fg='0x1d2b6b',bd='0xffd54a',b=9):
+def txt(s,size,y,t0,t1,x='(w-tw)/2',fg='0x1d2b6b',bd='0xffd54a',b=9,f=0.35):
     return (f"drawtext=fontfile={FONT}:text='{s}':fontsize={size}:fontcolor={fg}:borderw={b}:bordercolor={bd}:"
-            f"shadowx=0:shadowy=6:shadowcolor=black@0.35:x={x}:y={y}:alpha={alpha(t0,t1)}")
+            f"shadowx=0:shadowy=6:shadowcolor=black@0.35:x={x}:y={y}:alpha={alpha(t0,t1,f)}")
 s6=st[6]+0.1; e6=st[6]+du[6]-0.05     # Maria: "A rectangle body, a triangle top, and a circle window."
 dt=[txt('The Cardboard Starship',104,'h*0.12',2.0,6.0),
     txt('RECTANGLE',92,'h*0.08',s6+0.30,e6,x='w*0.20-tw/2',fg='0xffd54a',bd='0x1d2b6b',b=7),
     txt('TRIANGLE',92,'h*0.08',s6+1.70,e6,x='w*0.50-tw/2',fg='0xffd54a',bd='0x1d2b6b',b=7),
     txt('CIRCLE',92,'h*0.08',s6+3.30,e6,x='w*0.80-tw/2',fg='0xffd54a',bd='0x1d2b6b',b=7),
     txt('S.S.  Star  Explorer',62,'292',147.4,150.6,x='1551-tw/2',b=7)]
+COUNT=[st[45]+0.1+o for o in (0.03,1.13,2.23,3.32)]   # "Three... two... one... we have"
+dt+=[txt(k,380,'h*0.03',a,b,fg='0xffd54a',bd='0x1d2b6b',b=16,f=0.08) for k,a,b in zip('321',COUNT,COUNT[1:])]
 WIPE=st[11]-0.4; LOGO=147.0
 for name,t0 in (('wipe',WIPE),('logo',LOGO)): fc.append(f"[{OV[name]}:v]format=rgba,setpts=PTS-STARTPTS+{t0:.3f}/TB[o_{name}]")
 fc.append('[cat]'+','.join(dt)+'[t0]')
@@ -75,7 +79,7 @@ CUES=[q(1,0.5,'cardboard_thump',0.35),['swirl_whoosh',1.7,0.35],['sparkle_twinkl
  q(11,0.6,'cardboard_thump',0.6),
  q(12,0.45,'tape_rrrip',0.5),q(12,1.75,'tape_rrrip',0.5),
  q(13,0.25,'slide_whistle',0.45),
- q(15,0.7,'tape_rrrip',0.5),q(15,1.9,'cardboard_thump',0.3),q(15,2.2,'cardboard_thump',0.3),
+ q(15,0.7,'tape_rrrip',0.5),q(15,1.9,'cardboard_thump',0.3),q(15,2.6,'cardboard_thump',0.3),
  q(16,0.95,'discovery_ding',0.5),
  q(17,0.8,'tail_thump',0.3),q(17,1.6,'tail_thump',0.3),q(17,2.4,'tail_thump',0.3),q(17,3.2,'sparkle_twinkle',0.4),
  q(18,0.3,'swirl_whoosh',0.4),q(18,1.6,'tape_rrrip',0.45),q(18,2.7,'brass_sting',0.35),
