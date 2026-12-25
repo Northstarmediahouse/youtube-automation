@@ -94,6 +94,34 @@ frame. Burn in captions.
 | Will the audience enjoy it? | 4/5 | Dads get a laugh, some respect and an easy question to answer. |
 | Sponsorship-worthy? | 4/5 | Fits family, breakfast and money-tool brands. Nothing is sponsored. |
 
-## Caption
+## Caption (written with `/ig-caption`, 2026-12-24)
 
-Not written yet.
+Ready to paste. Nothing is posted.
+
+```
+Dads, what do your kids brag about? 🤎
+
+I'll bet you $5 it isn't autopay.
+
+Paying the bills is love. Some of you work 2 jobs to do it, get home at 11 p.m., and nobody claps because the lights stayed on.
+
+I'm clapping.
+
+But a little kid can't see a bill. They see who came to the game, who burned the pancakes, and who danced in the kitchen in his work socks.
+
+Most of that is free, and some of it takes 10 minutes.
+
+Not sure what yours would say? Ask at dinner, then tell me in the comments. Embarrassing answers welcome. 😂
+
+#dadlife #fatherhood #workingdad #presentdad
+```
+
+- **Job A:** the Reel carries the hook, so line 1 is the ask, same as the Reel's last line.
+- **Ask:** one (answer in the comments). **Linter:** READY. **Human score:** 74.8, PASS.
+- **Examples, not family facts:** the game, the pancakes and the work socks are illustrations. If a real
+  answer comes in from the kids, put it there instead: "{{what your kids said}}".
+- **Privacy:** no child's age or name in it, on purpose.
+- **Search terms:** "dads", "kids", "paying the bills".
+- **Pinned comment idea:** your own kids' real answer, if they're OK with it. Otherwise: "Embarrassing
+  answers get a reply first."
+- **Reply to every dad who mentions long hours or two jobs.** They're who this is for.
