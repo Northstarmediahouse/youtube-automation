@@ -306,7 +306,8 @@ def final_mix(silent: Path, voice: Path, music: Path | None, ass: Path, total: f
     T = f"{total:.3f}"
     if music:
         inputs += ["-stream_loop", "-1", "-i", str(music)]
-        af = (f"[1:a]apad,atrim=0:{T},asplit=2[vo][sc];"
+        # level the voice first: a quiet narrator (Kokoro is 8 dB under George) would leave the music too loud
+        af = (f"[1:a]apad,atrim=0:{T},loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,asplit=2[vo][sc];"
               f"[2:a]atrim=0:{T},volume={sty.music_volume},afade=t=in:d=2,"
               f"afade=t=out:st={max(total - 3, 0):.3f}:d=3[m];"
               f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=350[md];"
