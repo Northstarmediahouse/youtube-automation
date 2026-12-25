@@ -62,3 +62,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: WHERE IS THE ARK?
+youtube_text:
+  summary: 'A queen travels north with gold and spices to test a famous king. In Ethiopia,
+    the story of the Queen of Sheba does not end with her visit. In the Kebra Nagast,
+    she is Makeda, her son with King Solomon is Menelik, and the Ark of the Covenant
+    comes to Ethiopia. This is that story, told as tradition, and how it shaped a
+    nation: the debate over where Sheba was, the Solomonic dynasty from 1270, Timkat
+    and the tabot, Menelik II and Adwa, and the end of the line with Haile Selassie
+    in 1974.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The queen in the Bible
+    ACT 1: Makeda and Solomon
+    ACT 2: Menelik and the Ark
+    ACT 3: A dynasty built on a story
+    PAYOFF: The end of the line
+    TAKEAWAY: The power of a story
+    OUTRO: Outro
+  tags:
+  - Queen of Sheba
+  - Makeda
+  - Kebra Nagast
+  - King Solomon
+  - Menelik I
+  - Ark of the Covenant
+  - Ark of the Covenant Ethiopia
+  - Solomonic dynasty
+  - Ethiopian history
+  - Haile Selassie
+  - Aksum
+  - Timkat
+  - Bilqis
+  - Ethiopian Orthodox Church
+  - East African history
+  - African history documentary
+  hashtags:
+  - '#QueenOfSheba'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: The cup of water
+    description: In the Kebra Nagast, a cup of water changes the history of Ethiopia's
+      kings. Had you heard this story?
+    hashtags:
+    - '#QueenOfSheba'
+    - '#Ethiopia'
+    - '#AfricanHistory'
+  - title: Where is the Ark?
+    description: The Ethiopian Orthodox Church teaches that the Ark rests in Aksum,
+      seen only by one guardian monk. What do you believe?
+    hashtags:
+    - '#ArkOfTheCovenant'
+    - '#Ethiopia'
+    - '#Aksum'
+  - title: Yemen or Ethiopia?
+    description: Was the Queen of Sheba from Yemen or Ethiopia? Makeda or Bilqis?
+      Which story did you grow up with?
+    hashtags:
+    - '#QueenOfSheba'
+    - '#Ethiopia'
+    - '#Yemen'

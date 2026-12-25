@@ -59,3 +59,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: WHO KNEW HOW TO FARM?
+youtube_text:
+  summary: 'Most of the world''s rice is Asian, but West Africa domesticated a rice
+    of its own. This is the story of African rice, Oryza glaberrima: farmers who grew
+    rice in tidal mangrove swamps along the Rice Coast, the mortar, pestle and winnowing
+    basket, the enslaved Africans whose labour built Carolina''s rice fortunes, Gullah
+    Geechee sweetgrass baskets, and the historians'' debate over how much African
+    knowledge shaped Carolina rice. Plus NERICA, the New Rice for Africa, and the
+    dishes that keep the memory alive.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Africa's own rice
+    ACT 1: Rice from the mangroves
+    ACT 2: Carolina's rice fields
+    ACT 3: The Black Rice debate
+    PAYOFF: Rice today
+    TAKEAWAY: Knowledge is wealth
+    OUTRO: Outro
+  tags:
+  - African rice
+  - Oryza glaberrima
+  - history of rice
+  - Rice Coast
+  - West African farming
+  - Carolina rice
+  - Carolina Gold rice
+  - Gullah Geechee
+  - sweetgrass baskets
+  - Black Rice Judith Carney
+  - African diaspora history
+  - slavery and rice
+  - NERICA
+  - food history
+  - West African history
+  - African history documentary
+  hashtags:
+  - '#AfricanRice'
+  - '#GullahGeechee'
+  - '#AfricanHistory'
+  shorts:
+  - title: Africa's own rice
+    description: West Africa domesticated its own species of rice, Oryza glaberrima.
+      Had you heard of African rice?
+    hashtags:
+    - '#AfricanRice'
+    - '#FoodHistory'
+    - '#AfricanHistory'
+  - title: Rice from the mangroves
+    description: Coastal West African farmers built banks and sluices to grow rice
+      in tidal swamps. Does your family farm rice?
+    hashtags:
+    - '#AfricanRice'
+    - '#WestAfrica'
+    - '#AfricanHistory'
+  - title: The basket that crossed the ocean
+    description: Gullah Geechee sweetgrass baskets descend from the rice baskets of
+      West Africa. Have you seen one made?
+    hashtags:
+    - '#GullahGeechee'
+    - '#Sweetgrass'
+    - '#AfricanHistory'
