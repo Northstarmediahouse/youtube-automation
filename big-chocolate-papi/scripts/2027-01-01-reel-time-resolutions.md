@@ -1,8 +1,9 @@
 # Reel, Fri 1 Jan 2027, 7:30pm: "Make time resolutions"
 
 Dad to Dads · STORY · from `calendar/plan-2026-12-28.md`. Written with `/ig-reel` on 2026-12-22.
-**Ready for Chol's review.** Every goal in it is Chol's own, from his Freedom List
-(`docs/2027_AWAKEN_YEAR.md`). Needs his OK to share them publicly. Nothing is posted.
+**Goals approved. Ready to film.** Every goal in it is Chol's own, from his Freedom List
+(`docs/2027_AWAKEN_YEAR.md`). He OK'd sharing all four publicly on
+2026-12-25. Nothing is posted.
 
 **Position (voice file #1):** paying the bills is only part of providing; your time counts too.
 
@@ -75,7 +76,7 @@ On-screen text: keep cards inside the safe area (nothing in the top 230 px or bo
 
 ## Caption (written with `/ig-caption`, 2026-12-22)
 
-Paste this as it is, once you've OK'd sharing the four goals. Nothing is posted.
+Ready to paste: Chol OK'd sharing the four goals. Nothing is posted.
 
 ```
 Comment PAPI with one goal for 2027 that isn't about money. 🤎
