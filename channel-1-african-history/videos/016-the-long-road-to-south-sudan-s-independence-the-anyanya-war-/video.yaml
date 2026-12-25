@@ -115,3 +115,16 @@ pinned_comment: 'The numbers from these wars are estimates. For the 1991 Bor mas
 
   Did your family walk this road, or vote in 2011? Share their story below. The memories
   of our elders are history too.'
+end_screen:
+  launch: african-history 3
+  later: []
+cards:
+- anchor: Sudan was ruled by Britain and Egypt together
+  video: african-history 8
+  teaser: Resisting British rule, 1900
+- anchor: In our last episode, we saw how those colonial lines
+  video: african-history 15
+  teaser: The Dinka and Nuer story
+- anchor: In 1972, talks in Addis Ababa
+  video: african-history 10
+  teaser: Ethiopia's rock-cut churches

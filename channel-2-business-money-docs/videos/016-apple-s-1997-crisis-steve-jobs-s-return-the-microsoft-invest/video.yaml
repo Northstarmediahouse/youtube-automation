@@ -136,3 +136,13 @@ pinned_comment: 'The "90 days" figure is Steve Jobs''s own later description of 
 
   If you had to cut your work or your spending down to just four things, what would
   make the grid? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 2
+  later: []
+cards:
+- anchor: Computers running Microsoft's Windows had taken over
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead
+- anchor: Microsoft would invest one hundred and fifty million dollars
+  video: business-money-docs 3
+  teaser: Netflix offered to sell out

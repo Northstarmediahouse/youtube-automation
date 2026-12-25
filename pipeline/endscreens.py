@@ -140,21 +140,22 @@ def write_doc(channels: list[str]) -> Path:
             if not (m.get("end_screen") or m.get("cards")):
                 continue
             title, pub = m.get("title") or d.name, str(m.get("publish_at") or "")[:10]
-            per_video += [f"### {title} (goes live {pub})", ""]
+            per_video += [f"### {title} (goes live {pub})" if pub else f"### {title} (no publish date yet: not on the to-do list)", ""]
+            add = todo.append if pub else (lambda item: None)   # an undated video can't be scheduled yet
             es = m.get("end_screen")
             if es:
                 t = resolve(es["launch"])
                 day = max(pub, t["publish_at"])
-                todo.append((day, f"**{title}**: add the end screen, video element **{t['title']}**"))
+                add((day, f"**{title}**: add the end screen, video element **{t['title']}**"))
                 per_video.append(f"- {day}: end screen → **{t['title']}**")
                 for later in es.get("later") or []:
                     lt = resolve(later["video"])
-                    todo.append((later["from"], f"**{title}**: change the end screen video to **{lt['title']}**"))
+                    add((later["from"], f"**{title}**: change the end screen video to **{lt['title']}**"))
                     per_video.append(f"- {later['from']}: end screen → **{lt['title']}** ({later.get('why', '')})")
             for r in card_rows(d, m):
                 when = stamp(r["time"]) if r["time"] is not None else "?"
                 day = max(pub, r["live"])
-                todo.append((day, f"**{title}**: card at about {when} → **{r['target']['title']}**, "
+                add((day, f"**{title}**: card at about {when} → **{r['target']['title']}**, "
                                   f"teaser \"{r['teaser']}\""))
                 per_video.append(f"- {day}: card at about {when} (\"{r['anchor']}\") → "
                                  f"**{r['target']['title']}**, teaser \"{r['teaser']}\"")
