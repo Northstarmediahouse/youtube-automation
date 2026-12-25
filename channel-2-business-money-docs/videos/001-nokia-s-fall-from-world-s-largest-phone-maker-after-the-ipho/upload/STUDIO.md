@@ -75,7 +75,7 @@ Thumbnail: "Nokia 3310 blue" by Michael Brandtner, Public domain, via Wikimedia 
 #Nokia #BusinessHistory #QuietWealth
 ```
 
-4. Thumbnail: upload `thumbnails/A.jpg`. Then use **Test & compare** and add the other two versions from `thumbnails/`.
+4. Thumbnail: upload `thumbnails/B.jpg` (approved Dec 25). Optional later: **Test & compare** with A and C from `thumbnails/`.
 5. Audience: **No, it's not made for kids**.
 6. Show more → Altered or synthetic content: **Yes** (realistic AI imagery is used)
 7. Show more → Tags: `Nokia, Nokia downfall, why Nokia failed, what happened to Nokia, Nokia vs iPhone, Nokia Microsoft deal, burning platform memo, Symbian, business documentary, business failure case study, smartphone history, tech history, Stephen Elop, corporate failure`
@@ -98,7 +98,7 @@ Add in Studio → the video → Editor (YouTube's API cannot set these).
 - **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
   Video element: **How LEGO Came Back From the Edge of Bankruptcy**. Add on 2027-01-10, once both videos are public.
   On 2027-01-19: change it to **Kodak Invented the Digital Camera. Then It Killed Them.** (Kodak is the closest story: saw the future, lost anyway).
-- **Card at 8:02** (from the captions, when the narrator says "Its success made the old way feel safe"): video **The $50 Million Deal Blockbuster Laughed Off**, teaser "Blockbuster's version of this". Add on 2027-01-12, once both videos are public.
+- **Card at 8:02** (from the captions, when the narrator says "Its success made the old way feel safe"): video **Blockbuster Could Have Bought Netflix for $50 Million**, teaser "Blockbuster's version of this". Add on 2027-01-12, once both videos are public.
 - **Card at 9:14** (from the captions, when the narrator says "What made you successful is not guaranteed to keep you successful"): video **Kodak Invented the Digital Camera. Then It Killed Them.**, teaser "Kodak made the same mistake". Add on 2027-01-19, once both videos are public.
 
 ## Short 1: `render/short_1.mp4`

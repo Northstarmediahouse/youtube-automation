@@ -43,7 +43,7 @@ For each video, read `script.md` and `factcheck.md`. Disputed claims are already
 - [ ] How a Spider Became Africa's Greatest Trickster (2 disputed claims): `python -m pipeline approve african-history 5 "Your Name"`
 - [ ] How Nokia Lost the Phone Market It Owned (1 disputed claim): `python -m pipeline approve business-money-docs 1 "Your Name"`
 - [ ] How LEGO Came Back From the Edge of Bankruptcy (1 disputed claim): `python -m pipeline approve business-money-docs 2 "Your Name"`
-- [ ] The $50 Million Deal Blockbuster Laughed Off (3 disputed claims): `python -m pipeline approve business-money-docs 3 "Your Name"`
+- [ ] Blockbuster Could Have Bought Netflix for $50 Million (3 disputed claims): `python -m pipeline approve business-money-docs 3 "Your Name"`
 - [ ] Isaac Newton and the Bubble He Couldn't Calculate (4 disputed claims): `python -m pipeline approve business-money-docs 4 "Your Name"`
 - [ ] How a Text Message Became Kenya's Bank (3 disputed claims): `python -m pipeline approve business-money-docs 5 "Your Name"`
 
@@ -134,7 +134,7 @@ Community posts are scheduled ahead; check they went out:
 
 Goes out on its own (already scheduled):
 
-- 15:00 Quiet Wealth video goes live: **The $50 Million Deal Blockbuster Laughed Off**
+- 15:00 Quiet Wealth video goes live: **Blockbuster Could Have Bought Netflix for $50 Million**
 - 17:00 Chronicles Short: *Mansa Musa refused to bow*
 - 20:00 Quiet Wealth Short: *Why every LEGO brick still fits*
 - 22:00 Chronicles Short: *A stone city with no mortar*
@@ -149,11 +149,11 @@ Deadlines for the next videos:
 
 By hand:
 
-- [ ] First hour after 15:00: reply to comments on **The $50 Million Deal Blockbuster Laughed Off**
-- [ ] Right after 15:00: post and pin the comment on **The $50 Million Deal Blockbuster Laughed Off** (`upload/STUDIO.md`, step 11)
-- [ ] **How Nokia Lost the Phone Market It Owned**: card at about 8:10 → **The $50 Million Deal Blockbuster Laughed Off**, teaser "Blockbuster's version of this"
-- [ ] **The $50 Million Deal Blockbuster Laughed Off**: add the end screen, video element **How Nokia Lost the Phone Market It Owned**
-- [ ] **The $50 Million Deal Blockbuster Laughed Off**: card at about 8:19 → **How Nokia Lost the Phone Market It Owned**, teaser "Nokia fell the same way"
+- [ ] First hour after 15:00: reply to comments on **Blockbuster Could Have Bought Netflix for $50 Million**
+- [ ] Right after 15:00: post and pin the comment on **Blockbuster Could Have Bought Netflix for $50 Million** (`upload/STUDIO.md`, step 11)
+- [ ] **How Nokia Lost the Phone Market It Owned**: card at about 8:10 → **Blockbuster Could Have Bought Netflix for $50 Million**, teaser "Blockbuster's version of this"
+- [ ] **Blockbuster Could Have Bought Netflix for $50 Million**: add the end screen, video element **How Nokia Lost the Phone Market It Owned**
+- [ ] **Blockbuster Could Have Bought Netflix for $50 Million**: card at about 8:19 → **How Nokia Lost the Phone Market It Owned**, teaser "Nokia fell the same way"
 
 ### Wed Jan 13
 
@@ -200,9 +200,9 @@ By hand:
 
 - [ ] First hour after 15:00: reply to comments on **Isaac Newton and the Bubble He Couldn't Calculate**
 - [ ] Right after 15:00: post and pin the comment on **Isaac Newton and the Bubble He Couldn't Calculate** (`upload/STUDIO.md`, step 11)
-- [ ] **Isaac Newton and the Bubble He Couldn't Calculate**: add the end screen, video element **The $50 Million Deal Blockbuster Laughed Off**
-- [ ] **Isaac Newton and the Bubble He Couldn't Calculate**: card at about 9:21 → **The $50 Million Deal Blockbuster Laughed Off**, teaser "Netflix in the dot-com crash"
-- [ ] **The $50 Million Deal Blockbuster Laughed Off**: card at about 3:20 → **Isaac Newton and the Bubble He Couldn't Calculate**, teaser "How bubbles burst"
+- [ ] **Isaac Newton and the Bubble He Couldn't Calculate**: add the end screen, video element **Blockbuster Could Have Bought Netflix for $50 Million**
+- [ ] **Isaac Newton and the Bubble He Couldn't Calculate**: card at about 9:21 → **Blockbuster Could Have Bought Netflix for $50 Million**, teaser "Netflix in the dot-com crash"
+- [ ] **Blockbuster Could Have Bought Netflix for $50 Million**: card at about 3:20 → **Isaac Newton and the Bubble He Couldn't Calculate**, teaser "How bubbles burst"
 
 ### Fri Jan 15
 

@@ -1,4 +1,4 @@
-# The $50 Million Deal Blockbuster Laughed Off
+# Blockbuster Could Have Bought Netflix for $50 Million
 
 Draft for review. Chapter times are estimates from the script's word count; the upload step uses the real times from the render. Video credits (Pexels, Wikimedia) are added under the sources once the visuals are made. To change anything, edit `youtube_text` in video.yaml.
 

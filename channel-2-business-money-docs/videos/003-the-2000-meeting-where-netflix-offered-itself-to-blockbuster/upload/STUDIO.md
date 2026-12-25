@@ -8,7 +8,7 @@ Channel: Quiet Wealth (@QuietWealthNSMH). Check the channel switcher first.
 2. Title:
 
 ```
-The $50 Million Deal Blockbuster Laughed Off
+Blockbuster Could Have Bought Netflix for $50 Million
 ```
 
 3. Description:

@@ -128,11 +128,11 @@ Full story: {FULL_VIDEO}
 | 01/12 20:00 | Why every LEGO brick still fits | How LEGO Came Back From the Edge of Bankruptcy |
 | 01/13 15:00 | The burning platform memo | How Nokia Lost the Phone Market It Owned |
 | 01/13 20:00 | The LEGO piece budget | How LEGO Came Back From the Edge of Bankruptcy |
-| 01/14 20:00 | Blockbuster could have bought Netflix | The $50 Million Deal Blockbuster Laughed Off |
+| 01/14 20:00 | Blockbuster could have bought Netflix | Blockbuster Could Have Bought Netflix for $50 Million |
 | 01/15 15:00 | Nokia saw the future first | How Nokia Lost the Phone Market It Owned |
 | 01/15 20:00 | Isaac Newton lost a fortune on stocks | Isaac Newton and the Bubble He Couldn't Calculate |
 | 01/16 20:00 | The quote Newton probably never said | Isaac Newton and the Bubble He Couldn't Calculate |
-| 01/17 15:00 | The late fee trap | The $50 Million Deal Blockbuster Laughed Off |
+| 01/17 15:00 | The late fee trap | Blockbuster Could Have Bought Netflix for $50 Million |
 | 01/17 20:00 | Kenya's bank is a text message | How a Text Message Became Kenya's Bank |
 
 ### 01/11 15:00: Nokia used to make rubber boots

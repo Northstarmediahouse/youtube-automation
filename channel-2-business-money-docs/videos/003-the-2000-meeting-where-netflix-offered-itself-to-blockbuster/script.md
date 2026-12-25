@@ -1,4 +1,4 @@
-# The $50 Million Deal Blockbuster Laughed Off
+# Blockbuster Could Have Bought Netflix for $50 Million
 
 <!-- Topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened next | about 1449 words, about 10.0 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
@@ -82,9 +82,9 @@ There's also a quieter reason big companies say no to deals like this. Buying Ne
 
 > VISUAL: stock | store manager counting cash register
 
-If you're enjoying this story, subscribe to Quiet Wealth. We tell one of these every week, calmly, with the numbers checked.
+If you're enjoying this story, subscribe to Quiet Wealth. We tell one of these every Tuesday, Thursday and Saturday, calmly, with the numbers checked.
 
-> VISUAL: text | Subscribe for weekly money stories
+> VISUAL: text | Subscribe for Tuesday, Thursday, Saturday
 
 Here's what Blockbuster missed. Netflix wasn't just selling convenience. It was building a different kind of business. It had no stores to pay for. It learned what each customer liked and recommended films they'd never heard of, which spread demand away from expensive new releases. And it didn't need late fees, because the subscription itself was the business.
 
