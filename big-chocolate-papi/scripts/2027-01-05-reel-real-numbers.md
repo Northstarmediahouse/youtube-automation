@@ -51,7 +51,7 @@ Set the dates to 23 Dec to 4 Jan, and copy the numbers exactly.
 | Thu 24 Dec: A Christmas like ours | | | | |
 | Sun 27 Dec: skipped | - | - | - | - |
 | Mon 28 Dec: Date your wife (carousel) | | | | |
-| Wed 30 Dec: Strong dads say sorry | | | | |
+| Wed 30 Dec: skipped | - | - | - | - |
 | Fri 1 Jan: Make time resolutions | | | | |
 | Sun 3 Jan: South Sudan | | | | |
 | **Total** | | | | |
