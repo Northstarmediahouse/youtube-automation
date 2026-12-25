@@ -2,7 +2,8 @@
 
 A Word from Papi · TEACH · from `calendar/plan-2026-12-21.md` (moved from Wed 23).
 Written with `/ig-carousel` on 2026-12-22. **Slides built 2026-12-23** with Chol's
-real answer on slide 5. Chol and Maria look them over before posting. Nothing is posted.
+real answer on slide 5. **Maria approved the slides (Chol, 2026-12-25). Ready to post.**
+Nothing is posted.
 
 **Position:** having kids doesn't mean you stop dating your spouse.
 
@@ -69,6 +70,6 @@ Save this, then pick your time. 🤎
 | Question | Score now | Why |
 |---|---|---|
 | The best content I could make? | 5/5 | Clear and practical, and slide 5 is now something real that people will want to copy. |
-| Will Chol be happy with it? | 4/5 | Built on his own answer. Still needs his look, and Maria's. |
+| Will Chol be happy with it? | 4/5 | Built on his own answer. Maria approved the slides. |
 | Will the audience enjoy it? | 4/5 | Save-worthy list; couples send it to each other. |
 | Sponsorship-worthy? | 5/5 | Natural fit for restaurants, babysitting apps, experiences. Nothing paid in it yet. |
