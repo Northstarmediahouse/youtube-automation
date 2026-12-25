@@ -1,7 +1,8 @@
 # Reel, Wed 30 Dec 2026, 8:30pm: "Strong dads say sorry"
 
 Dad to Dads · OPINION · from `calendar/plan-2026-12-28.md`. Written with `/ig-reel` on 2026-12-22.
-**Not ready to film until Chol fills in the real moment (lines 2–5).** Nothing about the
+**On hold.** Chol skipped the 30 December slot, and there's no new date. It can run once Chol fills in
+the real moment (lines 2–5). Nothing about the
 apology is invented. Nothing is posted.
 
 **Position (voice file #3):** a father can be strong and still be affectionate, admit he was wrong,
