@@ -1,6 +1,6 @@
 topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened
   next
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: The $50 Million Deal Blockbuster Laughed Off
 title_options:
@@ -137,3 +137,22 @@ duration_seconds: 562.2
 voice_provider: kokoro
 voice_approved_by: owner
 voice_approved_on: '2026-12-24'
+render:
+  long:
+    file: final.mp4
+    seconds: 583.7
+    captions: 301
+  shorts:
+  - file: short_1.mp4
+    seconds: 49.0
+    captions: 35
+    title: Blockbuster could have bought Netflix
+  - file: short_2.mp4
+    seconds: 45.1
+    captions: 34
+    title: The late fee trap
+  - file: short_3.mp4
+    seconds: 46.5
+    captions: 29
+    title: Blockbuster almost won
+  music: 01-calm-piano-pads.mp3
