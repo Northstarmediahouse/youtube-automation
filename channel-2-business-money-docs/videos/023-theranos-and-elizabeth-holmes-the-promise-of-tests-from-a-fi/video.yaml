@@ -1,0 +1,41 @@
+topic: 'Theranos and Elizabeth Holmes: the promise of tests from a finger-prick, the
+  Edison device, the 2015 Wall Street Journal investigation, and the 2022 fraud conviction'
+status: scripted
+created: '2026-12-25'
+title: 'Theranos: The $9 Billion Blood Test That Didn''t Work'
+title_options:
+- 'Theranos: The $9 Billion Blood Test That Didn''t Work'
+hook: She said one drop of blood from your finger could run hundreds of tests. Investors
+  valued her company at about nine billion dollars.
+publish_at: '2027-02-27T15:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Elizabeth_Holmes
+- https://en.wikipedia.org/wiki/Theranos
+- https://fortune.com/2016/05/19/theranos-void-edison-results/
+- https://time.com/4341219/theranos-invalidated-blood-test-results/
+- https://www.nbcnews.com/business/business-news/elizabeth-holmes-sentenced-theranos-trial-rcna57344
+ai_imagery_realistic: false
+reviewed_by: null
+angle: How a story beat the science, and the warning signs investors missed
+pillar: scams_and_bubbles
+idea:
+  angle: How a story beat the science, and the warning signs investors missed
+  accuracy_notes: Peak valuation is given as $9B or $10B by different sources; she
+    was convicted of defrauding investors and acquitted on patient counts; sentence
+    11 years 3 months.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-28T20:00:00Z'
+- '2027-03-04T15:00:00Z'
+- '2027-03-05T15:00:00Z'
+planned_for: '2027-02-27'
+planned_title: 'Theranos: The $9 Billion Blood Test That Didn''t Work'
+launch: false
+factcheck:
+  supported: 6
+  contested: 1
+  unsupported: 1
+  incorrect: 0
+words: 999
+est_minutes: 6.9

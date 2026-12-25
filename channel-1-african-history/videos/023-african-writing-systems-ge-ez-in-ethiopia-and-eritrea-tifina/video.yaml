@@ -1,0 +1,45 @@
+topic: 'African writing systems: Ge''ez in Ethiopia and Eritrea, Tifinagh of the Amazigh
+  and Tuareg, Nsibidi of southeastern Nigeria, the Vai script of Liberia, and Adlam,
+  created by two teenage brothers'
+status: scripted
+created: '2026-12-25'
+title: Africa's Own Alphabets
+title_options:
+- Africa's Own Alphabets
+hook: Around 1989, two teenage brothers in Guinea sat down to invent an alphabet for
+  their mother tongue.
+publish_at: '2027-03-01T17:00:00Z'
+youtube_id: null
+sources:
+- https://www.unicode.org/versions/Unicode9.0.0
+- https://www.unicode.org/versions/latest/core-spec/chapter-19
+- https://en.wikipedia.org/wiki/Ge%CA%BDez_script
+- https://en.wikipedia.org/wiki/Tifinagh
+- https://en.wikipedia.org/wiki/Vai_syllabary
+- https://en.wikipedia.org/wiki/Meroitic_script
+- https://www.historyofinformation.com/detail.php?id=2614
+- https://en.wikipedia.org/wiki/N%27Ko_script
+- https://en.wikipedia.org/wiki/Bamum_script
+ai_imagery_realistic: false
+reviewed_by: null
+angle: The myth that Africa had no writing, answered script by script
+pillar: traditions
+idea:
+  angle: The myth that Africa had no writing, answered script by script
+  accuracy_notes: Nsibidi's age is debated; Ge'ez dates vary by source; Vai is usually
+    dated to the 1830s; Adlam is usually dated to 1989 (some say 1990).
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-05T17:00:00Z'
+- '2027-03-06T17:00:00Z'
+- '2027-03-07T17:00:00Z'
+planned_for: '2027-03-01'
+planned_title: Africa's Own Alphabets
+launch: false
+factcheck:
+  supported: 6
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1062
+est_minutes: 7.3
