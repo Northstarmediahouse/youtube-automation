@@ -133,3 +133,13 @@ pinned_comment: 'Why Sears fell is still argued over. Critics say it was starved
 
   Did your family ever order from the Sears catalogue, or live in a Sears kit house?
   (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 3
+  later: []
+cards:
+- anchor: In the late 1980s, it co-owned an early online service
+  video: business-money-docs 6
+  teaser: Kodak saw the future too
+- anchor: When Sears and Kmart merged
+  video: business-money-docs 10
+  teaser: What debt did to Toys R Us

@@ -110,3 +110,13 @@ pinned_comment: 'The story of the two brothers is oral tradition, and families t
 
   How does your family tell the story of the calf? Do you have a cattle name, or an
   ox song you remember?'
+end_screen:
+  launch: african-history 5
+  later: []
+cards:
+- anchor: Their homeland is a vast country of grassland
+  video: african-history 6
+  teaser: Kush, a kingdom on the Nile
+- anchor: It is oral tradition, and it is told in more than one way
+  video: african-history 12
+  teaser: History kept by griots

@@ -131,3 +131,13 @@ pinned_comment: 'The Bonwire spider story is a legend, and kente grew out of muc
 
   Does your family keep a kente cloth, or another special cloth, for big occasions?
   What is it called where you are from?'
+end_screen:
+  launch: african-history 5
+  later: []
+cards:
+- anchor: European traders brought silk cloth to the West African coast
+  video: african-history 11
+  teaser: Benin's bronze and brass art
+- anchor: The Asantehene, the Asante king, was the great patron
+  video: african-history 8
+  teaser: The war for the Golden Stool
