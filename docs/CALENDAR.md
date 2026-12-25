@@ -60,8 +60,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 14 | Mon Feb 8 | Aksum: The African Empire That Minted Its Own Gold | empires and kingdoms | Feb 12, Feb 13, Feb 14 | Mon Feb 1 | Thu Feb 4 | Sat Feb 6 |
 | 15 | Mon Feb 15 | Kente: The Cloth Woven for Kings | traditions | Feb 16, Feb 18, Feb 20 | Mon Feb 8 | Thu Feb 11 | Sat Feb 13 |
 | 16 | Wed Feb 17 | The Mbira: The Instrument That Calls the Ancestors | music and instruments | Feb 18, Feb 21, Feb 23 | Wed Feb 10 | Sat Feb 13 | Mon Feb 15 |
-| 17 | Fri Feb 19 | The Queen of Sheba, Solomon, and the Kings of Ethiopia | folklore and myth | Feb 20, Feb 24, Feb 25 | Fri Feb 12 | Mon Feb 15 | Wed Feb 17 |
-| 18 | Mon Feb 22 | African Rice: The Grain That Crossed the Atlantic | food origins | Feb 26, Feb 27, Feb 28 | Mon Feb 15 | Thu Feb 18 | Sat Feb 20 |
+| 17 | Fri Feb 19 | The Queen of Sheba, Solomon, and the Kings of Ethiopia | folklore and myth | Feb 20, Feb 21, Feb 25 | Fri Feb 12 | Mon Feb 15 | Wed Feb 17 |
+| 18 | Mon Feb 22 | African Rice: The Grain That Crossed the Atlantic | food origins | Feb 23, Feb 27, Feb 28 | Mon Feb 15 | Thu Feb 18 | Sat Feb 20 |
+| 19 | Wed Feb 24 | Songhai: The Biggest Empire in West Africa's History | empires and kingdoms | Feb 25, Feb 26, Mar 2 | Wed Feb 17 | Sat Feb 20 | Mon Feb 22 |
+| 20 | Fri Feb 26 | Queen Amina: The Warrior Queen of Zazzau | heroes and rulers | Feb 27, Mar 3, Mar 4 | Fri Feb 19 | Mon Feb 22 | Wed Feb 24 |
+| 21 | Mon Mar 1 | Africa's Own Alphabets | traditions | Mar 5, Mar 6, Mar 7 | Mon Feb 22 | Thu Feb 25 | Sat Feb 27 |
 
 ## Quiet Wealth: videos and deadlines
 
@@ -85,8 +88,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 16 | Thu Feb 11 | Apple Was 90 Days From Running Out of Money | comeback stories | Feb 12, Feb 13, Feb 17 | Thu Feb 4 | Sun Feb 7 | Tue Feb 9 |
 | 17 | Sat Feb 13 | Charles Ponzi: The Man Behind the Name | scams and bubbles | Feb 14, Feb 15, Feb 19 | Sat Feb 6 | Tue Feb 9 | Thu Feb 11 |
 | 18 | Tue Feb 16 | He Built Africa's Phone Network and Refused to Pay Bribes | billionaire origins | Feb 17, Feb 21, Feb 22 | Tue Feb 9 | Fri Feb 12 | Sun Feb 14 |
-| 19 | Thu Feb 18 | America Paid 2 Cents an Acre for Alaska | wild deals | Feb 19, Feb 23, Feb 24 | Thu Feb 11 | Sun Feb 14 | Tue Feb 16 |
-| 20 | Sat Feb 20 | The Money Sent Home Is Bigger Than Foreign Aid | diaspora money | Feb 21, Feb 25, Feb 26 | Sat Feb 13 | Tue Feb 16 | Thu Feb 18 |
+| 19 | Thu Feb 18 | America Paid 2 Cents an Acre for Alaska | wild deals | Feb 19, Feb 20, Feb 24 | Thu Feb 11 | Sun Feb 14 | Tue Feb 16 |
+| 20 | Sat Feb 20 | The Money Sent Home Is Bigger Than Foreign Aid | diaspora money | Feb 21, Feb 22, Feb 26 | Sat Feb 13 | Tue Feb 16 | Thu Feb 18 |
+| 21 | Tue Feb 23 | Lehman Brothers: From a Cotton Store to the Biggest Bankruptcy in US History | company collapses | Feb 24, Feb 28, Mar 1 | Tue Feb 16 | Fri Feb 19 | Sun Feb 21 |
+| 22 | Thu Feb 25 | Nintendo's Worst Console Led to Its Best One | comeback stories | Feb 26, Mar 2, Mar 3 | Thu Feb 18 | Sun Feb 21 | Tue Feb 23 |
+| 23 | Sat Feb 27 | Theranos: The $9 Billion Blood Test That Didn't Work | scams and bubbles | Feb 28, Mar 4, Mar 5 | Sat Feb 20 | Tue Feb 23 | Thu Feb 25 |
 
 ## How the weeks run
 
