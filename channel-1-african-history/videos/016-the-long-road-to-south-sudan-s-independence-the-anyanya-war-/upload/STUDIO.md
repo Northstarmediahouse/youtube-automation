@@ -52,7 +52,7 @@ Thumbnail: AI-generated illustration
 7. Show more → Tags: `South Sudan, South Sudan independence, South Sudan history, Sudan civil war, Torit mutiny 1955, Anyanya, SPLA, John Garang, Lost Boys of Sudan, South Sudan referendum 2011, Addis Ababa Agreement, Juba, African history, African history documentary`
 8. Language: en. Category: 27 (27 = Education). Captions certification: none needed.
 9. Next → Video elements → Add subtitles → Upload file → With timing → `render/final.srt`. Add the end screen and cards listed below.
-10. Visibility → Schedule: **pick a time** (UTC; Studio shows your local time).
+10. Visibility → Schedule: **2027-02-12T17:00:00Z** (UTC; Studio shows your local time).
 
 11. When it goes live: post this comment from the channel, then ⋮ → **Pin**. (YouTube's API can post a comment but cannot pin one, so this step is by hand.)
 
@@ -61,6 +61,13 @@ A note on the numbers: counts of the dead in both wars, and at Bor in 1991, are 
 
 If your family walked this road, tell their story here. Please be kind to one another in the replies.
 ```
+
+## End screen and cards
+
+Add in Studio → the video → Editor (YouTube's API cannot set these).
+
+- **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
+  Video element: **When the Dinka and the Nuer Were Brothers**. Add on 2027-02-12, once both videos are public.
 
 ## Short 1: `render/short_1.mp4`
 
@@ -81,7 +88,7 @@ Full story: {FULL_VIDEO}
 ```
 
 - Not made for kids. Related video: link the long video.
-- Schedule: **pick a time** (UTC)
+- Schedule: **2027-02-14T22:00:00Z** (UTC)
 
 ## Short 2: `render/short_2.mp4`
 
@@ -102,7 +109,7 @@ Full story: {FULL_VIDEO}
 ```
 
 - Not made for kids. Related video: link the long video.
-- Schedule: **pick a time** (UTC)
+- Schedule: **2027-02-16T17:00:00Z** (UTC)
 
 ## Short 3: `render/short_3.mp4`
 
@@ -123,4 +130,4 @@ Full story: {FULL_VIDEO}
 ```
 
 - Not made for kids. Related video: link the long video.
-- Schedule: **pick a time** (UTC)
+- Schedule: **2027-02-17T17:00:00Z** (UTC)
