@@ -69,3 +69,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: HELP FROM A RIVAL
+youtube_text:
+  summary: 'In 1997 Apple lost about a billion dollars, and Steve Jobs later said
+    it was about 90 days from running out of money. This is how it came back: Jobs''s
+    return through the NeXT deal, the surprise $150 million investment from Microsoft
+    at Macworld, Michael Dell''s advice to shut it down, a product line cut to a grid
+    of just four, Tim Cook''s work on inventory, Think Different, the iMac, and the
+    return to profit in 1998. Then the iPod, the iPhone, and a trillion-dollar company,
+    plus the lessons on focus and saying no.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: How Apple lost its way
+    ACT 1: Jobs comes back
+    ACT 2: Help from Microsoft
+    ACT 3: Four products and the iMac
+    PAYOFF: From the edge to $1 trillion
+    TAKEAWAY: Lessons on focus
+    OUTRO: Outro
+  tags:
+  - Apple
+  - Apple 1997
+  - Apple history
+  - Steve Jobs
+  - Steve Jobs return to Apple
+  - Microsoft investment in Apple
+  - Bill Gates
+  - Apple comeback
+  - Apple near bankruptcy
+  - iMac
+  - Think Different
+  - Tim Cook
+  - comeback story
+  - business documentary
+  - business lessons
+  - Quiet Wealth
+  hashtags:
+  - '#Apple'
+  - '#SteveJobs'
+  - '#QuietWealth'
+  shorts:
+  - title: Four products in a grid
+    description: Back at Apple, Steve Jobs drew a grid with four boxes and cut everything
+      else. Could you cut that much?
+    hashtags:
+    - '#Apple'
+    - '#SteveJobs'
+    - '#Focus'
+  - title: Microsoft saved Apple?
+    description: In 1997 Microsoft put $150 million into Apple, and the crowd at Macworld
+      booed. Why would a rival help?
+    hashtags:
+    - '#Apple'
+    - '#Microsoft'
+    - '#BusinessHistory'
+  - title: 90 days from the edge
+    description: Steve Jobs said Apple was about 90 days from running out of money
+      in 1997. Here's how it turned around.
+    hashtags:
+    - '#Apple'
+    - '#SteveJobs'
+    - '#BusinessHistory'
