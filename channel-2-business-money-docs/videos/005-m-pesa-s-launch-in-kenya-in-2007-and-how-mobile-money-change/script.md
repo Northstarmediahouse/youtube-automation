@@ -82,9 +82,9 @@ Kenyans took to it fast. Within eight months, more than a million people had sig
 > VISUAL: text | Eight months in: over a million users
 > VISUAL: stock | elderly woman reading phone message smiling
 
-If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
+If you're enjoying this story, subscribe to Quiet Wealth. Every Tuesday, Thursday and Saturday, one calm story about money, with the facts checked.
 
-> VISUAL: text | Subscribe for weekly money stories
+> VISUAL: text | Subscribe for Tuesday, Thursday, Saturday
 
 Notice how little the customer needed. No smartphone. No internet connection. No minimum balance. A basic handset that cost very little could suddenly do something that, for most of history, required a bank.
 

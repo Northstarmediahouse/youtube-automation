@@ -86,9 +86,9 @@ Newton owned South Sea shares. According to the story, he sold early in the rise
 > VISUAL: text | Sold early. Bought back near the top.
 > VISUAL: stock | antique scales weighing gold coins
 
-If you're finding this useful, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
+If you're finding this useful, subscribe to Quiet Wealth. Every Tuesday, Thursday and Saturday, one calm story about money, with the facts checked.
 
-> VISUAL: text | Subscribe for weekly money stories
+> VISUAL: text | Subscribe for Tuesday, Thursday, Saturday
 
 Now, a careful note. Historians who have studied the records, including the mathematician Andrew Odlyzko, show that Newton actually bought and sold several times that year, and some of the trades may have been for relatives. Oxford's Newton project says the evidence about his losses is not conclusive. So the neat version, sold once, bought once, lost everything, is a simplification. But the core of the story, that he got caught in the mania, holds up.
 
