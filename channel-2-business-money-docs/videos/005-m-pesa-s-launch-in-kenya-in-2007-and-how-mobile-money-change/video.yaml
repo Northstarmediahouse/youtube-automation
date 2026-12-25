@@ -1,6 +1,6 @@
 topic: M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending
   money
-status: voiced
+status: visuals
 created: '2026-12-11'
 title: How a Text Message Became Kenya's Bank
 title_options:
@@ -18,7 +18,7 @@ sources:
 - https://nation.africa/kenya/business/treasury-gives-m-pesa-a-clean-bill-of-health--577478
 - https://www.brookings.edu/2014/10/29/mobile-wars-and-political-barriers-to-entry-safaricom-vs-equity-bank/
 - https://new.afi-global.org/wp-content/uploads/publications/afi_casestudy_mpesa_en.pdf
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: Chol
 angle: A phone-credit transfer service that became the bank for millions who never
   had one

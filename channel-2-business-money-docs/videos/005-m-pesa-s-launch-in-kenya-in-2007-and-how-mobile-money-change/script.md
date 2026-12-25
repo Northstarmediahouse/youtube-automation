@@ -79,7 +79,7 @@ The agents were the secret. A bank needs expensive branches. M-Pesa used shops t
 
 Kenyans took to it fast. Within eight months, more than a million people had signed up. "Send me money" became something you could do in seconds, from anywhere, for a small fee. A man in Nairobi could pay his mother's medical bill in the village before lunch, without leaving his workplace or trusting a stranger.
 
-> VISUAL: text | About a year in: over a million users
+> VISUAL: text | Eight months in: over a million users
 > VISUAL: stock | elderly woman reading phone message smiling
 
 If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
