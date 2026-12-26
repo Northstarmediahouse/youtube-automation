@@ -130,7 +130,7 @@ Full story: {FULL_VIDEO}
 | 01/13 20:00 | The LEGO piece budget | How LEGO Came Back From the Edge of Bankruptcy |
 | 01/14 20:00 | Blockbuster could have bought Netflix | Blockbuster Could Have Bought Netflix for $50 Million |
 | 01/15 15:00 | Nokia saw the future first | How Nokia Lost the Phone Market It Owned |
-| 01/15 20:00 | Isaac Newton lost a fortune on stocks | Isaac Newton and the Bubble He Couldn't Calculate |
+| 01/15 20:00 | Did Isaac Newton lose a fortune on stocks? | Isaac Newton and the Bubble He Couldn't Calculate |
 | 01/16 20:00 | The quote Newton probably never said | Isaac Newton and the Bubble He Couldn't Calculate |
 | 01/17 15:00 | The late fee trap | Blockbuster Could Have Bought Netflix for $50 Million |
 | 01/17 20:00 | Kenya's bank is a text message | How a Text Message Became Kenya's Bank |
@@ -219,7 +219,7 @@ Not financial advice.
 #shorts #Nokia #Smartphones #BusinessLessons
 ```
 
-### 01/15 20:00: Isaac Newton lost a fortune on stocks
+### 01/15 20:00: Did Isaac Newton lose a fortune on stocks?
 
 ```
 The man who explained gravity got caught in one of history's great bubbles. Have you ever bought back in at the top? (Not financial advice.)

@@ -1,5 +1,5 @@
 topic: The South Sea Bubble of 1720 and Isaac Newton's losses
-status: rendered
+status: thumbnail
 created: '2026-12-11'
 title: Isaac Newton and the Bubble He Couldn't Calculate
 title_options:
@@ -10,7 +10,7 @@ youtube_id: null
 sources:
 - https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble
 - https://www.bloomberg.com/view/articles/2013-04-05/how-the-south-sea-bubble-created-u-k-s-modern-monarchy
-- https://Www.Wikipedia.org/wiki/South_Sea_Bubble
+- https://en.wikipedia.org/wiki/South_Sea_Bubble
 - https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720
 - https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble
 ai_imagery_realistic: true
@@ -92,7 +92,7 @@ youtube_text:
   - '#IsaacNewton'
   - '#MoneyHistory'
   shorts:
-  - title: Isaac Newton lost a fortune on stocks
+  - title: Did Isaac Newton lose a fortune on stocks?
     description: The man who explained gravity got caught in one of history's great
       bubbles. Have you ever bought back in at the top? (Not financial advice.)
     hashtags:
@@ -149,7 +149,7 @@ render:
   - file: short_1.mp4
     seconds: 43.2
     captions: 32
-    title: Isaac Newton lost a fortune on stocks
+    title: Did Isaac Newton lose a fortune on stocks?
   - file: short_2.mp4
     seconds: 43.9
     captions: 30

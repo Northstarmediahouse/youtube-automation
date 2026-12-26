@@ -210,7 +210,7 @@ Goes out on its own (already scheduled):
 
 - 15:00 Quiet Wealth Short: *Nokia saw the future first*
 - 17:00 Chronicles video goes live: **The Lost Empire Behind Jollof Rice**
-- 20:00 Quiet Wealth Short: *Isaac Newton lost a fortune on stocks*
+- 20:00 Quiet Wealth Short: *Did Isaac Newton lose a fortune on stocks?*
 
 Community posts are scheduled ahead; check they went out:
 - [ ] 15:00 Quiet Wealth Community post (quiz): M-Pesa teaser

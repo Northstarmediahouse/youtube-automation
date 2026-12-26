@@ -159,7 +159,7 @@ In 1720, the greatest scientific mind of his age got caught in a crowd. If it co
 
 # SHORTS
 
-## Isaac Newton lost a fortune on stocks
+## Did Isaac Newton lose a fortune on stocks?
 
 Isaac Newton worked out the laws of gravity. And in 1720, by the most famous account, he lost a fortune on the stock market. The South Sea Company's shares went from a little over one hundred pounds to around one thousand in a few months. Newton, who was Master of the Royal Mint, reportedly sold early for a nice profit. Then he watched his friends get richer and richer, and bought back in, close to the top. Weeks later the bubble burst. The traditional figure for his loss is about twenty thousand pounds, a vast sum at the time. Being smart doesn't protect you from the crowd. A plan does. Follow Quiet Wealth.
 
