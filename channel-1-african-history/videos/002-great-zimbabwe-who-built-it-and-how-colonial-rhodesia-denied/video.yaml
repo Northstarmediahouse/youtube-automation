@@ -1,6 +1,6 @@
 topic: Great Zimbabwe, who built it, and how colonial Rhodesia denied its African
   origins
-status: visuals
+status: thumbnail
 created: '2026-12-11'
 title: The Stone City They Said Africans Couldn't Build
 title_options:
@@ -44,15 +44,16 @@ thumbnail_texts:
   accent_word: MORTAR
 - text: AFRICANS BUILT THIS
   accent_word: BUILT
-thumbnail_credit: '"Conical Tower - Great Enclosure V" by Andrew Moore, CC BY-SA 2.0, via Wikimedia
-  Commons (https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_V_(33736897638).jpg), cropped and brightened'
+thumbnail_credit: '"Conical Tower - Great Enclosure V" by Andrew Moore, CC BY-SA 2.0,
+  via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_V_(33736897638).jpg),
+  cropped and brightened'
 thumbnails:
   A:
     file: thumbnails/A.jpg
-    text: NO MORTAR
+    text: THE LIE THEY TOLD
   B:
     file: thumbnails/B.jpg
-    text: THE LIE THEY TOLD
+    text: NO MORTAR
   C:
     file: thumbnails/C.jpg
     text: AFRICANS BUILT THIS
