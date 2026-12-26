@@ -1,5 +1,5 @@
 topic: Queen Nzinga of Ndongo and Matamba and her diplomacy and wars against Portugal
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: The Queen Who Outplayed Portugal for 40 Years
 title_options:
@@ -136,3 +136,22 @@ cards:
   from: '2027-01-25'
 duration_seconds: 477.9
 voice_provider: vidiq
+render:
+  long:
+    file: final.mp4
+    seconds: 499.4
+    captions: 234
+  shorts:
+  - file: short_1.mp4
+    seconds: 41.9
+    captions: 31
+    title: The human chair
+  - file: short_2.mp4
+    seconds: 45.9
+    captions: 31
+    title: She hired the enemy's army
+  - file: short_3.mp4
+    seconds: 47.9
+    captions: 30
+    title: The queen's last move
+  music: 03-hopeful-percussive.mp3
