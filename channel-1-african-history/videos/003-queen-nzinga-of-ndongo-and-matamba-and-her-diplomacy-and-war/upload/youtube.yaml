@@ -1,0 +1,84 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: The Queen Who Outplayed Portugal for 40 Years
+  description: |-
+    Queen Nzinga of Ndongo and Matamba (around 1583 to 1663) dealt with Portugal for about forty years through diplomacy, alliances and war, in what is now Angola. From the famous meeting where she refused to sit on the floor, to her alliance with the Dutch and her final treaty, this is the story of one of Africa's most remarkable rulers, including the parts historians still argue about.
+
+    Chapters
+    0:00 Intro
+    0:35 The kingdom of Ndongo
+    1:47 The meeting in Luanda, 1622
+    3:21 Nzinga takes power
+    4:52 War and the Dutch alliance
+    6:35 Forty years against Portugal
+    7:13 Angola's national hero
+    7:48 Next time
+
+    Sources
+    - https://blackpast.org/gah/queen-nzinga-1583-1663
+    - https://sahistory.org.za/people/njinga-ana-de-sousa
+    - https://en.wikipedia.org/wiki/Kingdom_of_Ndongo
+    - https://en.wikipedia.org/wiki/Luanda
+    - https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
+    - https://www.historyhit.com/queen-nzinga-a-trailblazing-african-female-leader/
+
+    Some scenes are AI-generated illustrations, not historical photographs.
+
+    Image and footage credits:
+    Ann Zingha, queen of Matamba.jpg by François Villain (litographer), Public domain, via Wikimedia Commons
+    Ann Zingha.jpg by Achille Devéria, Public domain, via Wikimedia Commons
+    Baia de Luanda.jpg by vanessa lollipop, CC BY-SA 2.0, via Wikimedia Commons
+    Capture of Sao Tome and Luanda by Cornelis Jol.jpg by Unknown author, Public domain, via Wikimedia Commons
+    Illustrations from "Nzinga Mbandi: Queen of Ndongo and Matamba" by Pat Masioni for UNESCO, CC BY-SA 3.0 and CC BY 3.0, via Wikimedia Commons, cropped
+    Map drawn from Natural Earth data (public domain)
+    Nzinga regina, funerale.jpg by Giovanni Antonio Cavazzi, Public domain, via Wikimedia Commons
+    Queen Nzinga 1657.png by Unknown, Public domain, via Wikimedia Commons
+    Salvador Correia de Sa e Benevides.jpg by Litografia de Manuel Luís, Public domain, via Wikimedia Commons
+    Thumbnail: "Ann Zingha" by Achille Devéria, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ann_Zingha.jpg)
+
+    #QueenNzinga #AfricanHistory #Angola
+  tags:
+  - Queen Nzinga
+  - Nzinga Mbandi
+  - Queen Njinga
+  - Ndongo and Matamba
+  - Angola history
+  - African queens
+  - African history
+  - Portuguese colonial history
+  - Mbundu
+  - women in history
+  - African warrior queen
+  - history of Angola
+  - African history documentary
+  thumbnail: A
+  pinned_comment: |-
+    Small note: sources disagree on some of Nzinga's dates, and on how her brother died. Where they disagree, the video tells you. The full list of sources is in the description.
+
+    Which part of her story surprised you most, the chair, the Dutch alliance, or the forty years?
+shorts:
+- file: short_1.mp4
+  title: The human chair
+  description: |-
+    There was only one chair in the room, so Queen Nzinga made her own. Power move, or just survival?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #QueenNzinga #AfricanHistory #Angola
+- file: short_2.mp4
+  title: She hired the enemy's army
+  description: |-
+    Portugal drove her out of her capital, so she recruited the warriors Portugal had been using against her. Smart, or risky?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #QueenNzinga #AfricanQueens #AfricanHistory
+- file: short_3.mp4
+  title: Queen Nzinga's last move
+  description: |-
+    At over seventy, after decades of war, Queen Nzinga won her last battle with a pen. What do you think her greatest skill was?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #QueenNzinga #Angola #AfricanHistory
