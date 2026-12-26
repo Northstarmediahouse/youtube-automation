@@ -1318,7 +1318,7 @@
    "beat": 20,
    "section": "ACT 3",
    "kind": "text",
-   "query": "\"I can calculate the motions of the heavenly bodies, but not the madness of people.\"",
+   "query": "\"...but not the madness of people.\"",
    "on_screen": "Attributed, probably later",
    "start": 407.8,
    "end": 413.9,
@@ -1979,8 +1979,8 @@
     "end": 36,
     "id": 8,
     "kind": "text",
-    "query": "Traditional figure: about £20,000 lost",
-    "on_screen": ""
+    "query": "About £20,000 lost",
+    "on_screen": "Traditional figure"
    },
    {
     "beat": 0,
@@ -2226,7 +2226,7 @@
     "beat": 0,
     "section": "The quote Newton probably never said",
     "start": 34.2,
-    "end": 37.5,
+    "end": 36.2,
     "id": 8,
     "kind": "archival",
     "query": "Isaac Newton portrait Kneller",
@@ -2249,11 +2249,11 @@
    {
     "beat": 0,
     "section": "The quote Newton probably never said",
-    "start": 37.5,
+    "start": 36.2,
     "end": 41.2,
     "id": 9,
     "kind": "text",
-    "query": "Good stories travel faster than good evidence",
+    "query": "Hold it loosely",
     "on_screen": ""
    },
    {
