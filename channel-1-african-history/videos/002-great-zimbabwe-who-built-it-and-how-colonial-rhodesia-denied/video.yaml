@@ -1,6 +1,6 @@
 topic: Great Zimbabwe, who built it, and how colonial Rhodesia denied its African
   origins
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: The Stone City They Said Africans Couldn't Build
 title_options:
@@ -38,14 +38,14 @@ factcheck:
 words: 1183
 est_minutes: 8.2
 thumbnail_texts:
-- text: NO MORTAR
-  accent_word: MORTAR
 - text: THE LIE THEY TOLD
   accent_word: LIE
+- text: NO MORTAR
+  accent_word: MORTAR
 - text: AFRICANS BUILT THIS
   accent_word: BUILT
-thumbnail_credit: '"Great inclosure - Great Zimbabwe (14)" by Fanny Schertzer, CC
-  BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Great_inclosure_-_Great_Zimbabwe_(14).jpg)'
+thumbnail_credit: '"Conical Tower - Great Enclosure V" by Andrew Moore, CC BY-SA 2.0, via Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_V_(33736897638).jpg), cropped and brightened'
 thumbnails:
   A:
     file: thumbnails/A.jpg
@@ -136,3 +136,22 @@ cards:
   from: '2027-01-13'
 duration_seconds: 506.2
 voice_provider: vidiq
+render:
+  long:
+    file: final.mp4
+    seconds: 527.7
+    captions: 246
+  shorts:
+  - file: short_1.mp4
+    seconds: 44.8
+    captions: 31
+    title: The cedar beam
+  - file: short_2.mp4
+    seconds: 46.7
+    captions: 33
+    title: No mortar
+  - file: short_3.mp4
+    seconds: 47.4
+    captions: 35
+    title: The stolen bird
+  music: 02-nile-valley-ancient.mp3
