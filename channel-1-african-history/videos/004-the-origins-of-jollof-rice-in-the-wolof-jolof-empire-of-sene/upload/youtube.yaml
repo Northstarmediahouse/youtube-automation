@@ -1,0 +1,100 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: The Lost Empire Behind Jollof Rice
+  description: |-
+    Jollof rice takes its name from the Jolof, or Wolof, Empire of Senegal and the Gambia, which rose in the fourteenth century. Before you pick a side in the Nigeria versus Ghana jollof wars, here is the history behind the dish: West Africa's own ancient rice, the tomatoes and peppers that crossed the Atlantic, and the colonial broken rice that shaped Senegal's thieboudienne.
+
+    Chapters
+    0:00 Intro: the jollof wars
+    0:36 The Jolof Empire
+    2:03 Africa's own rice
+    2:58 Tomatoes from the Americas
+    4:55 Peanuts, colonialism and broken rice
+    7:01 An empire on every plate
+    7:27 History in a pot
+    7:53 Next time
+
+    Sources
+    - https://en.wikipedia.org/wiki/Jolof_Empire
+    - https://www.worldhistory.org/Wolof_Empire/
+    - https://en.wikipedia.org/wiki/Jollof_rice
+    - https://en.wikipedia.org/wiki/Oryza_glaberrima
+    - https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748
+    - https://qz.com/africa/1689421/the-history-of-jollof-rice-in-west-africa-and-the-banter
+    - https://whc.unesco.org/en/list/956/
+
+    Some scenes are AI-generated illustrations, not historical photographs.
+
+    Image and footage credits:
+    "Food items market Ghana" by Lauren Gardenbelle Fritts, CC BY-SA 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Food_items_market_Ghana.jpg)
+    "Tomatoes 77" by Amuzujoe, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Tomatoes_77.jpg)
+    A spectacle of color at Ouakam beach.jpg by Ruth Zurielly Jennings, CC BY-SA 4.0, via Wikimedia Commons
+    Arachide - 1er Secco sur le port de Dakar. Sénégal, A.O.F - btv1b10122450t (2 of 2).jpg by Unknown, Public domain, via Wikimedia Commons
+    Arachide - 1er binage à l'hilaire (Sénégal) - Stirbo - btv1b10122380p (2 of 2).jpg by Stirbo, Jean. Photographe, Public domain, via Wikimedia Commons
+    Carrying rice in South Carolina, stereoscopic view, Robert N. Dennis collection, Unknown artist, Public domain, via Wikimedia Commons
+    Ghanaian women cooking jollof.jpg by Cloris098, CC BY-SA 4.0, via Wikimedia Commons
+    Jollof (Jollof- Rice).jpg by DromoTetteh, CC BY-SA 4.0, via Wikimedia Commons
+    Jollof - Riz Sénégalais .jpg by serieminou, CC BY-SA 4.0, via Wikimedia Commons
+    Jollof Rice in Ghana.jpg by Fquasie, CC BY-SA 4.0, via Wikimedia Commons
+    Jollof Rice with Fried chicken and plantains.jpg by TessiDon, CC BY-SA 4.0, via Wikimedia Commons
+    Jollof in Ghana.jpg by Fquasie, CC BY-SA 4.0, via Wikimedia Commons
+    Jollof, Goat Meat and Green Shitor.jpg by Afimaame, CC BY-SA 4.0, via Wikimedia Commons
+    Le marché de Dakar (Sénégal) - btv1b10124381t.jpg by Unknown, Public domain, via Wikimedia Commons
+    Map drawn from Natural Earth data (public domain)
+    Oryza glaberrima seeds.jpg by Jose Hernandez @ USDA-NRCS PLANTS Database, Public domain, via Wikimedia Commons
+    Partage d'un repas de Thiéboudienne rouge à Ndiaganiao, Sénégal.jpg by CelmaKoumba, CC BY-SA 4.0, via Wikimedia Commons
+    Pont Faidherbe à Saint-Louis au Sénégal 01.jpg by Fawaz.tairou, CC BY 4.0, via Wikimedia Commons
+    Récolte riz boucotte.jpg by Olivier Epron Olivierkeita, CC BY 3.0, via Wikimedia Commons
+    Saint-Louis, (Ndar), Senegal.jpg by Adjoajo, CC BY-SA 3.0, via Wikimedia Commons
+    Thieboudienne Touba Dialaw.jpg by Salma03regine, CC BY-SA 4.0, via Wikimedia Commons
+    Video by Artem Podrez on Pexels (https://www.pexels.com/video/grains-of-rice-7234913/)
+    Video by MART  PRODUCTION on Pexels (https://www.pexels.com/video/a-cup-of-rice-spilled-8107727/)
+    Thumbnail: "Jollof (Jollof- Rice)" by DromoTetteh, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg)
+
+    #JollofRice #AfricanHistory #Senegal
+  tags:
+  - jollof rice
+  - jollof rice history
+  - origin of jollof rice
+  - jollof wars
+  - Nigeria vs Ghana jollof
+  - Senegal jollof
+  - thieboudienne
+  - Wolof Empire
+  - Jolof Empire
+  - West African food
+  - African food history
+  - African rice
+  - African history
+  - Senegal history
+  thumbnail: A
+  pinned_comment: |-
+    No sides taken here. The name comes from the Jolof Empire of Senegal, but every country that cooks jollof has made it its own.
+
+    Settle it in the comments: whose jollof is the best, and why?
+shorts:
+- file: short_1.mp4
+  title: Jollof is named after an empire
+  description: |-
+    The word jollof is the name of a lost African empire. Did you know where the name came from?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #Jollof #JollofRice #Senegal
+- file: short_2.mp4
+  title: The tomato twist in jollof's story
+  description: |-
+    Jollof can't be as old as the empire it's named after, and tomatoes are the reason. What's in your jollof?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #JollofRice #AfricanFood #FoodHistory
+- file: short_3.mp4
+  title: Why Senegal loves broken rice
+  description: |-
+    Why many Senegalese cooks prefer broken rice, and the colonial story behind it. Have you cooked with broken rice?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #Senegal #Thieboudienne #AfricanFood
