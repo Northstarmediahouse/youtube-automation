@@ -56,3 +56,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: HISTORY OR LEGEND?
+youtube_text:
+  summary: 'In northern Nigeria, old earthen walls are still called Amina''s walls.
+    Queen Amina of Zazzau is remembered as a warrior queen who led armies and fortified
+    towns, and today her statue stands in Lagos. But how much do we really know? This
+    is her story, told honestly: the Hausa city-states and their trade, what the Kano
+    Chronicle says, why some records leave her out, the debate over her century, and
+    which famous stories are legend. History, tradition and legend, each named for
+    what it is.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Hausa city-states
+    ACT 1: The warrior queen
+    ACT 2: What the sources say
+    ACT 3: Legend and tradition
+    PAYOFF: Remembered today
+    TAKEAWAY: Know, believe, legend
+    OUTRO: Outro
+  tags:
+  - Queen Amina
+  - Amina of Zazzau
+  - Queen Amina of Zaria
+  - Zazzau
+  - Zaria history
+  - Hausa history
+  - Hausa kingdoms
+  - Kano Chronicle
+  - African warrior queens
+  - Nigerian history
+  - northern Nigeria
+  - ganuwar Amina
+  - African queens
+  - women in African history
+  - West African history
+  - African history documentary
+  hashtags:
+  - '#QueenAmina'
+  - '#Nigeria'
+  - '#AfricanHistory'
+  shorts:
+  - title: Amina's walls
+    description: Old earthen walls in northern Nigeria still carry a warrior queen's
+      name. Have you seen ganuwar Amina?
+    hashtags:
+    - '#QueenAmina'
+    - '#Nigeria'
+    - '#AfricanHistory'
+  - title: History or legend?
+    description: Some lists of Zazzau's rulers don't name Queen Amina, and even her
+      century is debated. How should we tell stories like hers?
+    hashtags:
+    - '#QueenAmina'
+    - '#AfricanHistory'
+    - '#Hausa'
+  - title: The queen in Lagos
+    description: A statue of a warrior queen on horseback stands in Lagos. Did you
+      learn about Queen Amina in school?
+    hashtags:
+    - '#QueenAmina'
+    - '#Lagos'
+    - '#Nigeria'

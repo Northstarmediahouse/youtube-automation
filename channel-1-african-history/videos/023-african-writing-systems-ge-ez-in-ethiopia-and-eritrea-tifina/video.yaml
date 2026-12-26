@@ -60,3 +60,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: TWO BOYS, ONE ALPHABET
+youtube_text:
+  summary: 'Around 1989, two teenage brothers in Guinea invented an alphabet for their
+    language. Today it is on phones around the world. But Africans have been writing
+    for thousands of years. This is the story of Africa''s own scripts: hieroglyphs
+    and Meroitic, Ge''ez in Ethiopia and Eritrea and the Garima Gospels, Tifinagh
+    of the Amazigh and Tuareg, Nsibidi of southeastern Nigeria, the Vai script of
+    Liberia, Bamum and N''Ko, and Adlam, created by Ibrahima and Abdoulaye Barry.
+    The myth that Africa had no writing, answered script by script.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Hieroglyphs, Meroitic and Ajami
+    ACT 1: Ge'ez and Tifinagh
+    ACT 2: Nsibidi and the Vai script
+    ACT 3: Adlam and the Barry brothers
+    PAYOFF: Writing, again and again
+    TAKEAWAY: Build what your people need
+    OUTRO: Outro
+  tags:
+  - African writing systems
+  - African alphabets
+  - Adlam
+  - Adlam alphabet
+  - Ge'ez script
+  - Tifinagh
+  - Nsibidi
+  - Vai script
+  - N'Ko
+  - Fulani language
+  - Amharic alphabet
+  - Africa had writing
+  - history of writing
+  - African languages
+  - African culture
+  - African history documentary
+  hashtags:
+  - '#AfricanHistory'
+  - '#Adlam'
+  - '#AfricanLanguages'
+  shorts:
+  - title: Two brothers invented an alphabet
+    description: Two teenage brothers in Guinea created Adlam for Fulani. Now it's
+      on phones worldwide. What would you build for your language?
+    hashtags:
+    - '#Adlam'
+    - '#AfricanLanguages'
+    - '#AfricanHistory'
+  - title: Africa had no writing? Wrong.
+    description: Ge'ez, Tifinagh, Nsibidi, Vai. Which of Africa's own scripts had
+      you heard of?
+    hashtags:
+    - '#AfricanHistory'
+    - '#AfricanLanguages'
+    - '#Writing'
+  - title: The script taught person to person
+    description: In 1830s Liberia, the Vai taught each other a script of their own,
+      outside any school. Had you heard of it?
+    hashtags:
+    - '#VaiScript'
+    - '#Liberia'
+    - '#AfricanHistory'
