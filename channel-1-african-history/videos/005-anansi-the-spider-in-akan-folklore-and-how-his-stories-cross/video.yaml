@@ -16,7 +16,7 @@ sources:
 - https://en.wikipedia.org/wiki/A_Story,_a_Story
 - https://en.wikipedia.org/wiki/Gold_Coast_(region)
 - https://en.wikipedia.org/wiki/Akan_names
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: Chol
 angle: A trickster who carried a people's stories through slavery and survived
 pillar: folklore_and_myth

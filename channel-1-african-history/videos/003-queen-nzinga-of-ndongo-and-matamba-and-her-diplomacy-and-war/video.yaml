@@ -15,7 +15,7 @@ sources:
 - https://en.wikipedia.org/wiki/Luanda
 - https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
 - https://www.historyhit.com/queen-nzinga-a-trailblazing-african-female-leader/
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: Chol
 angle: A ruler who used diplomacy, alliances and war to hold off an empire for decades
 pillar: heroes_and_rulers
