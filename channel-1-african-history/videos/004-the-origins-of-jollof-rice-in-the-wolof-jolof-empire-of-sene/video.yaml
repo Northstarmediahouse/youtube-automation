@@ -1,6 +1,6 @@
 topic: The origins of jollof rice in the Wolof (Jolof) Empire of Senegal and how it
   spread across West Africa
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: The Lost Empire Behind Jollof Rice
 title_options:
@@ -143,3 +143,22 @@ cards:
   from: '2027-02-05'
 duration_seconds: 481.6
 voice_provider: vidiq
+render:
+  long:
+    file: final.mp4
+    seconds: 503.1
+    captions: 235
+  shorts:
+  - file: short_1.mp4
+    seconds: 43.7
+    captions: 31
+    title: Jollof is named after an empire
+  - file: short_2.mp4
+    seconds: 43.8
+    captions: 31
+    title: The tomato twist
+  - file: short_3.mp4
+    seconds: 44.6
+    captions: 31
+    title: Why Senegal loves broken rice
+  music: 01-warm-documentary.mp3
