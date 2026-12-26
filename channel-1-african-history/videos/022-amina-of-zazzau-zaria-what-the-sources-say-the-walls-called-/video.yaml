@@ -39,3 +39,20 @@ factcheck:
   incorrect: 0
 words: 1054
 est_minutes: 7.3
+thumbnail_texts:
+- text: THE WARRIOR QUEEN
+  accent_word: QUEEN
+- text: HER WALLS STILL STAND
+  accent_word: WALLS
+- text: HISTORY OR LEGEND?
+  accent_word: LEGEND?
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE WARRIOR QUEEN
+  B:
+    file: thumbnails/B.jpg
+    text: HER WALLS STILL STAND
+  C:
+    file: thumbnails/C.jpg
+    text: HISTORY OR LEGEND?

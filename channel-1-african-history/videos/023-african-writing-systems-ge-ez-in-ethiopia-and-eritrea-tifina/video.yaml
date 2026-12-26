@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 1062
 est_minutes: 7.3
+thumbnail_texts:
+- text: AFRICA'S OWN ALPHABETS
+  accent_word: ALPHABETS
+- text: NO WRITING? WRONG.
+  accent_word: WRONG.
+- text: TWO BOYS, ONE ALPHABET
+  accent_word: ONE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: AFRICA'S OWN ALPHABETS
+  B:
+    file: thumbnails/B.jpg
+    text: NO WRITING? WRONG.
+  C:
+    file: thumbnails/C.jpg
+    text: TWO BOYS, ONE ALPHABET

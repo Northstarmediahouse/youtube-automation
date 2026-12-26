@@ -45,3 +45,20 @@ factcheck:
   incorrect: 0
 words: 1138
 est_minutes: 7.8
+thumbnail_texts:
+- text: THE BIGGEST EMPIRE
+  accent_word: BIGGEST
+- text: FALLEN IN ONE BATTLE
+  accent_word: ONE
+- text: GUNS ACROSS THE SAHARA
+  accent_word: SAHARA
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE BIGGEST EMPIRE
+  B:
+    file: thumbnails/B.jpg
+    text: FALLEN IN ONE BATTLE
+  C:
+    file: thumbnails/C.jpg
+    text: GUNS ACROSS THE SAHARA
