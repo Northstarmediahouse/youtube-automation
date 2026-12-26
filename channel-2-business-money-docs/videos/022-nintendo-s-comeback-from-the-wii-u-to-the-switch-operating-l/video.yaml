@@ -61,3 +61,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE FLOP THAT WON
+youtube_text:
+  summary: 'In 2014, Nintendo''s president cut his own pay in half to take the blame
+    for a console that wasn''t selling. Three years later, Nintendo launched one of
+    the best-selling consoles of all time. This is the story of Nintendo''s comeback:
+    the success of the Wii, why the Wii U confused shoppers, three years of operating
+    losses, Satoru Iwata''s choice to protect his staff, his death in 2015, and how
+    the lessons of a flop became the Nintendo Switch. Plus what any business can learn
+    about failure.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Wii years
+    ACT 1: The Wii U
+    ACT 2: Losses and a pay cut
+    ACT 3: Building the Switch
+    PAYOFF: Worst to best
+    TAKEAWAY: Lessons for any business
+    OUTRO: Outro
+  tags:
+  - Nintendo
+  - Nintendo comeback
+  - Nintendo Switch
+  - Wii U
+  - Wii U failure
+  - Satoru Iwata
+  - Nintendo history
+  - video game business
+  - business comeback
+  - comeback stories
+  - leadership lessons
+  - gaming industry
+  - business documentary
+  - business lessons
+  - company turnaround
+  - Quiet Wealth
+  hashtags:
+  - '#Nintendo'
+  - '#BusinessLessons'
+  - '#QuietWealth'
+  shorts:
+  - title: He cut his own pay in half
+    description: When the Wii U flopped, Nintendo's president cut his own pay and
+      kept his staff. Would your boss do that?
+    hashtags:
+    - '#Nintendo'
+    - '#Leadership'
+    - '#Business'
+  - title: The console nobody understood
+    description: Many shoppers thought the Wii U was just a new controller. If you
+      can't explain it in one sentence, people won't buy it.
+    hashtags:
+    - '#Nintendo'
+    - '#WiiU'
+    - '#BusinessLessons'
+  - title: The failure was the rough draft
+    description: Nintendo's worst console gave it the idea for its best one. What
+      failure taught you the most?
+    hashtags:
+    - '#Nintendo'
+    - '#NintendoSwitch'
+    - '#BusinessLessons'

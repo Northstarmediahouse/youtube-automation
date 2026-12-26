@@ -62,3 +62,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: GUNS ACROSS THE SAHARA
+youtube_text:
+  summary: 'In 1591, an army marched for months across the Sahara to attack the largest
+    empire West Africa had ever known. This is the story of the Songhai Empire: Sunni
+    Ali''s cavalry and war canoes on the Niger, the taking of Timbuktu and Djenné,
+    Askia Muhammad and his pilgrimage to Mecca, scholars and the Sankore mosque, the
+    gold and salt trade, and the Moroccan invasion that ended at the Battle of Tondibi.
+    Plus what survived: the Tomb of Askia in Gao and the manuscripts of Timbuktu.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Gao and the fall of Mali
+    ACT 1: Sunni Ali the conqueror
+    ACT 2: Askia the Great
+    ACT 3: The march across the Sahara
+    PAYOFF: What survived
+    TAKEAWAY: Size is not strength
+    OUTRO: Outro
+  tags:
+  - Songhai Empire
+  - Songhai
+  - Askia Muhammad
+  - Sunni Ali
+  - Battle of Tondibi
+  - Timbuktu history
+  - Gao Mali
+  - Tomb of Askia
+  - West African empires
+  - Mali Empire
+  - Moroccan invasion of Songhai
+  - Ahmad al-Mansur
+  - African empires
+  - medieval Africa
+  - West African history
+  - African history documentary
+  hashtags:
+  - '#Songhai'
+  - '#WestAfrica'
+  - '#AfricanHistory'
+  shorts:
+  - title: The army that crossed the Sahara
+    description: In 1591, an army with guns crossed the Sahara and broke the largest
+      empire in West Africa's history. Had you heard of Tondibi?
+    hashtags:
+    - '#Songhai'
+    - '#AfricanHistory'
+    - '#Mali'
+  - title: Askia the Great
+    description: A general who took the throne in 1493 and made Songhai the largest
+      empire in West Africa's history. Should more people know his name?
+    hashtags:
+    - '#Songhai'
+    - '#AfricanHistory'
+    - '#Timbuktu'
+  - title: Gold and salt
+    description: Gold from the south, salt from the Sahara, and Songhai in the middle.
+      Which would you rather trade?
+    hashtags:
+    - '#Songhai'
+    - '#WestAfrica'
+    - '#AfricanHistory'

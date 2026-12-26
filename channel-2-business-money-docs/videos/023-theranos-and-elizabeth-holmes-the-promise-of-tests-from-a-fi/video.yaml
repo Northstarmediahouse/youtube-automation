@@ -56,3 +56,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: $9 BILLION, NO PROOF
+youtube_text:
+  summary: 'Elizabeth Holmes said a few drops of blood from your fingertip could run
+    a whole range of medical tests. Investors valued Theranos at about nine billion
+    dollars. But the machine didn''t do what she said. This is the story of Theranos:
+    the promise, the famous backers, the secrecy, the whistleblowers, the 2015 Wall
+    Street Journal investigation, voided test results, and her 2022 conviction for
+    defrauding investors. Plus the red flags to watch for before you trust anything
+    with your money.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The big promise
+    ACT 1: The pitch and the backers
+    ACT 2: Behind the curtain
+    ACT 3: The fall
+    PAYOFF: The real cost
+    TAKEAWAY: Three red flags
+    OUTRO: Outro
+  tags:
+  - Theranos
+  - Elizabeth Holmes
+  - Theranos scandal
+  - Theranos explained
+  - Silicon Valley fraud
+  - startup fraud
+  - Bad Blood
+  - John Carreyrou
+  - Edison blood test
+  - investor fraud
+  - red flags investing
+  - scams and frauds
+  - business documentary
+  - money lessons
+  - startup lessons
+  - Quiet Wealth
+  hashtags:
+  - '#Theranos'
+  - '#ElizabethHolmes'
+  - '#QuietWealth'
+  shorts:
+  - title: A few drops of blood
+    description: A $9 billion valuation, and a blood test that didn't work as claimed.
+      Would you have believed her?
+    hashtags:
+    - '#Theranos'
+    - '#ElizabethHolmes'
+    - '#Startups'
+  - title: The whistleblowers
+    description: Young employees at Theranos spoke up and faced legal threats. Would
+      you speak up at work?
+    hashtags:
+    - '#Theranos'
+    - '#Whistleblower'
+    - '#Business'
+  - title: Three red flags
+    description: Famous backers but few experts, secrecy, and pressure on people who
+      ask questions. Which red flag would you spot?
+    hashtags:
+    - '#Theranos'
+    - '#MoneyLessons'
+    - '#RedFlags'

@@ -64,3 +64,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE LAST WEEKEND
+youtube_text:
+  summary: 'On 15 September 2008, a firm founded in the 1840s filed the biggest bankruptcy
+    in American history. This is the story of Lehman Brothers: a store in Montgomery,
+    Alabama, a cotton fortune tied to slavery, the move to Wall Street, the bet on
+    housing, roughly thirty dollars of assets for every dollar of its own capital,
+    the accounting move called Repo 105, the last weekend of rescue talks, and the
+    crash that followed. Plus the lessons for your own money: debt, confidence, and
+    plans that only work if prices keep rising.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A store in Alabama
+    ACT 1: From cotton to Wall Street
+    ACT 2: Borrowed money and Repo 105
+    ACT 3: The last weekend
+    PAYOFF: A global crisis
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Lehman Brothers
+  - Lehman Brothers collapse
+  - 2008 financial crisis
+  - biggest bankruptcy in history
+  - Repo 105
+  - Richard Fuld
+  - Wall Street history
+  - investment bank collapse
+  - housing crash 2008
+  - leverage explained
+  - Great Recession
+  - company collapse
+  - business documentary
+  - money lessons
+  - personal finance
+  - Quiet Wealth
+  hashtags:
+  - '#LehmanBrothers'
+  - '#2008Crisis'
+  - '#QuietWealth'
+  shorts:
+  - title: From a cotton store to Wall Street
+    description: Lehman Brothers began as a store in Alabama in the 1840s and ended
+      in the biggest bankruptcy in US history. Did you know where it started?
+    hashtags:
+    - '#LehmanBrothers'
+    - '#History'
+    - '#Business'
+  - title: Thirty to one
+    description: Roughly thirty dollars of assets for every dollar of its own money.
+      That's leverage, and it cuts both ways.
+    hashtags:
+    - '#LehmanBrothers'
+    - '#MoneyLessons'
+    - '#Finance'
+  - title: The last weekend
+    description: One weekend in September 2008, the rescue talks failed. Should the
+      government have saved Lehman Brothers?
+    hashtags:
+    - '#LehmanBrothers'
+    - '#2008Crisis'
+    - '#Business'
