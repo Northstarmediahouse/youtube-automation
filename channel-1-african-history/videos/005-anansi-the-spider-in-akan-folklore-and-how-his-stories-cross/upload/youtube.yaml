@@ -1,0 +1,84 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: How a Spider Became Africa's Greatest Trickster
+  description: |-
+    Anansi the spider is the great trickster of Akan folklore from Ghana, the clever hero who, in the most famous tale, won all the world's stories from the sky god Nyame. This is the story of Anansi: the Akan tales, the sticky doll, the pot of wisdom, and how his stories crossed the Atlantic to Jamaica, the Caribbean and the American South.
+
+    Chapters
+    0:00 Intro
+    0:37 Who are the Akan?
+    2:03 How Anansi won the stories
+    2:55 Python, leopard and hornets
+    4:04 The pot of wisdom, and the crossing
+    6:11 The doll that crossed the ocean
+    6:47 Anansi today
+    7:31 Next time
+
+    Sources
+    - https://en.wikipedia.org/wiki/Anansi
+    - https://storymuseum.org.uk/1001-stories/anansi-and-the-collection-of-stories
+    - https://exhibits.library.illinois.edu/s/rbml/page/a-story-a-story
+    - https://en.wikipedia.org/wiki/Louise_Bennett-Coverley
+    - https://en.wikipedia.org/wiki/A_Story,_a_Story
+    - https://en.wikipedia.org/wiki/Gold_Coast_(region)
+    - https://en.wikipedia.org/wiki/Akan_names
+
+    Some scenes are AI-generated illustrations, not historical photographs.
+
+    Image and footage credits:
+    Brer Rabbit and the Tar Baby.jpg by A. B. Frost, Public domain, via Wikimedia Commons
+    Cape Coast Castle, Ghana.jpg by ZSM, CC BY-SA 3.0, via Wikimedia Commons
+    Door of No Return in Elmina Castle.jpg by Brans Wyte GH, CC BY-SA 4.0, via Wikimedia Commons
+    James Hakewill - Mill Yard, Holland Estate, St Thomas in the East - B1977.14.1963 - Yale Center for British Art.jpg by James Hakewill, CC0, via Wikimedia Commons
+    King Koffee Palace.jpg by Unknown, Public domain, via Wikimedia Commons
+    Map drawn from Natural Earth data (public domain)
+    Video by Leeloo The First on Pexels (https://www.pexels.com/video/people-using-a-braille-book-7308355/)
+    Thumbnail: "Staff of Office Figures spider web and spider motif" by Unknown author, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Staff_of_Office_Figures_spider_web_and_spider_motif.jpg)
+
+    #Anansi #AfricanFolklore #Ghana
+  tags:
+  - Anansi
+  - Anansi the spider
+  - Anansi stories
+  - Kwaku Ananse
+  - Akan folklore
+  - Ghana folklore
+  - African folklore
+  - African mythology
+  - trickster tales
+  - Jamaican folklore
+  - Br'er Rabbit
+  - Ashanti stories
+  - African storytelling
+  - African history
+  thumbnail: A
+  pinned_comment: |-
+    Anansi is Kwaku Ananse in Twi, and Aunt Nancy in parts of the Americas. The stories changed as they travelled, and so did his name.
+
+    Which Anansi story did you grow up with, and where? We'd love to know how far these tales have gone.
+shorts:
+- file: short_1.mp4
+  title: How the spider bought every story
+  description: |-
+    Once, all the stories in the world belonged to the sky god, and a spider bought them. Which Anansi story did you grow up with?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #Anansi #AfricanFolklore #Ghana
+- file: short_2.mp4
+  title: Anansi and the sticky doll
+  description: |-
+    A trap made of sticky gum, and a story that crossed an ocean. Did you hear this one as a child?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #Anansi #Folklore #Ghana
+- file: short_3.mp4
+  title: Why wisdom is everywhere
+  description: |-
+    Anansi tried to keep all the world's wisdom for himself. A child showed him why he couldn't. What's the wisest thing a child ever told you?
+
+    Full story: {FULL_VIDEO}
+
+    #shorts #Anansi #AfricanStories #Ghana

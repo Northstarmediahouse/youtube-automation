@@ -1,6 +1,6 @@
 topic: Anansi the spider in Akan folklore and how his stories crossed the Atlantic
   to the Caribbean and the Americas
-status: visuals
+status: thumbnail
 created: '2026-12-11'
 title: How a Spider Became Africa's Greatest Trickster
 title_options:
@@ -47,7 +47,7 @@ thumbnail_texts:
 - text: SMALL BEATS STRONG
   accent_word: SMALL
 thumbnail_credit: '"Staff of Office Figures spider web and spider motif" by Unknown
-  authorUnknown author, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Staff_of_Office_Figures_spider_web_and_spider_motif.jpg)'
+  author, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Staff_of_Office_Figures_spider_web_and_spider_motif.jpg)'
 thumbnails:
   A:
     file: thumbnails/A.jpg
@@ -69,8 +69,8 @@ youtube_text:
     SETUP: Who are the Akan?
     ACT 1: How Anansi won the stories
     ACT 2: Python, leopard and hornets
-    ACT 3: The pot of wisdom
-    PAYOFF: Across the Atlantic
+    ACT 3: The pot of wisdom, and the crossing
+    PAYOFF: The doll that crossed the ocean
     TAKEAWAY: Anansi today
     OUTRO: Next time
   tags:
@@ -84,7 +84,7 @@ youtube_text:
   - African mythology
   - trickster tales
   - Jamaican folklore
-  - Br'er Rabbit tar baby
+  - Br'er Rabbit
   - Ashanti stories
   - African storytelling
   - African history
