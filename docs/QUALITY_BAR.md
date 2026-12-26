@@ -35,6 +35,7 @@ line of why. Anything under 4 gets fixed before it's shown as finished, or the g
 | Brand-safe: no humiliating family members, no shock bait, swearing mild and rare | Voice file off-limits list | Everything |
 | Disclosures in place | "Paid partnership" / #ad, affiliate note, AI disclosure where needed | Any sponsored, affiliate or AI-made content |
 | Stock footage is what it claims | Landmarks confirm any named city or country (a Pexels "Helsinki" clip was Tallinn); no blank phone or laptop screens; gadgets match the year being discussed; no stranger, and no other real person, on screen while someone is being named | Any stock photo or clip |
+| No picture overstays | No single picture or clip, with the cards laid over it, holds longer than about 25 seconds (M-Pesa had four at 35 to 45); the thing being named is visible while it is named | Any long video |
 | Rights cleared | Music licensed, images credited, kids' faces only with Chol's OK | Everything |
 
 ## Watch-through before Chol sees it (Chol's rule, 2026-12-24)

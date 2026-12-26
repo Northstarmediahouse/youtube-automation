@@ -1,0 +1,103 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: How a Text Message Became Kenya's Bank
+  description: |-
+    M-Pesa launched in Kenya in 2007 and turned basic mobile phones into a way to send, receive and save money for millions of people without bank accounts. This documentary tells how M-Pesa began as a microfinance pilot, why corner shops became its branches, how it survived pushback from banks, and what research says about its effect on poverty.
+
+    Not financial advice.
+
+    Chapters
+    0:00 Intro
+    0:36 Kenya before M-Pesa
+    1:59 The pilot that changed course
+    3:39 Launch and fast growth
+    5:32 Banks, regulators and research
+    7:44 Why it worked
+    8:38 Lessons for your money
+    9:18 Outro
+
+    Sources
+    - https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun
+    - https://www.pmi.org/learning/library/top-50-projects-m-pesa-11761
+    - https://www.pmi.org/learning/library/bank-global-telecommunications-public-funding-2627
+    - https://files.ifi.uzh.ch/hilty/t/Literature_by_RQs/RQ%20304/2007_Hughes_Lonie_M-PESA-%20Mobile%20Money%20for%20the%20Unbanked%20Turning%20Cellphones%20into%2024-Hour%20Tellers%20in%20Kenya.pdf
+    - https://computerhistory.org/blog/the-other-internet-part-ii-cambridge-to-kenya/
+    - https://nation.africa/kenya/business/treasury-gives-m-pesa-a-clean-bill-of-health--577478
+    - https://www.brookings.edu/2014/10/29/mobile-wars-and-political-barriers-to-entry-safaricom-vs-equity-bank/
+    - https://new.afi-global.org/wp-content/uploads/publications/afi_casestudy_mpesa_en.pdf
+
+    Some scenes are AI-generated illustrations, not historical photographs.
+
+    Image and footage credits:
+    M-Pesa on Nokia 1100 20120430.jpg by Rosenfeld Media, CC BY 2.0, via Wikimedia Commons
+    Map drawn from Natural Earth data (public domain)
+    Video by African  Creator on Pexels (https://www.pexels.com/video/people-walking-down-a-street-in-an-urban-area-18750418/)
+    Video by African Creator on Pexels (https://www.pexels.com/video/a-dirt-road-with-trash-and-buildings-in-the-background-18750432/)
+    Video by African Creator on Pexels (https://www.pexels.com/video/a-man-walks-down-a-dirt-road-in-a-slum-18750417/)
+    Video by African Creator on Pexels (https://www.pexels.com/video/time-lapse-of-a-city-and-clouds-in-the-sky-12659644/)
+    Video by Amos Getanda on Pexels (https://www.pexels.com/video/busy-urban-traffic-scene-with-motorcyclists-36298871/)
+    Video by John Muremi on Pexels (https://www.pexels.com/video/aerial-view-of-desert-road-with-walking-figures-35584023/)
+    Video by Just For Music And Film on Pexels (https://www.pexels.com/video/falling-euro-coins-into-glass-jar-for-savings-34263260/)
+    Video by Ken Mwaura on Pexels (https://www.pexels.com/video/stunning-nairobi-cityscape-aerial-view-at-sunset-29069375/)
+    Video by Khanh Hoang Minh 2 on Pexels (https://www.pexels.com/video/bustling-african-market-stall-scene-in-daylight-34717919/)
+    Video by Martyn Day on Pexels (https://www.pexels.com/video/the-big-ben-clock-tower-and-parliament-building-in-london-27602676/)
+    Video by Parth Patel on Pexels (https://www.pexels.com/video/close-up-view-of-an-old-nokia-mobile-phone-3878355/)
+    Video by That Malawian Guy on Pexels (https://www.pexels.com/video/woman-with-baby-on-hands-11866426/)
+    Video by Vitalis Nwenyi on Pexels (https://www.pexels.com/video/aerial-view-of-urban-suburb-with-rooftop-solar-panels-29529277/)
+    Video by Werner Pfennig on Pexels (https://www.pexels.com/video/an-empty-conference-room-6951393/)
+    Video by kaboompics on Pexels (https://www.pexels.com/video/a-person-counting-and-computing-money-while-writing-on-a-notepad-5981351/)
+    Thumbnail: "M-Pesa on Nokia 1100 20120430" by Rosenfeld Media, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M-Pesa_on_Nokia_1100_20120430.jpg)
+
+    #MPesa #MobileMoney #Kenya
+  tags:
+  - M-Pesa
+  - M-Pesa history
+  - mobile money
+  - mobile money Kenya
+  - Safaricom
+  - M-Pesa Kenya
+  - financial inclusion
+  - unbanked
+  - fintech Africa
+  - Vodafone M-Pesa
+  - how M-Pesa works
+  - Kenya economy
+  - business documentary
+  - African business
+  thumbnail: A
+  pinned_comment: |-
+    The poverty figure comes from Suri and Jack's 2016 study in Science. Other researchers question it, so we called it debated. Sources are in the description.
+
+    Do you use M-Pesa or another mobile money app? How has it changed the way you handle money?
+shorts:
+- file: short_1.mp4
+  title: Kenya's bank is a text message
+  description: |-
+    In 2007, most Kenyans didn't have a bank account. Then a text message became a bank. Do you use mobile money?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #MPesa #Kenya #MobileMoney
+- file: short_2.mp4
+  title: M-Pesa's users had a better idea
+  description: |-
+    M-Pesa was built to repay small loans. Its users turned it into something much bigger. Ever used a product in a way nobody planned?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #MPesa #Fintech #Kenya
+- file: short_3.mp4
+  title: Shops became bank branches
+  description: |-
+    Banks need branches. M-Pesa used the corner shops that were already there. What would you build with what's already around you?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #MPesa #Kenya #BusinessLessons
