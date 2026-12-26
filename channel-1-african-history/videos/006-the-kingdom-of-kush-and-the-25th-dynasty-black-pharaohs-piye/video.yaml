@@ -1,5 +1,5 @@
 topic: The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa)
-status: thumbnail
+status: scheduled
 created: '2026-12-11'
 title: When Kush Ruled Egypt
 title_options:
@@ -7,7 +7,7 @@ title_options:
 hook: Around 730 BC, an army from the south marched up the Nile and took the throne
   of Egypt.
 publish_at: '2027-01-20T17:00:00Z'
-youtube_id: null
+youtube_id: _TvB4xltEt8
 sources:
 - https://en.wikipedia.org/wiki/Piye
 - https://www.nationalgeographic.com/history/article/nubian-pharaohs-kushite-ancient-egypt
@@ -162,3 +162,4 @@ render:
     captions: 31
     title: The statues buried in a pit
   music: 03-hopeful-percussive.mp3
+schedule_note: 'Scheduled Dec 26 through vidIQ. Shorts 2 and 3 on YouTube: iEQrCii1Jfw, K7ElX8r70RQ. Short 1 waits for YouTube''s daily upload limit (vidIQ retries Dec 27, 12:22 AM PT).'

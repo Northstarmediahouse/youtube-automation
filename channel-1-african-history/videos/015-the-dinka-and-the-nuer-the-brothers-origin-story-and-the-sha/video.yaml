@@ -1,6 +1,6 @@
 topic: 'The Dinka and the Nuer: the brothers'' origin story and the shared roots of
   two Nilotic peoples'
-status: thumbnail
+status: scheduled
 created: '2026-12-17'
 title: When the Dinka and the Nuer Were Brothers
 title_options:
@@ -8,7 +8,7 @@ title_options:
 hook: It is night in a cattle camp beside the Nile. A father has made a promise to
   his two sons.
 publish_at: '2027-02-10T17:00:00Z'
-youtube_id: null
+youtube_id: hNZAT6qJVtU
 sources:
 - https://monoskop.org/images/4/4d/Evans_Pritchard_E_E_The_Nuer_a_description_of_the_modes_1940.pdf
 - https://monoskop.org/images/8/8b/Evans_Pritchard_E_E_Nuer_religion_1956.pdf
@@ -138,3 +138,4 @@ end_screen:
   - from: '2027-02-12'
     video: african-history 16
     why: the outro sends viewers to Part 2
+schedule_note: Scheduled Dec 26 through vidIQ. On YouTube the title reads 'Two Brothers, One Stolen Calf - A South Sudan Origin Story', changed after upload, not by the pipeline. All three Shorts wait for YouTube's daily upload limit (vidIQ retries Dec 27, 12:22 AM PT).
