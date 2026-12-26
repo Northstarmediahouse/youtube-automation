@@ -39,3 +39,20 @@ factcheck:
   incorrect: 0
 words: 999
 est_minutes: 6.9
+thumbnail_texts:
+- text: ONE DROP OF BLOOD
+  accent_word: DROP
+- text: THE TEST THAT FAILED
+  accent_word: FAILED
+- text: $9 BILLION, NO PROOF
+  accent_word: NO PROOF
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: ONE DROP OF BLOOD
+  B:
+    file: thumbnails/B.jpg
+    text: THE TEST THAT FAILED
+  C:
+    file: thumbnails/C.jpg
+    text: $9 BILLION, NO PROOF

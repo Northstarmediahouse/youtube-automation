@@ -47,3 +47,20 @@ factcheck:
   incorrect: 0
 words: 1091
 est_minutes: 7.5
+thumbnail_texts:
+- text: THE BIGGEST BANKRUPTCY
+  accent_word: BANKRUPTCY
+- text: $639 BILLION COLLAPSE
+  accent_word: COLLAPSE
+- text: THE LAST WEEKEND
+  accent_word: LAST
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE BIGGEST BANKRUPTCY
+  B:
+    file: thumbnails/B.jpg
+    text: $639 BILLION COLLAPSE
+  C:
+    file: thumbnails/C.jpg
+    text: THE LAST WEEKEND

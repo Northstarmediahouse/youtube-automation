@@ -44,3 +44,20 @@ factcheck:
   incorrect: 0
 words: 1034
 est_minutes: 7.1
+thumbnail_texts:
+- text: WORST TO BEST
+  accent_word: BEST
+- text: HE CUT HIS OWN PAY
+  accent_word: OWN PAY
+- text: THE FLOP THAT WON
+  accent_word: WON
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: WORST TO BEST
+  B:
+    file: thumbnails/B.jpg
+    text: HE CUT HIS OWN PAY
+  C:
+    file: thumbnails/C.jpg
+    text: THE FLOP THAT WON
