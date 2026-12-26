@@ -1,6 +1,6 @@
 topic: M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending
   money
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: How a Text Message Became Kenya's Bank
 title_options:
@@ -143,3 +143,22 @@ duration_seconds: 573.9
 voice_provider: kokoro
 voice_approved_by: owner
 voice_approved_on: '2026-12-24'
+render:
+  long:
+    file: final.mp4
+    seconds: 595.4
+    captions: 292
+  shorts:
+  - file: short_1.mp4
+    seconds: 43.4
+    captions: 32
+    title: Kenya's bank is a text message
+  - file: short_2.mp4
+    seconds: 47.1
+    captions: 32
+    title: The users had a better idea
+  - file: short_3.mp4
+    seconds: 46.4
+    captions: 32
+    title: Shops became bank branches
+  music: 01-calm-piano-pads.mp3
