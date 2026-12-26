@@ -1,6 +1,6 @@
 topic: Anansi the spider in Akan folklore and how his stories crossed the Atlantic
   to the Caribbean and the Americas
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: How a Spider Became Africa's Greatest Trickster
 title_options:
@@ -137,3 +137,22 @@ cards:
   from: '2027-01-15'
 duration_seconds: 460.8
 voice_provider: vidiq
+render:
+  long:
+    file: final.mp4
+    seconds: 482.3
+    captions: 240
+  shorts:
+  - file: short_1.mp4
+    seconds: 46.3
+    captions: 32
+    title: How the spider bought every story
+  - file: short_2.mp4
+    seconds: 41.5
+    captions: 31
+    title: The sticky doll
+  - file: short_3.mp4
+    seconds: 41.6
+    captions: 30
+    title: Why wisdom is everywhere
+  music: 02-nile-valley-ancient.mp3
