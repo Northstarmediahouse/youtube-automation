@@ -124,3 +124,13 @@ pinned_comment: 'The sources on Queen Amina are thin. The Kano Chronicle mention
 
   Did you learn about Queen Amina growing up? What did your family or school say about
   her?'
+end_screen:
+  launch: african-history 3
+  later: []
+cards:
+- anchor: Kano's indigo-dyed cloth and fine leather goods
+  video: african-history 17
+  teaser: 'Kente: cloth for kings'
+- anchor: What does seem clear is that women could hold real power
+  video: african-history 8
+  teaser: A queen mother went to war

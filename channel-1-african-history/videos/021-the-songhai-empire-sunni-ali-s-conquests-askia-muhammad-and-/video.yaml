@@ -128,3 +128,13 @@ pinned_comment: 'Army sizes at Tondibi vary a lot between sources, so we gave es
 
 
   Which African empire should we cover next? And have you visited Gao or Timbuktu?'
+end_screen:
+  launch: african-history 1
+  later: []
+cards:
+- anchor: pushed west into the old lands of Mali
+  video: african-history 12
+  teaser: The Lion Prince of Mali
+- anchor: And many manuscripts of Timbuktu survived
+  video: african-history 9
+  teaser: Saving Timbuktu's books
