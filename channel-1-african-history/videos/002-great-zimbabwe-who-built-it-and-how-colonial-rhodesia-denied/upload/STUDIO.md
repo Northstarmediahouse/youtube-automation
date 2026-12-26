@@ -78,7 +78,7 @@ Thumbnail: "Conical Tower - Great Enclosure V" by Andrew Moore, CC BY-SA 2.0, vi
 7. Show more → Tags: `Great Zimbabwe, Great Zimbabwe history, who built Great Zimbabwe, Great Enclosure, Zimbabwe history, Shona history, Zimbabwe bird, Rhodesia history, African history, African architecture, medieval Africa, colonial history Africa, archaeology Africa, African history documentary`
 8. Language: en. Category: 27 (27 = Education). Captions certification: none needed.
 9. Next → Video elements → Add subtitles → Upload file → With timing → `render/final.srt`. Add the end screen and cards listed below.
-10. Visibility → Schedule: **2027-01-10T17:00:00Z** (UTC; Studio shows your local time).
+10. Visibility → Schedule: **2027-01-10T20:00:00Z** (UTC; Studio shows your local time).
 
 11. When it goes live: post this comment from the channel, then ⋮ → **Pin**. (YouTube's API can post a comment but cannot pin one, so this step is by hand.)
 
