@@ -129,3 +129,13 @@ pinned_comment: 'The Switch counts as Nintendo''s best-selling home console. Whe
 
   Did you own a Wii U, a Switch, or both? Which do you think was the better idea?
   (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 2
+  later: []
+cards:
+- anchor: Smartphones had arrived
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead
+- anchor: Nintendo had something many companies don't
+  video: business-money-docs 16
+  teaser: Apple's near-death comeback

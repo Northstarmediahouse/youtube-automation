@@ -124,3 +124,13 @@ pinned_comment: 'Sources put Theranos''s peak value at about $9 billion or $10 b
 
   What''s the biggest red flag you''ve ever spotted in an investment or a business
   pitch? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later: []
+cards:
+- anchor: Holmes was a gifted fundraiser
+  video: business-money-docs 17
+  teaser: The original Ponzi scheme
+- anchor: Theranos was also extremely secretive
+  video: business-money-docs 8
+  teaser: How Enron hid billions

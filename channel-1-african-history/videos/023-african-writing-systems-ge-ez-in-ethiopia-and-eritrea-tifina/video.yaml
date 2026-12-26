@@ -127,3 +127,13 @@ pinned_comment: 'Dates for some of these scripts are debated. Nsibidi''s age is 
 
   Can you read or write an African script, like Ge''ez, Tifinagh, Vai, N''Ko or Adlam?
   Tell us which one, and where you learned it.'
+end_screen:
+  launch: african-history 1
+  later: []
+cards:
+- anchor: the kingdom of Kush developed its own script
+  video: african-history 6
+  teaser: When Kush ruled Egypt
+- anchor: developed in the kingdom of Aksum about two thousand years ago
+  video: african-history 14
+  teaser: Aksum minted its own gold

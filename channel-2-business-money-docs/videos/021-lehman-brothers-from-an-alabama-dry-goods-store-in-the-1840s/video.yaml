@@ -133,3 +133,13 @@ pinned_comment: 'Lehman''s leverage is often quoted as about 30 to 1 by 2007, bu
 
   Did the 2008 crisis affect your family? What did it teach you about money? (Not
   financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later: []
+cards:
+- anchor: Sears, Woolworth's and RCA
+  video: business-money-docs 15
+  teaser: What happened to Sears
+- anchor: The examiner said this made the firm look healthier
+  video: business-money-docs 8
+  teaser: How Enron hid billions
