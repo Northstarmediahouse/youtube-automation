@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 971
 est_minutes: 6.7
+thumbnail_texts:
+- text: MUSIC VS. THE ARMY
+  accent_word: ARMY
+- text: ONE SONG, ONE RAID
+  accent_word: RAID
+- text: THEY BURNED HIS HOUSE
+  accent_word: BURNED
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: MUSIC VS. THE ARMY
+  B:
+    file: thumbnails/B.jpg
+    text: ONE SONG, ONE RAID
+  C:
+    file: thumbnails/C.jpg
+    text: THEY BURNED HIS HOUSE

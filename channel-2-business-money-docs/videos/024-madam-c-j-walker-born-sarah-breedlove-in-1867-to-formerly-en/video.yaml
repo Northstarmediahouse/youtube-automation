@@ -41,3 +41,20 @@ factcheck:
   incorrect: 0
 words: 1018
 est_minutes: 7.0
+thumbnail_texts:
+- text: SHE BUILT AN EMPIRE
+  accent_word: EMPIRE
+- text: BORN AFTER SLAVERY
+  accent_word: SLAVERY
+- text: HER SALES ARMY
+  accent_word: ARMY
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: SHE BUILT AN EMPIRE
+  B:
+    file: thumbnails/B.jpg
+    text: BORN AFTER SLAVERY
+  C:
+    file: thumbnails/C.jpg
+    text: HER SALES ARMY

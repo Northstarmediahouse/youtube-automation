@@ -42,3 +42,20 @@ factcheck:
   incorrect: 0
 words: 1064
 est_minutes: 7.3
+thumbnail_texts:
+- text: THE POSTER GODDESS
+  accent_word: POSTER
+- text: MOTHER WATER
+  accent_word: WATER
+- text: SHE CROSSED THE OCEAN
+  accent_word: OCEAN
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE POSTER GODDESS
+  B:
+    file: thumbnails/B.jpg
+    text: MOTHER WATER
+  C:
+    file: thumbnails/C.jpg
+    text: SHE CROSSED THE OCEAN
