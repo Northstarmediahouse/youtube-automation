@@ -8,7 +8,7 @@ Channel: Chronicles of MotherLand (@ChroniclesofMotherLand). Check the channel s
 2. Title:
 
 ```
-When the Dinka and the Nuer Were Brothers
+Two Brothers, One Stolen Calf: A South Sudan Origin Story
 ```
 
 3. Description:

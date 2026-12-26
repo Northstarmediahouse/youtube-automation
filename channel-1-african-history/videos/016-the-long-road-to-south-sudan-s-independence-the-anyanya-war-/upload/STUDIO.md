@@ -67,7 +67,7 @@ If your family walked this road, tell their story here. Please be kind to one an
 Add in Studio → the video → Editor (YouTube's API cannot set these).
 
 - **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
-  Video element: **When the Dinka and the Nuer Were Brothers**. Add on 2027-02-12, once both videos are public.
+  Video element: **Two Brothers, One Stolen Calf: A South Sudan Origin Story**. Add on 2027-02-12, once both videos are public.
 
 ## Short 1: `render/short_1.mp4`
 
