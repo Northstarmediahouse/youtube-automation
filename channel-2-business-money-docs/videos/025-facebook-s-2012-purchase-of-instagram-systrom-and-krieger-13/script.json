@@ -1,0 +1,506 @@
+{
+  "title": "Facebook Paid $1 Billion for an App With 13 Employees",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In April 2012, Facebook announced it was buying a photo app for one billion dollars. The app was about eighteen months old. It had around thirteen employees. And it had never made a single dollar from advertising.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "smartphone showing a square photo with a filter, dramatic lighting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$1 billion, 13 employees",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "People called it crazy. Some called it a bubble. Today, many experts call it one of the best deals in the history of technology. The app was Instagram. This is the story of why Facebook paid so much, what it was really afraid of, and what the deal teaches about the price of a business.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Instagram app icon on phone screen",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Instagram",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Instagram was started by two young engineers in San Francisco, Kevin Systrom and Mike Krieger. Their first idea was a complicated check-in app called Burbn. It didn't take off. So they stripped it down to one thing people actually loved: sharing photos.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "two young founders working on laptops in small San Francisco office, 2010",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Systrom and Krieger",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "They added filters that made ordinary phone pictures look like old film photos. They made the pictures square. And they made it fast and simple, built for the iPhone.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "vintage filter photo on phone, before and after",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Filters",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The name came from two words: instant camera and telegram. Old instant cameras, like the Polaroid, often made square photos, which is one reason Instagram pictures were square.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "vintage Polaroid instant camera square photo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Instant + telegram",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Instagram launched in October 2010. It grew incredibly fast, gaining around a million users in its first two or three months. By the spring of 2012, it had around thirty million users on the iPhone alone.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "Instagram users 2010 to 2012 growth line",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "30 million users",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "At the time, Facebook was the giant of social media. It had more than eight hundred million users, and it was about to go public on the stock market. But it had a weakness. People were moving from computers to phones, and Facebook's phone app was slow and clunky.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "person using old Facebook app on phone 2012",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Facebook's weakness",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Instagram was the opposite. It was born on the phone. Young people loved it. And it was growing faster than anyone expected.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "young friends taking photos with phones",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Born on the phone",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There was another threat. Twitter was reported to have been interested in buying Instagram too. If a rival like Twitter or Google owned the fastest-growing photo app on phones, Facebook could fall behind just as the world went mobile.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Twitter and Google logos on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The rivals",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In early April 2012, Instagram released its Android app, and it was reportedly downloaded more than a million times in its first day. Around the same time, Instagram was raising money from investors at a value of around five hundred million dollars. Mark Zuckerberg decided to move fast.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Mark Zuckerberg 2012",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Zuckerberg moves",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "According to many reports, the deal came together in just a few days, with talks at Zuckerberg's home. On the ninth of April, 2012, Facebook announced it was buying Instagram for about one billion dollars.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "April 9, 2012",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "handshake business deal close-up",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But it wasn't all cash. It was about three hundred million dollars in cash, plus around twenty-three million Facebook shares. That matters, because a month later Facebook went public, and its stock price fell. By the time the deal closed in September, reports put its value at closer to seven hundred and fifteen million dollars.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "$300M cash plus 23M shares",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Cash and stock",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Facebook also promised to keep Instagram running as its own app, instead of shutting it down or folding it into Facebook. That was unusual. Big tech companies often bought startups just to hire their staff, then closed the product.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "two separate app icons on phone home screen",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kept separate",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Many people mocked the price. Why pay so much for an app with no revenue? The answer is in what Zuckerberg wrote at the time. In emails that were made public years later, he described the deal as a way to neutralise a potential competitor.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "email on a screen, blurred text, highlighted phrase",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"Neutralize a potential competitor\"",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In other words, Facebook wasn't just buying an app. It was buying insurance. If Instagram grew into a rival, it could threaten Facebook's future. Better to own it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Buying insurance",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "chess move knight taking piece",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Not everyone was happy. Some Instagram fans worried Facebook would ruin the app. Regulators in the US and the UK looked at the deal, and let it go ahead. In 2012, few people imagined a photo app could one day rival Facebook itself.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "regulator documents review",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Approved",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And Instagram did grow. Facebook let it run mostly as a separate app, with Systrom and Krieger still in charge. It added ads, video, and in 2016 Stories, a feature similar to one made popular by Snapchat.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Instagram Stories on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Stories, 2016",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "By 2018, Instagram had passed a billion monthly users. That same year, Systrom and Krieger left the company, reportedly after disagreements with Zuckerberg over how much freedom Instagram should have.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "Instagram 1 billion monthly users 2018",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1 billion users",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Instagram became one of the biggest money-makers inside Facebook, which renamed itself Meta in 2021. Analysts estimate it brings in tens of billions of dollars in advertising a year, though Meta doesn't report Instagram's revenue separately.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Meta headquarters sign Menlo Park",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Meta",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The deal also brought trouble. In 2020, the US Federal Trade Commission sued, arguing that Facebook had bought Instagram and WhatsApp to crush competition, and asking for them to be split off. In November 2025, a federal judge ruled for Meta, saying the government had not proven that Meta still holds monopoly power today.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Federal Trade Commission building Washington",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "FTC v. Meta",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "And there's a twist. In 2014, Facebook bought the messaging app WhatsApp for about nineteen billion dollars. After that, a billion for Instagram didn't look so wild.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "WhatsApp app on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "WhatsApp: $19 billion",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So was one billion dollars crazy? It depends on what you think you're buying. If you value Instagram on its 2012 revenue, which was zero, it was crazy. If you value it on what it might become, and on what it would cost Facebook if a rival owned it, it was a bargain.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Price vs. value",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "scale balancing coins",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The early investors who had backed Instagram only two years before made many times their money.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "investor return multiple",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Early investors",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Instagram's thirteen employees became very rich. And Facebook turned one billion dollars, or less, into one of the most valuable apps ever made.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Instagram app grid on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "One of the best deals ever",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's the lesson. The price of something and its value aren't the same thing. Smart buyers ask: what will this be worth in ten years, and what does it cost me if someone else owns it? That's true for companies, and for your own investments. This is not financial advice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Price isn't value",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person thinking looking at city skyline",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch how Blockbuster turned down the chance to buy Netflix for fifty million dollars. Subscribe for more stories about money and business. And tell me in the comments: would you have taken the billion, or held out for more?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old video rental store",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "$1 billion for 13 employees",
+      "beats": [
+        {
+          "narration": "In April 2012, Facebook agreed to buy Instagram for about a billion dollars. Instagram was eighteen months old, had around thirteen employees and no advertising revenue. People called it crazy. Today, Instagram has more than a billion users. Was it crazy, or genius? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Instagram app on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$1 billion",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "It wasn't really $1 billion",
+      "beats": [
+        {
+          "narration": "Facebook's Instagram deal was about three hundred million in cash and twenty-three million Facebook shares. A month later, Facebook went public and its stock fell. By the time the deal closed, it was reportedly worth closer to seven hundred and fifteen million. Lesson: always check what a \"price\" is paid in. Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "cash plus stock",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Cash and stock",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Facebook really bought Instagram",
+      "beats": [
+        {
+          "narration": "Years later, emails came out. In them, Mark Zuckerberg described the Instagram deal as a way to neutralise a potential competitor. Facebook wasn't just buying an app. It was buying insurance against a rival. Is that smart business, or unfair? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Mark Zuckerberg 2012",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Buying insurance",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Deal announced 9 April 2012 for about $1B; 13 employees",
+    "$300M cash plus ~23M shares; final value about $715M",
+    "Launched October 2010; ~30M users at acquisition",
+    "1 billion monthly users in 2018; founders left in 2018",
+    "FTC case: judge ruled for Meta in November 2025",
+    "Zuckerberg email described the deal as a way to neutralise a potential competitor",
+    "Android app over 1M downloads in first day; valuation ~$500M funding round; WhatsApp $19B in 2014"
+  ]
+}

@@ -63,8 +63,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 17 | Fri Feb 19 | The Queen of Sheba, Solomon, and the Kings of Ethiopia | folklore and myth | Feb 20, Feb 21, Feb 25 | Fri Feb 12 | Mon Feb 15 | Wed Feb 17 |
 | 18 | Mon Feb 22 | African Rice: The Grain That Crossed the Atlantic | food origins | Feb 23, Feb 27, Feb 28 | Mon Feb 15 | Thu Feb 18 | Sat Feb 20 |
 | 19 | Wed Feb 24 | Songhai: The Biggest Empire in West Africa's History | empires and kingdoms | Feb 25, Feb 26, Mar 2 | Wed Feb 17 | Sat Feb 20 | Mon Feb 22 |
-| 20 | Fri Feb 26 | Queen Amina: The Warrior Queen of Zazzau | heroes and rulers | Feb 27, Mar 3, Mar 4 | Fri Feb 19 | Mon Feb 22 | Wed Feb 24 |
-| 21 | Mon Mar 1 | Africa's Own Alphabets | traditions | Mar 5, Mar 6, Mar 7 | Mon Feb 22 | Thu Feb 25 | Sat Feb 27 |
+| 20 | Fri Feb 26 | Queen Amina: The Warrior Queen of Zazzau | heroes and rulers | Feb 27, Feb 28, Mar 4 | Fri Feb 19 | Mon Feb 22 | Wed Feb 24 |
+| 21 | Mon Mar 1 | Africa's Own Alphabets | traditions | Mar 2, Mar 6, Mar 7 | Mon Feb 22 | Thu Feb 25 | Sat Feb 27 |
+| 22 | Wed Mar 3 | Mami Wata: The Water Spirit Who Crossed Oceans | folklore and myth | Mar 4, Mar 5, Mar 9 | Wed Feb 24 | Sat Feb 27 | Mon Mar 1 |
+| 23 | Fri Mar 5 | Teff: Ethiopia's Tiny Grain and the Bread Called Injera | food origins | Mar 6, Mar 10, Mar 11 | Fri Feb 26 | Mon Mar 1 | Wed Mar 3 |
+| 24 | Mon Mar 8 | Fela Kuti: The Music That Fought a Government | music and instruments | Mar 12, Mar 13, Mar 14 | Mon Mar 1 | Thu Mar 4 | Sat Mar 6 |
 
 ## Quiet Wealth: videos and deadlines
 
@@ -91,8 +94,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 19 | Thu Feb 18 | America Paid 2 Cents an Acre for Alaska | wild deals | Feb 19, Feb 20, Feb 24 | Thu Feb 11 | Sun Feb 14 | Tue Feb 16 |
 | 20 | Sat Feb 20 | The Money Sent Home Is Bigger Than Foreign Aid | diaspora money | Feb 21, Feb 22, Feb 26 | Sat Feb 13 | Tue Feb 16 | Thu Feb 18 |
 | 21 | Tue Feb 23 | Lehman Brothers: From a Cotton Store to the Biggest Bankruptcy in US History | company collapses | Feb 24, Feb 28, Mar 1 | Tue Feb 16 | Fri Feb 19 | Sun Feb 21 |
-| 22 | Thu Feb 25 | Nintendo's Worst Console Led to Its Best One | comeback stories | Feb 26, Mar 2, Mar 3 | Thu Feb 18 | Sun Feb 21 | Tue Feb 23 |
-| 23 | Sat Feb 27 | Theranos: The $9 Billion Blood Test That Didn't Work | scams and bubbles | Feb 28, Mar 4, Mar 5 | Sat Feb 20 | Tue Feb 23 | Thu Feb 25 |
+| 22 | Thu Feb 25 | Nintendo's Worst Console Led to Its Best One | comeback stories | Feb 26, Feb 27, Mar 3 | Thu Feb 18 | Sun Feb 21 | Tue Feb 23 |
+| 23 | Sat Feb 27 | Theranos: The $9 Billion Blood Test That Didn't Work | scams and bubbles | Feb 28, Mar 1, Mar 5 | Sat Feb 20 | Tue Feb 23 | Thu Feb 25 |
+| 24 | Tue Mar 2 | Madam C.J. Walker: From Washerwoman to Millionaire | billionaire origins | Mar 3, Mar 7, Mar 8 | Tue Feb 23 | Fri Feb 26 | Sun Feb 28 |
+| 25 | Thu Mar 4 | Facebook Paid $1 Billion for an App With 13 Employees | wild deals | Mar 5, Mar 9, Mar 10 | Thu Feb 25 | Sun Feb 28 | Tue Mar 2 |
+| 26 | Sat Mar 6 | Black Wall Street: The Neighbourhood That Built Its Own Wealth | diaspora money | Mar 7, Mar 11, Mar 12 | Sat Feb 27 | Tue Mar 2 | Thu Mar 4 |
 
 ## How the weeks run
 
