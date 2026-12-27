@@ -127,3 +127,13 @@ pinned_comment: 'About a thousand soldiers is the number most sources give for t
 
 
   What''s your favourite Fela song, and who''s carrying his sound today?'
+end_screen:
+  launch: african-history 7
+  later: []
+cards:
+- anchor: who fought for women's rights and against colonial rule
+  video: african-history 8
+  teaser: A queen mother went to war
+- anchor: Fela opened his own club in Lagos
+  video: african-history 11
+  teaser: Who owns the Benin Bronzes?
