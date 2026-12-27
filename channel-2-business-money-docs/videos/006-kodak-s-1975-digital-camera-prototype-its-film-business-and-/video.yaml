@@ -1,5 +1,5 @@
 topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy
-status: scripted
+status: approved
 created: '2026-12-11'
 title: Kodak Invented the Digital Camera. Then It Killed Them.
 title_options:
@@ -27,7 +27,7 @@ sources:
 - https://www.sec.gov/Archives/edgar/data/31235/000119312525269619/kodk-ex99_1.htm
 - https://fstoppers.com/business/kodak-posts-its-fourth-straight-quarter-growth-and-film-carrying-load-904041
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: They built the future in their own lab and protected the past instead
 pillar: company_collapses
 idea:
@@ -56,7 +56,8 @@ thumbnail_texts:
 - text: 1975. 0.01 MP
   accent_word: '1975.'
 thumbnail_credit: '"Kodak Sasson BL" by Bertrand Labévue, CC BY-SA 4.0, via Wikimedia
-  Commons (https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg), redrawn as light lines on a dark background'
+  Commons (https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg), redrawn as
+  light lines on a dark background'
 thumbnails:
   A:
     file: thumbnails/A.jpg
