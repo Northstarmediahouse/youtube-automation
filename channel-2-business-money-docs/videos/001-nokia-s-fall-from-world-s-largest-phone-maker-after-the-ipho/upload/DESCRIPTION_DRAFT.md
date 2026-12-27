@@ -31,6 +31,9 @@ Sources
 - https://en.wikipedia.org/wiki/Nokia_1100
 - https://en.wikipedia.org/wiki/Nokia_N95
 - https://en.wikipedia.org/wiki/Ovi_(Nokia)
+- https://www.sec.gov/Archives/edgar/data/924613/000115697309000127/u06062e20vf.htm
+- https://www.irishtimes.com/business/finns-riding-on-the-shoulders-of-giant-offspring-1.267195
+- https://en.wikipedia.org/wiki/Radiolinja
 
 Thumbnail: "Nokia 3310 blue" by Michael Brandtner, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg)
 

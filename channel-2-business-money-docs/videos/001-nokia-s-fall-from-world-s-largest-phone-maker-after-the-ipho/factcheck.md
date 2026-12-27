@@ -32,6 +32,21 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Nokia Ovi Store opened in 2009
   - https://en.wikipedia.org/wiki/Ovi_(Nokia)
 
+Second check before Chol's review (Dec 26), covering lines the first check missed:
+
+- **FIXED** The draft said sales and profits stayed strong for a couple of years after the iPhone. Sales did in 2008 (EUR 51.1bn to 50.7bn, down 1%), but operating profit fell 38% in 2008 and 76% in 2009 (EUR 7,985m, 4,966m, 1,197m)
+  - https://www.sec.gov/Archives/edgar/data/924613/000115697309000127/u06062e20vf.htm
+  - https://sec.gov/Archives/edgar/data/924613/000110465910003552/0001104659-10-003552.txt
+- **OK** Nokia was more than a fifth of Finland's exports around 2000 (replaces an unsourced line about its market value in Europe)
+  - https://www.irishtimes.com/business/finns-riding-on-the-shoulders-of-giant-offspring-1.267195
+  - https://www.etla.fi/wp-content/uploads/2012/09/dp811.pdf
+- **OK** First official GSM call: Finland, July 1, 1991, on Radiolinja's network with Nokia equipment (GSM itself was agreed in 1987)
+  - https://en.wikipedia.org/wiki/Radiolinja
+- **OK** Memo wording: "We too, are standing on a 'burning platform'". The Short's on-screen quote now uses only the exact two words
+  - https://phys.org/news/2011-02-nokia-platform-boss.pdf
+- **OK, may change** HMD makes Nokia-branded phones under licence. Its smartphone licence was due to end in March 2026; basic phones were reported extended. The script doesn't say how long it lasts
+  - https://www.itp.net/news/nokia-extends-licensing-deal-with-hmd-global-for-feature-phones
+
 ## All pages the search found
 
 - [https://www.sec.gov/Archives/edgar/data/0000924613/000095012308003172/u54931e20vf.htm](https://www.sec.gov/Archives/edgar/data/0000924613/000095012308003172/u54931e20vf.htm)

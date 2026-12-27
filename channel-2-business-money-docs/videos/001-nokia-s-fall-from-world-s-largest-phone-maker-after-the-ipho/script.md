@@ -1,19 +1,19 @@
 # How Nokia Lost the Phone Market It Owned
 
-<!-- Topic: Nokia's fall from world's largest phone maker after the iPhone and Android | about 1454 words, about 10.0 min at 145 wpm.
+<!-- Topic: Nokia's fall from world's largest phone maker after the iPhone and Android | about 1500 words, about 10.3 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In 2007, by its own estimate, about half of all the smartphones sold on Earth were made by one company. It wasn't Apple. It wasn't Samsung. It was Nokia, from Finland.
+Your first phone was probably a Nokia. Here's how they lost the market. In 2007, by its own estimate, Nokia made about half of all the smartphones sold on Earth. Not Apple. Not Samsung. A company from Finland that used to make rubber boots.
 
 > VISUAL: stock | old Nokia mobile phone close up
 > VISUAL: text | About 50% of smartphones, 2007 | Nokia's own estimate
 
-Six years later, Nokia sold its phone business for about seven point two billion dollars. Its share of the smartphone market had fallen to around three percent. And here's the part that makes this story worth telling: Nokia saw the future coming. Its engineers had been building pieces of it for years. So how does a company see the wave and still drown in it?
+Six years later, Nokia agreed to sell its phone business in a deal worth about seven point two billion dollars. Its share of the smartphone market had fallen to around three percent. But Nokia saw the future coming. Its engineers had been building pieces of it for years. So how does a company see the wave and still drown in it?
 
-> VISUAL: text | 2013: sold for about $7.2 billion
+> VISUAL: text | 2013: a $7.2 billion deal
 > VISUAL: stock | ocean wave crashing slow motion
 
 ## SETUP
@@ -29,17 +29,17 @@ By the late 1980s, that sprawling group was in trouble. Then, in 1992, a new chi
 > VISUAL: text | 1992: everything on mobile
 > VISUAL: stock | 1990s office telecommunications
 
-The timing was perfect. Europe had just agreed on a shared digital mobile standard, called GSM. Nokia's phones were tough, simple and beautifully designed, with batteries that lasted for days. By 1998, Nokia had passed Motorola to become the largest mobile phone maker in the world.
+The timing was perfect. Europe was switching on a shared digital mobile standard, called GSM. The first official GSM call was made in Finland in 1991, on a network Nokia helped build. Nokia's phones were tough, simple and beautifully designed, with batteries that lasted for days. By 1998, Nokia had passed Motorola to become the largest mobile phone maker in the world.
 
 > VISUAL: archival | GSM mobile phone 1990s
 > VISUAL: text | 1998: world's largest phone maker
 
 ## ACT 1
 
-For the next decade, Nokia was untouchable. Its phones were in every pocket, from Lagos to Lahore to London. In the late nineties, Nokia was so big that it became one of the largest companies in Europe by market value, and a huge share of Finland's exports.
+For the next decade, Nokia was untouchable. Its phones were in every pocket, from Lagos to Lahore to London. By 2000, this one company made up more than a fifth of everything Finland exported.
 
 > VISUAL: stock | crowded city street people using mobile phones
-> VISUAL: text | One company. A whole country's pride.
+> VISUAL: text | More than 1/5 of Finland's exports | 2000
 
 Some of its phones became legends. The Nokia 1100, a basic phone launched in 2003, is often described as one of the best-selling phones ever made, with sales commonly put at around two hundred and fifty million. It had a torch, a tough case and almost nothing else. For millions of people in Africa, Asia and Latin America, it was their first phone. Many people still remember the ringtone, and the game called Snake.
 
@@ -74,7 +74,7 @@ The iPhone went on sale in the United States in June 2007. It had no physical ke
 > VISUAL: text | June 2007: the iPhone
 > VISUAL: stock | smartphone touchscreen swipe close up
 
-But the iPhone wasn't really a phone with extras. It was a pocket computer with a phone inside, built around a full web browser and, from 2008, an app store. A year later, Google's Android arrived, free for any manufacturer to use. Suddenly the battle wasn't about hardware. It was about software, developers and apps.
+But the iPhone wasn't really a phone with extras. It was a pocket computer with a phone inside, built around a full web browser and, from 2008, an app store. That same year, the first Android phone went on sale, running software Google made free for any manufacturer to use. Suddenly the battle wasn't about hardware. It was about software, developers and apps.
 
 > VISUAL: stock | app icons on smartphone screen
 > VISUAL: text | The game changed: software, not hardware
@@ -94,9 +94,9 @@ Later, researchers at INSEAD business school interviewed dozens of Nokia manager
 > VISUAL: text | Fear travelled. Bad news didn't. | INSEAD study
 > VISUAL: stock | empty corporate boardroom glass walls
 
-For a while, the numbers hid the danger. Nokia's sales and profits actually stayed strong for a couple of years after the iPhone launched, because cheap phones in growing markets kept selling. That made it easy to believe the company had time. It didn't.
+For a while, the numbers hid the danger. In 2008, the first full year of the iPhone, Nokia's sales slipped just one percent. It was easy to believe the company had time. But look at the profit. Operating profit fell thirty-eight percent that year, and another seventy-six percent the year after. The sales looked fine. The money underneath them was disappearing.
 
-> VISUAL: text | Strong sales hid the problem
+> VISUAL: text | 2008: sales down 1%, profit down 38%
 > VISUAL: stock | stock chart rising then falling
 
 If you're enjoying stories like this, you can subscribe. We tell one every Tuesday, Thursday and Saturday. Now, back to Finland, where things were about to get worse.
@@ -120,20 +120,20 @@ The new Lumia phones were well made and well reviewed. But by then, iPhone and A
 > VISUAL: stock | empty factory building
 > VISUAL: text | Great phones. Not enough apps.
 
-In September 2013, Nokia agreed to sell its phone business to Microsoft for five point four four billion euros, about seven point two billion dollars. By then, Nokia's share of all phones had fallen to around fifteen percent, and of smartphones to around three percent. Two years later, Microsoft wrote off most of the value of the deal.
+In September 2013, Nokia agreed to sell its phone business to Microsoft, and license it Nokia's patents, for five point four four billion euros. That's about seven point two billion dollars. By then, Nokia's share of all phones had fallen to around fifteen percent, and of smartphones to around three percent. Two years later, Microsoft wrote off most of the value of the deal.
 
 > VISUAL: text | €5.44 billion. About $7.2 billion. | September 2013
 > VISUAL: text | Smartphone share: about 3%
 
 ## PAYOFF
 
-So how do you see the wave and still drown? Nokia's story suggests three answers. It saw the technology but not how fast customers would change. Its success made the old way feel safe, because the money kept coming in. And a culture of fear meant the people who saw the danger most clearly weren't heard at the top.
+So how do you see the wave and still drown? Nokia's story suggests three answers. It saw the technology but not how fast customers would change. Its success made the old way feel safe, because the sales kept coming in. And a culture of fear meant the people who saw the danger most clearly weren't heard at the top.
 
 > VISUAL: text | Saw it. Didn't move fast enough.
 > VISUAL: text | Success felt safe.
 > VISUAL: text | The warnings didn't reach the top.
 
-Nokia did not disappear. It reinvented itself again, as it had before, and today it is a major supplier of mobile network equipment. Phones with the Nokia name are made under licence by another company. The paper mill became a phone giant, and the phone giant became a network company. That ability to reinvent itself is the most impressive thing about Nokia, and the reason it is still here. The company survived. Its crown did not.
+Nokia did not disappear. It reinvented itself again, as it had before, and today it is a major supplier of mobile network equipment. Since 2016, phones with the Nokia name have been made by another company, under licence. The paper mill became a phone giant, and the phone giant became a network company. That ability to reinvent itself is the most impressive thing about Nokia, and the reason it is still here. The company survived. Its crown did not.
 
 > VISUAL: stock | 5G telecom tower
 > VISUAL: text | Nokia today: networks, not phones
@@ -165,7 +165,7 @@ Next, the toy company that nearly went bankrupt, and saved itself by doing less.
 
 ## Nokia used to make rubber boots
 
-The company that once made half the world's smartphones started as a paper mill. Nokia was founded in 1865 in southern Finland. Over the next century, its name ended up on rubber boots, tyres and electrical cables. In 1992, a new chief executive made a huge bet: sell almost everything else and focus on mobile phones. By 1998, Nokia was the biggest phone maker in the world, and by 2007, it estimated about half of all smartphones were Nokias. Then, in 2007, the iPhone arrived, and everything changed. Within six years, Nokia had sold its phone business to Microsoft. How Nokia lost the market it owned is on the channel.
+The company that once made half the world's smartphones started as a paper mill. Nokia was founded in 1865 in southern Finland. Over the next century, its name ended up on rubber boots, tyres and electrical cables. In 1992, a new chief executive made a huge bet: sell almost everything else and focus on mobile phones. By 1998, Nokia was the biggest phone maker in the world, and by 2007, it estimated about half of all smartphones were Nokias. Then, in 2007, the iPhone arrived, and everything changed. Within about six years, Nokia had agreed to sell its phone business to Microsoft. How Nokia lost the market it owned is on the channel.
 
 > VISUAL: archival | Nokia paper mill Finland historical
 > VISUAL: archival | Nokia rubber boots vintage
@@ -173,15 +173,15 @@ The company that once made half the world's smartphones started as a paper mill.
 
 ## The burning platform
 
-In 2011, Nokia's boss told his staff they were standing on a burning oil platform. Stephen Elop had become chief executive months earlier. In a memo that quickly leaked, he described a man on a burning platform in the North Sea, forced to jump into freezing water to survive. Nokia, he wrote, was on fire too: Apple and Android were winning. Days later, Nokia abandoned its own smartphone software and bet everything on Microsoft's Windows Phone. The new phones were good, but customers wanted the apps they had on iPhone and Android. Within three years, Nokia had sold its phone business to Microsoft. Whether the jump saved Nokia, or sank it, is on the channel.
+In 2011, Nokia's boss told his staff they were standing on a burning oil platform. Stephen Elop had become chief executive months earlier. In a memo that quickly leaked, he described a man on a burning platform in the North Sea, forced to jump into freezing water to survive. Nokia, he wrote, was on fire too: Apple and Android were winning. Days later, Nokia abandoned its own smartphone software and bet everything on Microsoft's Windows Phone. The new phones were good, but customers wanted the apps they had on iPhone and Android. Within three years, Nokia had agreed to sell its phone business to Microsoft. Whether the jump saved Nokia, or sank it, is on the channel.
 
 > VISUAL: ai | an offshore oil platform burning at night, editorial illustration, black and gold palette
-> VISUAL: text | "We are standing on a burning platform"
+> VISUAL: text | A "burning platform" | Nokia memo, 2011
 > VISUAL: stock | empty corporate boardroom
 
 ## Nokia saw the future first
 
-Here is the strangest part of the Nokia story. Nokia didn't miss the smartphone. It saw it early, and still lost. Years before the iPhone, Nokia made phones with cameras, colour screens and mobile internet, and it ran the world's most popular smartphone software. According to later reporting, it even built a touchscreen internet phone prototype around 2004, but did not launch it. Researchers who interviewed Nokia staff later described a culture where people were afraid to pass bad news upwards. The problems were visible inside the company. The warnings just didn't reach the top in time. Its strong sales made everyone feel safe. The full story is on the channel.
+Here is the strangest part of the Nokia story. Nokia didn't miss the smartphone. It saw it early, and still lost. Years before the iPhone, Nokia made phones with cameras, colour screens and mobile internet, and it ran the world's most popular smartphone software. According to later reporting, it even built a touchscreen internet phone prototype around 2004, but did not launch it. Researchers who interviewed Nokia staff later described a culture where people were afraid to pass bad news upwards. The problems were visible inside the company. The warnings just didn't reach the top in time. Its strong sales made it easy to feel safe. The full story is on the channel.
 
 > VISUAL: archival | Nokia Communicator
 > VISUAL: stock | engineer testing prototype phone
