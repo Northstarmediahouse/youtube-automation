@@ -126,3 +126,13 @@ pinned_comment: 'Guinness lists Madam C.J. Walker as America''s first self-made 
 
   Who''s a business owner in your family or community who inspires you? (Not financial
   advice.)'
+end_screen:
+  launch: business-money-docs 13
+  later: []
+cards:
+- anchor: Then she trained other women to do the same
+  video: business-money-docs 14
+  teaser: 'Susu: the savings circle'
+- anchor: Walker didn't get rich alone
+  video: business-money-docs 7
+  teaser: Africa's biggest fortune

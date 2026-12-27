@@ -123,3 +123,16 @@ pinned_comment: 'Scientists date teff''s domestication to a wide range, roughly 
 
 
   What''s your favourite wot to eat with injera? And do you make injera at home?'
+end_screen:
+  launch: african-history 13
+  later: []
+cards:
+- anchor: Ethiopia is a land of high plateaus
+  video: african-history 14
+  teaser: Aksum minted its own gold
+- anchor: fast on Wednesdays and Fridays
+  video: african-history 10
+  teaser: Churches carved into rock
+- anchor: It gave the world crops of its own
+  video: african-history 20
+  teaser: Rice that crossed the Atlantic

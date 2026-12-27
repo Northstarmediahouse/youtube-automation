@@ -126,3 +126,13 @@ pinned_comment: 'The headline price was $1 billion, but most of it was paid in F
 
 
   Would you have taken the deal, or held out for more? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 3
+  later: []
+cards:
+- anchor: People were moving from computers to phones
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead
+- anchor: The price of something and its value
+  video: business-money-docs 12
+  teaser: Buffett's $200B mistake

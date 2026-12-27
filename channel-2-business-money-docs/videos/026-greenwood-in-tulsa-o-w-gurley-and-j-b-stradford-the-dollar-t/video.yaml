@@ -126,3 +126,13 @@ pinned_comment: 'No one knows exactly how many people died in 1921. The official
 
 
   Which local business in your community do you always support? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 24
+  later: []
+cards:
+- anchor: a dollar earned there was often spent there again
+  video: business-money-docs 14
+  teaser: 'Susu: the savings circle'
+- anchor: Supporting local businesses
+  video: business-money-docs 20
+  teaser: Money sent home beats aid

@@ -127,3 +127,13 @@ pinned_comment: 'Mami Wata is part of living religious practice in countries lik
 
   What stories about water spirits did you grow up with, and what were they called
   where you''re from?'
+end_screen:
+  launch: african-history 5
+  later: []
+cards:
+- anchor: European sailors brought ships carved with mermaids
+  video: african-history 3
+  teaser: She outplayed Portugal
+- anchor: Enslaved Africans carried their spirits of the water
+  video: african-history 20
+  teaser: Rice that crossed the Atlantic
