@@ -1,0 +1,459 @@
+{
+  "title": "The Kora: The 21-String Harp of the Griots",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In West Africa, there are families whose job, for centuries, has been to remember. They remember the names of kings, the deeds of ancestors, the history of whole peoples. And they don't write it down. They sing it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "griot singing with kora West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The rememberers",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Many of them sing it to the sound of one instrument: a great gourd covered in cow skin, with a long wooden neck and twenty-one strings. It's called the kora. It sounds like a harp, a guitar and falling water all at once. This is the story of the kora, and of the people who play it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kora instrument close-up strings",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The kora",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The kora belongs to the Mande world, the peoples of West Africa linked to the old Mali Empire. Today it's played across Mali, Senegal, The Gambia, Guinea, Guinea-Bissau and beyond.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Mali Senegal Gambia Guinea Guinea-Bissau highlighted",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Mande world",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It's played by jalis, also called griots. Being a jali isn't just a job you choose. Traditionally, you're born into it. Jali families pass down songs, stories and skills from parent to child, over generations.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "family of musicians West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Jalis, or griots",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "A jali could make a family proud by singing its ancestors' names, or shame a patron who forgot his duties. That gave them a special kind of power.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "griot singing to a crowd, people listening intently, village square",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The power of a song",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For centuries, jalis were attached to kings and noble families. They advised rulers, settled disputes, kept family histories, and sang the praises, and sometimes the faults, of the powerful. Some of the most important stories we know about the Mali Empire, including the epic of Sundiata, were kept alive by jalis.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "griot standing beside a king in a Mali royal court, 14th century, singing",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Keepers of history",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "So where did the kora come from? Here, history and legend meet.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "History and legend",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "baobab tree at sunset",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Mandinka tradition links the kora to the kingdom of Kaabu, in what is now Guinea-Bissau and Senegal. One famous legend says the first kora belonged to a spirit, a djinn, who lived by a waterfall or in a cave. A great jali, often named as Jali Mady Wouling, wanted it. So he made a bargain, and took the kora from the spirit.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "mysterious figure playing a stringed instrument by a waterfall at night, moonlight, mystical",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A gift from a spirit",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Other tellings say the kora was given by a woman spirit, or that a hunter found it. The details change, but the message is similar: the kora's music was so beautiful that it seemed to come from somewhere beyond the human world.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "hunter in a forest hearing music, curious, golden light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Music from beyond",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Historians tell a different story. The kora seems to be younger than the jali tradition itself. Most think it appeared around three hundred years ago, perhaps in the 1700s, possibly developing from an older harp. The first written description by a European comes from the Scottish traveller Mungo Park, who wrote about it in 1799.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Mungo Park travels in the interior of Africa 1799 book",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "First written in 1799",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The kora is built from the land around it. The body is a large calabash, a gourd, cut in half. It's covered with a cow skin, stretched tight and pinned in place. A long hardwood neck runs through the gourd.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kora maker stretching cow skin over calabash",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Gourd and cow skin",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The strings run from the neck down over a tall bridge, standing upright on the skin. The strings are in two rows, eleven on the left and ten on the right. The player holds the kora facing them, by two wooden handles, and plucks with the thumbs and index fingers of both hands.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kora player hands plucking strings close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "11 + 10 = 21",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Traditionally, the strings were made of thin strips of antelope hide. Today, most players use nylon fishing line, which is strong and gives a clear sound. To tune the kora, players used to slide leather rings up and down the neck. Many modern koras use wooden or metal tuning pegs instead.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "fishing line nylon spool",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Hide, then nylon",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kora songs are often long, and players improvise as they go. A single song can last many minutes, as the jali adds verses for the people listening, praising them by name.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kora performance audience",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Songs that grow",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "What makes the kora special is that it can play several parts at once. With the thumbs, a player keeps a repeating bass and rhythm, called the kumbengo. With the index fingers, they play fast runs of melody, called the birimintingo. And over it all, the jali sings.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Kumbengo + birimintingo",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "kora player singing",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "For most of its history, the kora was heard in courtyards, at weddings and naming ceremonies, and in the homes of noble families. Then, in the twentieth century, it reached the world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "West African naming ceremony music",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "From courtyards",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Radio stations in newly independent countries like Mali, Senegal and The Gambia played kora music. National ensembles took it on tour. Recordings travelled to Europe and America.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "1960s African radio station",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "On the radio",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1988, a young Malian jali named Toumani Diabaté released an album called Kaira. It's often described as the first album of solo kora music. He came from a long line of kora players, and his father, Sidiki Diabaté, was a famous master too. Toumani went on to play with musicians from blues, flamenco and jazz, and won two Grammy awards for albums with the Malian guitarist Ali Farka Touré. He died in 2024, aged fifty-eight.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Toumani Diabaté performing kora",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Toumani Diabaté",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Toumani's son Sidiki Diabaté, named after his grandfather, became a star of Malian pop music, carrying the family's name to a new generation.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "young Malian musician performing",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A new generation",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today, the kora is played in concert halls from London to Tokyo. Some of its best players are women, in a tradition where it was long mostly played by men. And jali families still teach their children the old songs.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kora player in a concert hall",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Around the world",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The kora began as an instrument of memory. It carried the names of kings, the stories of battles, and the histories of families, across centuries, without a single page of writing. Every time a jali plays the old songs, that history is alive again.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "elderly griot teaching a child the kora under a mango tree, dappled light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "An instrument of memory",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "We often think of history as something kept in books and archives. The kora reminds us that there are other kinds of libraries. Some of them are people. And some of them have twenty-one strings.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Some libraries have 21 strings",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "kora strings close-up golden light",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of the Lion Prince who founded the Mali Empire, a story kept alive by griots. Subscribe for more of Africa's stories, told with care. And tell me in the comments: what's your favourite kora song?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "young lion prince standing in the savanna, Mali, dawn",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The harp with 21 strings",
+      "beats": [
+        {
+          "narration": "The kora has a gourd body, a cow-skin face and twenty-one strings: eleven on the left, ten on the right. With their thumbs, players keep the rhythm. With their index fingers, they play the melody. And over it, they sing. Have you heard the kora live? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kora close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "11 + 10 = 21",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A gift from a spirit",
+      "beats": [
+        {
+          "narration": "Mandinka legend says the first kora belonged to a spirit, and a great griot took it in a bargain. Historians think the kora is about three hundred years old, and it was first written about by Mungo Park in 1799. Which story do you prefer? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "figure playing kora by waterfall",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Legend vs history",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Families who remember",
+      "beats": [
+        {
+          "narration": "In West Africa, jalis, or griots, are born into families whose job is to remember: kings, battles and family histories, sung rather than written. Many of them sing to the kora. Who keeps the stories in your family? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "griot singing",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The rememberers",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Kora: gourd, cow skin, usually 21 strings, played by jalis/griots",
+    "Origin legend: Jali Mady Wouling took the kora from a djinn; linked to Kaabu",
+    "Historians date the kora to about the 1700s; first written mention by Mungo Park, 1799",
+    "Toumani Diabaté's Kaira (1988), first solo kora album; two Grammys with Ali Farka Touré; died 2024 aged 58",
+    "Kumbengo and birimintingo; 11 + 10 strings; nylon fishing line; Sidiki Diabaté (son) pop star"
+  ]
+}

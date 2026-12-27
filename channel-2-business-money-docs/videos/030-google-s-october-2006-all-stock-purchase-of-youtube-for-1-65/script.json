@@ -1,0 +1,459 @@
+{
+  "title": "Google Bought YouTube for $1.65 Billion. Was It a Bargain?",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In October 2006, Google agreed to pay one point six five billion dollars for a website that was less than two years old. It was losing money. It had no clear way to make any. And it was full of videos that other companies said it had no right to show.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Google YouTube acquisition announcement 2006",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$1.65 billion",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Many people thought Google had lost its mind. In 2024, that website earned more than thirty-six billion dollars from advertising in a single year. You're watching it right now. This is the story of how Google bought YouTube, why it was such a gamble, and what it teaches about paying for the future.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "person watching YouTube on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$36 billion in ads, 2024",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "YouTube was started in 2005 by three young men who had worked at the online payments company PayPal: Chad Hurley, Steve Chen and Jawed Karim.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "three young founders working in a small cluttered office above a shop, laptops, 2005",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Hurley, Chen and Karim",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Their idea was simple. In 2005, sharing a video online was hard. Files were huge, and you needed special software to play them. YouTube let anyone upload a video and watch it in a web browser, in seconds.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "old computer screen loading bar",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Upload, then watch",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The first video on YouTube was posted in April 2005. It was nineteen seconds long, filmed by Jawed Karim at the San Diego Zoo, in front of the elephants. It was called \"Me at the zoo\".",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "elephants at a zoo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"Me at the zoo\"",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "One reason it worked was that videos could be embedded. Anyone could put a YouTube video on their own blog or MySpace page, and every view carried YouTube's name with it.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "2006 social media profile page with embedded video player",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Embedding",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At first, few people noticed. Then YouTube exploded. People uploaded home videos, music, comedy and clips from television. By the summer of 2006, it was one of the fastest-growing websites in the world, serving around a hundred million video views a day, according to reports at the time.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "YouTube daily video views rising sharply 2005 to 2006",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Explosive growth",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But growth was expensive. Every video watched cost money for servers and internet bandwidth. YouTube was spending heavily, and making very little. It had raised money from the venture capital firm Sequoia, but it needed far more.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "rows of servers in data center",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Expensive to run",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And there was a bigger danger. Much of the most popular content on YouTube was copyrighted: TV clips, music videos and films, uploaded by users without permission. Media companies were furious. Many experts expected YouTube to be sued out of existence.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "stack of legal papers with copyright stamp, dramatic lighting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Copyright danger",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Google had its own video service, called Google Video. It had Google's money and engineers behind it. But it was losing badly to YouTube. People simply preferred YouTube.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Google Video vs YouTube",
+              "on_screen": ""
+            },
+            {
+              "kind": "chart",
+              "query": "market share YouTube vs Google Video 2006",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Google's leaders saw something others didn't. Video was going to be a huge part of the internet. And whoever owned the place where people watched videos could one day sell a lot of advertising.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Google headquarters Mountain View",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Video was the future",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So Google made a decision: if you can't beat them, buy them. On the ninth of October 2006, Google announced it would buy YouTube for one point six five billion dollars.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Chad Hurley and Steve Chen 2006",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "October 9, 2006",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The deal was paid entirely in Google shares, not cash. That meant YouTube's owners became Google shareholders. Reports at the time said the share structure also made the deal tax-free for them.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Paid in shares",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "stock certificate close up",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "To many observers, the price seemed crazy. YouTube had almost no revenue. It was a small team, in an office above a pizza shop in San Mateo, California. And Google was also buying a legal headache.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "newspaper headlines questioning a tech deal, 2006 style",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Crazy?",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "The lawsuits came. In 2007, the media giant Viacom, owner of MTV and Comedy Central, sued YouTube and Google, seeking more than a billion dollars in damages. The case dragged on for years, until the two sides settled in 2014, with no money changing hands, according to reports.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "courthouse exterior",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Viacom sues",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, Google built tools to fix the problem. The most important was Content ID. It scans uploaded videos and compares them to material that copyright owners have registered. Owners can then choose to block a video, or to leave it up and take a share of the advertising money it earns.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "computer screen comparing two audio waveforms, matching highlighted",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Content ID",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That idea changed everything. Instead of fighting YouTube, many media companies began earning money from it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "From enemies to partners",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "music studio",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then came smartphones. When the iPhone launched in 2007, YouTube was one of its built-in apps. Video moved into people's pockets, and YouTube was already there.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "early smartphone playing video",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Video in your pocket",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Google also opened YouTube's advertising to ordinary creators. In 2007, it launched a Partner Program that let popular uploaders share in the advertising money. For the first time, normal people could earn a living making videos at home.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "young creator filming in bedroom studio",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Partner Program",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "So was it a bargain? Look at the numbers. In 2024, YouTube's advertising revenue was about thirty-six billion dollars. That's revenue, not profit, because YouTube also pays creators and runs huge data centres. Alphabet, Google's parent company, also said YouTube's ads and subscriptions together passed fifty billion dollars over a twelve-month period.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "YouTube ad revenue growth to $36 billion in 2024",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$36 billion in ads, 2024",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Against that, one point six five billion dollars looks tiny. Google paid for a website. It ended up with the world's biggest video platform, and the second most visited website on the internet, after Google itself.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "$1.65 billion vs $36 billion a year",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "global map of internet connections",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's the lesson. When you're judging a price, don't only look at what something earns today. Ask what it could become, and what risks stand in the way. Google saw a platform people loved, and paid for the future, while others saw only lawsuits and losses. But remember, for every YouTube, there are many expensive bets that never pay off. This is not financial advice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Pay for what it could become",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person looking at city skyline at dawn",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch how Facebook paid a billion dollars for an app with just thirteen employees. Subscribe for more stories about money and business. And tell me in the comments: what's the best deal you've ever seen a company make?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Instagram app on phone",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "$1.65 billion for a 2-year-old website",
+      "beats": [
+        {
+          "narration": "In 2006, Google paid one point six five billion dollars in shares for YouTube. It was losing money and facing lawsuits. In 2024, YouTube's ad revenue was about thirty-six billion dollars. Was it a bargain? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "YouTube on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$1.65B vs $36B",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The first YouTube video",
+      "beats": [
+        {
+          "narration": "YouTube's first video was posted in April 2005. Nineteen seconds of co-founder Jawed Karim at the San Diego Zoo, in front of the elephants. It's called \"Me at the zoo\". Eighteen months later, Google bought the company. Have you watched it? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "elephants at a zoo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"Me at the zoo\"",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How YouTube turned enemies into partners",
+      "beats": [
+        {
+          "narration": "Media companies hated YouTube for showing their clips. Then Google built Content ID, which let owners block copied videos, or leave them up and share the ad money. Many enemies became partners. Smart, or lucky? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "matching waveforms on screen",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Content ID",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Google announced all-stock purchase of YouTube for $1.65 billion on 9 Oct 2006",
+    "YouTube 2024 ad revenue $36.15 billion; ads plus subscriptions passed $50 billion over four quarters",
+    "Viacom sued in 2007 seeking over $1 billion; settled 2014 with no money exchanged",
+    "Deal structure tax-free per Google's general counsel",
+    "Founders ex-PayPal; 'Me at the zoo' April 2005; ~100 million views/day mid-2006; office above a pizza shop in San Mateo; Content ID; Partner Program 2007; iPhone built-in app 2007"
+  ]
+}

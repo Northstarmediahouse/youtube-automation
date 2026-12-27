@@ -1,0 +1,506 @@
+{
+  "title": "He Fought His Own Government for Five Years to Build a Phone Company",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1993, a young engineer in Zimbabwe asked for permission to build a mobile phone network. At the time, most Zimbabweans had never used a phone, let alone a mobile one. The answer was no.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young African engineer in a 1990s office holding a rejection letter, determined expression",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Zimbabwe, 1993",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He could have given up. He could have paid someone to change the answer. He did neither. Instead, he spent about five years fighting in the courts, and nearly went bankrupt. His name is Strive Masiyiwa. Today, his companies connect millions of people across Africa, and Forbes has named him Zimbabwe's first billionaire. This is how he did it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "mobile phone tower in African landscape",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Strive Masiyiwa",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Strive Masiyiwa was born in 1961 in what was then Southern Rhodesia, now Zimbabwe. When he was a child, his family left the country, as the war for independence grew. He went to primary school in Zambia and secondary school in Scotland, and studied electrical engineering at Cardiff, in Wales.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Zimbabwe and Wales",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Born 1961",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Zimbabwe became independent in 1980. After he graduated, he went home. He worked as an engineer for the state telephone company. Then he left, and started his own small engineering business.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "engineer on a telephone pole, Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Home to Zimbabwe",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the early 1990s, he saw something coming. Mobile phones were spreading in Europe and America. He believed Africa didn't need to lay millions of miles of copper wire. It could jump straight to wireless phones.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "engineer looking at a map of Africa with wireless signal lines drawn, 1990s office",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Skip the wires",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "But there was a problem. In Zimbabwe, telecommunications was a state monopoly. Only the government's Posts and Telecommunications Corporation could run phone services.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A state monopoly",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old government building Harare",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "For a young business owner, this was a huge risk. Suing the government in a country where the ruling party held enormous power could cost him his business, and his safety.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A huge risk",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "empty courtroom chairs",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1993, Masiyiwa applied for permission to set up a mobile network. He was turned down. So he did something unusual. He took the government to court.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Harare High Court building",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "To court",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His lawyers made a bold argument. Zimbabwe's constitution protected freedom of expression. If only the state could provide telephone services, they said, then people's freedom to communicate was being blocked.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "lawyer arguing in a courtroom, Zimbabwe, 1990s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Freedom of expression",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "What followed was a long and exhausting battle. He won rulings, and the government found new ways to block him. Accounts differ on the exact order of events, but the fight went back and forth for years, through different courts.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Back and forth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "stack of legal files",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At one point, a moratorium was placed on private mobile licences. At another, a licence was given to a rival company with political connections.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "official stamping a document, shadowy office, 1990s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Blocked again",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Friends told him to give up. Some advised him to find a powerful partner to smooth the way. He kept going, and kept paying his lawyers.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "man sitting alone at desk late at night, legal papers, lamp",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "He kept going",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The fight cost him dearly. Masiyiwa has said he came close to bankruptcy. He sold other business assets to pay for the legal battle. And he has said, many times since, that he refused to pay bribes to make the problem go away.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "empty office, chairs stacked",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No bribes",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "When the network launched, demand was enormous. Stories from the time describe long queues of people waiting to buy lines, and the first subscribers celebrating their first calls.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "queue of people outside a phone shop Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Long queues",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Finally, at the end of 1997, a court ruled in his favour. In 1998, Econet got its licence and launched its mobile network. It had taken about five years.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "1998: the licence",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "first mobile phone call celebration",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Econet also pioneered prepaid airtime in the region. Instead of monthly bills, customers bought scratch cards for small amounts. That let even people with low or irregular incomes use a mobile phone.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "prepaid airtime scratch card",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Prepaid airtime",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Econet grew fast. People who had waited years for a landline could now buy a phone and use it straight away. The company sold shares on the Zimbabwe Stock Exchange, and thousands of ordinary Zimbabweans became shareholders.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "people using mobile phones in an African street market",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Econet grows",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But Zimbabwe's politics and economy grew more difficult. In time, Masiyiwa came to be based abroad, in London, while Econet kept operating in Zimbabwe. From outside the country, he built a group of companies across Africa and beyond.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Johannesburg skyline",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Building from abroad",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His businesses expanded into fibre optic cables, data centres, satellite TV and mobile money. Liquid Intelligent Technologies built one of Africa's largest fibre networks. EcoCash, Econet's mobile money service in Zimbabwe, became widely used for everyday payments.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "fibre optic cables being laid in a trench",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Fibre, data, mobile money",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2018, Forbes named Strive Masiyiwa Zimbabwe's first billionaire. Today he is the founder and executive chairman of Econet Global and Cassava Technologies.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Strive Masiyiwa speaking at a conference",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Zimbabwe's first billionaire",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "During the COVID-19 pandemic, he led an African Union effort to help African countries buy medical supplies and vaccines.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "medical supplies boxes Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "COVID-19 response",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He is also known as one of Africa's biggest givers. With his wife Tsitsi, he founded the Higher Life Foundation and other family charities, which have paid school fees and scholarships for hundreds of thousands of young Africans.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "African students in school uniforms",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Scholarships",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He has also invested in young African tech businesses, and serves on the boards of major global foundations and institutions.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "African tech startup office",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Backing the next wave",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And he became famous for teaching. For years, he has written long posts for young African entrepreneurs, about business, integrity and patience. He often tells them that he refused to pay bribes, and that they shouldn't either.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "young entrepreneur reading on phone",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Teaching the next generation",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's the lesson. Strive Masiyiwa's fortune wasn't built on a shortcut. It was built on refusing to take one. Sometimes the biggest advantage in business is the patience to keep going, and the integrity to do it the right way, even when the right way is slower. This is not financial advice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "No shortcuts",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "road stretching to the horizon, Africa",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of Mo Ibrahim, who built Africa's phone network and refused to pay bribes. Subscribe for more stories about money and business. And tell me in the comments: would you have kept fighting for five years?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "mobile phone tower sunset Africa",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Five years in court for a phone licence",
+      "beats": [
+        {
+          "narration": "In 1993, Strive Masiyiwa asked Zimbabwe's government for permission to start a mobile phone network. The answer was no. He went to court, fought for about five years, nearly went bankrupt, and won. Would you have kept going? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "courthouse",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "5 years in court",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "He refused to pay bribes",
+      "beats": [
+        {
+          "narration": "During his long fight for a phone licence in Zimbabwe, Strive Masiyiwa says he refused to pay bribes. He sold other assets to pay his lawyers instead. Forbes later named him Zimbabwe's first billionaire. Is integrity good business? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "man refusing an envelope",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No bribes",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Africa skipped the wires",
+      "beats": [
+        {
+          "narration": "In the early 1990s, most Africans had no phone. Strive Masiyiwa believed Africa didn't need millions of miles of copper wire. It could jump straight to mobile. Today, mobile phones are everywhere. What else could Africa leapfrog? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "mobile tower",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Skip the wires",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Masiyiwa applied in 1993, refused, began a roughly five-year legal battle against the state monopoly",
+    "Court ruled for Econet at end of 1997; licence signed 1998",
+    "Came close to bankruptcy, sold assets, refused to pay bribes",
+    "Forbes named him Zimbabwe's first billionaire in 2018",
+    "Born 1961; schooled in Zambia and Scotland; engineering at Cardiff",
+    "Based in London; chairs Econet Global and Cassava; Higher Life Foundation with wife Tsitsi",
+    "Prepaid airtime, EcoCash, Liquid fibre network, Zimbabwe Stock Exchange listing, AU COVID-19 envoy role, long queues at launch"
+  ]
+}
