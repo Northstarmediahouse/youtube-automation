@@ -177,7 +177,7 @@ Image (optional): `channel-2-business-money-docs/videos/001-nokia-s-fall-from-wo
 
 ### Thu Jan 14, 17:00: Poll, attach "Isaac Newton and the Bubble He Couldn't Calculate"
 
-> Isaac Newton, by the most famous account, sold his South Sea shares early, watched the price keep rising, and bought back in near the top. Today's story is live.
+> In 1720, Isaac Newton sold most of his South Sea shares at a big profit, watched the price keep rising, and bought back in near the top. Today's story is live.
 >
 > Has this ever happened to you?
 > - Yes, and I regretted buying back in

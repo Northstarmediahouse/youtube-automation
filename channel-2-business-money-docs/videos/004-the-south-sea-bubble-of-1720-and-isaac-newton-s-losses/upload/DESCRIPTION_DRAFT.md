@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-In 1720, the South Sea Bubble swept London, and Isaac Newton, by the most famous account, lost a fortune in it. This documentary tells the story of the South Sea Company, built on government debt and the slave trade, the mania in Exchange Alley, the crash, and what Newton's losses, and the famous quote he probably never said, can teach us about investing with the crowd.
+In 1720, the South Sea Bubble swept London, and Isaac Newton lost about a third of his fortune in it, by one historian's careful estimate. This documentary tells the story of the South Sea Company, built on government debt and the slave trade, the mania in Exchange Alley, the crash, and what Newton's losses, and the famous quote he probably never said, can teach us about investing with the crowd.
 
 Not financial advice.
 
@@ -25,6 +25,10 @@ Sources
 - https://Www.Wikipedia.org/wiki/South_Sea_Bubble
 - https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720
 - https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble
+- https://royalsocietypublishing.org/doi/10.1098/rsnr.2018.0018
+- https://physicstoday.aip.org/features/isaac-newton-and-the-perils-of-the-financial-south-sea
+- https://ehs.org.uk/the-south-sea-bubble-300-years-on/
+- https://assets.lloyds.com/media/de6b80a5-771f-4aab-bdc2-70e21b00d289/100enslaved%20billof%20lading%20Factsheet_VL.pdf
 
 Thumbnail: "Portrait of Sir Isaac Newton, 1689 (brightened)" by Godfrey Kneller, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg)
 
@@ -78,7 +82,7 @@ Not financial advice.
 Post from the channel once the video is live, then pin it.
 
 ```
-A note on accuracy: the £20,000 figure is the traditional one, and the records show Newton bought and sold several times in 1720. The famous "madness of people" quote probably isn't his. We kept all of that in the video.
+A note on accuracy: Newton's niece said he lost £20,000. Historian Andrew Odlyzko's careful estimate is about £10,000, a third of what he had, and says other ways of counting give more. The earliest known version of the "madness of people" quote is from 1756, second hand.
 
 Have you ever sold too early and then bought back in? What did you learn? (Not financial advice, just stories.)
 ```

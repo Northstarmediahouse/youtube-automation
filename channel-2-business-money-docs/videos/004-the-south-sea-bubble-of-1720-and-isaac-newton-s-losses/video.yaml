@@ -4,7 +4,7 @@ created: '2026-12-11'
 title: Isaac Newton and the Bubble He Couldn't Calculate
 title_options:
 - Even Isaac Newton Lost a Fortune in This Bubble
-hook: He worked out the laws of gravity. He could not work out when to sell.
+hook: You're probably not smarter than Isaac Newton. He lost a fortune on one stock.
 publish_at: '2027-01-14T15:00:00Z'
 youtube_id: null
 sources:
@@ -13,6 +13,10 @@ sources:
 - https://Www.Wikipedia.org/wiki/South_Sea_Bubble
 - https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720
 - https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble
+- https://royalsocietypublishing.org/doi/10.1098/rsnr.2018.0018
+- https://physicstoday.aip.org/features/isaac-newton-and-the-perils-of-the-financial-south-sea
+- https://ehs.org.uk/the-south-sea-bubble-300-years-on/
+- https://assets.lloyds.com/media/de6b80a5-771f-4aab-bdc2-70e21b00d289/100enslaved%20billof%20lading%20Factsheet_VL.pdf
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The smartest man in England, the hottest stock in London, and the oldest lesson
@@ -32,19 +36,19 @@ planned_for: '2027-01-14'
 planned_title: Even Isaac Newton Lost a Fortune in This Bubble
 launch: true
 factcheck:
-  supported: 4
+  supported: 7
   contested: 4
   unsupported: 0
   incorrect: 0
-words: 1452
-est_minutes: 10.0
+words: 1524
+est_minutes: 10.5
 thumbnail_texts:
 - text: GENIUS. STILL LOST.
   accent_word: LOST.
-- text: HE SOLD TOO EARLY
-  accent_word: EARLY
-- text: £20,000 GONE
-  accent_word: GONE
+- text: HE BOUGHT BACK IN
+  accent_word: BACK
+- text: HE LOST A THIRD
+  accent_word: THIRD
 thumbnail_credit: '"Portrait of Sir Isaac Newton, 1689 (brightened)" by Godfrey Kneller,
   Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg)'
 thumbnails:
@@ -53,16 +57,16 @@ thumbnails:
     text: GENIUS. STILL LOST.
   B:
     file: thumbnails/B.jpg
-    text: HE SOLD TOO EARLY
+    text: HE BOUGHT BACK IN
   C:
     file: thumbnails/C.jpg
-    text: £20,000 GONE
+    text: HE LOST A THIRD
 youtube_text:
-  summary: In 1720, the South Sea Bubble swept London, and Isaac Newton, by the most
-    famous account, lost a fortune in it. This documentary tells the story of the
-    South Sea Company, built on government debt and the slave trade, the mania in
-    Exchange Alley, the crash, and what Newton's losses, and the famous quote he probably
-    never said, can teach us about investing with the crowd.
+  summary: In 1720, the South Sea Bubble swept London, and Isaac Newton lost about
+    a third of his fortune in it, by one historian's careful estimate. This documentary
+    tells the story of the South Sea Company, built on government debt and the slave
+    trade, the mania in Exchange Alley, the crash, and what Newton's losses, and the
+    famous quote he probably never said, can teach us about investing with the crowd.
   chapter_titles:
     HOOK: Intro
     SETUP: War debt and the South Sea Company
@@ -114,9 +118,10 @@ youtube_text:
     - '#SouthSeaBubble'
     - '#StockMarket'
     - '#MoneyHistory'
-pinned_comment: 'A note on accuracy: the £20,000 figure is the traditional one, and
-  the records show Newton bought and sold several times in 1720. The famous "madness
-  of people" quote probably isn''t his. We kept all of that in the video.
+pinned_comment: 'A note on accuracy: Newton''s niece said he lost £20,000. Historian
+  Andrew Odlyzko''s careful estimate is about £10,000, a third of what he had, and
+  says other ways of counting give more. The earliest known version of the "madness
+  of people" quote is from 1756, second hand.
 
 
   Have you ever sold too early and then bought back in? What did you learn? (Not financial

@@ -29,6 +29,24 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - https://Www.Wikipedia.org/wiki/South_Sea_Bubble
   - https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session.
+
+- **FIXED** Newton's loss. Net worth just over £30,000 before the bubble and about £20,000 by mid-1721, so about £10,000 (a third) on Odlyzko's conservative count. The £20,000 figure is from Newton's niece; Odlyzko finds it plausible on other counts. His estate in 1727 was about £30,000, so he was not ruined.
+  - https://royalsocietypublishing.org/doi/10.1098/rsnr.2018.0018
+  - https://physicstoday.aip.org/features/isaac-newton-and-the-perils-of-the-financial-south-sea
+- **ADDED** Sold most of his shares in April 1720 for a profit of about £20,000; appears to have bought back weeks later at about double the price (the exact date is a reconstruction).
+  - https://royalsocietypublishing.org/doi/10.1098/rsnr.2018.0018
+- **FIXED** Quote: earliest known version is a 1756 note by Joseph Spence, second hand from Lord Radnor, shorter and without "heavenly bodies"
+  - https://tulipnomics.com/blog/south-sea-bubble-1720/
+- **FIXED** "Ten times higher": £128 to about £1,000 is nearly eight times
+- **FIXED** Ruined families and suicides: Julian Hoppit's work finds the wider economic damage was exaggerated; suicide line removed as not confirmed
+  - https://ehs.org.uk/the-south-sea-bubble-300-years-on/
+- **ADDED** More than 64,000 enslaved people transported (Andrew Rutledge, cited in a Lloyd's factsheet)
+  - https://assets.lloyds.com/media/de6b80a5-771f-4aab-bdc2-70e21b00d289/100enslaved%20billof%20lading%20Factsheet_VL.pdf
+- **CUT** "Invented a whole new branch of mathematics" (calculus is shared with Leibniz)
+
 ## All pages the search found
 
 - [https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble](https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble)
