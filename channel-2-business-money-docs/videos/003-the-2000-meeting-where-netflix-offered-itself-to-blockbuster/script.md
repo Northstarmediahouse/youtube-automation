@@ -1,17 +1,17 @@
 # The $50 Million Deal Blockbuster Laughed Off
 
-<!-- Topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened next | about 1449 words, about 10.0 min at 145 wpm.
+<!-- Topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened next | about 1524 words, about 10.5 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In the year 2000, two founders flew to Dallas to sell their company for fifty million dollars. The buyer was the biggest name in home entertainment, with thousands of stores and billions of dollars in sales. The company for sale was small, young and losing money. The buyer said no.
+Blockbuster turned down Netflix for fifty million dollars. Here's why you might have too. In the year 2000, Netflix was small, young and losing money. Blockbuster was the biggest name in home entertainment, with thousands of stores and billions of dollars in sales. So the giant passed.
 
 > VISUAL: stock | private jet landing at dusk
 > VISUAL: text | Dallas, 2000 | Asking price: $50 million
 
-Ten years later, the buyer was bankrupt. The little company it turned down is now worth hundreds of billions of dollars. Its name is Netflix. And the story of that meeting is not really about stupidity. It's about how a business that's making plenty of money can be the last one to see that the money is about to stop.
+Ten years later, Blockbuster was bankrupt. Today, Netflix is worth more than two hundred billion dollars. But the famous story of that meeting is disputed, and it isn't really about stupidity. It's about how a business that depends on today's money can be the last one to act when that money is about to stop.
 
 > VISUAL: text | 2010: Blockbuster files for bankruptcy
 > VISUAL: stock | empty video rental store shelves
@@ -28,10 +28,10 @@ By the early 2000s, Blockbuster had thousands of stores and tens of thousands of
 > VISUAL: stock | family choosing movie in rental store
 > VISUAL: text | Thousands of stores worldwide
 
-And if you brought it back late, you paid. Late fees were not a side detail. Press accounts from the time put Blockbuster's late fee income in the hundreds of millions of dollars a year. Customers hated them. But the company had quietly come to depend on them, year after year.
+And if you brought it back late, you paid. Late fees were not a side detail. In the year 2000 alone, they brought in close to eight hundred million dollars, around sixteen percent of everything Blockbuster took in. Customers hated them. But the company had come to depend on them.
 
 > VISUAL: stock | overdue notice receipt close up
-> VISUAL: text | Late fees: hundreds of millions a year
+> VISUAL: text | Late fees in 2000: about $800 million
 
 Now, the challenger. Netflix was founded in 1997 in California by Marc Randolph and Reed Hastings. The founding story Hastings has often told is that he got hit with a forty dollar late fee on a rented copy of Apollo 13. Randolph, in his own book, has said the real story was messier than that. Either way, the target was clear.
 
@@ -69,12 +69,12 @@ They got a meeting in Dallas with Blockbuster's chief executive, John Antioco, a
 
 ## ACT 2
 
-What happened next, we mostly know from Marc Randolph. In his memoir, he describes Antioco listening politely, and then, when the price came up, struggling not to laugh. That's one person's memory of one meeting, so treat the detail with care. But the answer itself is not in dispute. Blockbuster said no.
+What happened next depends on who you ask. In his memoir, Marc Randolph describes Antioco listening politely, and then, when the price came up, struggling not to laugh. Antioco tells it differently. He says he wasn't in any meeting where a sale came up, and that there were no serious talks about buying Netflix back then. What nobody disputes is the result. Blockbuster didn't buy Netflix.
 
 > VISUAL: ai | a corporate boardroom table with one chair turned away, dramatic gold light, editorial illustration
-> VISUAL: text | Blockbuster said no
+> VISUAL: text | Two sides. One result: no deal.
 
-And honestly? In 2000, it wasn't a crazy decision. Netflix was a tiny, loss-making company in a market that had just crashed. Blockbuster was making billions in revenue. Most customers still wanted a movie tonight, not in three days. From inside that big building, Netflix looked like a niche service for people who planned ahead.
+And honestly? In 2000, it wasn't a crazy decision. Netflix was a tiny, loss-making company in a market that had just crashed. Blockbuster was taking in billions. The company as a whole reported a loss that year, but its video stores were making more money than the year before. Most customers still wanted a movie tonight, not in three days. From inside that big building, Netflix looked like a niche service for people who planned ahead.
 
 > VISUAL: text | 2000: a niche, money-losing website
 
@@ -91,7 +91,7 @@ Here's what Blockbuster missed. Netflix wasn't just selling convenience. It was 
 > VISUAL: stock | data screen recommendation algorithm
 > VISUAL: text | No stores. No late fees. Data on every customer.
 
-Netflix kept growing. In 2002, it went public on the stock market. Subscribers climbed, year after year. Every one of them was someone who had stopped walking into a video store on Friday night.
+Netflix kept growing. In 2002, it went public on the stock market. Subscribers climbed, year after year. Each one had a little less reason to walk into a video store on Friday night.
 
 > VISUAL: archival | stock exchange listing celebration
 > VISUAL: text | 2002: Netflix goes public
@@ -106,13 +106,13 @@ Now here's the part of the story most people leave out. Blockbuster did eventual
 
 > VISUAL: text | The part people leave out
 
-In 2004, Blockbuster launched its own online rental service. In 2005, Antioco did the unthinkable and dropped late fees, a move that, by different accounts, cost the company somewhere between two and three hundred million dollars a year. Then Blockbuster offered something Netflix couldn't: rent by mail, and swap your disc at a store whenever you liked. Subscribers poured in. Netflix's own leaders have since admitted they were worried.
+In 2004, Blockbuster launched its own online rental service. In 2005, Antioco did the unthinkable and dropped late fees, a move that, by different accounts, cost the company two to three hundred million dollars a year. Even that went wrong. Customers who kept a disc too long could be charged for it, or pay a restocking fee, and more than forty states challenged the advertising. Blockbuster settled, without admitting wrongdoing. Then Blockbuster offered something Netflix couldn't: rent by mail, and swap your disc at a store whenever you liked. Subscribers poured in. Netflix's own leaders have since admitted they were worried.
 
 > VISUAL: stock | DVD returned at store counter
 > VISUAL: text | 2005: late fees dropped
 > VISUAL: text | Online plus stores
 
-But these moves were expensive, and not everyone at Blockbuster agreed with them. The activist investor Carl Icahn had bought a large stake and won seats on the board. He and his allies opposed the spending on online rental and hated giving up late fees. The fight also turned on Antioco's pay. In 2007, Antioco left.
+But these moves were expensive, and Blockbuster was already carrying about a billion dollars of debt from its 2004 split with its parent company, Viacom. Not everyone on the board agreed with the spending. The activist investor Carl Icahn had bought a large stake and won seats on the board. Icahn argued the company was spending too much online, and opposed giving up late fees. The fight also turned on Antioco's pay. In 2007, Antioco left.
 
 > VISUAL: archival | Carl Icahn portrait
 > VISUAL: text | 2007: Antioco steps away
@@ -122,7 +122,7 @@ His successor, Jim Keyes, pulled back from the online push and refocused on the 
 > VISUAL: stock | laptop streaming movie at night
 > VISUAL: text | 2007: Netflix starts streaming
 
-By 2010, Blockbuster was drowning in debt. In September of that year, it filed for bankruptcy. Its remaining stores and brand were later sold to Dish Network. One by one, the stores went dark. Today, a single Blockbuster survives, in Bend, Oregon, run independently, as a kind of museum to the way we used to watch.
+Then the financial crisis hit, and that debt became very hard to refinance. Keyes has since said it was the debt, not Netflix, that brought Blockbuster down. In September 2010, it filed for bankruptcy. Its remaining stores and brand were later sold to Dish Network. Today, a single Blockbuster survives, in Bend, Oregon, run independently, as a kind of museum to the way we used to watch.
 
 > VISUAL: archival | Blockbuster store closing sign
 > VISUAL: stock | Bend Oregon small town street
@@ -135,7 +135,7 @@ So why did Blockbuster say no? Not because its people were foolish. They were su
 > VISUAL: text | Protecting today's profit can cost you tomorrow
 > VISUAL: stock | old building facade at dusk
 
-Blockbuster's real mistake wasn't one meeting in 2000. That fifty million dollar offer was just the first test. The bigger mistake came seven years later, when it had a working online business, and chose to pull back from it to protect the stores. It saw the future, tried it, and then backed away because the present still paid better.
+Blockbuster's real mistake wasn't one meeting in 2000. The bigger one came seven years later, when it had an online business that customers wanted, and pulled back to protect the stores. That online business was losing money, so this wasn't an easy call either. But Blockbuster saw the future, tried it, and then backed away.
 
 > VISUAL: text | The real mistake came in 2007
 
@@ -153,7 +153,7 @@ The second lesson is about small things. Netflix in 2000 looked tiny, and tiny i
 
 ## OUTRO
 
-In 2000, Blockbuster could have bought Netflix for fifty million dollars. It passed, and a decade later, it was gone. The meeting makes a great story. The real lesson is quieter: success makes change harder to see. Build quietly. This is Quiet Wealth.
+In 2000, Blockbuster passed on Netflix. A decade later, it was bankrupt. The meeting makes a great story. The real lesson is quieter: success makes change harder to see. Build quietly. This is Quiet Wealth.
 
 > VISUAL: text | Build quietly. This is Quiet Wealth.
 
@@ -161,7 +161,7 @@ In 2000, Blockbuster could have bought Netflix for fifty million dollars. It pas
 
 ## Blockbuster could have bought Netflix
 
-In the year 2000, the founders of Netflix flew to Dallas with an offer. Buy us, they told Blockbuster, for fifty million dollars. We'll run your website. You keep running the stores. Netflix was small and losing money. Blockbuster had thousands of stores and billions in sales. According to Marc Randolph, one of Netflix's founders, Blockbuster's chief executive struggled not to laugh. Blockbuster said no. Ten years later, Blockbuster filed for bankruptcy. Netflix is now worth hundreds of billions of dollars. But here's the twist. Saying no wasn't the biggest mistake. Blockbuster later built its own online service, and it was working, until the company pulled back to protect its stores. Follow Quiet Wealth for more.
+Blockbuster turned down Netflix for fifty million dollars. Here's why you might have too. In the year 2000, the founders of Netflix flew to Dallas with an offer. Buy us, and we'll run your website. You keep running the stores. Netflix was small and losing money. Blockbuster had thousands of stores and billions in sales. Marc Randolph, one of Netflix's founders, says Blockbuster's chief executive struggled not to laugh. That executive says he wasn't in any meeting where a sale came up. Either way, there was no deal. Ten years later, Blockbuster filed for bankruptcy. But here's the twist. Passing on Netflix wasn't the biggest mistake. Blockbuster later built its own online service, and customers were signing up, until the company pulled back to protect its stores. Follow Quiet Wealth for more.
 
 > VISUAL: stock | private jet landing at dusk
 > VISUAL: text | Asking price: $50 million
@@ -169,15 +169,15 @@ In the year 2000, the founders of Netflix flew to Dallas with an offer. Buy us, 
 
 ## The late fee trap
 
-Blockbuster made a fortune from late fees. Press reports from the time put the number in the hundreds of millions of dollars a year. Customers hated them, and that hatred became an opening. Netflix offered one monthly price, keep the disc as long as you like, no late fees ever. Blockbuster eventually dropped late fees too, in 2005, and by different accounts it cost the company two or three hundred million dollars a year. Some of its own board members fought against it. When a business depends on something its customers hate, it is not really strong. It is waiting for someone to offer a better deal. Watch what people quietly hate paying for. Follow Quiet Wealth.
+Blockbuster made a fortune from late fees. In the year 2000, it was close to eight hundred million dollars. Customers hated them, and that hatred became an opening. Netflix offered one monthly price, keep the disc as long as you like, no late fees ever. Blockbuster eventually dropped late fees too, in 2005, and by different accounts it cost the company two or three hundred million dollars a year. Some of its own board members fought against it. When a business depends on something its customers hate, it is not really strong. It is waiting for someone to offer a better deal. Watch what people quietly hate paying for. Follow Quiet Wealth.
 
 > VISUAL: stock | overdue notice receipt close up
-> VISUAL: text | Late fees: hundreds of millions a year
+> VISUAL: text | Late fees in 2000: about $800 million
 > VISUAL: text | No late fees. Ever.
 
 ## Blockbuster almost won
 
-Here's the part of the Netflix story nobody tells. Blockbuster nearly won. In 2004, it launched its own online rentals. In 2005, it scrapped late fees. Then it offered something Netflix couldn't: rent by mail, and swap your disc at any store. Subscribers poured in, and Netflix's own leaders have admitted they were worried. Then the boardroom turned. An activist investor opposed the spending, the chief executive left in 2007, and his successor refocused on the stores. That same year, Netflix started streaming. Blockbuster filed for bankruptcy in 2010. It didn't lose because it couldn't see the future. It lost because it stepped back from it. Follow Quiet Wealth for more.
+Blockbuster nearly beat Netflix. Here's the part of the story most people leave out. In 2004, it launched its own online rentals. In 2005, it scrapped late fees. Then it offered something Netflix couldn't: rent by mail, and swap your disc at any store. Subscribers poured in, and Netflix's own leaders have admitted they were worried. Then the boardroom turned. An activist investor fought the spending, the company was carrying about a billion dollars of debt, the chief executive left in 2007, and his successor refocused on the stores. That same year, Netflix started streaming. Blockbuster filed for bankruptcy in 2010. It saw the future coming. Then it stepped back from it. Follow Quiet Wealth for more.
 
 > VISUAL: stock | DVD returned at store counter
 > VISUAL: text | 2007: Antioco steps away
