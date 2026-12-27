@@ -157,7 +157,7 @@ Image (optional): `channel-2-business-money-docs/videos/001-nokia-s-fall-from-wo
 > - A Samsung or Sony Ericsson
 > - Something else (tell us below)
 
-### Tue Jan 12, 17:00: Quiz, attach "The $50 Million Deal Blockbuster Laughed Off"
+### Tue Jan 12, 17:00: Quiz, attach "Blockbuster Could Have Bought Netflix for $50 Million"
 
 > **In 2000, Netflix's founders offered to sell their company to Blockbuster. What was the asking price?**
 > - $5 million

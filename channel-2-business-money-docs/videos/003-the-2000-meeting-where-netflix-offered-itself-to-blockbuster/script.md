@@ -1,4 +1,4 @@
-# The $50 Million Deal Blockbuster Laughed Off
+# Blockbuster Could Have Bought Netflix for $50 Million
 
 <!-- Topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened next | about 1524 words, about 10.5 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
