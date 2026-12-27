@@ -42,3 +42,20 @@ factcheck:
   incorrect: 0
 words: 927
 est_minutes: 6.4
+thumbnail_texts:
+- text: HE SPARED THE CANNIBALS
+  accent_word: CANNIBALS
+- text: A NATION OF REFUGEES
+  accent_word: REFUGEES
+- text: THE MOUNTAIN AT NIGHT
+  accent_word: NIGHT
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HE SPARED THE CANNIBALS
+  B:
+    file: thumbnails/B.jpg
+    text: A NATION OF REFUGEES
+  C:
+    file: thumbnails/C.jpg
+    text: THE MOUNTAIN AT NIGHT

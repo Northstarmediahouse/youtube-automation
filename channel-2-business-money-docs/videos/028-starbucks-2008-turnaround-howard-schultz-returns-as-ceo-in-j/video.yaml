@@ -37,3 +37,20 @@ factcheck:
   incorrect: 0
 words: 903
 est_minutes: 6.2
+thumbnail_texts:
+- text: CLOSED 7,000 STORES
+  accent_word: CLOSED
+- text: THE 3-HOUR SHUTDOWN
+  accent_word: 3-HOUR
+- text: BACK TO COFFEE
+  accent_word: COFFEE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: CLOSED 7,000 STORES
+  B:
+    file: thumbnails/B.jpg
+    text: THE 3-HOUR SHUTDOWN
+  C:
+    file: thumbnails/C.jpg
+    text: BACK TO COFFEE

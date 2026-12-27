@@ -40,3 +40,20 @@ factcheck:
   incorrect: 0
 words: 906
 est_minutes: 6.2
+thumbnail_texts:
+- text: TOO SMOOTH TO BE TRUE
+  accent_word: SMOOTH
+- text: $65 BILLION ON PAPER
+  accent_word: PAPER
+- text: HE WARNED THEM
+  accent_word: WARNED
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: TOO SMOOTH TO BE TRUE
+  B:
+    file: thumbnails/B.jpg
+    text: $65 BILLION ON PAPER
+  C:
+    file: thumbnails/C.jpg
+    text: HE WARNED THEM

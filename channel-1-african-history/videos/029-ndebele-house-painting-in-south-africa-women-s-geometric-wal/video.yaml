@@ -40,3 +40,20 @@ factcheck:
   incorrect: 0
 words: 928
 est_minutes: 6.4
+thumbnail_texts:
+- text: WALLS THAT SPEAK
+  accent_word: SPEAK
+- text: SHE PAINTED A BMW
+  accent_word: BMW
+- text: REPAINTED EVERY YEAR
+  accent_word: YEAR
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: WALLS THAT SPEAK
+  B:
+    file: thumbnails/B.jpg
+    text: SHE PAINTED A BMW
+  C:
+    file: thumbnails/C.jpg
+    text: REPAINTED EVERY YEAR

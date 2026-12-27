@@ -42,3 +42,20 @@ factcheck:
   incorrect: 0
 words: 987
 est_minutes: 6.8
+thumbnail_texts:
+- text: HE BEGGED PORTUGAL
+  accent_word: BEGGED
+- text: STOP TAKING MY PEOPLE
+  accent_word: STOP
+- text: THE KING'S LETTERS
+  accent_word: LETTERS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HE BEGGED PORTUGAL
+  B:
+    file: thumbnails/B.jpg
+    text: STOP TAKING MY PEOPLE
+  C:
+    file: thumbnails/C.jpg
+    text: THE KING'S LETTERS
