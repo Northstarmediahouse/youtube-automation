@@ -25,6 +25,28 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** One Blockbuster store survives, in Bend, Oregon
   - https://www.nbcsandiego.com/news/business/money-report/netflix-didnt-kill-blockbuster-how-netflix-almost-lost-the-movie-rental-wars/2493680/?amp=1
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session.
+
+- **FIXED** "The answer itself is not in dispute"
+  - John Antioco publicly disputes the story: he says he was not in any meeting where a sale came up, and that serious talks only happened in 2007. The script now gives both sides.
+  - https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo
+  - https://www.linkedin.com/pulse/whats-real-story-behind-blockbuster-netflix-saga-john-f-antioco
+- **FIXED** "A business that's making plenty of money"
+  - Blockbuster reported a net loss of $75.9M for 2000. Its video segment's operating income rose 34% to $172.5M. The script now says both.
+  - https://www.sec.gov/Archives/edgar/data/0001085734/000093066101000794/0001.txt
+- **FIXED** Late fees "hundreds of millions": now about $800M in 2000, about 16% of revenue (secondary sources citing the filings; $692.6M in 1999)
+  - https://spectrebrands.com/blockbuster/
+- **ADDED** About $1B of debt from the 2004 Viacom split; Keyes blames the debt, not Netflix
+  - https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html
+  - https://fortune.com/2024/03/08/netflix-did-not-kill-blockbuster-former-ceo-james-keyes/
+- **ADDED** 2005 settlement with 47 states over "No Late Fees" ads, no admission of wrongdoing
+  - https://oag.ca.gov/node/29594
+- **CHECKED** Netflix market value about $254B to $269B in December 2026; the Bend store was still listed as open
+  - https://companiesmarketcap.com/netflix/marketcap/
+  - https://bendblockbuster.com/
+
 ## All pages the search found
 
 - [https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html](https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html)

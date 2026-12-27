@@ -1,12 +1,11 @@
 topic: The 2000 meeting where Netflix offered itself to Blockbuster, and what happened
   next
-status: scripted
+status: approved
 created: '2026-12-11'
-title: The $50 Million Deal Blockbuster Laughed Off
+title: Blockbuster Could Have Bought Netflix for $50 Million
 title_options:
-- Blockbuster Could Have Bought Netflix for $50 Million
-hook: In 2000, two founders flew to Dallas to sell their company for $50 million.
-  They were laughed out of the room.
+- How Blockbuster Almost Beat Netflix
+hook: Blockbuster turned down Netflix for $50 million. Here's why you might have too.
 publish_at: '2027-01-12T15:00:00Z'
 youtube_id: null
 sources:
@@ -14,8 +13,13 @@ sources:
 - https://www.nbcnews.com/id/wbna39332696
 - https://m.washingtontimes.com/news/2010/sep/23/blockbuster-files-bankruptcy-protection/
 - https://www.nbcsandiego.com/news/business/money-report/netflix-didnt-kill-blockbuster-how-netflix-almost-lost-the-movie-rental-wars/2493680/?amp=1
+- https://www.sec.gov/Archives/edgar/data/0001085734/000093066101000794/0001.txt
+- https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo
+- https://www.linkedin.com/pulse/whats-real-story-behind-blockbuster-netflix-saga-john-f-antioco
+- https://fortune.com/2024/03/08/netflix-did-not-kill-blockbuster-former-ceo-james-keyes/
+- https://oag.ca.gov/node/29594
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: The meeting both sides remember, and why saying no made sense at the time
 pillar: wild_deals
 idea:
@@ -31,12 +35,12 @@ planned_for: '2027-01-12'
 planned_title: Blockbuster Could Have Bought Netflix for $50 Million
 launch: true
 factcheck:
-  supported: 6
-  contested: 3
+  supported: 10
+  contested: 4
   unsupported: 0
   incorrect: 0
-words: 1449
-est_minutes: 10.0
+words: 1524
+est_minutes: 10.5
 thumbnail_texts:
 - text: $50 MILLION? NO.
   accent_word: NO.
@@ -58,9 +62,9 @@ thumbnails:
     text: ONE STORE LEFT
 youtube_text:
   summary: 'In 2000, Netflix''s founders offered to sell their company to Blockbuster
-    for $50 million, and Blockbuster said no. This documentary tells the real story
-    of Blockbuster and Netflix: late fees, DVDs by mail, the meeting in Dallas, Blockbuster''s
-    comeback attempt that nearly worked, and the boardroom fight that ended it, with
+    for $50 million, and no deal was made. This documentary tells both sides of that
+    meeting: late fees, DVDs by mail, the pitch in Dallas, Blockbuster''s comeback
+    attempt that nearly worked, and the debt and boardroom fight that ended it, with
     a lesson for anyone protecting a business, a career or an investment.'
   chapter_titles:
     HOOK: Intro
@@ -113,8 +117,8 @@ youtube_text:
     - '#Netflix'
     - '#BusinessLessons'
 pinned_comment: 'The "struggling not to laugh" detail is Marc Randolph''s memory of
-  the meeting, so treat it as his account. Blockbuster turning down the offer isn''t
-  in dispute.
+  the meeting, so treat it as his account. John Antioco, who ran Blockbuster, says
+  he wasn''t in any meeting where a sale came up.
 
 
   What''s a "late fee" you pay today that you think someone will disrupt next?'
