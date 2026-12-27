@@ -54,3 +54,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: BACK TO COFFEE
+youtube_text:
+  summary: 'On February 26, 2008, Starbucks closed about 7,100 US stores for about
+    three hours to retrain its baristas how to make espresso. This is the story of
+    the Starbucks comeback: Howard Schultz''s dream of Italian espresso bars, explosive
+    growth, the 2007 memo about watering down the experience, Schultz''s return as
+    CEO, the shutdown, getting back to coffee, painful store closures, and how the
+    company recovered.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: From Seattle to everywhere
+    ACT 1: Losing the magic
+    ACT 2: The three-hour shutdown
+    ACT 3: Back to basics
+    PAYOFF: The recovery
+    TAKEAWAY: Remember why they came
+    OUTRO: Outro
+  tags:
+  - Starbucks
+  - Starbucks history
+  - Starbucks turnaround
+  - Howard Schultz
+  - Starbucks 2008
+  - Starbucks closes stores
+  - Starbucks comeback
+  - Onward Howard Schultz
+  - business comeback stories
+  - company turnaround
+  - coffee business
+  - leadership lessons
+  - business documentary
+  - money lessons
+  - brand strategy
+  - Quiet Wealth
+  hashtags:
+  - '#Starbucks'
+  - '#HowardSchultz'
+  - '#QuietWealth'
+  shorts:
+  - title: Starbucks closed 7,000 stores for 3 hours
+    description: '"About 7,100 stores, about three hours, 135,000 baristas retrained.
+      Stunt, or smart?"'
+    hashtags:
+    - '#Starbucks'
+    - '#Business'
+    - '#Leadership'
+  - title: The memo
+    description: '"In 2007, Howard Schultz warned that Starbucks had watered down
+      its experience. What brand has lost its magic?"'
+    hashtags:
+    - '#Starbucks'
+    - '#HowardSchultz'
+    - '#Branding'
+  - title: Remember why they came
+    description: '"Grinding beans in stores, lower espresso machines, a new everyday
+      roast. What would you go back to basics on?"'
+    hashtags:
+    - '#Starbucks'
+    - '#Business'
+    - '#MoneyLessons'
