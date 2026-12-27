@@ -57,3 +57,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: HE WARNED THEM
+youtube_text:
+  summary: 'For years, Bernie Madoff''s clients got steady returns in good markets
+    and bad. That smooth line was the warning sign. This is the story of the biggest
+    Ponzi scheme in history: a respected Wall Street figure and former Nasdaq chairman,
+    made-up statements, feeder funds, Harry Markopolos''s warnings to the SEC, the
+    2008 collapse, the 150-year sentence, the difference between $65 billion on paper
+    and about $20 billion of real cash lost, and how much was recovered.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A Wall Street insider
+    ACT 1: How the scheme worked
+    ACT 2: The man who warned them
+    ACT 3: The collapse
+    PAYOFF: Paper vs real money
+    TAKEAWAY: Too smooth is a red flag
+    OUTRO: Outro
+  tags:
+  - Bernie Madoff
+  - Madoff Ponzi scheme
+  - Ponzi scheme explained
+  - Harry Markopolos
+  - Madoff scandal
+  - biggest financial fraud
+  - investment fraud
+  - SEC Madoff
+  - Irving Picard
+  - Madoff Victim Fund
+  - scams and frauds
+  - investing red flags
+  - business documentary
+  - money lessons
+  - how to spot a scam
+  - Quiet Wealth
+  hashtags:
+  - '#BernieMadoff'
+  - '#PonziScheme'
+  - '#QuietWealth'
+  shorts:
+  - title: Too smooth to be true
+    description: '"Ten percent a year, in good markets and bad. Would a smooth line
+      make you trust someone?"'
+    hashtags:
+    - '#BernieMadoff'
+    - '#Scams'
+    - '#Investing'
+  - title: The man who warned them
+    description: '"Harry Markopolos told the SEC Madoff was a fraud, years before
+      the collapse. Would you have listened?"'
+    hashtags:
+    - '#BernieMadoff'
+    - '#Whistleblower'
+    - '#Finance'
+  - title: $65 billion, or $20 billion?
+    description: '"Much of the $65 billion was fake profit. How much of your balance
+      is real?"'
+    hashtags:
+    - '#BernieMadoff'
+    - '#PonziScheme'
+    - '#MoneyLessons'

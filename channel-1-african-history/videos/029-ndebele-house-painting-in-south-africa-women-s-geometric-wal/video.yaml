@@ -57,3 +57,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: REPAINTED EVERY YEAR
+youtube_text:
+  summary: 'In 1991, BMW asked Ndebele painter Esther Mahlangu to paint a car. Her
+    patterns came from the walls of her childhood home. This is the story of Ndebele
+    house painting in South Africa: women''s art passed from mother to daughter, finger-painting
+    with earth colours renewed after every rainy season, the 1883 war that cost the
+    Ndzundza Ndebele their land, painted walls as identity, the arrival of bright
+    paints, and how the tradition reached the world.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Southern Ndebele
+    ACT 1: Fingers and earth
+    ACT 2: After 1883
+    ACT 3: Bright paint and new patterns
+    PAYOFF: Esther Mahlangu
+    TAKEAWAY: Renewed every year
+    OUTRO: Outro
+  tags:
+  - Ndebele house painting
+  - Ndebele art
+  - Esther Mahlangu
+  - Ndebele patterns
+  - South African art
+  - African geometric art
+  - Ndebele people
+  - Ndebele culture
+  - BMW art car Esther Mahlangu
+  - African women artists
+  - African mural art
+  - Mpumalanga
+  - South Africa history
+  - African traditions
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Ndebele'
+  - '#SouthAfrica'
+  - '#AfricanHistory'
+  shorts:
+  - title: BMW asked her to paint a car
+    description: '"Esther Mahlangu, the first woman and first African to paint a BMW
+      Art Car. What would you paint?"'
+    hashtags:
+    - '#EstherMahlangu'
+    - '#Ndebele'
+    - '#AfricanArt'
+  - title: Repainted every year
+    description: '"Earth colours, painted by hand, washed away by the rains and renewed.
+      Have you seen Ndebele art in person?"'
+    hashtags:
+    - '#Ndebele'
+    - '#AfricanArt'
+    - '#SouthAfrica'
+  - title: Walls that say who you are
+    description: '"After losing their land in 1883, the painted walls mattered more
+      than ever. What does your home say about you?"'
+    hashtags:
+    - '#Ndebele'
+    - '#AfricanHistory'
+    - '#SouthAfrica'

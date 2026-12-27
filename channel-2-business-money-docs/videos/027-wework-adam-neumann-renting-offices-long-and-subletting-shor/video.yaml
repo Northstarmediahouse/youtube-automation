@@ -55,3 +55,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE IPO THAT FAILED
+youtube_text:
+  summary: 'In January 2019, WeWork was valued at $47 billion. In November 2023, it
+    filed for bankruptcy. This is how a company that rented office space convinced
+    investors it was a tech company: Adam Neumann, long leases and monthly rentals,
+    SoftBank''s billions, the 2019 IPO filing that showed huge losses and unusual
+    founder deals, Neumann''s exit, the pandemic, the SPAC, and the lesson about the
+    difference between a story and a business.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Desks by the month
+    ACT 1: The great salesman
+    ACT 2: The IPO filing
+    ACT 3: The fall
+    PAYOFF: The price was crazy
+    TAKEAWAY: What does it really do?
+    OUTRO: Outro
+  tags:
+  - WeWork
+  - WeWork collapse
+  - WeWork bankruptcy
+  - Adam Neumann
+  - WeWork IPO
+  - SoftBank
+  - Masayoshi Son
+  - startup valuation
+  - company collapses
+  - coworking
+  - business failure explained
+  - investing red flags
+  - business documentary
+  - money lessons
+  - investing lessons
+  - Quiet Wealth
+  hashtags:
+  - '#WeWork'
+  - '#Startups'
+  - '#QuietWealth'
+  shorts:
+  - title: $47 billion for desks
+    description: '"Long leases, monthly rentals and tech-company prices. Would you
+      have invested?"'
+    hashtags:
+    - '#WeWork'
+    - '#Startups'
+    - '#Investing'
+  - title: Long leases, short rentals
+    description: '"WeWork owed the rent even when customers left. Can you spot the
+      risk in a business you know?"'
+    hashtags:
+    - '#WeWork'
+    - '#Business'
+    - '#MoneyLessons'
+  - title: The IPO that fell apart
+    description: '"Investors read the filing, and the IPO was pulled within weeks.
+      Always read the numbers, not just the pitch."'
+    hashtags:
+    - '#WeWork'
+    - '#IPO'
+    - '#Investing'

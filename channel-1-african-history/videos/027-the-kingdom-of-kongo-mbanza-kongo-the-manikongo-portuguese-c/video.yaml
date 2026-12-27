@@ -59,3 +59,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE KING'S LETTERS
+youtube_text:
+  summary: 'In 1526, King Afonso I of Kongo wrote to the king of Portugal, complaining
+    that Portuguese merchants were seizing his people and shipping them away. This
+    is the story of the Kingdom of Kongo: Mbanza Kongo and the manikongo, raffia cloth
+    and nzimbu shell money, Diogo Cão''s arrival in 1483, a Christian king and his
+    letters, the slave trade he took part in and protested against, the Battle of
+    Mbwila, Kimpa Vita, and Kongo''s legacy in the Americas.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Kingdom of Kongo
+    ACT 1: The Portuguese arrive
+    ACT 2: Afonso's letters
+    ACT 3: Mbwila and civil war
+    PAYOFF: Kongo's legacy
+    TAKEAWAY: They said so
+    OUTRO: Outro
+  tags:
+  - Kingdom of Kongo
+  - Afonso I of Kongo
+  - Nzinga Mbemba
+  - Mbanza Kongo
+  - Kongo history
+  - Kongo and Portugal
+  - Atlantic slave trade history
+  - Battle of Mbwila
+  - Kimpa Vita
+  - Angola history
+  - Central African history
+  - African kingdoms
+  - African Christianity history
+  - precolonial Africa
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Kongo'
+  - '#Angola'
+  - '#AfricanHistory'
+  shorts:
+  - title: The king who wrote to Portugal
+    description: '"In 1526, King Afonso of Kongo asked Portugal to send teachers,
+      not traders. Did you know about his letters?"'
+    hashtags:
+    - '#Kongo'
+    - '#AfricanHistory'
+    - '#Angola'
+  - title: Kongo's own money
+    description: '"Nzimbu shells and raffia cloth finer than velvet. What would you
+      have traded for?"'
+    hashtags:
+    - '#Kongo'
+    - '#AfricanHistory'
+    - '#Money'
+  - title: Kimpa Vita
+    description: '"A young prophet who tried to reunite Kongo, and was burned in 1706.
+      Had you heard her name?"'
+    hashtags:
+    - '#KimpaVita'
+    - '#Kongo'
+    - '#AfricanHistory'

@@ -59,3 +59,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE MOUNTAIN AT NIGHT
+youtube_text:
+  summary: 'When cannibals killed and ate his grandfather, Moshoeshoe spared them,
+    tradition says. This is the story of Moshoeshoe I, the king who turned refugees
+    into the Basotho nation: the Difaqane, the march to the mountain fortress of Thaba
+    Bosiu in 1824, welcoming the displaced, French missionaries, the Battle of Berea
+    and a peace letter, wars with the Orange Free State, British protection in 1868,
+    and how Lesotho came to exist.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The shaver
+    ACT 1: The mountain at night
+    ACT 2: A nation of refugees
+    ACT 3: Boers and British
+    PAYOFF: Lesotho today
+    TAKEAWAY: The wisest builder
+    OUTRO: Outro
+  tags:
+  - Moshoeshoe
+  - Moshoeshoe I
+  - King Moshoeshoe
+  - Lesotho history
+  - Basotho
+  - Thaba Bosiu
+  - Difaqane
+  - Mfecane
+  - Basutoland
+  - Moshoeshoe Day
+  - southern African history
+  - African kings
+  - African leaders
+  - Lesotho
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Moshoeshoe'
+  - '#Lesotho'
+  - '#AfricanHistory'
+  shorts:
+  - title: He spared the cannibals
+    description: '"Tradition says Moshoeshoe spared the men who ate his grandfather.
+      Would you have done the same?"'
+    hashtags:
+    - '#Moshoeshoe'
+    - '#Lesotho'
+    - '#AfricanHistory'
+  - title: The mountain at night
+    description: '"Thaba Bosiu, the mountain fortress that was never taken by force.
+      Have you been to Lesotho?"'
+    hashtags:
+    - '#ThabaBosiu'
+    - '#Lesotho'
+    - '#AfricanHistory'
+  - title: A nation of refugees
+    description: '"He welcomed the displaced, and they became the Basotho. Which leader
+      would you compare him to?"'
+    hashtags:
+    - '#Basotho'
+    - '#Lesotho'
+    - '#AfricanHistory'
