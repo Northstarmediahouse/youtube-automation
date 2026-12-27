@@ -59,3 +59,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: BUYING A RIVAL
+youtube_text:
+  summary: 'In April 2012, Facebook agreed to pay about a billion dollars for Instagram,
+    an 18-month-old photo app with around 13 employees and no advertising revenue.
+    This is the story of the deal: Kevin Systrom and Mike Krieger, Burbn, filters
+    and square photos, why Facebook was worried about phones, the cash-and-stock price
+    that ended up lower, Zuckerberg''s own words about a potential competitor, Instagram''s
+    growth to a billion users, and the FTC case.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Systrom and Krieger
+    ACT 1: Facebook's weak spot
+    ACT 2: The billion-dollar deal
+    ACT 3: What happened next
+    PAYOFF: Crazy or genius?
+    TAKEAWAY: Price isn't value
+    OUTRO: Outro
+  tags:
+  - Facebook buys Instagram
+  - Instagram acquisition
+  - Instagram history
+  - Kevin Systrom
+  - Mike Krieger
+  - Mark Zuckerberg
+  - Meta
+  - FTC vs Meta
+  - best acquisitions ever
+  - tech deals
+  - startup acquisition
+  - price vs value
+  - business documentary
+  - money lessons
+  - investing lessons
+  - Quiet Wealth
+  hashtags:
+  - '#Instagram'
+  - '#Facebook'
+  - '#QuietWealth'
+  shorts:
+  - title: $1 billion for 13 employees
+    description: An 18-month-old app, around 13 employees, no ad revenue, and a billion-dollar
+      price tag. Crazy, or genius?
+    hashtags:
+    - '#Instagram'
+    - '#Facebook'
+    - '#Startups'
+  - title: It wasn't really $1 billion
+    description: Cash plus Facebook shares, and then the shares fell. Always check
+      what a price is paid in.
+    hashtags:
+    - '#Instagram'
+    - '#Facebook'
+    - '#MoneyLessons'
+  - title: Why Facebook really bought Instagram
+    description: Zuckerberg described it as a way to neutralise a potential competitor.
+      Smart business, or unfair?
+    hashtags:
+    - '#Instagram'
+    - '#Zuckerberg'
+    - '#Business'

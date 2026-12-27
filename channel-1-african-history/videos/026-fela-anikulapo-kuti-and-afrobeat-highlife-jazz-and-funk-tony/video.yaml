@@ -60,3 +60,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THEY BURNED HIS HOUSE
+youtube_text:
+  summary: 'In February 1977, about a thousand soldiers stormed a musician''s home
+    in Lagos and burned it down. This is the story of Fela Anikulapo Kuti and Afrobeat:
+    his family and his activist mother Funmilayo Ransome-Kuti, highlife, jazz and
+    James Brown''s funk, drummer Tony Allen, the Shrine and the Kalakuta Republic,
+    the song Zombie, the raid, Coffin for Head of State, prison, and the legacy he
+    left from Felabration to today''s Afrobeats.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A remarkable family
+    ACT 1: Afrobeat is born
+    ACT 2: The Shrine and Kalakuta
+    ACT 3: The raid
+    PAYOFF: His legacy
+    TAKEAWAY: Music can't be silenced
+    OUTRO: Outro
+  tags:
+  - Fela Kuti
+  - Fela Anikulapo Kuti
+  - Afrobeat
+  - Afrobeat history
+  - Tony Allen
+  - Kalakuta Republic
+  - Zombie Fela Kuti
+  - Funmilayo Ransome-Kuti
+  - Coffin for Head of State
+  - Nigerian music
+  - Nigeria history
+  - protest music
+  - Felabration
+  - African music history
+  - African history
+  - African history documentary
+  hashtags:
+  - '#FelaKuti'
+  - '#Afrobeat'
+  - '#AfricanHistory'
+  shorts:
+  - title: The song that started a raid
+    description: Zombie mocked Nigeria's soldiers. Then about a thousand soldiers
+      stormed Fela's home. Should a song be that dangerous?
+    hashtags:
+    - '#FelaKuti'
+    - '#Afrobeat'
+    - '#Nigeria'
+  - title: Coffin for Head of State
+    description: His mother died after the raid. Fela answered with a coffin and a
+      song. Have you heard it?
+    hashtags:
+    - '#FelaKuti'
+    - '#Afrobeat'
+    - '#AfricanHistory'
+  - title: How Afrobeat was born
+    description: Highlife, jazz, funk and Yoruba rhythms, with Tony Allen on drums.
+      Who's your favourite Afrobeat artist?
+    hashtags:
+    - '#Afrobeat'
+    - '#FelaKuti'
+    - '#TonyAllen'
