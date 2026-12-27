@@ -166,7 +166,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be script approved today
+- [x] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be script approved today
 
 By hand:
 

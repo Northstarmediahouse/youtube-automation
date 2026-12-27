@@ -1,24 +1,24 @@
 # When Kush Ruled Egypt
 
-<!-- Topic: The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa) | about 1284 words, about 8.9 min at 145 wpm.
+<!-- Topic: The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa) | about 1491 words, about 10.3 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-Around 730 BC, an army from the south marched north along the Nile and took the throne of Egypt. It did not come from Persia or Greece or Rome. It came from Kush, a kingdom in what is now Sudan.
+Stop picturing every pharaoh as Egyptian. Around 730 BC, a king from Sudan took the throne. His army marched north along the Nile. It did not come from Persia or Greece or Rome. It came from Kush, a kingdom in what is now Sudan.
 
 > VISUAL: clip | slow cinematic shot of an ancient army with chariots and archers marching along the green banks of the Nile at dawn, palm trees, desert beyond, no modern objects | Around 730 BC
 > VISUAL: map | Kingdom of Kush Napata Nile Sudan Egypt | Kush, in today's Sudan
 
-For almost a century, kings from Kush ruled as pharaohs over all of Egypt. They built temples at Thebes, revived old traditions, and faced down the most feared empire of their age. Today they are often called the Black Pharaohs. This is the story of the kings of Kush, and how they came to rule the land of the pyramids.
+For most of the next seventy years, kings from Kush ruled as pharaohs of Egypt. They built temples at Thebes, revived old traditions, and stood up to the most feared empire of their age. Today they are often called the Black Pharaohs. That's a modern nickname, and some scholars object to it, because it suggests that no other pharaoh had roots in the south. They called themselves kings of Kush and of Egypt. This is the story of the kings of Kush, and how they came to rule the land of the pyramids.
 
 > VISUAL: archival | Taharqa statue Kerma museum
 > VISUAL: text | The 25th Dynasty | Kings of Kush, pharaohs of Egypt
 
 ## SETUP
 
-Kush lay south of Egypt, along the stretch of the Nile broken by rocky rapids called cataracts. The region is also known as Nubia. People there had built kingdoms for thousands of years. One of the oldest, centred on the city of Kerma, was already powerful when the first pyramids rose in Egypt.
+Kush lay south of Egypt, along the stretch of the Nile broken by rocky rapids called cataracts. The region is also known as Nubia. People there had built kingdoms for thousands of years. One of the oldest was centred on the city of Kerma, which was growing around a great fortress about four and a half thousand years ago. Archaeologists have called it the earliest city in Africa outside Egypt.
 
 > VISUAL: map | Nile cataracts Nubia Kerma Egypt border | Nubia
 > VISUAL: archival | Kerma Western Deffufa Sudan
@@ -62,6 +62,11 @@ It describes a siege at the city of Hermopolis, where King Nimlot finally surren
 
 The hardest fight came at Memphis, the ancient capital, with its thick walls. The stela says Piye's troops used boats in the harbour to get over the walls on the river side. The city fell. One by one, the rulers of the north came and lay on their bellies before him.
 
+The stela adds one more detail. Four of those kings came to Piye's palace, and three were left standing outside. They were unclean, it says, and they ate fish. Only Nimlot, the man with the hungry horses, was let in, because he was pure and did not eat fish.
+
+> VISUAL: ai | three ancient Egyptian kings waiting outside a palace doorway while a fourth walks in, Kushite guards at the door, painterly, historically grounded
+> VISUAL: text | Three kings left at the door | They ate fish
+
 > VISUAL: ai | ancient walled city of Memphis on the Nile under attack, warships pressed against the river walls, soldiers climbing, dust and smoke, painterly, historically grounded
 > VISUAL: archival | Memphis Egypt ruins Mit Rahina
 
@@ -72,7 +77,7 @@ Then Piye did something unexpected. He went home. After his victory, he sailed b
 > VISUAL: map | Memphis to Napata journey south | Back to Napata
 > VISUAL: archival | Nile river Sudan landscape
 
-His brother Shabaka finished the job. Around 720 BC, give or take a few years, Shabaka brought the whole of Egypt under Kushite rule, from the Delta to the far south. Now one dynasty governed the Nile from the Mediterranean deep into Sudan. Egyptian historians later counted it as the Twenty-fifth Dynasty.
+Two kings finished the job, Shebitku and Shabaka. For a long time, historians put Shabaka first. Now a growing number think it was the other way round. Either way, by about 700 BC, Kush ruled the whole of Egypt, from the Delta to the far south. Now one dynasty governed the Nile from the Mediterranean deep into Sudan. Egyptian historians later counted it as the Twenty-fifth Dynasty.
 
 > VISUAL: map | 25th Dynasty empire Mediterranean to Sudan | One kingdom along the Nile
 > VISUAL: archival | Shabaka statue
@@ -99,7 +104,7 @@ He built on a grand scale. He added a great colonnade at the temple of Karnak in
 > VISUAL: archival | Taharqa column Karnak temple
 > VISUAL: archival | Kushite double uraeus crown statue | Two cobras: Egypt and Kush
 
-But a storm was coming from the east. Assyria, based in what is now northern Iraq, had built the largest army the region had ever seen. It conquered by terror, and it wanted Egypt. The Bible remembers Taharqa too, as Tirhakah, king of Kush, marching out against the Assyrians, though historians debate exactly when.
+But a storm was coming from the east. Assyria, based in what is now northern Iraq, had built one of the most powerful armies of the ancient world. It conquered by terror, and it wanted Egypt. The Bible remembers Taharqa too, as Tirhakah, king of Kush, marching out against the Assyrians, though historians debate exactly when.
 
 > VISUAL: archival | Assyrian army relief Nineveh
 > VISUAL: map | Assyrian Empire Nineveh to Egypt | Assyria
@@ -121,19 +126,24 @@ Kush itself was not finished. The kingdom lasted for roughly another thousand ye
 > VISUAL: archival | Meroe pyramids Sudan
 > VISUAL: map | Napata to Meroe Sudan | The capital moves south
 
-Egypt's later rulers tried to erase the memory of the Kushite pharaohs. Their names were chipped off monuments. In 2003, archaeologists at Dukki Gel, near Kerma in Sudan, uncovered a pit of smashed statues of Kushite kings, including Taharqa. They had been broken, it seems, during an Egyptian invasion around 593 BC. Pieced back together, they now stand in a museum in Kerma.
+Egypt's later rulers tried to erase the memory of the Kushite pharaohs. Their names were chipped off monuments. In 2003, archaeologists at Dukki Gel, near Kerma in Sudan, uncovered a pit of smashed statues of Kushite kings, including Taharqa. They had been broken, it seems, during an Egyptian invasion around 593 BC. Pieced back together, they were put on display in a museum in Kerma.
+
+Now this history is in danger again. War broke out in Sudan in April 2023. UNESCO has warned that more than a hundred cultural sites have been damaged, and at least twenty-two museums looted or destroyed. At Meroë, conservation work has stopped, and sand is piling up against the pyramids. We found no report that the Kerma statues have been harmed. But the kings of Kush need guardians of their own.
+
+> VISUAL: archival | Meroe pyramids sand dunes
+> VISUAL: text | At least 22 museums looted or destroyed | UNESCO, since April 2023
 
 > VISUAL: archival | Dukki Gel statues Kerma Taharqa
 > VISUAL: text | 2003 | Statues found at Dukki Gel
 
-For a long time, many European scholars treated Kush as a pale copy of Egypt, or ignored it. That view has changed. Kush was a great African civilisation in its own right, with its own language, its own gods alongside Amun, and its own way of power. For about a century, it was strong enough to rule Egypt too.
+For a long time, many European scholars treated Kush as a pale copy of Egypt, or ignored it. That view has changed. Kush was a great African civilisation in its own right, with its own language, its own gods alongside Amun, and its own way of power. And for around seventy years, it was strong enough to rule Egypt too.
 
 > VISUAL: archival | Meroitic script inscription
 > VISUAL: archival | Apedemak lion god temple Naqa
 
 ## TAKEAWAY
 
-The kings of Kush did not see themselves as foreigners in Egypt. They saw themselves as the rightful guardians of its gods and its traditions. History is often told from the centre outward. The story of Kush is a reminder to look south along the Nile too.
+The kings of Kush did not see themselves as foreigners in Egypt. They saw themselves as the rightful guardians of its gods and its traditions. History is often told from the centre outward. The story of Kush is a reminder to look south along the Nile too. And if your family comes from there, this is part of your inheritance.
 
 > VISUAL: archival | Jebel Barkal sunset
 > VISUAL: text | Look south along the Nile
@@ -149,7 +159,7 @@ Next time, we travel to West Africa, to an instrument that could carry words acr
 
 ## Sudan has more pyramids than Egypt
 
-Here is a fact that surprises a lot of people. Sudan has more pyramids than Egypt. They were built by the Kingdom of Kush, which grew up along the Nile south of Egypt. Kushite kings started building pyramids around 700 BC, long after Egypt had stopped burying its kings in them. Their pyramids are smaller and much steeper. At sites like Nuri, el-Kurru and Meroë, there are more than two hundred of them, rising out of the desert sand. The kings of Kush did not just copy Egypt. For about a century, they ruled it, as the pharaohs of the Twenty-fifth Dynasty, from the Mediterranean all the way to Sudan. The full story of the kings of Kush is on the channel.
+Here is a fact that surprises a lot of people. Sudan has more pyramids than Egypt. They were built by the Kingdom of Kush, which grew up along the Nile south of Egypt. Kushite kings started building pyramids around 700 BC, long after Egypt had stopped burying its kings in them. Their pyramids are smaller and much steeper. At sites like Nuri, el-Kurru and Meroë, there are more than two hundred of them, rising out of the desert sand. The kings of Kush did not just copy Egypt. For around seventy years, they ruled it, as the pharaohs of the Twenty-fifth Dynasty, from the Mediterranean all the way to Sudan. The full story of the kings of Kush is on the channel.
 
 > VISUAL: archival | Meroe pyramids Sudan
 > VISUAL: text | Sudan has more pyramids than Egypt
@@ -175,7 +185,7 @@ Around 730 BC, a king from Kush, in today's Sudan, marched north and conquered E
 
 ## The statues buried in a pit
 
-In 2003, archaeologists digging at Dukki Gel, near Kerma in Sudan, found a pit full of broken statues. They were the kings of Kush, including Taharqa, who ruled Egypt as pharaoh around 690 BC. The statues had been smashed on purpose, it seems, during an Egyptian invasion around 593 BC, and then buried. Egypt's later rulers wanted to erase the memory of the kings from the south. It did not work. Archaeologists carefully fitted the pieces back together, and today the statues stand in a museum in Kerma. They show the strong, proud faces of the pharaohs who came from Kush, still wearing their crowns. Their full story is on the channel.
+In 2003, archaeologists digging at Dukki Gel, near Kerma in Sudan, found a pit full of broken statues. They were the kings of Kush, including Taharqa, who ruled Egypt as pharaoh around 690 BC. The statues had been smashed on purpose, it seems, during an Egyptian invasion around 593 BC, and then buried. Egypt's later rulers wanted to erase the memory of the kings from the south. It did not work. Archaeologists carefully fitted the pieces back together, and the statues went on display in a museum in Kerma. They show the strong, proud faces of the pharaohs who came from Kush, still wearing their crowns. Their full story is on the channel.
 
 > VISUAL: archival | Dukki Gel statues Kerma Taharqa
 > VISUAL: text | 2003 | A pit full of kings

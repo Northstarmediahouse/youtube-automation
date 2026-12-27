@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched north along the Nile and took the throne of Egypt. For about a century, kings from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war with Assyria, and the kingdom that went on building pyramids long after it left Egypt.
+Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched north along the Nile and took the throne of Egypt. For most of the next seventy years, kings from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war with Assyria, and the kingdom that went on building pyramids long after it left Egypt.
 
 Chapters
 0:00 Intro
@@ -26,6 +26,14 @@ Sources
 - https://en.wikipedia.org/wiki/El-Kurru
 - https://en.wikipedia.org/wiki/Kerma
 - https://en.wikipedia.org/wiki/Psamtik_II
+- https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/
+- https://www.attalus.org/egypt/piye.html
+- https://en.wikipedia.org/wiki/Shebitku
+- https://research.birmingham.ac.uk/en/publications/the-order-of-the-kushite-kings-according-to-sources-from-the-east/
+- https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt
+- https://www.aljazeera.com/gallery/2026/8/6/sudan-war-threatens-ancient-meroe-pyramids-a-unesco-heritage-site
+- https://wtop.com/world/2026/08/war-and-accumulating-sand-threaten-sudans-meroe-pyramids-in-photos/
+- https://en.wikipedia.org/wiki/Kerma_Museum
 
 Thumbnail: "Granite Sphinx of Nubian King Taharqo, Napatan, Kushite, 25th Dynasty, c. 680 BC (36221066480)" by Gary Todd, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Granite_Sphinx_of_Nubian_King_Taharqo%2C_Napatan%2C_Kushite%2C_25th_Dynasty%2C_c._680_BC_%2836221066480%29.jpg)
 
