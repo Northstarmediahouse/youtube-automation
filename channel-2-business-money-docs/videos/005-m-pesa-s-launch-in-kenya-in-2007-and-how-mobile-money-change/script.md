@@ -1,15 +1,15 @@
 # How a Text Message Became Kenya's Bank
 
-<!-- Topic: M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending money | about 1447 words, about 10.0 min at 145 wpm.
+<!-- Topic: M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending money | about 1570 words, about 10.8 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In 2007, most Kenyans didn't have a bank account. If you worked in Nairobi and wanted to send money to your mother in the countryside, you might hand an envelope of cash to a bus driver and hope it arrived.
+You don't need a bank to move money. Kenya proved it with a text message. In the mid-2000s, most Kenyans had no bank account. If you worked in Nairobi and wanted to send money to your mother in the countryside, you might hand an envelope of cash to a bus driver and hope it arrived.
 
 > VISUAL: stock | Nairobi busy street matatu minibus
-> VISUAL: text | Kenya, 2007: most people had no bank account
+> VISUAL: text | Kenya, 2006: fewer than 1 in 5 adults had a bank
 
 Then a phone company launched a simple service. No branches, no smartphones, no internet. Just a basic mobile phone and a few text menus. It was called M-Pesa. Within a few years, it had changed how a whole country handled money. And the most surprising part? The people who built it didn't plan for most of what it became.
 
@@ -72,32 +72,32 @@ On the sixth of March, 2007, Safaricom officially launched M-Pesa. The idea was 
 > VISUAL: text | 6 March 2007: M-Pesa launches
 > VISUAL: stock | shopkeeper counting cash small shop Africa
 
-The agents were the secret. A bank needs expensive branches. M-Pesa used shops that already existed, already handled cash, and were already trusted by their neighbourhoods. Within a few years, there were tens of thousands of them across the country, far more than all the bank branches in Kenya combined.
+The agents were the secret. A bank needs expensive branches. M-Pesa used shops that already existed, already handled cash, and were already trusted by their neighbourhoods. By April 2010, about three years in, there were around eighteen thousand of them. All of Kenya's banks together had fewer than a thousand branches.
 
-> VISUAL: text | Shops became bank branches
+> VISUAL: text | 2010: about 18,000 agents. Under 1,000 bank branches.
 > VISUAL: stock | green painted kiosk Kenya street
 
-Kenyans took to it fast. Within about a year, the service had over a million users. "Send me money" became something you could do in seconds, from anywhere, for a small fee. A man in Nairobi could pay his mother's medical bill in the village before lunch, without leaving his workplace or trusting a stranger.
+Kenyans took to it fast. A month after launch, it had fewer than twenty thousand active users. By November, just eight months in, it had passed one million. "Send me money" became something you could do in seconds, from anywhere, for a small fee. A man in Nairobi could pay his mother's medical bill in the village before lunch, without leaving his workplace or trusting a stranger.
 
-> VISUAL: text | About a year in: over a million users
+> VISUAL: text | April 2007: 19,671 users. November 2007: over 1 million.
 > VISUAL: stock | elderly woman reading phone message smiling
 
 If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
 
 > VISUAL: text | Subscribe for weekly money stories
 
-Notice how little the customer needed. No smartphone. No internet connection. No identity checks beyond what you already gave to get a phone number. No minimum balance. A basic handset that cost very little could suddenly do something that, for most of history, required a bank.
+Notice how little the customer needed. No smartphone. No internet connection. No minimum balance. A basic handset that cost very little could suddenly do something that, for most of history, required a bank.
 
 > VISUAL: text | No smartphone. No internet. No minimum balance.
 
-Then came a hard test. After Kenya's disputed election at the end of 2007, violence broke out and travel became dangerous. Moving cash physically was riskier than ever. Many families used M-Pesa to get money to relatives who were trapped or displaced. It was no longer just convenient. For some, it was a lifeline.
+Then came a hard test. After Kenya's disputed election at the end of 2007, violence broke out and travel became dangerous. Moving cash physically was riskier than ever. Research from the time found that M-Pesa became an important tool for people who had been forced from their homes. One aid group even used it to send emergency cash to hundreds of families in the remote Kerio Valley. It was no longer just convenient. For some, it was a lifeline.
 
 > VISUAL: archival | Kenya 2008 news crowd
 > VISUAL: text | Early 2008: a lifeline
 
 ## ACT 3
 
-Success brought pushback. Some of Kenya's banks were alarmed that a phone company was suddenly moving more money than they were. In December 2008, reportedly after bankers lobbied him, the finance minister, John Michuki, ordered an audit of M-Pesa's safety. The audit found the system sound. And Kenya's central bank, led by Governor Njuguna Ndung'u, took an unusual approach: let it run, watch it closely, and write the rules as they learned.
+Success brought pushback. Some of Kenya's banks were alarmed that a phone company was signing up customers they had never reached. In December 2008, bankers reportedly took their case to the minister in charge of finance, John Michuki, over dinner. They compared M-Pesa to a pyramid scheme. He ordered an audit. The audit found the system sound. And Kenya's central bank, led by Governor Njuguna Ndung'u, took an unusual approach: let it run, watch it closely, and write the rules as they learned.
 
 > VISUAL: archival | Central Bank of Kenya building Nairobi
 > VISUAL: text | 2008: an audit finds it safe
@@ -106,7 +106,7 @@ Ndung'u has since said that bank chiefs asked him to stop the spread of mobile m
 
 > VISUAL: text | The regulator said: let it run
 
-That decision made a huge difference. Other countries, with stricter rules from the start, saw mobile money grow much more slowly. Even Vodafone's own attempt to bring M-Pesa to South Africa struggled for years and eventually closed. The product alone wasn't enough. Kenya had the right mix of need, agents, a dominant network and patient regulators.
+That decision made a huge difference. But friendly rules weren't the whole story. In South Africa, Vodafone's own group launched M-Pesa hoping for ten million users. It ended up with about seventy-six thousand active ones, and shut the service down in 2016. Far more South Africans already had bank accounts, so far fewer needed it. The product alone wasn't enough. Kenya had the right mix of need, agents, a dominant network and patient regulators.
 
 > VISUAL: map | Kenya and South Africa map
 > VISUAL: text | Same product. Different results.
@@ -116,7 +116,11 @@ Over time, M-Pesa became a platform. People paid shops and school fees with it. 
 > VISUAL: stock | solar panel on rural home roof Africa
 > VISUAL: text | From payments to savings, loans and solar power
 
-And then researchers asked the big question: did it actually make people better off? In 2016, economists Tavneet Suri and William Jack published a study in the journal Science. They estimated that access to M-Pesa had helped lift around one hundred and ninety-four thousand Kenyan households, about two percent, out of extreme poverty. The effect was strongest for households headed by women, some of whom moved from farming into business. Other researchers have questioned those numbers, so they're debated. But the study made M-Pesa famous far beyond Kenya.
+And then researchers asked the big question: did it actually make people better off? In 2016, economists Tavneet Suri and William Jack published a study in the journal Science. They estimated that access to M-Pesa had helped lift around one hundred and ninety-four thousand Kenyan households, about two percent, out of extreme poverty. The effect was strongest for households headed by women, some of whom moved from farming into business. Other researchers have strongly challenged those numbers, so treat them as an estimate, not a fact. But the study made M-Pesa famous far beyond Kenya.
+
+> VISUAL: stock | woman small shop owner Kenya smiling
+
+It hasn't all been good news, either. Easy loans on a phone are easy to fall behind on. And in a 2024 national survey, about one in ten mobile money users said they had lost money. A tool this useful still needs care.
 
 > VISUAL: text | Suri and Jack, Science, 2016
 > VISUAL: text | About 194,000 households out of extreme poverty | Estimate; debated
@@ -151,7 +155,7 @@ And for anyone building a business, watch what customers actually do, not just w
 
 ## OUTRO
 
-In 2007, most Kenyans had no bank account. Today, most Kenyan adults use mobile money. It started with a grant, a pilot and a few text menus, and a team willing to listen. Build quietly. This is Quiet Wealth.
+Before M-Pesa, most Kenyans had no bank account. Today, more than eight in ten Kenyan adults use mobile money. It started with a grant, a pilot and a few text menus, and a team willing to listen. Build quietly. This is Quiet Wealth.
 
 > VISUAL: text | Build quietly. This is Quiet Wealth.
 
@@ -159,7 +163,7 @@ In 2007, most Kenyans had no bank account. Today, most Kenyan adults use mobile 
 
 ## Kenya's bank is a text message
 
-In 2007, most Kenyans didn't have a bank account. If you wanted to send money home to your family, you might give cash to a bus driver and hope. Then Safaricom launched M-Pesa. "Pesa" means money in Swahili. You handed cash to a local shop agent, and it appeared on your basic phone, and you could send it anywhere by text message. No smartphone, no internet, no bank. Within about a year, well over a million people were using it. Today, most Kenyan adults use mobile money. The genius wasn't fancy technology. It was using what people already had: a phone, a corner shop and trust. Follow Quiet Wealth for more.
+You don't need a bank to move money. Kenya proved it with a text message. In the mid-2000s, most Kenyans had no bank account. If you wanted to send money home to your family, you might give cash to a bus driver and hope. Then Safaricom launched M-Pesa. "Pesa" means money in Swahili. You handed cash to a local shop agent, and it appeared on your basic phone, and you could send it anywhere by text message. No smartphone, no internet, no bank. Within eight months, over a million people were using it. Today, more than eight in ten Kenyan adults use mobile money. The genius wasn't fancy technology. It was using what people already had: a phone, a corner shop and trust. Follow Quiet Wealth for more.
 
 > VISUAL: stock | Nairobi busy street matatu minibus
 > VISUAL: stock | hand holding basic feature phone Africa
@@ -167,7 +171,7 @@ In 2007, most Kenyans didn't have a bank account. If you wanted to send money ho
 
 ## The users had a better idea
 
-M-Pesa wasn't supposed to be a money transfer service. When the pilot began in Kenya in 2005, the plan was to help people repay small microfinance loans using their phones. But during the trial, the team noticed users doing something else. They were sending money to each other. Paying for things. Keeping cash safe on their phones. The designers could easily have ignored it. Instead, they listened. They stripped the service down to its simplest form: send money, receive money, withdraw cash. It became one of the most famous financial innovations of the century. Lesson: watch what your customers actually do. The surprise is often the opportunity. Follow Quiet Wealth.
+One of the world's most famous money apps started as something else. When the pilot began in Kenya in 2005, the plan was to help people repay small microfinance loans using their phones. But during the trial, the team noticed users doing something else. They were sending money to each other. Paying for things. Keeping cash safe on their phones. The designers could easily have ignored it. Instead, they listened. They stripped the service down to its simplest form: send money, receive money, withdraw cash. It became one of the most famous financial innovations of the century. Lesson: watch what your customers actually do. The surprise is often the opportunity. Follow Quiet Wealth.
 
 > VISUAL: text | October 2005: the pilot begins
 > VISUAL: ai | a phone screen glowing with a simple text menu reading Send Money, dark background, gold accents, editorial illustration
@@ -175,7 +179,7 @@ M-Pesa wasn't supposed to be a money transfer service. When the pilot began in K
 
 ## Shops became bank branches
 
-Here's the secret behind M-Pesa's success in Kenya. Banks need branches, and branches are expensive. So M-Pesa didn't build any. Instead, it used shops that already existed, often the same little kiosks where people bought phone airtime. You gave the shopkeeper cash, and the money appeared on your phone. Your family, far away, walked to their own local shop and took it out. Within a few years, there were tens of thousands of these agents across Kenya, far more than all the bank branches combined. Every neighbourhood already had someone who handled cash and was trusted. M-Pesa simply connected them. Sometimes the best network is the one that's already there. Follow Quiet Wealth.
+Here's the secret behind M-Pesa's success in Kenya. Banks need branches, and branches are expensive. So M-Pesa didn't build any. Instead, it used shops that already existed, often the same little kiosks where people bought phone airtime. You gave the shopkeeper cash, and the money appeared on your phone. Your family, far away, walked to their own local shop and took it out. Three years in, there were around eighteen thousand of these agents. All of Kenya's banks together had fewer than a thousand branches. Every neighbourhood already had someone who handled cash and was trusted. M-Pesa simply connected them. Sometimes the best network is the one that's already there. Follow Quiet Wealth.
 
 > VISUAL: stock | small kiosk selling mobile airtime Africa
 > VISUAL: stock | shopkeeper counting cash small shop Africa
