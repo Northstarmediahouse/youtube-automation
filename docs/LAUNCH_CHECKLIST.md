@@ -35,7 +35,7 @@ For each video, read `script.md` and `factcheck.md`. Disputed claims are already
 
 - [x] The Richest King in History Went Home in Debt (6 disputed claims): `python -m pipeline approve african-history 1 "Your Name"`
 - [x] The Stone City They Said Africans Couldn't Build (5 disputed claims): `python -m pipeline approve african-history 2 "Your Name"`
-- [ ] The Queen Who Outplayed Portugal for 40 Years (2 disputed claims): `python -m pipeline approve african-history 3 "Your Name"`
+- [x] The Queen Who Outplayed Portugal for 40 Years (5 disputed claims): `python -m pipeline approve african-history 3 "Your Name"`
 - [ ] The Lost Empire Behind Jollof Rice (2 disputed claims): `python -m pipeline approve african-history 4 "Your Name"`
 - [ ] How a Spider Became Africa's Greatest Trickster (2 disputed claims): `python -m pipeline approve african-history 5 "Your Name"`
 - [x] How Nokia Lost the Phone Market It Owned (1 disputed claim): `python -m pipeline approve business-money-docs 1 "Your Name"`
