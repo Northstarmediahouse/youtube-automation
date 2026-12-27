@@ -39,7 +39,7 @@ For each video, read `script.md` and `factcheck.md`. Disputed claims are already
 - [ ] The Lost Empire Behind Jollof Rice (2 disputed claims): `python -m pipeline approve african-history 4 "Your Name"`
 - [ ] How a Spider Became Africa's Greatest Trickster (2 disputed claims): `python -m pipeline approve african-history 5 "Your Name"`
 - [x] How Nokia Lost the Phone Market It Owned (1 disputed claim): `python -m pipeline approve business-money-docs 1 "Your Name"`
-- [ ] How LEGO Came Back From the Edge of Bankruptcy (1 disputed claim): `python -m pipeline approve business-money-docs 2 "Your Name"`
+- [ ] How LEGO Came Back From the Edge of Bankruptcy (2 disputed claims): `python -m pipeline approve business-money-docs 2 "Your Name"`
 - [ ] The $50 Million Deal Blockbuster Laughed Off (3 disputed claims): `python -m pipeline approve business-money-docs 3 "Your Name"`
 - [ ] Isaac Newton and the Bubble He Couldn't Calculate (4 disputed claims): `python -m pipeline approve business-money-docs 4 "Your Name"`
 - [ ] How a Text Message Became Kenya's Bank (3 disputed claims): `python -m pipeline approve business-money-docs 5 "Your Name"`

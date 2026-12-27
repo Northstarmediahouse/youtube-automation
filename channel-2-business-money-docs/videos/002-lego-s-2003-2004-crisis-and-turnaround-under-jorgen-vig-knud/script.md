@@ -1,17 +1,17 @@
 # How LEGO Came Back From the Edge of Bankruptcy
 
-<!-- Topic: LEGO's 2003-2004 crisis and turnaround under Jorgen Vig Knudstorp | about 1445 words, about 10.0 min at 145 wpm.
+<!-- Topic: LEGO's 2003-2004 crisis and turnaround under Jorgen Vig Knudstorp | about 1447 words, about 10.0 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In 2003, the most famous toy in the world was losing money. A lot of money. The company behind it lost about one point six billion Danish kroner on its operations that year, and carried around five billion kroner of debt. Insiders later said it came close to running out of cash.
+LEGO nearly died in 2004. Good ideas nearly killed your favourite toy. That year, the company lost one point nine billion Danish kroner, the worst loss in its history up to then. It was the second year of heavy losses in a row, and insiders later said it came close to running out of cash.
 
 > VISUAL: stock | LEGO bricks pile close up
-> VISUAL: text | 2003: about 1.6 billion kroner operating loss
+> VISUAL: text | 2004: a 1.9 billion kroner loss
 
-The company was LEGO. Within about ten years, it would be one of the most profitable toy companies on the planet. And the way it got there was not by doing more, but by doing much, much less. This is how a toy company nearly destroyed itself with good ideas, and saved itself by saying no.
+Yet within about ten years, LEGO would be the biggest toy company on the planet. And the way it got there was not by doing more, but by doing much, much less. This is how LEGO saved itself by saying no.
 
 > VISUAL: text | Saved by saying no
 > VISUAL: stock | child building with plastic bricks
@@ -68,21 +68,21 @@ One product came to symbolise the problem. In 2002, LEGO launched Galidor, a lin
 
 ## ACT 2
 
-By 2003, the cost of all that complexity came due. Sales fell sharply. The operating loss was around one point six billion kroner, on sales of about six point eight billion. Debt stood at around five billion kroner. In the company's own later accounts, it was running out of time.
+By 2003, the cost of all that complexity came due. Sales fell by about a quarter in a single year. The company lost around a billion kroner, and was carrying heavy debt. Inside LEGO, a young head of strategy warned the managers in plain words. According to later accounts, he told them: we are on a burning platform. If you've seen our Nokia story, you've heard that phrase before.
 
-> VISUAL: text | Sales: 6.8 billion kroner. Loss: 1.6 billion.
+> VISUAL: text | 2003: sales down about 26%
 > VISUAL: stock | stock chart falling red
 
-The owner, Kjeld Kirk Kristiansen, grandson of the founder, made a hard decision. In 2004, he stepped back and handed the chief executive's job to a thirty-five-year-old former McKinsey consultant who had joined the company only a few years earlier. His name was Jørgen Vig Knudstorp.
+The next year was even worse. So the owner, Kjeld Kirk Kristiansen, grandson of the founder, made a hard decision. In October 2004, he stepped back and gave the chief executive's job to the man who had given that warning. He was thirty-five, a former McKinsey consultant who had joined only a few years earlier. His name was Jørgen Vig Knudstorp.
 
 > VISUAL: text | 2004: a 35-year-old new CEO | Jørgen Vig Knudstorp
 > VISUAL: stock | corporate meeting serious faces
 
-Knudstorp's first job wasn't growth. It was survival. He later described the early priority simply: stop the bleeding, and get cash in. Every part of the business had to prove it was worth keeping.
+Knudstorp's first job wasn't growth. It was survival. That meant protecting cash first, and growing later. Every part of the business had to prove it was worth keeping.
 
 > VISUAL: text | Step one: survive
 
-That meant facing numbers nobody had wanted to look at closely. Which products actually made money once every cost was counted? Which ones only looked successful because they sold a lot? The answers were uncomfortable. Some of the most visible, most talked-about products were losing money on every box. Knudstorp's team made decisions based on that full picture, not on what was exciting or popular inside the company.
+That meant facing numbers nobody had wanted to look at closely. Which products actually made money once every cost was counted? Which ones only looked successful because they sold a lot? A product can be popular and still lose money. The new team wanted the full picture, not just the exciting part.
 
 > VISUAL: text | Which products really made money?
 > VISUAL: stock | spreadsheet on laptop screen close up
@@ -123,16 +123,16 @@ One early lesson came from robots. When LEGO launched its programmable Mindstorm
 > VISUAL: stock | robot built from plastic bricks
 > VISUAL: text | 1998: the fans hacked Mindstorms
 
-It worked faster than almost anyone expected. In 2005, just a year after the worst losses, LEGO returned to profit, with net income of around two hundred and fourteen million kroner. The following years brought steady, then spectacular, growth.
+It worked faster than almost anyone expected. In 2005, just a year after the worst losses, LEGO returned to profit, with a net profit of five hundred and five million kroner. The following years brought steady, then spectacular, growth.
 
-> VISUAL: text | 2005: back in profit
+> VISUAL: text | 2005: 505 million kroner profit
 > VISUAL: stock | stock chart rising green
 
 ## PAYOFF
 
-So how did a company that came close to running out of cash end up on top? In 2014, The LEGO Movie became a global hit. By the mid-2010s, LEGO had passed its rivals to become the biggest toy company in the world by sales. It did not get there by launching more things. It got there by launching fewer, better ones, and protecting the brick. Jørgen Vig Knudstorp led the company for more than a decade before moving up to chair its board. The young consultant who was handed a company in crisis left it stronger than it had ever been.
+So how did a company that came close to running out of cash end up on top? In 2014, The LEGO Movie became a global hit. That same year, LEGO passed Mattel, the maker of Barbie, to become the biggest toy company in the world by sales. It did not get there by launching more things. It got there by launching fewer, better ones, and protecting the brick. Jørgen Vig Knudstorp led the company for more than a decade before moving up to chair its board. The young consultant who was handed a company in crisis left it stronger than it had ever been.
 
-> VISUAL: text | By the mid-2010s: the world's biggest toy company
+> VISUAL: text | 2014: the world's biggest toy company
 > VISUAL: stock | toy store LEGO display
 
 Remember those thousands of extra pieces? The rescue began when someone finally asked of each one: does this make LEGO better, or just bigger?
@@ -161,10 +161,10 @@ Next, the meeting where Blockbuster could have bought Netflix for fifty million 
 
 ## LEGO almost ran out of money
 
-In 2003, LEGO was in serious trouble. The world's most famous toy company lost about one point six billion Danish kroner on its operations that year, on sales of about six point eight billion, with around five billion kroner of debt. The cause wasn't a lack of ideas. It was too many: theme parks, clothing, video games, a TV show, and thousands of new specialised pieces, each needing its own expensive mould. In 2004, a thirty-five-year-old new chief executive, Jørgen Vig Knudstorp, started cutting. He sold the theme parks, cut thousands of pieces, and refocused on the brick. By 2005, LEGO was profitable again. How it came back is on the channel.
+In 2004, LEGO lost one point nine billion Danish kroner. It was the second year of heavy losses in a row, and insiders later said the company came close to running out of cash. The cause wasn't a lack of ideas. It was too many: theme parks, clothing, video games, a TV show, and thousands of new specialised pieces, each needing its own expensive mould. That October, a thirty-five-year-old new chief executive, Jørgen Vig Knudstorp, took over. LEGO sold control of the theme parks, cut thousands of pieces, and refocused on the brick. By 2005, LEGO was profitable again. How it came back is on the channel.
 
 > VISUAL: stock | LEGO bricks pile
-> VISUAL: text | 2003: 1.6 billion kroner operating loss
+> VISUAL: text | 2004: a 1.9 billion kroner loss
 > VISUAL: stock | toy store aisle crowded
 
 ## Why every LEGO brick still fits
