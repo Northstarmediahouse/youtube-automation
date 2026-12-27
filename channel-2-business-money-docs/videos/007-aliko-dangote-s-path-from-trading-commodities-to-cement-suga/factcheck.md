@@ -35,6 +35,28 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - Correction: Design capacity claim; the script says 'on paper'.
   - https://en.wikipedia.org/wiki/Dangote_Refinery
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves were not opened in full. **The money figures move daily: check them again before the voice is recorded.**
+
+- **FIXED** Net worth was a 2025 figure ($24 billion). Forbes: $28.5 billion on March 1, 2026, and $53.6 billion on December 27, 2026.
+  - https://www.forbes.com/profile/aliko-dangote/
+- **CONTESTED** Bloomberg: $68.3 billion on December 1, 2026, reported as $58.3 billion by December 15. Forbes and Bloomberg differ; the script gives both, with dates.
+  - https://www.billionaires.africa/2026/12/01/africas-richest-man-aliko-dangote-worth-68-3-billion-bloomberg-says-but-forbes-differs/
+- **OK** The refinery listed on the Nigerian Exchange on December 1, 2026, raising about $2.05 billion, Africa's largest IPO. Valued at about $48 billion at the listing price. Reports of applicants range from 3.09 to 3.7 million.
+  - https://www.businessday.co.za/world/international-companies/2026-12-01-dangote-refinery-lists-after-africas-largest-ipo/
+- **OK** Full capacity reported in February 2026
+  - https://allafrica.com/stories/202602130271.html
+- **OK** About 87% of Nigeria's petrol supply in May 2026 (regulator's figure); imports rose again in October
+  - https://www.thecable.ng/nmdpra-dangote-refinery-supplied-87-of-nigerias-petrol-demand-diesel-imports-hit-zero/
+  - https://www.myengineers.com.ng/2026/11/21/petrol-imports-rebound-47-in-october-as-nigerias-refining-gains-prove-uneven/
+- **CONTESTED** Critics say import bans protected his cement business and kept prices high; he denies running a monopoly or relying on government favours. Both sides are in the script. No allegation of wrongdoing is made.
+  - https://www.thisdaylive.com/2025/08/22/dangote-defends-his-firms-against-alleged-monopoly-of-nigerias-business-environment
+  - https://news.yahoo.com/cement-prices-threaten-nigerias-economic-133915118.html
+  - https://www.thisdaylive.com/2026/02/08/unfinished-business-in-nigerias-cement-sector
+- **OK** 2025 union dispute over more than 800 workers, settled with government help
+  - https://allafrica.com/stories/202510010019.html
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Aliko_Dangote](https://en.wikipedia.org/wiki/Aliko_Dangote)
