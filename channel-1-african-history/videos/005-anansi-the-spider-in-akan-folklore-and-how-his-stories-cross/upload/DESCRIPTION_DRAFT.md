@@ -24,6 +24,11 @@ Sources
 - https://en.wikipedia.org/wiki/A_Story,_a_Story
 - https://en.wikipedia.org/wiki/Gold_Coast_(region)
 - https://en.wikipedia.org/wiki/Akan_names
+- https://multoghost.wordpress.com/2024/05/03/how-anansi-bought-the-worlds-stories/
+- https://aalbc.com/books/9789766402617
+- https://gutenberg.org/ebooks/72735
+- https://www.uvm.edu/~debate/dreadlibrary/morier.html
+- https://en.wikipedia.org/wiki/Br%27er_Rabbit
 
 Thumbnail: "Staff of Office Figures spider web and spider motif" by Unknown authorUnknown author, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Staff_of_Office_Figures_spider_web_and_spider_motif.jpg)
 
@@ -71,7 +76,7 @@ Full story: {FULL_VIDEO}
 Post from the channel once the video is live, then pin it.
 
 ```
-Anansi is Kwaku Ananse in Twi, and Aunt Nancy in parts of the Americas. The stories changed as they travelled, and so did his name.
+Anansi is Kwaku Ananse in Twi, Anancy in Jamaica and Nanzi in Curaçao. The stories changed as they travelled, and so did his name.
 
 Which Anansi story did you grow up with, and where? We'd love to know how far these tales have gone.
 ```

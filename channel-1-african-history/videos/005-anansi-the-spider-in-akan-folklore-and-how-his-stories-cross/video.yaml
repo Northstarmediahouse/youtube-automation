@@ -1,11 +1,11 @@
 topic: Anansi the spider in Akan folklore and how his stories crossed the Atlantic
   to the Caribbean and the Americas
-status: scripted
+status: approved
 created: '2026-12-11'
 title: How a Spider Became Africa's Greatest Trickster
 title_options:
 - How a Spider Became Africa's Greatest Trickster
-hook: He owns every story in the world. He stole them from the sky god himself.
+hook: You don't own your stories. A spider does. Here's how he got them.
 publish_at: '2027-01-18T17:00:00Z'
 youtube_id: null
 sources:
@@ -16,8 +16,13 @@ sources:
 - https://en.wikipedia.org/wiki/A_Story,_a_Story
 - https://en.wikipedia.org/wiki/Gold_Coast_(region)
 - https://en.wikipedia.org/wiki/Akan_names
+- https://multoghost.wordpress.com/2024/05/03/how-anansi-bought-the-worlds-stories/
+- https://aalbc.com/books/9789766402617
+- https://gutenberg.org/ebooks/72735
+- https://www.uvm.edu/~debate/dreadlibrary/morier.html
+- https://en.wikipedia.org/wiki/Br%27er_Rabbit
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: A trickster who carried a people's stories through slavery and survived
 pillar: folklore_and_myth
 idea:
@@ -33,12 +38,12 @@ planned_for: '2027-01-18'
 planned_title: How a Spider Became Africa's Greatest Trickster
 launch: true
 factcheck:
-  supported: 10
-  contested: 2
+  supported: 11
+  contested: 4
   unsupported: 0
   incorrect: 0
-words: 1166
-est_minutes: 8.0
+words: 1375
+est_minutes: 9.5
 thumbnail_texts:
 - text: HE OWNS EVERY STORY
   accent_word: STORY
@@ -114,7 +119,7 @@ youtube_text:
     - '#Anansi'
     - '#AfricanStories'
     - '#Ghana'
-pinned_comment: 'Anansi is Kwaku Ananse in Twi, and Aunt Nancy in parts of the Americas.
+pinned_comment: 'Anansi is Kwaku Ananse in Twi, Anancy in Jamaica and Nanzi in Curaçao.
   The stories changed as they travelled, and so did his name.
 
 

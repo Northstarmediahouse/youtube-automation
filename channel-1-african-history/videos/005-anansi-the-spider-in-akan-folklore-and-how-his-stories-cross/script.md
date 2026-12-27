@@ -1,12 +1,12 @@
 # How a Spider Became Africa's Greatest Trickster
 
-<!-- Topic: Anansi the spider in Akan folklore and how his stories crossed the Atlantic to the Caribbean and the Americas | about 1166 words, about 8.0 min at 145 wpm.
+<!-- Topic: Anansi the spider in Akan folklore and how his stories crossed the Atlantic to the Caribbean and the Americas | about 1375 words, about 9.5 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-Once, all the stories in the world belonged to the sky god. He kept them locked away, high above the earth, and nobody could tell a single one. Then a small spider climbed up and asked to buy them.
+You don't own your stories. A spider does. Here's how he got them. Once, the Akan people say, all the stories in the world belonged to the sky god. He kept them locked away, high above the earth. Then a small spider climbed up and asked to buy them.
 
 > VISUAL: clip | a tiny spider climbing a single glowing silk thread up into a vast starry sky toward golden clouds, magical, painterly, cinematic | Once upon a time
 > VISUAL: text | All the stories in the world
@@ -33,7 +33,7 @@ He even has a full name. In many Akan tellings he is Kwaku Ananse. Akan children
 > VISUAL: text | Kwaku Ananse | Born on a Wednesday
 > VISUAL: ai | a storybook spider wearing a small kente-patterned cloth, sitting with his family in front of a village house, warm painterly style
 
-Traditionally, these stories were told at night, often after the day's work, with the whole community gathered round. Some opened with a formula, recorded in the 1920s, which goes something like this: we do not really mean, we do not really mean, that what we are going to say is true. It was a licence. In a story, you could laugh at greed, pride and even kings, because none of it was really true.
+Traditionally, these stories were told at night, often after the day's work, with the whole community gathered round. Some opened with a formula, recorded in the 1920s, which goes something like this: we do not really mean, we do not really mean, that what we are going to say is true. It was a licence. In a story, you could laugh at greed, pride and even kings, because none of it was really true. Remember that line. It comes back.
 
 > VISUAL: ai | a West African village at night, families gathered around a fire listening to an elder storyteller, warm firelight, stars, painterly, Ghana
 > VISUAL: text | "We do not really mean that what we say is true"
@@ -50,13 +50,14 @@ Nyame named his price, and it was meant to be impossible. In the best-known vers
 > VISUAL: text | The python. The leopard. The hornets. The fairy.
 > VISUAL: ai | a huge python coiled on a forest branch, a leopard in shadows, a swarm of hornets, painterly West African forest, storybook style
 
-Anansi went home and thought. He had no strength, no speed and no army. All he had was his mind. That would turn out to be enough.
+Anansi went home. He had no strength, no speed and no army. But he had his wits, and he had his wife. Some versions leave Aso out. In others, she is the one who works out the traps. So when people say Anansi beat them all with his mind, remember that some storytellers say it was hers.
 
-> VISUAL: ai | a small spider sitting thoughtfully on a web in a hut doorway at dusk, storybook painterly style
+> VISUAL: ai | two small spiders, husband and wife, planning together in a hut doorway at dusk, storybook painterly style
+> VISUAL: text | Aso, the brains of the plan? | In some versions
 
 ## ACT 2
 
-For the python, Anansi cut a long palm branch and walked past the python's home, arguing loudly with himself. "He's longer than this branch! No, he isn't!" The python was offended. Of course he was longer. To prove it, he stretched out along the branch, and Anansi tied him to it.
+For the python, Anansi cut a long palm branch and walked past the python's home, arguing out loud. "My wife says this branch is longer than him. I say it isn't!" The python was offended. Of course he was longer. To prove it, he stretched out along the branch, and Anansi tied him to it.
 
 > VISUAL: ai | a spider tying a long python to a palm branch in a jungle clearing, comic storybook painterly style
 > VISUAL: text | Trick one: the python's pride
@@ -71,7 +72,7 @@ For the leopard, he dug a pit across its path and covered it. For the fairy, he 
 > VISUAL: ai | a carved wooden doll covered in sticky gum with a bowl of yams, a small fairy stuck to it, night forest, storybook painterly style
 > VISUAL: text | Trick four: the sticky doll
 
-If that last trick sounds familiar, hold on to that thought. Anansi carried all four prizes to the sky. The gods were astonished. Nyame kept his word and gave the spider the stories. And from that day, every story belongs to Anansi.
+If that last trick sounds familiar, hold on to that thought. Anansi carried all four prizes to the sky. In one old version, he even threw in his own mother, as a bonus. The gods were astonished. Nyame kept his word and gave the spider the stories. And from that day, every story belongs to Anansi.
 
 > VISUAL: ai | a tiny spider presenting a python, leopard, hornets in a gourd and a fairy to an astonished court of sky gods, golden light, painterly
 > VISUAL: text | Every story belongs to Anansi
@@ -87,13 +88,13 @@ That's Anansi: clever enough to beat a leopard, foolish enough to be beaten by h
 
 > VISUAL: text | Clever. Greedy. Human.
 
-Then came the Atlantic slave trade. From the 1600s onward, millions of people were taken from West Africa, many from the Gold Coast, the region of the Akan. They were stripped of their names, their families and their freedom. But they could not be stripped of their stories. And Anansi crossed the ocean with them.
+Then came the Atlantic slave trade. Over more than three centuries, millions of people were taken from West Africa. Many came from the Gold Coast, the region of the Akan. They were taken from their homes and their families, and robbed of their freedom. But they could not be stripped of their stories. And Anansi crossed the ocean with them.
 
 > VISUAL: archival | Cape Coast Castle Ghana
 > VISUAL: archival | Elmina Castle door of no return
 > VISUAL: text | They could not take the stories
 
-On plantations in the Caribbean, Anansi took on new life. In Jamaica, he became Anancy. In Curaçao and Aruba, he is called Nanzi. In Suriname, spider stories are called anansitori. For enslaved people, a small creature who outwits the powerful was more than entertainment. It was a quiet kind of resistance.
+On plantations in the Caribbean, Anansi took on new life. In Jamaica, he became Anancy. In Curaçao and Aruba, he is called Nanzi. In Suriname, spider stories are called anansitori. For enslaved people, a small creature who outwits the powerful was more than entertainment. The scholar Emily Zobel Marshall, who wrote a book on Anansi's journey, argues that these stories could inspire real tactics of resistance on the plantation. A spider who wins by wit is a useful teacher when someone else holds all the power.
 
 > VISUAL: map | Jamaica Curacao Suriname Caribbean
 > VISUAL: text | Anancy. Nanzi. Anansitori.
@@ -101,12 +102,16 @@ On plantations in the Caribbean, Anansi took on new life. In Jamaica, he became 
 
 In Jamaica, Anancy stories were traditionally told at wakes, during the nights of gathering after a death. Mourners sang, shared food and told stories through the night, keeping each other company and honouring the dead. A tradition born around Akan fires found a new home in Caribbean grief, and in Caribbean laughter. Storytellers added local characters and new tricks. Anansi learned to speak Jamaican patois.
 
+And remember the line from Ghana, we do not really mean that this is true? In Jamaica, children learned to end an Anancy story with a line of their own: Jack Mandora, me no choose none. One writer who grew up with the stories explains that Jack Mandora keeps heaven's door, and the children were telling him that they did not approve of Anansi's wicked ways. Two sides of an ocean, and both had a way of saying: don't blame me, it's only a story.
+
+> VISUAL: text | "Jack Mandora, me no choose none" | How the story ends in Jamaica
+
 > VISUAL: ai | a Caribbean yard at night, people gathered on benches under lanterns, an elder telling a story, 19th century Jamaica, painterly
 > VISUAL: text | Stories through the night
 
 ## PAYOFF
 
-Remember the sticky doll? In the American South, people told a story about a rabbit who gets stuck to a doll made of tar, after it refuses to answer him. Many folklorists see it as a cousin of African trickster tales like Anansi's. Some have also linked an Aunt Nancy figure in parts of the American South to Anansi's name, though the evidence there is thinner.
+Remember the sticky doll? In the American South, people told a story about a rabbit who gets stuck to a doll made of tar, after it refuses to answer him. Many folklorists see it as a cousin of African trickster tales like Anansi's. It may have more than one parent, because the Cherokee told a similar story too. Some have also linked an Aunt Nancy figure in parts of the American South to Anansi's name, though the evidence there is thinner.
 
 > VISUAL: archival | Tar Baby illustration 19th century
 > VISUAL: text | Same trick. New continent.
@@ -117,7 +122,7 @@ The stories Nyame kept locked in the sky were set free by a spider. Centuries la
 
 ## TAKEAWAY
 
-Anansi is still everywhere. Ghanaian children grow up on spider stories. In Jamaica, the poet and performer Louise Bennett, known as Miss Lou, kept Anansi stories alive on radio and stage. Picture books, novels and cartoons have carried him around the world. A retelling of the sky god story won one of America's top prizes for children's picture books in 1971.
+Anansi is still everywhere. Ghanaian children grow up on spider stories. In Jamaica, the poet and performer Louise Bennett, known as Miss Lou, kept Anansi stories alive on radio and stage. Picture books, novels and cartoons have carried him around the world. A retelling of the sky god story, by Gail Haley, won the Caldecott Medal in 1971, one of America's top prizes for picture books.
 
 > VISUAL: archival | Louise Bennett Coverley Miss Lou
 > VISUAL: stock | child reading picture book
@@ -137,7 +142,7 @@ Next time: when an African kingdom from the south conquered Egypt and ruled it a
 
 ## How the spider bought every story
 
-Once, all the stories in the world belonged to the sky god, and a spider bought them. In this Akan tale from Ghana, the sky god Nyame kept every story locked in a box. Anansi the spider asked to buy them. Nyame set a price no one could pay: a python, a leopard, a nest of hornets and an invisible fairy. Anansi tricked them all. He fooled the python with an argument about his length, and the hornets with fake rain. When he finally brought all four, the sky god Nyame kept his word. That is why, in Ghana, folktales are called anansesem: spider stories. How Anansi crossed an ocean is on the channel.
+You don't own your stories. A spider does. Here's how he got them. In this Akan tale from Ghana, the sky god Nyame kept every story locked in a box. Anansi the spider asked to buy them. Nyame set a price no one could pay: a python, a leopard, a nest of hornets and an invisible fairy. Anansi tricked them all. He fooled the python with an argument about his length, and the hornets with fake rain. When he finally brought all four, the sky god Nyame kept his word. That is why, in Ghana, folktales are called anansesem: spider stories. How Anansi crossed an ocean is on the channel.
 
 > VISUAL: ai | a tiny spider before a glowing sky palace, painterly storybook style
 > VISUAL: text | anansesem = spider stories
@@ -145,7 +150,7 @@ Once, all the stories in the world belonged to the sky god, and a spider bought 
 
 ## The sticky doll
 
-A trap made of sticky gum, and a story that crossed an ocean. In the Akan tale of Anansi the spider, he catches a fairy with a carved doll covered in sticky gum, set beside a bowl of yams. The fairy eats, thanks the doll, and when the doll doesn't answer, she slaps it, and sticks fast. Centuries later in the American South, people told of a rabbit who gets stuck to a doll made of tar after it refuses to answer him. Many folklorists see the two stories as cousins, carried across the Atlantic by enslaved Africans and their stories. The full journey of Anansi is on the channel.
+A trap made of sticky gum, and a story that crossed an ocean. In the Akan tale of Anansi the spider, he catches a fairy with a carved doll covered in sticky gum, set beside a bowl of yams. The fairy eats, thanks the doll, and when the doll doesn't answer, she slaps it, and sticks fast. Centuries later in the American South, people told of a rabbit who gets stuck to a doll made of tar after it refuses to answer him. Many folklorists see the two stories as cousins, carried across the Atlantic by enslaved Africans. The Cherokee told a similar tale too, so it may have more than one parent. The full journey of Anansi is on the channel.
 
 > VISUAL: ai | a carved doll covered in sticky gum with a bowl of yams, a fairy stuck to it, storybook painterly
 > VISUAL: archival | Tar Baby illustration
