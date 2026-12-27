@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 893
 est_minutes: 6.2
+thumbnail_texts:
+- text: BUILT WITH PEOPLE'S MONEY
+  accent_word: PEOPLE'S
+- text: AFRICA'S BIGGEST DAM
+  accent_word: BIGGEST
+- text: A NATION OF INVESTORS
+  accent_word: INVESTORS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BUILT WITH PEOPLE'S MONEY
+  B:
+    file: thumbnails/B.jpg
+    text: AFRICA'S BIGGEST DAM
+  C:
+    file: thumbnails/C.jpg
+    text: A NATION OF INVESTORS

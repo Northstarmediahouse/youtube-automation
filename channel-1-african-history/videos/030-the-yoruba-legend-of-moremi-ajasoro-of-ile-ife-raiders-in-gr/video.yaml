@@ -40,3 +40,20 @@ factcheck:
   incorrect: 0
 words: 932
 est_minutes: 6.4
+thumbnail_texts:
+- text: SHE LET THEM CAPTURE HER
+  accent_word: CAPTURE
+- text: THE RAIDERS' SECRET
+  accent_word: SECRET
+- text: THE PRICE OF A PROMISE
+  accent_word: PROMISE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: SHE LET THEM CAPTURE HER
+  B:
+    file: thumbnails/B.jpg
+    text: THE RAIDERS' SECRET
+  C:
+    file: thumbnails/C.jpg
+    text: THE PRICE OF A PROMISE
