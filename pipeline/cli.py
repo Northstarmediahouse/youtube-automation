@@ -84,7 +84,7 @@ def cmd_doctor(_):
         signed = bool(env(upload.token_env(ch), required=False)) or upload.token_path(ch).exists()
         audited = ch.cfg.get("upload", {}).get("api_audited")
         print(f"  {'OK ' if signed else '-- '} {'YouTube sign-in':<20} {ch.id}"
-              f"{'' if audited else ' (API audit pending: launch uploads by hand via STUDIO.md)'}")
+              f"{'' if audited else ' (API uploads locked private: run youtube-test, or upload by hand via STUDIO.md)'}")
 
     print("Channels")
     for ch in all_channels():

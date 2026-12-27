@@ -27,7 +27,7 @@ Where the details live:
   - Chronicles of MotherLand: **done**. Free Kokoro voice `bm_lewis` (chosen 2026-12-20), replacing ElevenLabs George.
     Videos 006, 015 and 016 were voiced with George: voice them again (free), then run visuals and assemble again, so every video has the same narrator.
 - [ ] **Music:** put licensed tracks (for example, from the YouTube Audio Library) in `channel-1-african-history/music/` and `channel-2-business-money-docs/music/`. Without them, videos have no music bed.
-- [ ] **Optional:** the Google Cloud setup in `docs/YOUTUBE_API_SETUP.md`. The launch is uploaded by hand, so this can wait.
+- [x] **YouTube uploads:** Google Cloud setup and both channel sign-ins are done (Dec 26). The unlisted test passed.
 
 ## 2. Review and approve the 10 scripts (by Dec 31)
 
@@ -60,13 +60,13 @@ For each of the 10 videos, in order:
 
 ## 4. Upload and schedule (Jan 5 to Jan 8)
 
-The API audit is still pending, so the launch is uploaded by hand.
+The pipeline uploads the videos. Run it on the computer that has the channel sign-ins and the rendered videos.
 
-- [ ] For each video, run `python -m pipeline upload <channel> <N> --prepare-only`, then follow its `upload/STUDIO.md` exactly:
-  - long video: schedule, thumbnail A plus Test & compare with B and C, subtitles
-  - its 3 Shorts, scheduled, with the long video's link pasted where it says `{FULL_VIDEO}`
-
-  A scheduled video already has its link, so you can paste it straight away.
+- [ ] **Jan 4, before the first upload:** run `python -m pipeline youtube-test business-money-docs` once more. If it says PASS, carry on. If it says LOCKED, upload by hand with each video's `upload/STUDIO.md`.
+- [ ] Upload **one video first** and check it in Studio: `python -m pipeline upload business-money-docs 1`. This sends the long video, thumbnail A, subtitles and its 3 Shorts, all private and scheduled for the dates in `docs/CALENDAR.md`.
+- [ ] Then the other 9, about 3 a day (YouTube can limit daily uploads on new channels). If a limit stops one, run the same command the next day and it carries on.
+- [ ] By hand in Studio, for each video (YouTube doesn't let the pipeline do these): thumbnail Test & compare with B and C, and each Short's "Related video" link.
+- [ ] Watch each scheduled video in Studio before its date. Nothing goes public until its scheduled time.
 - [ ] Schedule the 16 Community posts from `docs/COMMUNITY_POSTS.md`, if posts are available.
 - [ ] Studio → Content: check that 10 videos and 30 Shorts are scheduled, at the times in `docs/CALENDAR.md`.
 - [ ] Open one scheduled video on your phone to check how the title and thumbnail look.
