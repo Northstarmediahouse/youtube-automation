@@ -39,3 +39,20 @@ factcheck:
   incorrect: 0
 words: 1038
 est_minutes: 7.2
+thumbnail_texts:
+- text: BANNED FROM EXPORT
+  accent_word: BANNED
+- text: A TINY GRAIN
+  accent_word: TINY
+- text: ETHIOPIA'S BREAD
+  accent_word: BREAD
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BANNED FROM EXPORT
+  B:
+    file: thumbnails/B.jpg
+    text: A TINY GRAIN
+  C:
+    file: thumbnails/C.jpg
+    text: ETHIOPIA'S BREAD
