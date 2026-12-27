@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-In 2003, LEGO lost about DKK 1.6 billion and, by insiders' later accounts, came close to running out of cash. This documentary tells how LEGO came back from the edge of bankruptcy under its young new chief executive, Jørgen Vig Knudstorp: too many products, too many pieces, a painful turnaround, and a return to the brick that made it one of the world's most successful toy companies.
+In 2004, LEGO lost DKK 1.9 billion and, by insiders' later accounts, came close to running out of cash. This documentary tells how LEGO came back from the edge of bankruptcy under its young new chief executive, Jørgen Vig Knudstorp: too many products, too many pieces, a painful turnaround, and a return to the brick that made it one of the world's most successful toy companies.
 
 Not financial advice.
 
@@ -29,6 +29,10 @@ Sources
 - https://en.wikipedia.org/wiki/Lego_Ideas
 - https://en.wikipedia.org/wiki/Galidor
 - https://en.wikipedia.org/wiki/Lego_Mindstorms
+- https://www.lego.com/cdn/cs/aboutus/assets/blt07abb4b8a3da3f39/Annual_Report_2004_ENG.pdf
+- https://www.lego.com/cdn/cs/aboutus/assets/blte6c97bc4718a1848/Annual_Report_2003_ENG.pdf
+- https://www.nbcnews.com/id/wbna11367083
+- https://fortune.com/2014/09/04/barbie-schmarbie-lego-is-now-the-worlds-top-toymaker/
 
 #LEGO #BusinessHistory #QuietWealth
 ```
