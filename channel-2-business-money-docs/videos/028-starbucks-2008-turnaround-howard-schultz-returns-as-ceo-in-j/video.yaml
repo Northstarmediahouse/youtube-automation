@@ -121,3 +121,13 @@ pinned_comment: 'Some accounts say the February 2008 shutdown lasted three and a
 
   What''s a brand you think has lost its magic, and what should it go back to? (Not
   financial advice.)'
+end_screen:
+  launch: business-money-docs 16
+  later: []
+cards:
+- anchor: But growth came at a cost
+  video: business-money-docs 15
+  teaser: Sears was Amazon first
+- anchor: More changes followed.
+  video: business-money-docs 2
+  teaser: How LEGO came back

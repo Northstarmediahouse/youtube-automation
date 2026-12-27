@@ -126,3 +126,13 @@ pinned_comment: 'The story of Moshoeshoe sparing the men who ate his grandfather
 
   Basotho viewers: what do you do on Moshoeshoe Day? And who''s a leader you''d compare
   him to?'
+end_screen:
+  launch: african-history 12
+  later: []
+cards:
+- anchor: In the early 1800s, southern Africa was thrown into chaos
+  video: african-history 2
+  teaser: The stone city of Zimbabwe
+- anchor: So he made a final, difficult choice
+  video: african-history 8
+  teaser: A queen mother went to war

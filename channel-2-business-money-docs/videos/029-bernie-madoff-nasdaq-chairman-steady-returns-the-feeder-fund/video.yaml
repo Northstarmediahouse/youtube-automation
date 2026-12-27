@@ -125,3 +125,13 @@ pinned_comment: 'The $65 billion figure included fake profits; the cash investor
 
   What''s the biggest red flag you''ve ever spotted in an investment or a deal? (Not
   financial advice.)'
+end_screen:
+  launch: business-money-docs 17
+  later: []
+cards:
+- anchor: Then came the financial crisis of 2008. Markets crashed
+  video: business-money-docs 21
+  teaser: How Lehman Brothers fell
+- anchor: There were other warning signs
+  video: business-money-docs 8
+  teaser: Enron hid billions
