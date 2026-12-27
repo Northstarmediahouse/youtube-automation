@@ -128,3 +128,13 @@ pinned_comment: 'Cost estimates for the dam range from about $4.2 billion to $5 
 
   Would you buy a bond to help build something in your home country? (Not financial
   advice.)'
+end_screen:
+  launch: business-money-docs 20
+  later: []
+cards:
+- anchor: The government sold dam bonds
+  video: business-money-docs 14
+  teaser: 'Susu: the savings circle'
+- anchor: Ethiopians abroad joined in too.
+  video: business-money-docs 26
+  teaser: Keep the dollar at home

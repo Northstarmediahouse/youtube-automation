@@ -127,3 +127,13 @@ pinned_comment: 'The $36 billion is YouTube''s advertising revenue in 2024, not 
 
 
   What''s the best deal you''ve ever seen a company make? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 25
+  later: []
+cards:
+- anchor: Google had its own video service
+  video: business-money-docs 6
+  teaser: Kodak killed its own invention
+- anchor: Then came smartphones.
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead

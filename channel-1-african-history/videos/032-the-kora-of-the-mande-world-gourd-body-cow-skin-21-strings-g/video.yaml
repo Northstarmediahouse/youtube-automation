@@ -124,3 +124,16 @@ pinned_comment: 'The legend of the kora coming from a spirit is tradition. Histo
 
 
   What''s your favourite kora song or player? Drop a name for others to discover.'
+end_screen:
+  launch: african-history 12
+  later: []
+cards:
+- anchor: For centuries, jalis were attached to kings
+  video: african-history 1
+  teaser: The richest king in history
+- anchor: The kora is built from the land around it.
+  video: african-history 7
+  teaser: The drum that could talk
+- anchor: Today, the kora is played in concert halls
+  video: african-history 26
+  teaser: Music that fought a government
