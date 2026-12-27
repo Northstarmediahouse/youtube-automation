@@ -124,3 +124,13 @@ pinned_comment: 'No one knows exactly how old Ndebele house painting is, and the
 
   Have you seen Ndebele painting in person? What does your home say about where you''re
   from?'
+end_screen:
+  launch: african-history 17
+  later: []
+cards:
+- anchor: 'Women carried another art as well: beadwork'
+  video: african-history 24
+  teaser: The water spirit Mami Wata
+- anchor: She also started teaching young people
+  video: african-history 18
+  teaser: The mbira calls the ancestors

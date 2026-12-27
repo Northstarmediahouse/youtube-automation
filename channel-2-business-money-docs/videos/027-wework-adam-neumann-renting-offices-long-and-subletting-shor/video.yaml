@@ -121,3 +121,13 @@ pinned_comment: 'Adam Neumann was never charged with a crime. Reported figures f
 
 
   Would you have invested in WeWork in 2019? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 8
+  later: []
+cards:
+- anchor: That mattered, because investors pay much more for tech companies
+  video: business-money-docs 23
+  teaser: 'Theranos: the $9B blood test'
+- anchor: In November 2023, WeWork filed for bankruptcy
+  video: business-money-docs 21
+  teaser: The biggest bankruptcy ever

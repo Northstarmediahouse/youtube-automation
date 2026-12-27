@@ -125,3 +125,16 @@ pinned_comment: 'Afonso''s 1526 letters protested the seizure of free people, in
 
 
   Did you learn about the Kingdom of Kongo in school? Where are you watching from?'
+end_screen:
+  launch: african-history 3
+  later: []
+cards:
+- anchor: Its people wove fine cloth from raffia palm
+  video: african-history 17
+  teaser: Cloth woven for kings
+- anchor: Kongo already had slavery
+  video: african-history 20
+  teaser: Rice that crossed the Atlantic
+- anchor: His letters matter for another reason
+  video: african-history 23
+  teaser: Africa's own alphabets
