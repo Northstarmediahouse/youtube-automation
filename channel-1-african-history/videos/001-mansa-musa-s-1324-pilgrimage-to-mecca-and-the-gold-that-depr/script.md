@@ -6,7 +6,7 @@
 
 ## HOOK
 
-Mansa Musa did not crash Egypt's economy. Here's what your history book left out. In the summer of 1324, a king rode into Cairo with more gold than the city had ever seen one visitor bring. He gave it away. He paid for everything in it. And by the time he was on his way home, he was borrowing money.
+Mansa Musa did not crash Egypt's economy. Here's what your history book left out. In the summer of 1324, a king rode into Cairo with a huge caravan and a fortune in gold. He gave it away. He paid for everything in it. And by the time he was on his way home, he was borrowing money.
 
 > VISUAL: clip | slow cinematic shot of a vast royal caravan of camels and riders in white and gold crossing desert dunes toward a medieval Middle Eastern city at golden hour, painterly, no modern objects | Cairo, 1324
 > VISUAL: archival | Catalan Atlas Mansa Musa
