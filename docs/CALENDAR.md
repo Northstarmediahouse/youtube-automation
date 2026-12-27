@@ -66,8 +66,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 20 | Fri Feb 26 | Queen Amina: The Warrior Queen of Zazzau | heroes and rulers | Feb 27, Feb 28, Mar 4 | Fri Feb 19 | Mon Feb 22 | Wed Feb 24 |
 | 21 | Mon Mar 1 | Africa's Own Alphabets | traditions | Mar 2, Mar 6, Mar 7 | Mon Feb 22 | Thu Feb 25 | Sat Feb 27 |
 | 22 | Wed Mar 3 | Mami Wata: The Water Spirit Who Crossed Oceans | folklore and myth | Mar 4, Mar 5, Mar 9 | Wed Feb 24 | Sat Feb 27 | Mon Mar 1 |
-| 23 | Fri Mar 5 | Teff: Ethiopia's Tiny Grain and the Bread Called Injera | food origins | Mar 6, Mar 10, Mar 11 | Fri Feb 26 | Mon Mar 1 | Wed Mar 3 |
-| 24 | Mon Mar 8 | Fela Kuti: The Music That Fought a Government | music and instruments | Mar 12, Mar 13, Mar 14 | Mon Mar 1 | Thu Mar 4 | Sat Mar 6 |
+| 23 | Fri Mar 5 | Teff: Ethiopia's Tiny Grain and the Bread Called Injera | food origins | Mar 6, Mar 7, Mar 11 | Fri Feb 26 | Mon Mar 1 | Wed Mar 3 |
+| 24 | Mon Mar 8 | Fela Kuti: The Music That Fought a Government | music and instruments | Mar 9, Mar 13, Mar 14 | Mon Mar 1 | Thu Mar 4 | Sat Mar 6 |
+| 25 | Wed Mar 10 | The King Who Begged Portugal to Stop the Slave Trade | empires and kingdoms | Mar 11, Mar 12, Mar 16 | Wed Mar 3 | Sat Mar 6 | Mon Mar 8 |
+| 26 | Fri Mar 12 | Moshoeshoe: The King Who Built a Nation From Refugees | heroes and rulers | Mar 13, Mar 17, Mar 18 | Fri Mar 5 | Mon Mar 8 | Wed Mar 10 |
+| 27 | Mon Mar 15 | The Painted Houses of the Ndebele | traditions | Mar 19, Mar 20, Mar 21 | Mon Mar 8 | Thu Mar 11 | Sat Mar 13 |
 
 ## Quiet Wealth: videos and deadlines
 
@@ -97,8 +100,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 22 | Thu Feb 25 | Nintendo's Worst Console Led to Its Best One | comeback stories | Feb 26, Feb 27, Mar 3 | Thu Feb 18 | Sun Feb 21 | Tue Feb 23 |
 | 23 | Sat Feb 27 | Theranos: The $9 Billion Blood Test That Didn't Work | scams and bubbles | Feb 28, Mar 1, Mar 5 | Sat Feb 20 | Tue Feb 23 | Thu Feb 25 |
 | 24 | Tue Mar 2 | Madam C.J. Walker: From Washerwoman to Millionaire | billionaire origins | Mar 3, Mar 7, Mar 8 | Tue Feb 23 | Fri Feb 26 | Sun Feb 28 |
-| 25 | Thu Mar 4 | Facebook Paid $1 Billion for an App With 13 Employees | wild deals | Mar 5, Mar 9, Mar 10 | Thu Feb 25 | Sun Feb 28 | Tue Mar 2 |
-| 26 | Sat Mar 6 | Black Wall Street: The Neighbourhood That Built Its Own Wealth | diaspora money | Mar 7, Mar 11, Mar 12 | Sat Feb 27 | Tue Mar 2 | Thu Mar 4 |
+| 25 | Thu Mar 4 | Facebook Paid $1 Billion for an App With 13 Employees | wild deals | Mar 5, Mar 6, Mar 10 | Thu Feb 25 | Sun Feb 28 | Tue Mar 2 |
+| 26 | Sat Mar 6 | Black Wall Street: The Neighbourhood That Built Its Own Wealth | diaspora money | Mar 7, Mar 8, Mar 12 | Sat Feb 27 | Tue Mar 2 | Thu Mar 4 |
+| 27 | Tue Mar 9 | WeWork: From $47 Billion to Bankruptcy | company collapses | Mar 10, Mar 14, Mar 15 | Tue Mar 2 | Fri Mar 5 | Sun Mar 7 |
+| 28 | Thu Mar 11 | The Day Starbucks Closed 7,000 Stores to Teach Coffee | comeback stories | Mar 12, Mar 16, Mar 17 | Thu Mar 4 | Sun Mar 7 | Tue Mar 9 |
+| 29 | Sat Mar 13 | Bernie Madoff: The Biggest Ponzi Scheme in History | scams and bubbles | Mar 14, Mar 18, Mar 19 | Sat Mar 6 | Tue Mar 9 | Thu Mar 11 |
 
 ## How the weeks run
 

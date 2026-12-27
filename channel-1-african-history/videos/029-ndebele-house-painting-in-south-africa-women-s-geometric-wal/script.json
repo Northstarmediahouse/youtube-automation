@@ -1,0 +1,477 @@
+{
+  "title": "The Painted Houses of the Ndebele",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1991, the carmaker BMW gave a luxury car to a woman from a rural village in South Africa and asked her to paint it. She covered it in bold black lines and bright blocks of red, blue, yellow and green, by hand, without sketching it first.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "BMW 525i Esther Mahlangu art car",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1991",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Her name was Esther Mahlangu. She was the first woman, and the first African, asked to paint a BMW Art Car. But the patterns weren't her invention alone. They came from the walls of her childhood home, and from generations of Ndebele women before her. This is the story of the painted houses of the Ndebele.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "colourful Ndebele painted house walls South Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The painted houses",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The Ndebele of South Africa live mainly in the north-east of the country, in the provinces of Mpumalanga and Gauteng, around Pretoria. The people known for house painting are the Southern Ndebele, especially the Ndzundza.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Ndebele region Mpumalanga Gauteng South Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Southern Ndebele",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "A traditional homestead had a main house and a courtyard enclosed by low walls. The house and the walls could both be painted, and the front of the homestead, facing the road, often got the most attention.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele homestead courtyard walls painted",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The homestead",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "They aren't the same as the Ndebele of Zimbabwe, though the names are related. The Southern Ndebele have their own language, their own history, and their own famous arts: beadwork and wall painting.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele beadwork necklaces colourful",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Beadwork and walls",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In Ndebele tradition, painting the walls of the homestead is women's work. Mothers teach daughters, and the skills pass down the female line.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele woman painting wall pattern",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mother to daughter",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "How old is house painting? Honestly, no one is sure. Some writers say it began in the 1700s, when the Ndebele started building mud-walled houses. But the evidence is thin, and most of what we know clearly comes from the late 1800s onward.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "How old? No one is sure",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "traditional mud wall homestead South Africa",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The early paintings were very different from the bright ones you see today. Women painted with their fingers, using natural colours: earth, clay, ochre, charcoal and soot. The colours were mostly browns, blacks, whites and reds.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "natural ochre pigments earth colours",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Fingers and earth",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And because the paint was made from natural materials, it didn't last. The summer rains washed it away. So every year, after the rains, the women resurfaced and repainted their walls. A house was never finished. It was renewed.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "women repainting earthen walls after rain, rural South Africa, warm light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Repainted every year",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Women carried another art as well: beadwork. Beaded aprons, neck rings and blankets showed whether a woman was a girl, a bride or married. Many of the same geometric patterns appear in the beads and on the walls.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele beaded apron",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Beads and walls",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1883, the Ndzundza Ndebele went to war with the Boer republic known as the Transvaal. They held out for months in caves and strongholds. But they were defeated. Their king, Nyabela, was imprisoned, their land was taken, and many of their people were scattered to work on white-owned farms.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Transvaal 1880s Boer commando",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The war of 1883",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It was a catastrophe. A people who had been powerful landowners lost almost everything. Many scholars believe that, in these hard years, the walls became more important than ever. If you couldn't own your land, you could at least make your home say who you were.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "single painted homestead on a wide empty landscape, early 1900s, quiet and dignified",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Who you were",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Some writers describe the patterns as a quiet language of identity and resistance, understood by Ndebele people but not by outsiders. That's an interpretation, not a proven code. But what's clear is that painting helped hold the community together.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A language of identity",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "close-up Ndebele geometric wall pattern",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Under apartheid, the government created a so-called homeland for the Ndebele, called KwaNdebele. Painted homesteads became symbols of Ndebele identity, and also tourist attractions, which brought both income and pressure to perform for outsiders.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "KwaNdebele homeland South Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "KwaNdebele",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the twentieth century, the style changed. Bought paints arrived, in bright, strong colours. Women began to paint with brushes and feathers. The bold black outlines and bright fills that we know today took shape.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "bright Ndebele painted wall black outlines",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bright paint arrives",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Colour matters too. Many painters favour strong blues, yellows, reds and greens, outlined in black and set against white. The black outlines make the colours look even brighter from a distance.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele wall bright colours black outline",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Black outlines",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The designs are mostly geometric: triangles, steps, chevrons and diamonds. But painters also borrowed from the world around them. Some walls show stylised lamp posts, razor blades, aeroplanes, houses with gables, and even the letters of the alphabet, turned into patterns.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele mural with stylised house and lamp motifs",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Borrowed from the world",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Each woman had her own style. A painted homestead showed her skill, her family's pride, and, some say, important moments in the family's life, like a son's coming of age or a daughter's marriage.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele homestead gate painted",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Her own style",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "From the 1980s, Ndebele painters began to show their work in galleries abroad. In 1989, Esther Mahlangu took part in a major exhibition in Paris, called Magiciens de la Terre, which helped introduce her to the world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Paris art gallery exhibition",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Paris, 1989",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Esther Mahlangu was born in the mid-1930s, and learned to paint as a girl from her mother and grandmother. She painted walls for decades before the wider world noticed. Then came exhibitions in Europe, the BMW car in 1991, and later many more commissions, from aeroplane tails to shoes.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Esther Mahlangu painting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Esther Mahlangu",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She's known for painting freehand, from memory, without rulers or sketches, even on huge surfaces.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "artist painting freehand geometric pattern",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Freehand",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She also started teaching young people at her home, because she wanted the tradition to survive. Today, painted homesteads can still be seen in Ndebele areas, and at cultural villages near Pretoria, and Ndebele patterns appear in fashion and design worldwide.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "young women learning Ndebele painting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Passing it on",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "The Ndebele painted houses show that art isn't just decoration. When a people lose land and power, art can be how they keep their identity. Paint that washes away every year, renewed by every generation of women, has outlasted the war that tried to break them.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Renewed every year",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Ndebele painted wall at sunset",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of Kente, the cloth woven for kings in Ghana. Subscribe for more of Africa's history and traditions. And tell me in the comments: what art form from your culture would you love the world to know?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "kente cloth weaving",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "BMW asked her to paint a car",
+      "beats": [
+        {
+          "narration": "In 1991, BMW gave a car to Esther Mahlangu, a Ndebele painter from South Africa, and asked her to paint it. She covered it in bold black lines and bright colours, by hand, without sketching first. She was the first woman, and the first African, to make a BMW Art Car. What would you paint? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Esther Mahlangu BMW art car",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Esther Mahlangu",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Repainted every year",
+      "beats": [
+        {
+          "narration": "The first Ndebele house paintings were made with fingers and natural colours: earth, clay, ochre and soot. The summer rains washed them away, so every year, women repainted their walls. A house was never finished. It was renewed. Have you seen Ndebele art in person? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele painted wall",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Renewed every year",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Walls that say who you are",
+      "beats": [
+        {
+          "narration": "In 1883, the Ndebele lost a war against the Transvaal, and lost their land. Many scholars think the painted walls became more important than ever: if you couldn't own your land, your home could still say who you were. What does your home say about you? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ndebele painted homestead",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Who you are",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Esther Mahlangu painted a BMW 525i Art Car in 1991, first woman and first African Art Car artist",
+    "Ndebele house painting is done by women and passed from mother to daughter",
+    "Origin date of house painting uncertain; 18th-century claim weakly sourced",
+    "1883 war with the Transvaal: defeat, land lost",
+    "Walls repainted after the summer rains; natural pigments, finger painting",
+    "Painting as identity/resistance after 1883",
+    "Mahlangu born mid-1930s (1935 or 1936)",
+    "Nyabela imprisoned; KwaNdebele homeland; Magiciens de la Terre Paris 1989"
+  ]
+}

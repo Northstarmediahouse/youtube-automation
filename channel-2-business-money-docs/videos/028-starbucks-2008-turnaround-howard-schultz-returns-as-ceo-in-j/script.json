@@ -1,0 +1,475 @@
+{
+  "title": "The Day Starbucks Closed 7,000 Stores to Teach Coffee",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "On the afternoon of the twenty-sixth of February, 2008, more than seven thousand Starbucks stores across the United States closed their doors at the same time. Signs on the doors said they were taking time to perfect their espresso.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "coffee shop door with closed sign, afternoon, people walking past",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "February 26, 2008",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nobody was on strike. There was no emergency. The company had chosen to shut down, for about three hours, to retrain its baristas how to make coffee. It cost millions of dollars. And it was the start of one of the most famous comebacks in business. This is how Starbucks lost its way, and found it again.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "barista pouring espresso shot close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The comeback",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Starbucks began in Seattle in 1971 as a shop selling coffee beans. Howard Schultz joined in 1982. On a trip to Italy, he fell in love with Milan's espresso bars, and he dreamed of bringing that experience to America: a warm place between home and work.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Milan espresso bar Italy",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Seattle, 1971",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At first, Starbucks' owners weren't convinced. So Schultz left, started his own espresso bar company called Il Giornale, and later bought Starbucks with the help of investors.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "small espresso bar 1980s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Il Giornale",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He bought the company in 1987 and grew it fast. Starbucks became the place to meet, work and drink a latte. By the early 2000s, it was opening stores at an incredible pace, sometimes several a day around the world.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Starbucks stores spreading across the United States",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Explosive growth",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2000, Schultz stepped down as chief executive, and became chairman. The company kept growing, and Wall Street loved it.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "Starbucks share price rising through early 2000s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Wall Street loved it",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "But growth came at a cost. To serve more people faster, Starbucks made changes. New automatic espresso machines were tall, and blocked customers' view of the barista. Coffee was sealed in packaging that kept it fresh, but meant stores no longer smelled of freshly ground beans. Hot breakfast sandwiches filled stores with the smell of burnt cheese.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "tall espresso machine blocking view of barista in a busy coffee shop",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Losing the magic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Customers noticed. Store visits began to slow, and the feeling of a special place started to fade. People joked that there was a Starbucks on every corner. Sometimes, there were two.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "two coffee shops on same street",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Every corner",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In February 2007, Schultz wrote an internal memo that later leaked. In it, he worried that the company's decisions had led to what he called the watering down of the Starbucks experience. Stores, he said, had lost their soul.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "printed memo on a desk with coffee cup, highlighted text",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The memo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then the economy began to weaken. Fewer customers came in. Cheaper rivals, like McDonald's and Dunkin', were selling their own lattes. Starbucks' share price fell steeply through 2007.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "Starbucks share price falling 2007",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Falling",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "In January 2008, the board brought Howard Schultz back as chief executive. He believed the problem wasn't the economy alone. Starbucks had forgotten what made it special.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Howard Schultz 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Schultz returns, 2008",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His first big move was the one that shocked everyone. On the twenty-sixth of February, Starbucks closed about seven thousand one hundred company-owned US stores for about three hours. Around a hundred and thirty-five thousand baristas were retrained on how to pull the perfect espresso shot and steam milk properly.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "barista training steaming milk",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "135,000 baristas",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Critics said it was a stunt. Competitors offered cheap coffee to Starbucks customers that afternoon. And Starbucks lost millions of dollars in sales. But Schultz said the message was the point: inside and outside the company, everyone would know that coffee came first again.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Coffee first",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "fresh coffee beans roasting",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Schultz also asked customers directly. In 2008, Starbucks launched a website called My Starbucks Idea, where anyone could suggest improvements and vote on other people's ideas.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "person typing suggestion on laptop",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "My Starbucks Idea",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "More changes followed. Starbucks launched a new everyday coffee, Pike Place Roast, and went back to grinding beans in stores so they smelled of coffee again. It brought in lower espresso machines so customers could watch their drinks being made. It cut back on breakfast sandwiches until it could fix the smell.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Starbucks Pike Place Roast bag",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Back to basics",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It also made painful cuts. Starbucks closed hundreds of struggling stores in the United States, and many jobs were lost. Schultz later wrote that these were some of the hardest decisions of his life.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "closed coffee shop store front",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Painful cuts",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The first year was hard. Sales at existing stores kept falling through 2008, and some analysts thought Starbucks' best days were behind it.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "Starbucks same-store sales falling 2008",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Still falling",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then came the financial crisis of 2008. Many companies cut costs everywhere. Starbucks did cut costs, but it kept investing in its people and its coffee. That autumn, it brought thousands of store managers together for a conference in New Orleans, a city still rebuilding after Hurricane Katrina, where they also volunteered in the community.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "New Orleans volunteers painting houses",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "New Orleans",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "It also built up its loyalty card, and later its mobile app, so regulars could pay fast and earn rewards. Mobile ordering and payment became a big part of Starbucks' business.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "paying with phone app at coffee shop",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Loyalty and mobile",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It took time. But by 2010, customers were coming back, profits were growing again, and the share price had started a long climb. Starbucks went on to become far bigger than it was before the crisis.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "Starbucks share price recovery 2009 to 2015",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The recovery",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He told the story of the turnaround in a book, called Onward, published in 2011.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "business book on table with coffee",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Onward",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Schultz stepped down as chief executive again in 2017. And he returned once more, for a short time, in 2022. Some people say that shows how much the company depends on its founder.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Howard Schultz on stage",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Back again",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's the lesson. When a business grows fast, it's easy to lose the thing customers came for in the first place. Sometimes the comeback starts with admitting you've lost your way, and paying a real price to fix it. That's true for companies, and for careers. This is not financial advice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Remember why they came",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person enjoying coffee in a quiet cafe",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch how Apple came within ninety days of running out of money, and came back. Subscribe for more stories about money and business. And tell me in the comments: what's a brand you think has lost its magic?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Apple logo store",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Starbucks closed 7,000 stores for 3 hours",
+      "beats": [
+        {
+          "narration": "On February 26, 2008, Starbucks closed about seven thousand one hundred US stores for about three hours, to retrain around a hundred and thirty-five thousand baristas how to make espresso. It cost millions in lost sales. Stunt, or smart? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "closed coffee shop door",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Closed for coffee",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The memo",
+      "beats": [
+        {
+          "narration": "In 2007, Howard Schultz wrote a memo that later leaked. He worried that Starbucks had watered down its experience: tall machines hid the baristas, and stores no longer smelled of coffee. A year later, he was back in charge. What's a brand that's lost its magic? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "memo on desk with coffee",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The memo",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Remember why they came",
+      "beats": [
+        {
+          "narration": "When Starbucks struggled in 2008, it went back to basics: grinding beans in stores, lower espresso machines, a new everyday roast. It also closed hundreds of stores. By 2010, customers were coming back. What would you go back to basics on? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "fresh coffee beans",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Back to basics",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Schultz reinstated as CEO in January 2008",
+    "26 Feb 2008: about 7,100 US company-owned stores closed about three hours; 135,000 baristas retrained",
+    "Closure cost millions of dollars",
+    "2007 memo on 'watering down of the Starbucks experience'",
+    "Pike Place Roast, lower espresso machines, My Starbucks Idea, New Orleans leadership conference, closed hundreds of stores",
+    "Il Giornale, bought Starbucks 1987; stepped down 2000, 2017; returned 2022"
+  ]
+}
