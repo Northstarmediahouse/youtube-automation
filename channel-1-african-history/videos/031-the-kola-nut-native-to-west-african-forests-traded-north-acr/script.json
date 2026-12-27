@@ -1,0 +1,469 @@
+{
+  "title": "The Kola Nut: The African Seed Behind the Word 'Cola'",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In many homes across West Africa, when a guest arrives, something small is offered before anything else. It's a nut, pink or creamy white, about the size of a walnut. It tastes bitter. And breaking it and sharing it means: you are welcome here.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kola nuts in a bowl, close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A seed of welcome",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That nut is the kola nut. For centuries, it was traded across deserts, offered to ancestors, and chewed by travellers to keep going. And in the 1880s, an American pharmacist used it in a new drink, and gave it part of its name: Coca-Cola. This is the story of the little African seed behind the word \"cola\".",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "1880s Coca-Cola advertisement",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kola, then cola",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The kola nut comes from trees that grow in the tropical forests of West Africa, from Sierra Leone and Liberia through Côte d'Ivoire and Ghana to Nigeria. The tree's fruit is a pod, and inside the pod are the seeds. Those seeds are the kola nuts.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kola tree fruit pod opened",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "West African forest belt from Sierra Leone to Nigeria",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "From the forest",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There are several kinds. Two are the most important: one usually splits into two pieces, and another, often called the Igbo kola or Cola acuminata, splits into three or more. That number of pieces matters, as we'll see.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kola nut split into pieces",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Two, three or more",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The nut tastes bitter at first, and then slightly sweet. It also does something to the body. Kola contains caffeine, and a related stimulant called theobromine, the same kind found in chocolate. Chewing it wakes you up, eases hunger, and helps you keep going.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Caffeine and theobromine",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "close-up of hands breaking a pink kola nut",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "That made kola precious. The forests where it grew were in the south. But the great trading cities of West Africa, places like Kano, Timbuktu and Djenné, lay to the north, in the dry lands at the edge of the Sahara.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "kola trade routes from forest south to Sahel cities Kano Timbuktu",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "South to north",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So kola was carried north, by traders on foot, on donkeys and later by long caravans. It's a delicate cargo. Kola nuts must be kept moist, wrapped in leaves, and checked often, or they spoil. Merchants became experts in keeping them fresh over weeks of travel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "West African traders with donkeys carrying leaf-wrapped bundles, savanna path, 15th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A delicate cargo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the north, kola became especially important. Many people in the Sahel were Muslims, and Islam forbids alcohol. Kola was a stimulant that was allowed. It was chewed at gatherings, offered to guests, and given as a gift. By the thirteenth century, kola was reaching markets on the Mediterranean coast of North Africa.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Sahel market traders",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Allowed, and loved",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The trade made fortunes. Hausa and Dyula merchants built networks that stretched hundreds of miles, and towns grew rich along the kola routes.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Hausa and Dyula trade networks West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kola fortunes",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kola was so valuable that in some places it worked almost like money. It was used to pay for goods, settle debts and seal agreements. Rulers received kola as tribute, and gave it as a sign of favour.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "ruler receiving a basket of kola nuts as tribute, royal court, warm light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Almost like money",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "But kola was never just a product. It was, and still is, part of how people show respect.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "More than a product",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "elders sitting together in a Nigerian village",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Among the Igbo of south-eastern Nigeria, kola holds a special place. There's a well-known saying: \"He who brings kola brings life.\" When guests arrive, kola is presented, blessed, broken and shared, usually by the eldest man present. The prayers spoken over it ask for life, peace and goodwill.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Igbo elder holding up a kola nut in blessing, guests seated, respectful",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"He who brings kola brings life\"",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The number of pieces a nut breaks into is read as a sign. Some numbers are considered lucky, others call for more prayer. In some communities, kola is also offered to ancestors.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kola nut pieces on a carved wooden plate",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A sign",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kola appears in many of life's biggest moments across West Africa: births, marriages, peace-making, and funerals. In some places, a family asking for a bride's hand brings kola. In others, a gift of kola can mean an apology, or an invitation.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "West African traditional wedding ceremony",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Life's big moments",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kola also travelled across the Atlantic. Enslaved Africans carried knowledge of it to the Caribbean and the Americas, and kola trees were planted there, including in Jamaica and Brazil.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "kola trees planted in Jamaica and Brazil",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Across the Atlantic",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "By the nineteenth century, European and American scientists had become interested in kola too. Chemists found that it contained caffeine, sometimes in larger amounts than coffee beans. Kola was soon being sold in Europe and America as a tonic, a medicine, and a pick-me-up.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Victorian era tonic bottle advertisement",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A Victorian tonic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1886, in Atlanta, Georgia, a pharmacist named John Pemberton created a new drink. It used extract from coca leaves, and caffeine from kola nuts. He sold it as a health tonic at a soda fountain. The name came from those two ingredients: coca and kola. Coca-Cola.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "John Pemberton portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "old soda fountain 1880s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Coca + Kola",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Over time, the recipe changed. The cocaine-containing coca extract was removed early in the twentieth century. And as synthetic caffeine became available, Coca-Cola stopped claiming kola as an ingredient. The exact formula today is a closely guarded secret. But the name stayed. And \"cola\" became the word for a whole type of drink, made around the world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "cola drink glass with ice",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The name stayed",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Some writers have pointed out the irony: a global industry worth many billions borrowed an African name, while most of the people who grow kola have stayed poor.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A borrowed name",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "kola farmer in a Nigerian forest farm",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today, billions of people drink colas. Very few of them know that the word comes from a seed that grows in West African forests, and that it carries centuries of trade, faith and welcome.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "crowded supermarket drinks aisle",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Billions of drinks",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, in West Africa, kola is still traded and still shared. Nigeria is one of the world's biggest producers. In markets from Lagos to Kano, you can still find heaps of kola, kept fresh under leaves, just as traders did hundreds of years ago.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kola nut seller in a Nigerian market",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Still shared",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "The kola nut shows how something small can carry a lot of meaning. To the world, it became part of a brand name. To West Africans, it never stopped being what it always was: a way of saying welcome, of making peace, and of honouring the people around you.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A way of saying welcome",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "hands passing a broken kola nut between friends, warm afternoon light",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the African origin story of coffee: the legend, and the evidence. Subscribe for more of Africa's stories, told with care. And tell me in the comments: is kola still shared where your family is from?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "coffee cherries on branch Ethiopia",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The African nut behind 'cola'",
+      "beats": [
+        {
+          "narration": "In 1886, a pharmacist in Atlanta made a drink using coca leaves and caffeine from kola nuts, a seed from West Africa's forests. He named it after both: Coca-Cola. The recipe changed, but the name stayed. Did you know where \"cola\" came from? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "kola nuts close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Coca + Kola",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "\"He who brings kola brings life\"",
+      "beats": [
+        {
+          "narration": "Among the Igbo of Nigeria, guests are welcomed with kola. It's presented, blessed, broken and shared, often by the eldest man present, with prayers for life and peace. Is kola still shared where your family is from? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "elder blessing kola nut",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A seed of welcome",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Almost like money",
+      "beats": [
+        {
+          "narration": "For centuries, kola nuts were carried from West Africa's forests to the trading cities of the Sahel. Kept fresh under leaves, they were gifts, tribute, and almost like money. By the 1200s, they were reaching North Africa. What would you trade for a kola nut? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "traders with leaf-wrapped bundles",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Almost like money",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Kola contains caffeine and theobromine",
+    "By the 13th century kola reached North Africa's Mediterranean coast",
+    "Kola used in hospitality, ceremony and as a form of currency",
+    "Pemberton's 1886 Coca-Cola used coca and kola extracts; name from both; company no longer claims kola",
+    "Igbo saying 'He who brings kola brings life'; kola trees taken to Jamaica and Brazil; Nigeria a major producer; Hausa and Dyula traders"
+  ]
+}

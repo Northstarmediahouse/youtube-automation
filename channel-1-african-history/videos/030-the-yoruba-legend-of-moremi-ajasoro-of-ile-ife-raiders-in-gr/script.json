@@ -1,0 +1,495 @@
+{
+  "title": "Moremi: The Queen Who Let Herself Be Captured",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Long ago, the city of Ile-Ife had a problem it couldn't solve. Again and again, raiders came out of the forest, burned homes, and carried people away. The people of Ife were terrified of them. Some believed the raiders weren't human at all.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "ancient West African city at dusk, smoke rising from thatched roofs, forest edge, cinematic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ile-Ife",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then one woman made a plan. She would let the raiders capture her. She would live among them, learn their secret, and come home. That woman was Moremi Ajasoro. Her story is one of the most loved legends of the Yoruba people. And it ends with a price so painful that people still honour it today.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "dignified Yoruba woman in indigo wrapper looking toward a dark forest, dawn light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Moremi Ajasoro",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Ile-Ife, in what is now south-western Nigeria, holds a special place in Yoruba tradition. It's often described as the place where the world began, the spiritual home of the Yoruba, and the seat of the Ooni, its king.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ile-Ife Nigeria city",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Ile-Ife in south-western Nigeria",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The spiritual home of the Yoruba",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Ife was also famous for its art. Centuries ago, its craftsmen made heads in bronze and terracotta so lifelike that, when Europeans first saw them in the twentieth century, some refused to believe Africans had made them.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Ife bronze head British Museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ife's famous heads",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Moremi lived in Ife at a time of danger. Different tellings give her different backgrounds. Many say she was a woman of great beauty and courage, married into the royal household. Some say she was from Offa, others from Ife itself. What every version agrees on is what she did.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "royal court of ancient Ife, carved pillars, attendants, warm lamplight",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A woman of courage",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "The raiders came again and again. The legend says they looked like spirits. They wore costumes of raffia and grass that covered them from head to toe, and they moved like no people the Ife had seen. The people of Ife were so frightened that many fled without fighting.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "figures covered head to toe in raffia and dried grass costumes emerging from forest mist, night, not gory",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Raiders like spirits",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In most tellings, the raiders came from a neighbouring people, called the Igbo or the Ugbo in different versions. Historians and storytellers still debate exactly who they were. But in the story, what mattered was the fear. A city can't fight what it doesn't understand.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Igbo, or Ugbo?",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "dense tropical forest Nigeria",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Ife's priests made offerings, and its warriors tried to stand firm. Nothing worked. Every raid left more homes empty, and more families grieving.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "grieving family outside a burned thatched home, ancient West Africa, somber, not graphic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nothing worked",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Moremi decided that someone had to find out the truth. And she decided that someone would be her.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "woman standing alone at the edge of the city at night, determined",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Her decision",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "First, she went to the river. The legend says she visited the spirit of the stream Esinmirin and asked for help. She made a vow. If the spirit helped her free her people, she would give the greatest offering she could.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "quiet river in a West African forest, morning mist",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The river spirit Esinmirin",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The spirit agreed, but warned her: the price would be steep. Moremi accepted.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "woman kneeling by a misty river at dawn, offering bowl, reverent",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A steep price",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Think about what she was choosing. She didn't know if she'd be killed, enslaved, or never see her son again. And she told almost no one.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "woman's face in firelight, calm but afraid",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "She told no one",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then, the next time the raiders came, she didn't run. She stood where they would find her, and she let herself be captured.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "raiders in grass costumes leading a calm woman away through the forest, silhouette",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Captured",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The raiders took her back to their land. Because of her beauty and her poise, the story says, she was brought before their king. In time, he took her as a wife. Moremi watched, listened and waited. She learned their language and their ways. She won their trust.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "royal compound in a forest kingdom, a woman quietly observing, firelight",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Watching and waiting",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And at last, she learned their secret. The raiders weren't spirits at all. They were ordinary men in costumes of grass and raffia. And grass, the story says, burns. If the people of Ife attacked with fire, the costumes would be their weakness.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "close-up of dried grass costume beside a flickering torch",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Grass burns",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Moremi escaped and made her way home to Ife. She told the people what she had learned. The next time the raiders came, the warriors of Ife were ready, with burning torches. The raiders' costumes caught fire, the fear was broken, and Ife was free.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "warriors with torches at night confronting raiders, flames, dramatic but not gory",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ife is free",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In some versions, she is honoured as a queen from that day. People who had once fled in fear now told the story of how one woman's courage had saved them.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Yoruba drummers celebration",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Celebration",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The city celebrated. But Moremi hadn't forgotten her vow. She went back to the river to give her offering. She brought rams, cattle and other rich gifts. The legend says the spirit refused them all.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "river at dusk, calm water",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The vow",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The spirit wanted something greater. It wanted her only son, Oluorogbo.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "mother and young son walking toward a river, seen from behind, sorrowful light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Oluorogbo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the story, Moremi kept her promise, and gave up her son. It's a hard ending, and people tell it in different ways. In some versions, Oluorogbo is taken up to the sky by a rope. In others, Moremi herself disappears into the river to be with him. What doesn't change is the price.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "rope rising into a starry sky above a river, symbolic, gentle",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Many endings",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The people of Ife never forgot. The Edi festival, held in Ile-Ife, is said to remember Moremi's sacrifice. For days, the city honours her, and the old story is told again.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Yoruba festival procession drummers",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Edi festival",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Her name is also given to girls, and her story is taught in schools and performed on stage in Nigerian plays and films.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nigerian theatre stage performance",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "On stage",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Moremi is still everywhere in Nigeria. Schools, halls and university residences are named after her. In 2016, a giant statue of her was unveiled in the Ooni's palace in Ife, described then as the tallest statue in Nigeria. And women's leadership programmes carry her name, because she's seen as a model of courage and service.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "large statue of a woman in a palace courtyard Nigeria",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Remembered today",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Moremi's legend isn't only a story about a clever trick. It's about the cost of keeping a promise, and about a woman who saved a city by going where no one else would go. Courage, the story says, isn't the absence of fear. It's choosing to walk into it, and paying what it costs.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Courage has a price",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "woman standing tall at sunrise over an ancient city, hopeful",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of Queen Amina, the warrior queen of Zazzau. Subscribe for more of Africa's stories, told with care. And tell me in the comments: which version of Moremi's story did you grow up with?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "warrior queen on horseback, Zazzau, dusty plains",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "She let the raiders capture her",
+      "beats": [
+        {
+          "narration": "When raiders kept attacking the city of Ife, the legend says one woman, Moremi, let herself be captured on purpose. She lived among them, learned their secret, and came home with the answer. Which version of her story did you hear? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "woman led away by raiders in grass costumes",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Captured on purpose",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The raiders' secret",
+      "beats": [
+        {
+          "narration": "The legend says the raiders who terrified Ife looked like spirits, covered in grass and raffia. Moremi learned the truth: they were men in costumes, and grass burns. Ife attacked with torches, and the fear was broken. Had you heard this legend? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "grass costume beside a torch",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Grass burns",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The price of a promise",
+      "beats": [
+        {
+          "narration": "Before she went, Moremi made a vow to a river spirit. After Ife was free, the spirit refused cattle and rams. It wanted her only son. The Edi festival in Ife is said to remember her sacrifice. Would you have kept that promise? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "river at dusk",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The vow",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Moremi let herself be captured by raiders to learn their secret and free Ife",
+    "Raiders were Igbo or Ugbo; sources differ",
+    "Vow to river spirit Esinmirin; spirit demanded her only son Oluorogbo",
+    "Edi festival remembers Moremi's sacrifice",
+    "Moremi statue unveiled in the Ooni's palace in 2016, tallest statue in Nigeria",
+    "Ife bronze and terracotta heads; doubted by early 20th-century Europeans"
+  ]
+}

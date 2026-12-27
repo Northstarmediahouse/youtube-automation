@@ -69,8 +69,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 23 | Fri Mar 5 | Teff: Ethiopia's Tiny Grain and the Bread Called Injera | food origins | Mar 6, Mar 7, Mar 11 | Fri Feb 26 | Mon Mar 1 | Wed Mar 3 |
 | 24 | Mon Mar 8 | Fela Kuti: The Music That Fought a Government | music and instruments | Mar 9, Mar 13, Mar 14 | Mon Mar 1 | Thu Mar 4 | Sat Mar 6 |
 | 25 | Wed Mar 10 | The King Who Begged Portugal to Stop the Slave Trade | empires and kingdoms | Mar 11, Mar 12, Mar 16 | Wed Mar 3 | Sat Mar 6 | Mon Mar 8 |
-| 26 | Fri Mar 12 | Moshoeshoe: The King Who Built a Nation From Refugees | heroes and rulers | Mar 13, Mar 17, Mar 18 | Fri Mar 5 | Mon Mar 8 | Wed Mar 10 |
-| 27 | Mon Mar 15 | The Painted Houses of the Ndebele | traditions | Mar 19, Mar 20, Mar 21 | Mon Mar 8 | Thu Mar 11 | Sat Mar 13 |
+| 26 | Fri Mar 12 | Moshoeshoe: The King Who Built a Nation From Refugees | heroes and rulers | Mar 13, Mar 14, Mar 18 | Fri Mar 5 | Mon Mar 8 | Wed Mar 10 |
+| 27 | Mon Mar 15 | The Painted Houses of the Ndebele | traditions | Mar 16, Mar 20, Mar 21 | Mon Mar 8 | Thu Mar 11 | Sat Mar 13 |
+| 28 | Wed Mar 17 | Moremi: The Queen Who Let Herself Be Captured | folklore and myth | Mar 18, Mar 19, Mar 23 | Wed Mar 10 | Sat Mar 13 | Mon Mar 15 |
+| 29 | Fri Mar 19 | The Kola Nut: The African Seed Behind the Word 'Cola' | food origins | Mar 20, Mar 24, Mar 25 | Fri Mar 12 | Mon Mar 15 | Wed Mar 17 |
+| 30 | Mon Mar 22 | The Kora: The 21-String Harp of the Griots | music and instruments | Mar 26, Mar 27, Mar 28 | Mon Mar 15 | Thu Mar 18 | Sat Mar 20 |
 
 ## Quiet Wealth: videos and deadlines
 
@@ -103,8 +106,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 25 | Thu Mar 4 | Facebook Paid $1 Billion for an App With 13 Employees | wild deals | Mar 5, Mar 6, Mar 10 | Thu Feb 25 | Sun Feb 28 | Tue Mar 2 |
 | 26 | Sat Mar 6 | Black Wall Street: The Neighbourhood That Built Its Own Wealth | diaspora money | Mar 7, Mar 8, Mar 12 | Sat Feb 27 | Tue Mar 2 | Thu Mar 4 |
 | 27 | Tue Mar 9 | WeWork: From $47 Billion to Bankruptcy | company collapses | Mar 10, Mar 14, Mar 15 | Tue Mar 2 | Fri Mar 5 | Sun Mar 7 |
-| 28 | Thu Mar 11 | The Day Starbucks Closed 7,000 Stores to Teach Coffee | comeback stories | Mar 12, Mar 16, Mar 17 | Thu Mar 4 | Sun Mar 7 | Tue Mar 9 |
-| 29 | Sat Mar 13 | Bernie Madoff: The Biggest Ponzi Scheme in History | scams and bubbles | Mar 14, Mar 18, Mar 19 | Sat Mar 6 | Tue Mar 9 | Thu Mar 11 |
+| 28 | Thu Mar 11 | The Day Starbucks Closed 7,000 Stores to Teach Coffee | comeback stories | Mar 12, Mar 13, Mar 17 | Thu Mar 4 | Sun Mar 7 | Tue Mar 9 |
+| 29 | Sat Mar 13 | Bernie Madoff: The Biggest Ponzi Scheme in History | scams and bubbles | Mar 14, Mar 15, Mar 19 | Sat Mar 6 | Tue Mar 9 | Thu Mar 11 |
+| 30 | Tue Mar 16 | Google Bought YouTube for $1.65 Billion. Was It a Bargain? | wild deals | Mar 17, Mar 21, Mar 22 | Tue Mar 9 | Fri Mar 12 | Sun Mar 14 |
+| 31 | Thu Mar 18 | He Fought His Own Government for Five Years to Build a Phone Company | billionaire origins | Mar 19, Mar 23, Mar 24 | Thu Mar 11 | Sun Mar 14 | Tue Mar 16 |
+| 32 | Sat Mar 20 | Ethiopia Built Africa's Biggest Dam With Its People's Money | diaspora money | Mar 21, Mar 25, Mar 26 | Sat Mar 13 | Tue Mar 16 | Thu Mar 18 |
 
 ## How the weeks run
 
