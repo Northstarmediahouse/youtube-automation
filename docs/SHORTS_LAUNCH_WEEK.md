@@ -8,11 +8,11 @@ The other 9 launch Shorts (Jan 18 to 24) have captions too: see each video's `up
 
 | When (UTC) | Short | From |
 |---|---|---|
-| 01/11 17:00 | The king who made gold cheap | The Richest Man Who Ever Lived Crashed an Economy |
+| 01/11 17:00 | The king who made gold cheap | The Richest King in History Went Home in Debt |
 | 01/11 22:00 | The cedar beam myth of Great Zimbabwe | The Stone City They Said Africans Couldn't Build |
-| 01/12 17:00 | Mansa Musa refused to bow | The Richest Man Who Ever Lived Crashed an Economy |
+| 01/12 17:00 | Mansa Musa refused to bow | The Richest King in History Went Home in Debt |
 | 01/12 22:00 | A stone city with no mortar | The Stone City They Said Africans Couldn't Build |
-| 01/14 17:00 | The African king on a medieval map | The Richest Man Who Ever Lived Crashed an Economy |
+| 01/14 17:00 | The African king on a medieval map | The Richest King in History Went Home in Debt |
 | 01/14 22:00 | The human chair | The Queen Who Outplayed Portugal for 40 Years |
 | 01/16 17:00 | The bird on Zimbabwe's flag | The Stone City They Said Africans Couldn't Build |
 | 01/16 22:00 | Jollof is named after an empire | The Lost Empire Behind Jollof Rice |

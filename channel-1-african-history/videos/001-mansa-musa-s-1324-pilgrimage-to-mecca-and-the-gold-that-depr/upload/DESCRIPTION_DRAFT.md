@@ -1,11 +1,11 @@
-# The Richest Man Who Ever Lived Crashed an Economy
+# The Richest King in History Went Home in Debt
 
 Draft for review. Chapter times are estimates from the script's word count; the upload step uses the real times from the render. Video credits (Pexels, Wikimedia) are added under the sources once the visuals are made. To change anything, edit `youtube_text` in video.yaml.
 
 ## Description
 
 ```
-In 1324, Mansa Musa, king of the Mali Empire, travelled through Cairo on his pilgrimage to Mecca with so much gold that, according to the Arab historian al-Umari, its value there stayed low for about twelve years. This is the story of the hajj that put West Africa on the world map: where Mali's gold came from, what Cairo saw, the debts on the way home, and why historians think the famous 'economic crash' may be exaggerated.
+In 1324, Mansa Musa, king of the Mali Empire, travelled through Cairo on his pilgrimage to Mecca with so much gold that, according to the Arab historian al-Umari, its value there fell and stayed low for about twelve years. This is the story of the hajj that put West Africa on the world map: where Mali's gold came from, what Cairo saw, the debts on the way home, and why historians think the famous 'economic crash' may be exaggerated.
 
 Chapters
 0:00 Intro
@@ -25,6 +25,9 @@ Sources
 - https://en.wikipedia.org/wiki/Catalan_Atlas
 - https://en.wikipedia.org/wiki/Sundiata_Keita
 - https://whc.unesco.org/en/list/119/
+- https://mamluk.lib.uchicago.edu/fullview2.php?id=65950
+- https://en.wikipedia.org/wiki/Atlantic_voyage_of_the_predecessor_of_Mansa_Musa
+- https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/musa-mansa
 
 Thumbnail: "Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)" by attributed to Abraham Cresques, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg)
 
@@ -72,7 +75,7 @@ Full story: {FULL_VIDEO}
 Post from the channel once the video is live, then pin it.
 
 ```
-Al-Umari, writing years after the hajj, is our main source for gold losing its value in Cairo for about twelve years. Some historians think that's overstated, so we kept it as his account. The sources are in the description.
+Al-Umari, writing years after the hajj, is our main source for gold losing its value in Cairo for about twelve years. Historian Warren Schultz studied Cairo's exchange rates and found a real but short dip, so we give both. The sources are in the description.
 
 Question for you: what do you think Mansa Musa should be remembered for, the gold, the hajj, or Timbuktu?
 ```
