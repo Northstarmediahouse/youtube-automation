@@ -1,12 +1,12 @@
 # Isaac Newton and the Bubble He Couldn't Calculate
 
-<!-- Topic: The South Sea Bubble of 1720 and Isaac Newton's losses | about 1452 words, about 10.0 min at 145 wpm.
+<!-- Topic: The South Sea Bubble of 1720 and Isaac Newton's losses | about 1524 words, about 10.5 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-He worked out the laws of gravity. He explained why the planets move the way they do. He invented a whole new branch of mathematics. And in 1720, by the most famous account, Isaac Newton lost a fortune on the stock market. He could calculate the heavens. He could not work out when to sell.
+You're probably not smarter than Isaac Newton. He lost a fortune on one stock. This is the man who worked out the laws of gravity and explained why the planets move the way they do. In 1720 he sold most of his shares at a huge profit. Then he bought back in, near the top.
 
 > VISUAL: archival | Isaac Newton portrait Kneller
 > VISUAL: text | 1720: Newton and the South Sea Bubble
@@ -28,7 +28,7 @@ In 1711, a new company was created: the South Sea Company. The deal went like th
 > VISUAL: text | 1711: the South Sea Company is founded
 > VISUAL: map | Spanish colonies South America 1700s
 
-We should be honest about what that trade was. After 1713, the company held the right to supply enslaved Africans to Spanish America. Much of its real business was the transatlantic slave trade. Behind the stock certificates and the coffee house excitement, that was the trade the company was built on.
+We should be honest about what that trade was. After 1713, the company held the right to supply enslaved Africans to Spanish America. By one historian's count, it transported more than sixty thousand people. Behind the stock certificates and the coffee house excitement, that was the trade the company was built on.
 
 > VISUAL: archival | Atlantic slave trade ship diagram 18th century
 > VISUAL: text | Its trade: enslaved Africans to Spanish America
@@ -49,7 +49,7 @@ Here's the clever, dangerous part. The higher the share price went, the fewer sh
 > VISUAL: text | Higher price = more profit for the company
 > VISUAL: stock | quill pen signing old document
 
-And it worked. At the start of 1720, a South Sea share cost a little over one hundred pounds. By the summer, the price had climbed to around one thousand pounds. Ten times higher, in a matter of months, with almost no trade to show for it.
+And it worked. At the start of 1720, a South Sea share cost a little over one hundred pounds. By the summer, the price had climbed to around one thousand pounds. Nearly eight times higher, in a matter of months, with little new trade to show for it.
 
 > VISUAL: text | Early 1720: about £128
 > VISUAL: text | Summer 1720: about £1,000
@@ -81,16 +81,16 @@ At the Mint, Newton had been a fierce, careful official. He hunted down counterf
 > VISUAL: stock | old silver coins close up
 > VISUAL: text | He hunted counterfeiters
 
-Newton owned South Sea shares. According to the story, he sold early in the rise and made a handsome profit. Then he watched the price keep climbing, and climbing, while his friends got richer. And he bought back in, much nearer the top.
+Newton had owned South Sea shares for years. In April 1720, he sold most of them. The mathematician and historian Andrew Odlyzko, who dug through the old records, puts his profit at around twenty thousand pounds. He had won. Then the price kept climbing, and climbing. Within weeks, it seems, he bought back in, at roughly double the price he had sold for.
 
-> VISUAL: text | Sold early. Bought back near the top.
+> VISUAL: text | April 1720: sold. Weeks later: bought back at about double.
 > VISUAL: stock | antique scales weighing gold coins
 
 If you're finding this useful, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
 
 > VISUAL: text | Subscribe for weekly money stories
 
-Now, a careful note. Historians who have studied the records, including the mathematician Andrew Odlyzko, show that Newton actually bought and sold several times that year, and some of the trades may have been for relatives. Oxford's Newton project says the evidence about his losses is not conclusive. So the neat version, sold once, bought once, lost everything, is a simplification. But the core of the story, that he got caught in the mania, holds up.
+Now, a careful note. The records have gaps. Newton traded several times that year, and some of the trades may have been for relatives. Oxford's Newton project says the evidence about his losses is not conclusive. So the neat version, sold once, bought once, lost everything, is a simplification. But the core of the story, that he got caught in the mania, holds up.
 
 > VISUAL: text | The neat version is a simplification
 > VISUAL: stock | old ledger handwriting archive
@@ -102,20 +102,24 @@ Then, in late summer, the bubble burst. Some insiders began quietly selling. Rul
 > VISUAL: stock | glass shattering slow motion
 > VISUAL: text | Late summer 1720: the bubble bursts
 
-By the end of September, South Sea shares had fallen to under two hundred pounds. By December, they were near one hundred and twenty. Months of gains were gone in weeks. Families lost their savings. Banks failed. Some ruined investors took their own lives.
+By the end of September, South Sea shares had fallen to under two hundred pounds. By December, they were near one hundred and twenty. Months of gains were gone in weeks. Thousands of investors lost money. Banks failed. Historians now think the wider economy came through better than the legend says, but for the people holding those shares, the loss was real.
 
 > VISUAL: text | September 1720: under £200
 > VISUAL: archival | Hogarth South Sea Scheme engraving detail
 
-Many of the people hurt worst were not wealthy speculators. They were small savers who had arrived late, after reading about other people's fortunes, and bought near the top with money they couldn't afford to lose. That pattern, the latecomers paying for the early winners, shows up again and again in every bubble since.
+The people hurt worst were the ones who arrived late, after hearing about other people's fortunes, and bought near the top, often with borrowed money. That pattern, the latecomers paying for the early winners, shows up again and again.
 
-> VISUAL: stock | worried family at candlelit table
+> VISUAL: stock | candle burning out dark room
 > VISUAL: text | The latecomers paid the most
 
-Newton's loss, by the traditional figure, was around twenty thousand pounds. That was a vast sum then, many years of income even for a wealthy man. His niece is said to have recalled that he could not bear to hear the bubble mentioned. And a famous line is often credited to him: "I can calculate the motions of the heavenly bodies, but not the madness of people." It's a perfect quote. Sadly, it first appears decades later, passed on second hand, so it may never have been said at all.
+And Newton? His niece said he lost twenty thousand pounds. Odlyzko's careful estimate is that he had about thirty thousand before the bubble, and about twenty thousand after it. So at least a third of his fortune was gone, and other ways of counting make it more. It's said he couldn't bear to hear the bubble mentioned again. But he wasn't ruined. When he died in 1727, he was still a rich man.
 
-> VISUAL: text | Traditional figure: about £20,000 lost
-> VISUAL: text | "I can calculate the motions of the heavenly bodies, but not the madness of people." | Attributed, probably later
+> VISUAL: text | Before: about £30,000. After: about £20,000.
+> VISUAL: stock | antique gold coins falling slow motion
+
+Then there's the famous line: "I can calculate the motions of the heavenly bodies, but not the madness of people." It's a perfect quote. But the earliest known version was written down in 1756, almost thirty years after his death, by someone who heard it second hand. It was shorter, with no heavenly bodies in it. He may have said something like it. He probably didn't say it like that.
+
+> VISUAL: text | "...but not the madness of people." | Earliest known version: 1756
 
 Parliament investigated. Directors had their wealth taken. The Chancellor of the Exchequer, John Aislabie, was expelled from Parliament and sent to the Tower of London. A politician named Robert Walpole helped clean up the mess and went on to dominate British politics for two decades. And the South Sea Company itself? It survived, much smaller, for over a century more.
 
@@ -125,15 +129,15 @@ Parliament investigated. Directors had their wealth taken. The Chancellor of the
 
 ## PAYOFF
 
-So what really happened to Isaac Newton? Not a failure of intelligence. Newton probably understood the maths of the scheme better than almost anyone. What he couldn't escape was something older than maths: watching other people get rich while you sit on the sidelines.
+So what really happened to Isaac Newton? Not a failure of intelligence. Newton probably understood the maths of the scheme better than almost anyone. We can't read his mind, but the trades look like something older than maths: watching other people get rich while you sit on the sidelines.
 
 > VISUAL: archival | Isaac Newton portrait Kneller
 > VISUAL: text | Not a failure of intelligence
 
-That feeling is powerful because it isn't really about money. It's about regret, and pride, and not wanting to look foolish. Newton had sold early and been right. But being right felt terrible while everyone else kept winning. So he jumped back in, at exactly the moment when the risk was highest.
+That feeling is powerful because it isn't really about money. It's about regret, and pride, and not wanting to look foolish. Newton had already sold and won. But a win can feel like a mistake while everyone else keeps winning. He jumped back in close to the moment when the risk was highest.
 
 > VISUAL: stock | person watching city lights alone at night
-> VISUAL: text | Being early felt like being wrong
+> VISUAL: text | A win can feel like a mistake
 
 There's even a name for it now: the fear of missing out. It makes a growing risk feel like an opportunity, and a rising price feel like proof. Three hundred years later, it hasn't changed at all.
 
@@ -161,7 +165,7 @@ In 1720, the greatest scientific mind of his age got caught in a crowd. If it co
 
 ## Isaac Newton lost a fortune on stocks
 
-Isaac Newton worked out the laws of gravity. And in 1720, by the most famous account, he lost a fortune on the stock market. The South Sea Company's shares went from a little over one hundred pounds to around one thousand in a few months. Newton, who was Master of the Royal Mint, reportedly sold early for a nice profit. Then he watched his friends get richer and richer, and bought back in, close to the top. Weeks later the bubble burst. The traditional figure for his loss is about twenty thousand pounds, a vast sum at the time. Being smart doesn't protect you from the crowd. A plan does. Follow Quiet Wealth.
+You're probably not smarter than Isaac Newton. He lost a fortune on one stock. In 1720, the South Sea Company's shares went from a little over one hundred pounds to around one thousand in a few months. Newton, who ran the Royal Mint, sold most of his shares in April for a big profit. But the price kept climbing. Within weeks, it seems, he bought back in at about double the price. Then the bubble burst. One historian's careful estimate is that he lost about a third of everything he had. Being smart doesn't protect you from the crowd. A plan does. Follow Quiet Wealth.
 
 > VISUAL: archival | Isaac Newton portrait Kneller
 > VISUAL: text | Early 1720: about £128. Summer: about £1,000.
@@ -169,15 +173,15 @@ Isaac Newton worked out the laws of gravity. And in 1720, by the most famous acc
 
 ## The quote Newton probably never said
 
-You've probably seen this quote from Isaac Newton. "I can calculate the motions of the heavenly bodies, but not the madness of people." He's supposed to have said it after losing money in the South Sea Bubble of 1720. It's a perfect quote. Too perfect, maybe. It first shows up decades after the crash, passed on second hand. Historians aren't even sure exactly how much Newton lost; the records show him buying and selling several times that year. What we do know is that he got caught up in one of history's great manias. So enjoy the quote, but hold it loosely. Good stories travel faster than good evidence. Follow Quiet Wealth for more.
+You've probably seen this quote from Isaac Newton. "I can calculate the motions of the heavenly bodies, but not the madness of people." He's supposed to have said it after losing money in the South Sea Bubble of 1720. It's a perfect quote. Too perfect, maybe. The earliest known version was written down in 1756, almost thirty years after he died, by someone who heard it second hand. And it was shorter, with no heavenly bodies in it. What we do know is that he got caught up in one of history's great manias, and lost real money. So enjoy the quote, but hold it loosely. Good stories travel faster than good evidence. Follow Quiet Wealth for more.
 
-> VISUAL: text | "...but not the madness of people." | Attributed, probably later
+> VISUAL: text | "...but not the madness of people." | Earliest known version: 1756
 > VISUAL: stock | old ledger handwriting archive
 > VISUAL: archival | Isaac Newton portrait Kneller
 
 ## A company nobody knew the purpose of
 
-In 1720, London went crazy for shares. The South Sea Company's price rose about ten times in a few months, and suddenly everyone wanted in. New companies appeared almost daily, raising money for schemes of every kind. One famous story tells of a company formed "for carrying on an undertaking of great advantage, but nobody to know what it is." The story is probably made up. But it survived for three hundred years because it feels true. In every bubble, there comes a moment when people stop asking what they're buying and only ask how fast the price is rising. When you notice that moment, slow down. Follow Quiet Wealth.
+In 1720, London went crazy for shares. The South Sea Company's price rose nearly eight times in a few months, and suddenly everyone wanted in. New companies appeared almost daily, raising money for schemes of every kind. One famous story tells of a company formed "for carrying on an undertaking of great advantage, but nobody to know what it is." The story is probably made up. But it survived for three hundred years because it feels true. In every bubble, there comes a moment when people stop asking what they're buying and only ask how fast the price is rising. When you notice that moment, slow down. Follow Quiet Wealth.
 
 > VISUAL: ai | crowded 18th century London coffee house full of traders waving papers, candlelight, black and gold palette
 > VISUAL: text | "...but nobody to know what it is"
