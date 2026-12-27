@@ -33,6 +33,26 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Anansi stories traditionally told at Jamaican wakes
   - https://en.wikipedia.org/wiki/Anansi
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session, and neither could Rattray's 1930 book.
+
+- **FIXED** The old hook said Anansi "stole" the stories. In the tale he pays the price and wins them.
+- **CONTESTED** Aso, Anansi's wife, works out the traps in some versions and is missing from others. The first draft gave Anansi all the credit.
+  - https://multoghost.wordpress.com/2024/05/03/how-anansi-bought-the-worlds-stories/
+  - https://www.angelfire.com/ma3/mythology/skygod.html
+- **OK** In Rattray's version Anansi also gives his own mother
+  - https://multoghost.wordpress.com/2024/05/03/how-anansi-bought-the-worlds-stories/
+- **CONTESTED** Tar baby: some scholars also point to Cherokee stories. Script now says so.
+  - https://en.wikipedia.org/wiki/Br%27er_Rabbit
+- **OK** Emily Zobel Marshall, Anansi's Journey (2012): Anansi's potential for inspiring tactics of resistance on plantations. The sentence after it in the script is our own comment, not Marshall's.
+  - https://aalbc.com/books/9789766402617
+- **OK** Anansi stories told at Jamaican wakes (Martha Beckwith, Jamaica Anansi Stories)
+  - https://gutenberg.org/ebooks/72735
+- **CONTESTED** "Jack Mandora, me no choose none": the phrase is well known; the meaning given rests on one personal account
+  - https://www.uvm.edu/~debate/dreadlibrary/morier.html
+- **FIXED** Pinned comment stated the thin "Aunt Nancy" link as fact; now uses Jamaica and Curaçao
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Anansi](https://en.wikipedia.org/wiki/Anansi)
