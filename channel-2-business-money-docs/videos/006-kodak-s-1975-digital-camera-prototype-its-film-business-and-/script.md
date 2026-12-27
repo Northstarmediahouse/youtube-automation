@@ -1,17 +1,17 @@
 # Kodak Invented the Digital Camera. Then It Killed Them.
 
-<!-- Topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy | about 1530 words, about 10.6 min at 145 wpm.
+<!-- Topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy | about 1776 words, about 12.2 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In 1975, a Kodak engineer built the first digital camera. It was the size of a toaster, it weighed about eight pounds, and it took black and white pictures made of just ten thousand dots. When he showed it to his bosses, by his own account, they asked him not to talk about it.
+Stop blaming Kodak for missing digital. Kodak built the first digital camera in 1975. It was the size of a toaster, it weighed about eight pounds, and it took black and white pictures made of just ten thousand dots. When the engineer showed it to his bosses, by his own account, they asked him not to talk about it.
 
 > VISUAL: archival | Steve Sasson first digital camera 1975 Kodak
 > VISUAL: text | 1975 | The first digital camera
 
-Thirty-seven years later, Kodak filed for bankruptcy, beaten by the very technology it had invented. It's one of the most famous business stories ever told, and usually it's told as a story of foolish managers. The truth is quieter and more useful. Kodak saw digital coming. Its problem was that its old business was simply too good to give up.
+About thirty-six years later, Kodak filed for bankruptcy, beaten by the very technology it had invented. It's one of the most famous business stories ever told, and usually it's told as a story of foolish managers. The truth is quieter and more useful. Kodak saw digital coming. It even became the number one digital camera brand in America. And it still wasn't enough. Stay to the end, because the thing helping Kodak grow today is the last thing you'd expect.
 
 > VISUAL: text | January 2012 | Kodak files for bankruptcy
 > VISUAL: stock | old film camera on wooden table soft light
@@ -99,49 +99,56 @@ If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm s
 
 ## ACT 3
 
-Then digital cameras arrived for everyone, and they arrived fast. Prices fell. Pictures got sharper. Around the turn of the century, sales of film began to slide. And to Kodak's credit, it did fight in digital. Its EasyShare cameras were simple and popular. In the mid-2000s, Kodak was, by sales, one of the leading digital camera brands in the United States.
+Then digital cameras arrived for everyone, and they arrived fast. Prices fell. Pictures got sharper. Around the turn of the century, sales of film began to slide. And to Kodak's credit, it did fight in digital. Its EasyShare cameras were simple and popular. In 2004, according to the research firm IDC, Kodak sold more digital cameras in the United States than anyone else. In 2005, it held on to first place.
 
 > VISUAL: archival | Kodak EasyShare digital camera
-> VISUAL: text | Mid-2000s | A top digital camera brand in the US
+> VISUAL: text | 2004 and 2005 | Number 1 in US digital cameras (IDC)
 
-But winning in digital cameras didn't save the company. Cameras were a hardware business with slim margins. Rivals from Japan and Korea were relentless. And the profit that film had once poured into Kodak every year simply had no replacement. Every year, the film business shrank, and the factories, the chemical plants and the pension promises built for film stayed.
+But winning in digital cameras didn't save the company. One Harvard case study, as reported by the photography site PetaPixel, found that by 2001 Kodak was losing about sixty dollars on every digital camera it sold. Think about that. The more it won, the more it lost. Rivals from Japan and Korea were relentless. Willy Shih, who ran Kodak's consumer digital business, later explained why. Digital cameras were built on computer chips, and chips had nothing to do with making film. Kodak's greatest skill no longer protected it.
+
+And the profit that film had once poured into Kodak every year was very hard to replace. For a while, patents helped. From 2003 to 2011, licensing its digital inventions reportedly brought in more than three billion dollars. But patents run out, and court cases end. Every year, the film business shrank, and the factories, the chemical plants and the pension promises built for film stayed.
 
 > VISUAL: stock | empty factory interior
-> VISUAL: text | Film profits had no replacement
+> VISUAL: text | 2003 to 2011 | More than $3 billion from patents, reportedly
 
 Kodak then bet heavily on home inkjet printers, hoping people would print their digital pictures at home. It was the razor-and-blades idea again, with ink as the blades. But by then, people were sharing pictures on screens, not printing them.
 
 > VISUAL: archival | Kodak inkjet printer advertisement
 > VISUAL: text | The printer bet
 
-And then came the phone. Once phones had good cameras, the camera itself started to disappear, along with the reason to buy one. Pictures lived on social networks. Billions were taken every day, and almost none were printed.
+And then came the phone. Once phones had good cameras, the camera itself started to disappear, along with the reason to buy one. Pictures lived on social networks. People took more of them than ever, and printed fewer.
 
 > VISUAL: stock | people taking photos with smartphones at concert
-> VISUAL: text | Billions of pictures, almost none printed
+> VISUAL: text | More pictures, fewer prints
 
-There's a quiet contrast here. Kodak's great rival in film was Fujifilm in Japan. Fujifilm faced exactly the same collapse. But it used its knowledge of chemistry and coatings to move into new areas: medical imaging, specialist films for screens, and even skin care. It shrank its film business hard and early. Today Fujifilm is still a large, profitable company.
+There's a quiet contrast here. Kodak's great rival in film was Fujifilm in Japan. Fujifilm faced the same collapse, and it was no less exposed. By one analysis, in the year 2000, film brought in about two thirds of the operating profit at both companies. But Fujifilm used its knowledge of chemistry and coatings to move into new areas: medical imaging, specialist films for screens, and even skin care. It shrank its film business hard and early. Today Fujifilm is still a large, profitable company.
 
 > VISUAL: archival | Fujifilm headquarters Tokyo
 > VISUAL: text | Fujifilm: chemistry, medicine, skin care
 
-On January nineteenth, 2012, Eastman Kodak filed for Chapter 11 bankruptcy protection. To raise money, it sold a large collection of its digital imaging patents, many built on the research it began in the 1970s, for a fraction of what it had hoped. In April that year, Facebook agreed to buy a photo-sharing app called Instagram, with only about a dozen employees, for about one billion dollars.
+On January nineteenth, 2012, Eastman Kodak filed for Chapter 11 bankruptcy protection. To raise money, it sold about eleven hundred digital imaging patents. It had hoped for more than two billion dollars. It got about five hundred and twenty-seven million. In April 2012, a few months after the filing, Facebook agreed to buy a photo-sharing app called Instagram, with only about a dozen employees, for about one billion dollars.
 
 > VISUAL: text | 19 January 2012 | Chapter 11
 > VISUAL: text | April 2012 | Facebook agrees to buy Instagram for about $1 billion
 
 ## PAYOFF
 
-Kodak came out of bankruptcy in September 2013, much smaller, as a company focused on commercial printing and imaging for businesses. The consumer giant that once employed one hundred and forty-five thousand people was gone. Rochester, the city it built, had to find new work.
+Kodak came out of bankruptcy in September 2013, much smaller, as a company focused on commercial printing and imaging for businesses. The consumer giant that once employed one hundred and forty-five thousand people was gone.
+
+But Kodak didn't die. In 2025, it warned investors that it might not be able to pay its coming debts. Within months, it said that problem was solved, with help from money left over in its pension plan. And then came the twist. In the spring of 2026, sales in the Kodak division that includes film jumped by about forty percent. Half a century after the first digital camera, one of the things lifting Kodak is film.
+
+> VISUAL: stock | young photographer loading a roll of film into camera
+> VISUAL: text | Spring 2026 | Division that includes film: sales up about 40%
 
 > VISUAL: archival | Kodak headquarters Rochester today
 > VISUAL: text | September 2013 | A smaller Kodak emerges
 
-And Steve Sasson? He stayed at Kodak for decades. He was named a winner of the National Medal of Technology and Innovation for inventing the digital camera, and received it from President Obama at the White House. His prototype now sits in museums as one of the objects that changed the modern world.
+And Steve Sasson, the engineer? He stayed at Kodak for decades. He was named a winner of the National Medal of Technology and Innovation for inventing the digital camera, and received it from President Obama at the White House. His prototype now sits in museums as one of the objects that changed the modern world.
 
 > VISUAL: archival | Steve Sasson National Medal of Technology
 > VISUAL: text | National Medal of Technology and Innovation
 
-So did Kodak fail because it ignored digital? Not exactly. It saw digital earlier than almost anyone. It held the patents. It made the cameras. What it couldn't do was let go of the business that had made it great, quickly enough to build the next one. Economists call this the innovator's dilemma. The better your old business, the harder it is to walk away from.
+So did Kodak fail because it ignored digital? No. It saw digital earlier than almost anyone. It held the patents. It made the cameras, and for a while it led the market. What it couldn't do was find a new business that paid the way film did, before the old one ran down. Economists call this the innovator's dilemma, a name made famous by the Harvard professor Clayton Christensen. The better your old business, the harder it is to walk away from.
 
 > VISUAL: text | The innovator's dilemma
 > VISUAL: stock | person standing at crossroads path forest
@@ -160,7 +167,7 @@ The second lesson is about timing. Kodak had warning and it had time. Change rar
 
 ## OUTRO
 
-Kodak built the future in 1975, then spent thirty years protecting the past. The engineer was right. The business was right too, for a while. Build quietly. This is Quiet Wealth.
+Kodak built the future in 1975, and then couldn't find a way to make a living from it. The engineer was right. The business was right too, for a while. Build quietly. This is Quiet Wealth.
 
 > VISUAL: archival | first digital camera Kodak museum
 > VISUAL: text | Quiet Wealth
@@ -176,7 +183,7 @@ The first digital camera was built in 1975, at Kodak, by a young engineer named 
 
 ## "Don't tell anyone about it"
 
-In 1975, a Kodak engineer named Steve Sasson showed his bosses something incredible. A camera that needed no film. It was the first digital camera. Years later, Sasson described the reaction in a famous line. It was filmless photography, he said, so management's reaction was: that's cute, but don't tell anyone about it. Why would Kodak hold back? Because Kodak made most of its money from film. Every roll, every print, every chemical. A camera without film threatened the very thing paying everyone's salaries, from the factory floor to the boardroom. Kodak did keep researching digital for decades, and even made popular digital cameras. But in 2012, the company filed for bankruptcy. The full story is on the channel.
+In 1975, a Kodak engineer named Steve Sasson showed his bosses something incredible. A camera that needed no film. It was the first digital camera. Years later, Sasson described the reaction in a famous line. It was filmless photography, he said, so management's reaction was: that's cute, but don't tell anyone about it. Why would Kodak hold back? Because Kodak made most of its money from film. Every roll, every print, every chemical. A camera without film threatened the very thing paying everyone's salaries, from the factory floor to the boardroom. Kodak did keep researching digital for decades, and by 2004 it was number one in digital cameras in America. But in 2012, the company filed for bankruptcy. The full story is on the channel.
 
 > VISUAL: archival | Kodak film boxes 1970s
 > VISUAL: text | "That's cute — but don't tell anyone about it." | Steve Sasson

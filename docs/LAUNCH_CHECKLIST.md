@@ -142,7 +142,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be script approved today
+- [x] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be script approved today
 
 By hand:
 

@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-In 1975, a Kodak engineer built the first digital camera. By his own account, his bosses asked him not to talk about it. Thirty-seven years later, Kodak filed for bankruptcy. This documentary tells the real story: the film business that made Kodak rich, Steve Sasson's prototype, why Kodak didn't really ignore digital, how Fujifilm survived the same crisis, and a quiet lesson about letting go of what pays you today.
+In 1975, a Kodak engineer built the first digital camera. By his own account, his bosses asked him not to talk about it. About thirty-six years later, Kodak filed for bankruptcy. This documentary tells the real story: the film business that made Kodak rich, Steve Sasson's prototype, why Kodak didn't really ignore digital, how Fujifilm survived the same crisis, and a quiet lesson about letting go of what pays you today.
 
 Not financial advice.
 
@@ -29,8 +29,16 @@ Sources
 - https://www.financierworldwide.com/eastman-kodak-finally-exits-bankruptcy
 - https://en.wikipedia.org/wiki/Instagram
 - https://en.wikipedia.org/wiki/Fujifilm
+- https://www.imaging-resource.com/news/kodak-takes-us-digicam-lead/
+- https://investor.kodak.com/static-files/4a4c3c5e-6b04-4c13-8cba-3f6de2755823
+- https://petapixel.com/2018/10/19/why-kodak-died-and-fujifilm-thrived-a-tale-of-two-film-companies/
+- https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/
+- https://spectrum.ieee.org/kodaks-digital-imaging-patents-sold-for-525-million
+- https://www.engadget.com/2013/02/01/kodak-closes-its-digital-imaging-patent-sale/
+- https://www.sec.gov/Archives/edgar/data/31235/000119312525269619/kodk-ex99_1.htm
+- https://fstoppers.com/business/kodak-posts-its-fourth-straight-quarter-growth-and-film-carrying-load-904041
 
-Thumbnail: "Kodak Sasson BL" by Bertrand Labévue, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg)
+Thumbnail: "Kodak Sasson BL" by Bertrand Labévue, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg), redrawn as light lines on a dark background
 
 #Kodak #BusinessHistory #Innovation
 ```
@@ -82,7 +90,7 @@ Not financial advice.
 Post from the channel once the video is live, then pin it.
 
 ```
-"That's cute, but don't tell anyone about it" is how Steve Sasson remembers his bosses' reaction, decades later, so we kept it as his account. The common myth that Kodak ignored digital isn't quite right: it held patents, built a megapixel sensor in 1986 and sold popular digital cameras.
+"That's cute, but don't tell anyone about it" is how Steve Sasson remembers his bosses' reaction, decades later, so we kept it as his account. The common myth that Kodak ignored digital isn't quite right: it held patents, built a megapixel sensor in 1986 and led US digital camera sales in 2004 and 2005.
 
 Did your family have a Kodak camera? What's a skill or income of yours that might be your own "film business"?
 ```

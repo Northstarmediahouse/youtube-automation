@@ -1,11 +1,11 @@
 topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy
-status: scripted
+status: approved
 created: '2026-12-11'
 title: Kodak Invented the Digital Camera. Then It Killed Them.
 title_options:
 - Kodak Invented the Digital Camera. Then It Killed Them.
-hook: In 1975, a Kodak engineer built the first digital camera. His bosses asked him
-  not to talk about it.
+hook: Stop blaming Kodak for missing digital. Kodak built the first digital camera
+  in 1975.
 publish_at: '2027-01-19T15:00:00Z'
 youtube_id: null
 sources:
@@ -18,8 +18,16 @@ sources:
 - https://www.financierworldwide.com/eastman-kodak-finally-exits-bankruptcy
 - https://en.wikipedia.org/wiki/Instagram
 - https://en.wikipedia.org/wiki/Fujifilm
+- https://www.imaging-resource.com/news/kodak-takes-us-digicam-lead/
+- https://investor.kodak.com/static-files/4a4c3c5e-6b04-4c13-8cba-3f6de2755823
+- https://petapixel.com/2018/10/19/why-kodak-died-and-fujifilm-thrived-a-tale-of-two-film-companies/
+- https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/
+- https://spectrum.ieee.org/kodaks-digital-imaging-patents-sold-for-525-million
+- https://www.engadget.com/2013/02/01/kodak-closes-its-digital-imaging-patent-sale/
+- https://www.sec.gov/Archives/edgar/data/31235/000119312525269619/kodk-ex99_1.htm
+- https://fstoppers.com/business/kodak-posts-its-fourth-straight-quarter-growth-and-film-carrying-load-904041
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: They built the future in their own lab and protected the past instead
 pillar: company_collapses
 idea:
@@ -34,12 +42,12 @@ planned_for: '2027-01-19'
 planned_title: Kodak Invented the Digital Camera. Then It Killed Them.
 launch: false
 factcheck:
-  supported: 6
-  contested: 3
+  supported: 11
+  contested: 6
   unsupported: 0
   incorrect: 0
-words: 1530
-est_minutes: 10.6
+words: 1776
+est_minutes: 12.2
 thumbnail_texts:
 - text: THEY HAD IT FIRST
   accent_word: FIRST
@@ -48,7 +56,8 @@ thumbnail_texts:
 - text: 1975. 0.01 MP
   accent_word: '1975.'
 thumbnail_credit: '"Kodak Sasson BL" by Bertrand Labévue, CC BY-SA 4.0, via Wikimedia
-  Commons (https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg)'
+  Commons (https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg), redrawn as
+  light lines on a dark background'
 thumbnails:
   A:
     file: thumbnails/A.jpg
@@ -61,11 +70,11 @@ thumbnails:
     text: 1975. 0.01 MP
 youtube_text:
   summary: 'In 1975, a Kodak engineer built the first digital camera. By his own account,
-    his bosses asked him not to talk about it. Thirty-seven years later, Kodak filed
-    for bankruptcy. This documentary tells the real story: the film business that
-    made Kodak rich, Steve Sasson''s prototype, why Kodak didn''t really ignore digital,
-    how Fujifilm survived the same crisis, and a quiet lesson about letting go of
-    what pays you today.'
+    his bosses asked him not to talk about it. About thirty-six years later, Kodak
+    filed for bankruptcy. This documentary tells the real story: the film business
+    that made Kodak rich, Steve Sasson''s prototype, why Kodak didn''t really ignore
+    digital, how Fujifilm survived the same crisis, and a quiet lesson about letting
+    go of what pays you today.'
   chapter_titles:
     HOOK: Intro
     SETUP: Kodak and the film business
@@ -119,7 +128,7 @@ youtube_text:
 pinned_comment: '"That''s cute, but don''t tell anyone about it" is how Steve Sasson
   remembers his bosses'' reaction, decades later, so we kept it as his account. The
   common myth that Kodak ignored digital isn''t quite right: it held patents, built
-  a megapixel sensor in 1986 and sold popular digital cameras.
+  a megapixel sensor in 1986 and led US digital camera sales in 2004 and 2005.
 
 
   Did your family have a Kodak camera? What''s a skill or income of yours that might
