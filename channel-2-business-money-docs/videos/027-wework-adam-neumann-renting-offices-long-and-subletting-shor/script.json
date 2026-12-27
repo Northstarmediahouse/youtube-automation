@@ -1,0 +1,491 @@
+{
+  "title": "WeWork: From $47 Billion to Bankruptcy",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In January 2019, a company that rented out office space was valued at forty-seven billion dollars. That's more than many of the biggest landlords in the world. Its founder talked about elevating the world's consciousness.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "modern coworking office glass walls young workers",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$47 billion",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Less than five years later, in November 2023, the same company filed for bankruptcy, with more than eighteen billion dollars of debt. The company was WeWork. This is the story of how it rose so high, why it fell so fast, and what it teaches every investor about the difference between a story and a business.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "empty office space for rent sign",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bankrupt, 2023",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "WeWork was founded in New York in 2010 by Adam Neumann and Miguel McKelvey. The idea was simple. Many freelancers and small startups needed office space, but couldn't sign a ten-year lease.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "two founders in an empty New York loft planning an office, 2010",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "New York, 2010",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So WeWork would sign the long lease itself, fit out the space with stylish desks, coffee and free beer, and rent it out by the desk or by the month. Neumann called it a community, not just an office.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "coworking space beer tap and lounge",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A desk by the month",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There was a reason most landlords didn't do this at scale. Renting short is risky. When the economy slows, small customers leave first. Landlords who do it usually move carefully. WeWork moved fast.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Renting short is risky",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "office building to let",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It caught on fast. Young companies loved the look and the flexibility. WeWork opened in city after city, and then country after country.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "WeWork expansion across world cities",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "City after city",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Adam Neumann was a brilliant salesman. He was tall, charismatic and full of big ideas. He didn't describe WeWork as a real estate company. He described it as a technology company, a lifestyle brand, even a movement.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "charismatic founder on stage in front of a big crowd, spotlight, silhouette",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A great salesman",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That mattered, because investors pay much more for tech companies than for landlords. A landlord might be valued at a modest multiple of its rent. A tech company that might grow forever can be valued far higher.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "landlord valuation vs tech company valuation comparison",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Landlord or tech company?",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The biggest believer was Masayoshi Son, head of the Japanese investment giant SoftBank. Through SoftBank and its huge Vision Fund, he poured billions of dollars into WeWork. By January 2019, a new investment valued WeWork at forty-seven billion dollars.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Masayoshi Son SoftBank presentation",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "SoftBank's billions",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "WeWork also spent on things far from offices. It started a school called WeGrow and a co-living business called WeLive. In early 2019, it even renamed itself The We Company.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "modern school classroom",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The We Company",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But underneath the story, the business had a basic problem. WeWork was signing long, expensive leases, often for fifteen years or more, and renting space out short. When times were good, that worked. When customers left, WeWork still owed the rent.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Long leases, short rentals",
+              "on_screen": ""
+            },
+            {
+              "kind": "chart",
+              "query": "long-term rent owed vs short-term income",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And it was losing a lot of money. As it grew, its losses grew too. The faster it expanded, the more cash it burned.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "WeWork revenue vs losses rising together",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Growing losses",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In August 2019, WeWork filed to go public on the stock market. To do that, it had to publish detailed accounts. And investors finally got a close look.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "stock exchange trading floor screens",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The IPO filing",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "What they saw worried them. Huge losses. Billions in future lease payments. And unusual dealings with its founder. Reports showed WeWork had leased buildings that Neumann partly owned, and had paid him millions of dollars for the rights to the word \"We\", money he later gave back.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "thick financial document with red highlighted sections",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Red flags",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "There were questions about control, too. Neumann held special shares with far more votes than ordinary ones, and the filing said his wife would help choose his successor if he died.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "shareholder voting chart with one giant bar",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Who's in control?",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Investors balked. The valuation people talked about for the IPO fell, and fell again. In September 2019, Neumann stepped down as chief executive. A week later, WeWork withdrew its IPO.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "falling stock chart red",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "IPO withdrawn",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "SoftBank stepped in with a rescue. As part of the deal, Neumann was set to receive a package reported to be worth more than a billion dollars, though parts of it were later fought over and cut back. He was never charged with any crime.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Adam Neumann 2019",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A rescue",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Under new leaders, WeWork cut thousands of jobs and sold off side businesses. It tried to become a simpler, more boring company: a landlord renting flexible offices.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "office layoffs boxes",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Simpler, more boring",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then, in 2020, the pandemic emptied offices around the world. In 2021, WeWork finally went public, through a special type of merger called a SPAC, at a value of about nine billion dollars. But losses continued, and the share price kept sinking.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "empty city office during pandemic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The pandemic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "By the summer of 2023, WeWork itself warned there was substantial doubt it could keep going. Its share price had fallen to well under a dollar.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "WeWork share price collapse 2021 to 2023",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Substantial doubt",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In November 2023, WeWork filed for bankruptcy. It ended many expensive leases, and cut billions of dollars of debt. In 2024 it came out of bankruptcy as a much smaller, private company, controlled by new owners. Neumann tried to buy it back. His bid was turned down.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "courtroom bankruptcy documents",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bankruptcy, 2023",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "As for Neumann, he stayed a billionaire on paper, and went on to start a new property company called Flow, backed by a major venture capital firm.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "apartment building modern",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Flow",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "WeWork still exists, and coworking is still popular. The idea wasn't crazy. The price was. Investors had paid tech-company prices for what was, at heart, a property business with heavy debts.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The idea wasn't crazy. The price was.",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "coworking office today",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's the lesson. Before you invest in a story, ask what the business actually does, and how it actually makes money. If a company sells something old with new language, value it like the old thing. And watch for founders who are paid in ways that don't line up with yours. This is not financial advice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "What does it really do?",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "person reading financial report carefully",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch how Enron hid billions in plain sight. Subscribe for more stories about money and business. And tell me in the comments: would you have invested in WeWork in 2019?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Enron sign",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "$47 billion for desks",
+      "beats": [
+        {
+          "narration": "In January 2019, WeWork was valued at forty-seven billion dollars. It signed long leases on office space and rented desks out by the month. Its founder called it a tech company, and investors paid tech-company prices. Less than five years later, it was bankrupt. Would you have invested? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "coworking office",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$47 billion",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Long leases, short rentals",
+      "beats": [
+        {
+          "narration": "WeWork's big risk was simple. It signed leases for fifteen years or more, and rented space out month by month. When customers left, WeWork still owed the rent. When the pandemic emptied offices, that risk came due. Can you spot the risk in a business you know? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "long lease vs short rental",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The mismatch",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The IPO that fell apart",
+      "beats": [
+        {
+          "narration": "In August 2019, WeWork filed to go public, and had to show its accounts. Investors saw huge losses, billions in future rent, and unusual deals with its founder. Within weeks, the founder stepped down and the IPO was pulled. Lesson: always read the numbers, not just the pitch. Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "falling stock chart",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "IPO pulled",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Valued at $47 billion in January 2019",
+    "IPO withdrawn Sept 2019; Neumann resigned as CEO 24 Sept 2019",
+    "SPAC listing at about $9 billion in 2021",
+    "Bankruptcy November 2023 with over $18 billion of debt; emerged 2024; Neumann's bid rejected",
+    "Neumann remained a billionaire; never charged",
+    "'We' trademark payment, leases on Neumann-owned buildings, super-voting shares, wife to help choose successor, WeGrow/WeLive, going-concern warning 2023",
+    "Neumann exit package reported over $1 billion"
+  ]
+}

@@ -193,3 +193,24 @@ videos:
     angle: "A neighbourhood built wealth by keeping money circulating, rebuilt after a massacre, and lost it again to a highway"
     hook: "In 1921, a mob burned 35 blocks of a Black neighbourhood in Tulsa. Within a few years, its people had rebuilt much of it."
     accuracy: "Death toll: 36 to 39 confirmed, estimates up to about 300; never claim an exact number. Insurance claims were denied. 'Black Wall Street' name origin is uncertain."
+  - date: 2027-03-09
+    pillar: company_collapses
+    title: "WeWork: From $47 Billion to Bankruptcy"
+    topic: "WeWork: Adam Neumann, renting offices long and subletting short, SoftBank's money, the $47 billion valuation, the 2019 IPO filing that fell apart, Neumann's exit, the SPAC, the 2023 bankruptcy and the 2024 restructuring"
+    angle: "A landlord that convinced investors it was a tech company"
+    hook: "In January 2019, WeWork was valued at forty-seven billion dollars. Less than five years later, it filed for bankruptcy."
+    accuracy: "Neumann left with a large payout but wasn't charged with any crime; don't imply fraud. Exit valuation estimates vary."
+  - date: 2027-03-11
+    pillar: comeback_stories
+    title: "The Day Starbucks Closed 7,000 Stores to Teach Coffee"
+    topic: "Starbucks' 2008 turnaround: Howard Schultz returns as CEO in January 2008, the 26 February 2008 three-hour closure of about 7,100 US stores to retrain baristas, store closures, refocusing on coffee, and the recovery"
+    angle: "Sometimes the comeback starts with admitting you lost what made you special"
+    hook: "On the 26th of February, 2008, more than seven thousand Starbucks stores in America closed their doors for about three hours. Nobody was on strike."
+    accuracy: "Closure length: three hours in most sources; store count about 7,000-7,100; don't use unverified store-closure figures."
+  - date: 2027-03-13
+    pillar: scams_and_bubbles
+    title: "Bernie Madoff: The Biggest Ponzi Scheme in History"
+    topic: "Bernie Madoff: Nasdaq chairman, steady returns, the feeder funds, Harry Markopolos's warnings to the SEC, the December 2008 confession to his sons, the 150-year sentence, and Irving Picard's recovery of most of the cash lost"
+    angle: "The red flag wasn't huge returns; it was returns that never went down"
+    hook: "For decades, Bernie Madoff's investors made steady returns, year after year, in good markets and bad. That was the problem."
+    accuracy: "Paper losses about $65 billion, but actual cash lost by investors was about $20 billion; recovery about $13-14 billion by 2018-19."
