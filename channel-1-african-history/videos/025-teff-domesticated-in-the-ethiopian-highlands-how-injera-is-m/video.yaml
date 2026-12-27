@@ -56,3 +56,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: ETHIOPIA'S BREAD
+youtube_text:
+  summary: In 2006, Ethiopia banned the export of one of its own crops. This is the
+    story of teff, a tiny grain domesticated in the Ethiopian highlands thousands
+    of years ago, and injera, the spongy sourdough flatbread made from it. How teff
+    is grown and threshed, how injera is fermented and baked on the mitad, eating
+    from one platter and the gursha, why health food shops abroad wanted teff, and
+    why Ethiopia said no.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The highlands
+    ACT 1: A tough little crop
+    ACT 2: How injera is made
+    ACT 3: The export ban
+    PAYOFF: Feed Ethiopia first
+    TAKEAWAY: Africa's gifts to the world
+    OUTRO: Outro
+  tags:
+  - teff
+  - injera
+  - Ethiopian food
+  - teff grain
+  - how injera is made
+  - Ethiopian injera
+  - Eritrean food
+  - teff export ban
+  - gluten free grain
+  - ancient grains
+  - gursha
+  - Ethiopian culture
+  - African food history
+  - Ethiopia history
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Injera'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: Ethiopia banned this grain
+    description: In 2006, Ethiopia stopped exports of raw teff to protect prices at
+      home. Would you have done the same?
+    hashtags:
+    - '#Teff'
+    - '#Ethiopia'
+    - '#AfricanFood'
+  - title: How injera is made
+    description: Teff, water, two or three days of fermenting and a clay griddle.
+      Have you ever made injera?
+    hashtags:
+    - '#Injera'
+    - '#EthiopianFood'
+    - '#AfricanFood'
+  - title: Gursha
+    description: Feeding someone a mouthful with your own hand, as a sign of love
+      and respect. Who would you give a gursha to?
+    hashtags:
+    - '#Gursha'
+    - '#Ethiopia'
+    - '#AfricanCulture'

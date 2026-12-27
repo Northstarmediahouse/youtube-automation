@@ -59,3 +59,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: SHE CROSSED THE OCEAN
+youtube_text:
+  summary: 'Her most famous picture began as a German poster of a snake charmer, printed
+    in the 1880s. Across West and Central Africa, people saw in it a powerful spirit
+    of the water: Mami Wata, Mother Water. This is her story: older African water
+    spirits, mermaids from European ships, the Hamburg print that travelled along
+    trade routes, her shrines, mirrors and offerings, the bargain she offers, and
+    how her family of water spirits crossed the ocean to Haiti and Brazil.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Spirits of the water
+    ACT 1: Mermaids and a poster
+    ACT 2: Why her face caught on
+    ACT 3: Shrines and the diaspora
+    PAYOFF: African where it matters
+    TAKEAWAY: What people make of it
+    OUTRO: Outro
+  tags:
+  - Mami Wata
+  - Mami Wata history
+  - Mother Water
+  - African water spirit
+  - Mami Wata origin
+  - West African religion
+  - Vodun
+  - African folklore
+  - African mythology
+  - La Sirene
+  - Yemanja
+  - African diaspora religion
+  - Henry Drewal
+  - African spirituality
+  - African history
+  - African history documentary
+  hashtags:
+  - '#MamiWata'
+  - '#AfricanFolklore'
+  - '#AfricanHistory'
+  shorts:
+  - title: Her face came from a poster
+    description: A snake charmer poster printed in Hamburg in the 1880s became the
+      face of an African water spirit. Had you heard this?
+    hashtags:
+    - '#MamiWata'
+    - '#AfricanHistory'
+    - '#Folklore'
+  - title: Mother Water
+    description: Wealth and beauty in return for loyalty. Did you grow up hearing
+      about Mami Wata?
+    hashtags:
+    - '#MamiWata'
+    - '#WestAfrica'
+    - '#AfricanFolklore'
+  - title: She crossed the ocean
+    description: 'La Sirène in Haiti, Yemanjá in Brazil: one family of water spirits
+      that began in Africa. Which do you know?'
+    hashtags:
+    - '#MamiWata'
+    - '#Yemanja'
+    - '#AfricanDiaspora'

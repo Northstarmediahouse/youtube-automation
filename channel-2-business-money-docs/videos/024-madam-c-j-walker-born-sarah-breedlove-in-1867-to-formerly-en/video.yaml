@@ -58,3 +58,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: HER SALES ARMY
+youtube_text:
+  summary: 'Sarah Breedlove was born in Louisiana in 1867, two years after slavery
+    ended, and washed clothes for about a dollar and a half a day. As Madam C.J. Walker,
+    she built a hair care company, a factory in Indianapolis and a sales force of
+    thousands of Black women. This is how she did it: Annie Turnbo Malone, door-to-door
+    demonstrations, Walker agents, her philanthropy and fight against lynching, Villa
+    Lewaro, and the honest answer to whether she was really a millionaire.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Sarah Breedlove
+    ACT 1: Her own product
+    ACT 2: The Walker agents
+    ACT 3: Fame and giving
+    PAYOFF: Was she a millionaire?
+    TAKEAWAY: Build with others
+    OUTRO: Outro
+  tags:
+  - Madam CJ Walker
+  - Madam C.J. Walker
+  - Sarah Breedlove
+  - first self-made female millionaire
+  - Black business history
+  - Black entrepreneurs
+  - Annie Turnbo Malone
+  - hair care business
+  - Walker agents
+  - A'Lelia Walker
+  - women entrepreneurs
+  - business history
+  - business documentary
+  - money lessons
+  - entrepreneurship
+  - Quiet Wealth
+  hashtags:
+  - '#MadamCJWalker'
+  - '#BlackHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: From washerwoman to millionaire
+    description: Born two years after slavery ended, she washed clothes for $1.50
+      a day. Then she built a fortune. What would you build?
+    hashtags:
+    - '#MadamCJWalker'
+    - '#BlackHistory'
+    - '#Entrepreneur'
+  - title: Her sales army
+    description: She trained thousands of women to earn their own money. Would you
+      rather sell your own product, or build a team?
+    hashtags:
+    - '#MadamCJWalker'
+    - '#Business'
+    - '#WomenInBusiness'
+  - title: Was she really a millionaire?
+    description: Her personal estate was about $600,000. Her company may have been
+      worth more. Does the title matter?
+    hashtags:
+    - '#MadamCJWalker'
+    - '#BlackHistory'
+    - '#MoneyLessons'
