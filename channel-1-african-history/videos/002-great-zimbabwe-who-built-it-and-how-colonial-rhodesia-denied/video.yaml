@@ -1,11 +1,12 @@
 topic: Great Zimbabwe, who built it, and how colonial Rhodesia denied its African
   origins
-status: scripted
+status: approved
 created: '2026-12-11'
 title: The Stone City They Said Africans Couldn't Build
 title_options:
 - The Stone City They Said Africans Couldn't Build
-hook: For decades, a government made it a crime of silence to say who built this city.
+hook: A government did not want you to know who built this city. Here's what they
+  hid.
 publish_at: '2027-01-10T17:00:00Z'
 youtube_id: null
 sources:
@@ -14,8 +15,13 @@ sources:
 - https://en.wikipedia.org/wiki/Karl_Mauch
 - https://en.wikipedia.org/wiki/Zimbabwe_Bird
 - https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5470674/
+- https://en.wikipedia.org/wiki/Peter_Garlake
+- https://en.wikipedia.org/wiki/George_Holland_Hartley
+- https://www.france24.com/en/live-news/20260414-s-africa-returns-stolen-human-remains-sacred-carving-to-zimbabwe
+- https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: A medieval African city, and a century-long cover-up of who built it
 pillar: empires_and_kingdoms
 idea:
@@ -31,12 +37,12 @@ planned_for: '2027-01-10'
 planned_title: The Stone City They Said Africans Couldn't Build
 launch: true
 factcheck:
-  supported: 11
-  contested: 3
+  supported: 12
+  contested: 5
   unsupported: 0
   incorrect: 0
-words: 1183
-est_minutes: 8.2
+words: 1432
+est_minutes: 9.9
 thumbnail_texts:
 - text: NO MORTAR
   accent_word: MORTAR

@@ -22,6 +22,11 @@ Sources
 - https://en.wikipedia.org/wiki/Karl_Mauch
 - https://en.wikipedia.org/wiki/Zimbabwe_Bird
 - https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5470674/
+- https://en.wikipedia.org/wiki/Peter_Garlake
+- https://en.wikipedia.org/wiki/George_Holland_Hartley
+- https://www.france24.com/en/live-news/20260414-s-africa-returns-stolen-human-remains-sacred-carving-to-zimbabwe
+- https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe
 
 Thumbnail: "Great inclosure - Great Zimbabwe (14)" by Fanny Schertzer, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Great_inclosure_-_Great_Zimbabwe_(14).jpg)
 

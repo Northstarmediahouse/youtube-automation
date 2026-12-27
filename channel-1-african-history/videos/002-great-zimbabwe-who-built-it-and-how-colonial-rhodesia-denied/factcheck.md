@@ -38,6 +38,33 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Gold working, iron/copper smelting, spindle whorls and cattle at the site
   - https://whc.unesco.org/en/list/364/
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session.
+
+- **FIXED** "Most of the birds were returned" was out of date: the last one, bought by Cecil Rhodes, went home in April 2026
+  - https://www.france24.com/en/live-news/20260414-s-africa-returns-stolen-human-remains-sacred-carving-to-zimbabwe
+  - https://en.wikipedia.org/wiki/Zimbabwe_Bird
+- **CONTESTED** How many birds came back in 1981: sources say four or five. Script says "several".
+- **FIXED** Population: a 2017 study (Chirikure and others) says probably never more than 10,000; the old figure was 20,000
+  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5470674/
+- **CONTESTED** Garlake was told to give "equal" space to the theory of light-skinned builders. Script says "by one account". He resigned and left in 1970.
+  - https://en.wikipedia.org/wiki/Peter_Garlake
+  - https://www.thestandard.co.zw/2011/12/31/obituary-peter-garlake-1934-2011
+- **OK** MP George Hartley demanded censorship of a guidebook (date not found, so none is given)
+  - https://en.wikipedia.org/wiki/George_Holland_Hartley
+- **REMOVED** "Several archaeologists followed him into exile or silence", "unlike anything else in Africa" and "Ceremonies are still held near the site": no support found in this check
+- **FIXED** Decline: newer research doubts the worn-out land story, and some archaeologists say the site was never fully abandoned
+  - https://www.up.ac.za/research-matters/article/2800728/tapping-ancient-water-for-the-present
+  - https://news.uct.ac.za/article/-2017-06-14-lessons-on-sustainability-from-the-ancient-society-of-great-zimbabwe-1
+- **OK** João de Barros, 1552; Adam Render guided Mauch in 1871
+  - https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe
+  - https://en.wikipedia.org/wiki/Adam_Render
+- **OK** Mauch compared the beam to his cedar pencil; it was most likely local African sandalwood
+  - https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe
+  - https://en.wikipedia.org/wiki/Karl_Mauch
+- **FIXED** On-screen words that looked like direct quotes from Mauch but had no source
+
 ## All pages the search found
 
 - [https://whc.unesco.org/en/list/364/](https://whc.unesco.org/en/list/364/)
