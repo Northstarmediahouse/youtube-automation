@@ -40,3 +40,20 @@ factcheck:
   incorrect: 0
 words: 941
 est_minutes: 6.5
+thumbnail_texts:
+- text: THE SEED BEHIND 'COLA'
+  accent_word: COLA
+- text: A SEED OF WELCOME
+  accent_word: WELCOME
+- text: ALMOST LIKE MONEY
+  accent_word: MONEY
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE SEED BEHIND 'COLA'
+  B:
+    file: thumbnails/B.jpg
+    text: A SEED OF WELCOME
+  C:
+    file: thumbnails/C.jpg
+    text: ALMOST LIKE MONEY

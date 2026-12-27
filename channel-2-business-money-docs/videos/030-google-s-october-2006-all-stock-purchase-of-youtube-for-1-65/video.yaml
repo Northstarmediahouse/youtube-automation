@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 895
 est_minutes: 6.2
+thumbnail_texts:
+- text: $1.65 BILLION BARGAIN?
+  accent_word: BARGAIN?
+- text: PEOPLE CALLED IT CRAZY
+  accent_word: CRAZY
+- text: NOW $36B A YEAR
+  accent_word: $36B
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $1.65 BILLION BARGAIN?
+  B:
+    file: thumbnails/B.jpg
+    text: PEOPLE CALLED IT CRAZY
+  C:
+    file: thumbnails/C.jpg
+    text: NOW $36B A YEAR

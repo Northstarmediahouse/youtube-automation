@@ -41,3 +41,20 @@ factcheck:
   incorrect: 0
 words: 952
 est_minutes: 6.6
+thumbnail_texts:
+- text: 21 STRINGS OF HISTORY
+  accent_word: HISTORY
+- text: FAMILIES WHO REMEMBER
+  accent_word: REMEMBER
+- text: A GIFT FROM A SPIRIT
+  accent_word: SPIRIT
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 21 STRINGS OF HISTORY
+  B:
+    file: thumbnails/B.jpg
+    text: FAMILIES WHO REMEMBER
+  C:
+    file: thumbnails/C.jpg
+    text: A GIFT FROM A SPIRIT
