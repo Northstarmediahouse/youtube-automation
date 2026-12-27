@@ -16,6 +16,8 @@
                                  video + Shorts + thumbnail + captions to YouTube (resumable);
                                  always writes upload/STUDIO.md for uploading by hand
   youtube-login <channel> [--no-browser]   sign in to the channel (run on your own computer)
+  youtube-test <channel> [--check ID]   upload a 10-second unlisted clip and see if YouTube keeps it
+                                 unlisted (--check looks at an earlier test again)
   calendar [--create <channel>|all]   30-day plan: progress + deadlines, writes docs/CALENDAR.md;
                                  --create makes video folders (with publish dates) from the plan
   voices [--provider kokoro]     list ElevenLabs voices on your account (or the free Kokoro voices)
@@ -290,6 +292,23 @@ def cmd_youtube_login(a):
     print(f"Cloud sessions: put that file's contents in the {upload.token_env(ch)} environment variable.")
 
 
+def cmd_youtube_test(a):
+    from .stages import upload
+    ch = load_channel(a.channel)
+    if a.check:
+        vid, st = a.check, upload.video_status(upload.service(upload.credentials(ch)), a.check)
+    else:
+        vid, st = upload.test_upload(ch)
+    print(f"Video {vid}: privacy {st.get('privacyStatus', 'not found')}, "
+          f"upload {st.get('uploadStatus', 'not found')}")
+    if st.get("privacyStatus") == "unlisted" and st.get("uploadStatus") == "processed":
+        print("PASS: YouTube kept it unlisted. Look in Studio too, then delete it.")
+    elif st.get("privacyStatus") == "private":
+        print("LOCKED: YouTube made it private. Keep uploading by hand with STUDIO.md.")
+    else:
+        print(f"NOT SURE YET: run  python -m pipeline youtube-test {ch.id} --check {vid}")
+
+
 def cmd_calendar(a):
     from datetime import date
     from . import plan
@@ -368,6 +387,9 @@ def main():
     yl = sub.add_parser("youtube-login"); yl.add_argument("channel")
     yl.add_argument("--no-browser", action="store_true", help="print the sign-in link instead of opening it")
     yl.set_defaults(fn=cmd_youtube_login)
+    yt = sub.add_parser("youtube-test"); yt.add_argument("channel")
+    yt.add_argument("--check", metavar="ID", help="check an earlier test video instead of uploading")
+    yt.set_defaults(fn=cmd_youtube_test)
     cal = sub.add_parser("calendar")
     cal.add_argument("--create", metavar="CHANNEL", help="make video folders from the plan (or 'all')")
     cal.set_defaults(fn=cmd_calendar)

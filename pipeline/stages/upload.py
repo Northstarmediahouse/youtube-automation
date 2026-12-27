@@ -416,10 +416,10 @@ def _call(fn, what: str):
 
 
 def insert_video(yt, ch: Channel, path: Path, title: str, description: str, tags: list,
-                 publish_at: str | None, synthetic: bool) -> str:
+                 publish_at: str | None, synthetic: bool, privacy: str = "private") -> str:
     from googleapiclient.http import MediaFileUpload
     lang = ch.cfg.get("language", "en")
-    status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": bool(synthetic)}
     if publish_at:
         status["publishAt"] = publish_at
@@ -446,6 +446,30 @@ def add_captions(yt, video_id: str, path: Path, lang: str) -> None:
     body = {"snippet": {"videoId": video_id, "language": lang, "name": "", "isDraft": False}}
     _call(lambda: yt.captions().insert(part="snippet", body=body, media_body=MediaFileUpload(
         str(path), mimetype="application/octet-stream")).execute(), "Adding captions")
+
+
+# ---------- unlisted test ----------
+
+def video_status(yt, video_id: str) -> dict:
+    """Privacy and upload state as YouTube has them now ({} if the video is gone)."""
+    items = _call(lambda: yt.videos().list(part="status", id=video_id).execute(),
+                  "Checking the video").get("items") or []
+    return items[0]["status"] if items else {}
+
+
+def test_upload(ch: Channel, yt=None, tries: int = 6, wait: float = 10) -> tuple[str, dict]:
+    """Upload a 10-second clip as unlisted: does YouTube still lock API uploads to private?"""
+    yt = yt or service(credentials(ch))
+    check_channel(yt, ch)
+    vid = insert_video(yt, ch, ROOT / "pipeline" / "upload_test.mp4", "Upload test (safe to delete)",
+                       "Testing uploads. Not for viewers.", [], None, False, privacy="unlisted")
+    status = {}
+    for _ in range(tries):
+        time.sleep(wait)
+        status = video_status(yt, vid)
+        if status.get("uploadStatus") not in (None, "uploaded"):     # uploaded = still processing
+            break
+    return vid, status
 
 
 # ---------- stage ----------

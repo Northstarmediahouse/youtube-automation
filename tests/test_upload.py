@@ -276,3 +276,24 @@ def test_short_uses_its_own_hashtags(ready):
     data = yaml.safe_load((d / "upload" / "youtube.yaml").read_text())
     assert data["shorts"][0]["description"].rstrip().endswith("#shorts #Nokia #Finland #BusinessHistory")
     assert data["shorts"][1]["description"].rstrip().endswith("#shorts #Nokia #A #B")
+
+
+@pytest.mark.parametrize("kept, verdict", [("unlisted", "PASS"), ("private", "LOCKED")])
+def test_unlisted_test_reports_what_youtube_did(monkeypatch, capsys, kept, verdict):
+    from types import SimpleNamespace
+    from pipeline import cli
+
+    class YT(FakeYT):
+        def list(self, part, **k):
+            if part == "status":
+                return Req(lambda: {"items": [{"status": {"privacyStatus": kept, "uploadStatus": "processed"}}]})
+            return super().list(part=part, **k)
+
+    yt = YT("@QuietWealthNSMH")
+    monkeypatch.setattr(up, "credentials", lambda ch: None)
+    monkeypatch.setattr(up, "service", lambda creds: yt)
+    monkeypatch.setattr(up.time, "sleep", lambda s: None)
+    cli.cmd_youtube_test(SimpleNamespace(channel="business-money-docs", check=None))
+    assert yt.calls[0][2]["status"]["privacyStatus"] == "unlisted"
+    assert "publishAt" not in yt.calls[0][2]["status"]
+    assert verdict in capsys.readouterr().out
