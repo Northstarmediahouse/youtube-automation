@@ -126,3 +126,13 @@ pinned_comment: 'Sources differ on which court ruled when in Econet''s licence f
 
   Would you have kept fighting for five years, or found another way? (Not financial
   advice.)'
+end_screen:
+  launch: business-money-docs 18
+  later: []
+cards:
+- anchor: Econet grew fast.
+  video: business-money-docs 5
+  teaser: A text message became a bank
+- anchor: In 2018, Forbes named
+  video: business-money-docs 7
+  teaser: Africa's biggest fortune

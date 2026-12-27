@@ -123,3 +123,13 @@ pinned_comment: 'Moremi''s story is a legend, and it''s told in many versions. S
 
 
   Which version of Moremi''s story did you grow up with? Where are you watching from?'
+end_screen:
+  launch: african-history 22
+  later: []
+cards:
+- anchor: Ife was also famous for its art.
+  video: african-history 11
+  teaser: Who owns the Benin Bronzes?
+- anchor: First, she went to the river.
+  video: african-history 24
+  teaser: The water spirit Mami Wata
