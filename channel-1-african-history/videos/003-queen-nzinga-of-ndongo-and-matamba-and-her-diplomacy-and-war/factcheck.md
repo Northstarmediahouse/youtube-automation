@@ -35,6 +35,28 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Nzinga's dictated letters survive; she welcomed Capuchin missionaries in her last years
   - https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session.
+
+- **CONTESTED** The chair story: main source is the missionary Cavazzi, writing decades later. Script now names him and says "as the story goes".
+  - https://dacb.org/stories/angola/njinga/
+  - https://eprints.gla.ac.uk/156544/1/156544.pdf
+- **FIXED** Slave trade: the first draft gave it half a sentence. Script now says she supplied captives to the Dutch and opened Matamba to Portuguese slave traders in the 1656 peace.
+  - https://www.ebsco.com/research-starters/history/ndongo-wars/
+  - https://sahistory.org.za/people/njinga-ana-de-sousa
+- **CONTESTED** The killing of her young nephew after she married his guardian, Kasa: several accounts, details differ. Added, with that warning.
+  - https://www.historyhit.com/queen-nzinga-a-trailblazing-african-female-leader/
+- **CONTESTED** Peace treaty date: most sources say 1656, some 1657. "On her terms" removed, since she also made concessions.
+  - https://en.wikipedia.org/wiki/Mukambu_of_Matamba
+- **REMOVED** "Something no African kingdom had yet managed: a European ally against Portugal". Kongo also allied with the Dutch.
+  - https://en.wikipedia.org/wiki/Garcia_II_of_Kongo
+- **OK** Battle of Kombi, 29 October 1647, a win for the Dutch, Kongo and Nzinga
+  - https://en.wikipedia.org/wiki/Battle_of_Kombi
+- **REMOVED** "Streets and schools carry her name": not confirmed in this check
+- **FIXED** Thumbnail C called her a spy, with no support. Now "SHE OUTLASTED THEM".
+- **OK** "40 years" in the title: 1622 to her death in 1663 is 41 years of dealing with Portugal, war and peace together
+
 ## All pages the search found
 
 - [https://blackpast.org/gah/queen-nzinga-1583-1663](https://blackpast.org/gah/queen-nzinga-1583-1663)

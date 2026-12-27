@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-Queen Nzinga of Ndongo and Matamba (around 1583 to 1663) dealt with Portugal for about forty years through diplomacy, alliances and war, in what is now Angola. From the famous meeting where she refused to sit on the floor, to her alliance with the Dutch and her final treaty, this is the story of one of Africa's most remarkable rulers, including the parts historians still argue about.
+Queen Nzinga of Ndongo and Matamba (around 1583 to 1663) dealt with Portugal for about forty years through diplomacy, alliances and war, in what is now Angola. From the famous meeting where she refused to sit on the floor, to her alliance with the Dutch and her final treaty, this is the story of one of Africa's most remarkable rulers, including her part in the slave trade and what historians still argue about.
 
 Chapters
 0:00 Intro
@@ -23,6 +23,10 @@ Sources
 - https://en.wikipedia.org/wiki/Luanda
 - https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
 - https://www.historyhit.com/queen-nzinga-a-trailblazing-african-female-leader/
+- https://dacb.org/stories/angola/njinga/
+- https://eprints.gla.ac.uk/156544/1/156544.pdf
+- https://en.wikipedia.org/wiki/Battle_of_Kombi
+- https://en.wikipedia.org/wiki/Mukambu_of_Matamba
 
 Thumbnail: "Ann Zingha" by Achille Devéria, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ann_Zingha.jpg)
 
@@ -70,7 +74,7 @@ Full story: {FULL_VIDEO}
 Post from the channel once the video is live, then pin it.
 
 ```
-Small note: sources disagree on some of Nzinga's dates, and on how her brother died. Where they disagree, the video tells you. The full list of sources is in the description.
+Small note: sources disagree on some of Nzinga's dates, and on how her brother died. Where they disagree, the video tells you. She sheltered people escaping slavery and also sold captives into it, so we told both. The full list of sources is in the description.
 
 Which part of her story surprised you most, the chair, the Dutch alliance, or the forty years?
 ```
