@@ -58,3 +58,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: A GIFT FROM A SPIRIT
+youtube_text:
+  summary: 'In West Africa, some families have kept history alive for centuries by
+    singing it. Many sing to the kora, a 21-string harp made from a gourd and cow
+    skin. This is the story of the kora and the jalis, or griots, who play it: keepers
+    of the Mande world''s memory, the legend of a kora taken from a spirit, what historians
+    actually know, how the instrument is built and played, and how Toumani Diabaté
+    took it to the world.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The jalis
+    ACT 1: Legend and history
+    ACT 2: How the kora works
+    ACT 3: The kora goes global
+    PAYOFF: An instrument of memory
+    TAKEAWAY: Some libraries have 21 strings
+    OUTRO: Outro
+  tags:
+  - kora
+  - kora music
+  - kora instrument
+  - griots
+  - jali
+  - West African music
+  - Mande music
+  - Toumani Diabate
+  - Mali music
+  - Senegal music
+  - Gambia music
+  - African instruments
+  - African harp
+  - oral history Africa
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Kora'
+  - '#Griot'
+  - '#AfricanHistory'
+  shorts:
+  - title: The harp with 21 strings
+    description: '"Thumbs keep the rhythm, fingers play the melody, and the griot
+      sings. Have you heard the kora live?"'
+    hashtags:
+    - '#Kora'
+    - '#AfricanMusic'
+    - '#Mali'
+  - title: A gift from a spirit
+    description: '"Legend says the first kora came from a spirit. Historians say about
+      300 years ago. Which story do you prefer?"'
+    hashtags:
+    - '#Kora'
+    - '#Griot'
+    - '#AfricanHistory'
+  - title: Families who remember
+    description: '"Griots keep kings, battles and family histories alive in song.
+      Who keeps the stories in your family?"'
+    hashtags:
+    - '#Griot'
+    - '#Kora'
+    - '#AfricanCulture'

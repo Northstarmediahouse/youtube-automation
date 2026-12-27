@@ -57,3 +57,61 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: ALMOST LIKE MONEY
+youtube_text:
+  summary: 'In much of West Africa, guests are welcomed with a bitter little nut.
+    The same nut gave its name to the world''s most famous drink. This is the story
+    of the kola nut: where it grows, how traders carried it north across the Sahel
+    for centuries, its role in hospitality, prayer and ceremony, the caffeine inside
+    it, and how it ended up in the original 1886 recipe for Coca-Cola.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A seed from the forest
+    ACT 1: The kola trade
+    ACT 2: A seed of welcome
+    ACT 3: From tonic to Coca-Cola
+    PAYOFF: Still shared today
+    TAKEAWAY: A way of saying welcome
+    OUTRO: Outro
+  tags:
+  - kola nut
+  - kola nut history
+  - cola nut
+  - Coca-Cola history
+  - origin of cola
+  - West African food history
+  - Igbo kola nut
+  - kola nut culture
+  - African trade history
+  - trans-Saharan trade
+  - Nigerian culture
+  - African food origins
+  - history of caffeine
+  - African traditions
+  - African history
+  - African history documentary
+  hashtags:
+  - '#KolaNut'
+  - '#WestAfrica'
+  - '#AfricanHistory'
+  shorts:
+  - title: The African nut behind 'cola'
+    description: '"Coca-Cola was named after coca leaves and the West African kola
+      nut. Did you know where ''cola'' came from?"'
+    hashtags:
+    - '#KolaNut'
+    - '#CocaCola'
+    - '#AfricanHistory'
+  - title: He who brings kola brings life
+    description: '"How kola is offered, blessed and shared to welcome guests. Is kola
+      still shared where your family is from?"'
+    hashtags:
+    - '#KolaNut'
+    - '#Igbo'
+    - '#AfricanCulture'
+  - title: Almost like money
+    description: '"For centuries, kola nuts were carried north as gifts, tribute and
+      trade. What would you trade for one?"'
+    hashtags:
+    - '#KolaNut'
+    - '#AfricanHistory'
+    - '#Trade'
