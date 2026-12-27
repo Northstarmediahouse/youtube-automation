@@ -5,7 +5,7 @@ Writes into the video folder:
                         Made on the first run; edit it freely, later runs keep your edits
                         (--refresh-text writes it again).
   upload/STUDIO.md      the same, as a copy-paste checklist for uploading by hand in
-                        YouTube Studio (the launch fallback until the API audit passes).
+                        YouTube Studio (the fallback if API uploads stop working).
 
 The upload is resumable: every finished step (video, thumbnail, captions, each Short) is
 recorded in video.yaml under `upload`, so a run stopped by the daily quota or the network
@@ -38,7 +38,8 @@ FULL_VIDEO = "{FULL_VIDEO}"          # replaced with the long video's link when 
 DESC_LIMIT = 5000                    # YouTube's description limit, in bytes
 TAGS_LIMIT = 500
 MIN_CHAPTER = 10                     # seconds; YouTube ignores chapters shorter than this
-QUOTA = {"insert": 1600, "thumbnail": 50, "captions": 400, "check": 1}
+# Uploads have their own daily bucket (100 a day), so they cost nothing from the shared 10,000 units.
+QUOTA = {"insert": 0, "thumbnail": 50, "captions": 400, "check": 1}
 RETRY_STATUS = {500, 502, 503, 504}
 
 
@@ -523,11 +524,11 @@ def run(channel: Channel, video_dir: Path, when: str | None = None, private: boo
 
     if not channel.cfg.get("upload", {}).get("api_audited") and not private:
         raise SystemExit(
-            "This Google Cloud project has not passed YouTube's API audit, so YouTube locks every "
-            "API upload to private for good, and the schedule would never go public.\n"
-            f"  - Launch videos: upload by hand with {video_dir.name}/upload/STUDIO.md\n"
-            "  - Test the API upload: add --private\n"
-            f"  - Once the audit passes: set upload.api_audited: true in {channel.dir.name}/channel.yaml")
+            f"{channel.dir.name}/channel.yaml says YouTube locks this project's API uploads to private, "
+            "so the schedule would never go public.\n"
+            f"  - Upload by hand with {video_dir.name}/upload/STUDIO.md\n"
+            f"  - Check whether the lock is still on: python -m pipeline youtube-test {channel.id}\n"
+            f"  - If that says PASS: set upload.api_audited: true in {channel.dir.name}/channel.yaml")
 
     thumb_file = video_dir / "thumbnails" / f"{data['video'].get('thumbnail', 'A')}.jpg"
     if not thumb_file.exists():

@@ -148,8 +148,9 @@ def test_edits_in_yaml_are_kept(ready):
     assert yaml.safe_load(p.read_text())["video"]["title"] == "My own title"
 
 
-def test_refuses_public_schedule_before_audit(ready):
+def test_refuses_public_schedule_when_locked(ready):
     ch, d = ready
+    ch.cfg["upload"]["api_audited"] = False
     with pytest.raises(SystemExit, match="STUDIO.md"):
         up.run(ch, d, when=future(), yt=FakeYT("@quietwealthnsmh"))
 
