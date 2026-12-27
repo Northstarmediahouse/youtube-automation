@@ -57,3 +57,61 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE PRICE OF A PROMISE
+youtube_text:
+  summary: 'When raiders kept attacking the Yoruba city of Ile-Ife, the legend says
+    one woman let herself be captured on purpose. This is the legend of Moremi Ajasoro:
+    raiders disguised in grass and raffia, a vow to the river spirit Esinmirin, living
+    among the enemy, the secret that freed Ife, the painful price of her only son
+    Oluorogbo, the Edi festival, and why Nigeria still honours her today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Ile-Ife
+    ACT 1: The raiders
+    ACT 2: Captured on purpose
+    ACT 3: The price
+    PAYOFF: Remembered today
+    TAKEAWAY: Courage has a price
+    OUTRO: Outro
+  tags:
+  - Moremi Ajasoro
+  - Queen Moremi
+  - Moremi legend
+  - Ile-Ife
+  - Yoruba history
+  - Yoruba mythology
+  - Yoruba legends
+  - Edi festival
+  - Oluorogbo
+  - Nigerian history
+  - African legends
+  - African folklore
+  - African women in history
+  - Ooni of Ife
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Moremi'
+  - '#Yoruba'
+  - '#AfricanHistory'
+  shorts:
+  - title: She let the raiders capture her
+    description: '"The legend of Moremi of Ife, who was captured on purpose to save
+      her city. Which version did you hear?"'
+    hashtags:
+    - '#Moremi'
+    - '#Yoruba'
+    - '#AfricanHistory'
+  - title: The raiders' secret
+    description: '"They looked like spirits. They were men in grass costumes, and
+      grass burns. Had you heard this legend?"'
+    hashtags:
+    - '#Moremi'
+    - '#Ife'
+    - '#AfricanFolklore'
+  - title: The price of a promise
+    description: '"Moremi''s vow to a river spirit cost her more than she imagined.
+      Would you have kept that promise?"'
+    hashtags:
+    - '#Moremi'
+    - '#Yoruba'
+    - '#AfricanLegends'

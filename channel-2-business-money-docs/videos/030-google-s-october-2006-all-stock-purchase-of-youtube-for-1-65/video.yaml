@@ -60,3 +60,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: NOW $36B A YEAR
+youtube_text:
+  summary: 'In October 2006, Google paid $1.65 billion in shares for a website that
+    was less than two years old, losing money and facing lawsuits. In 2024, YouTube
+    earned about $36 billion from advertising. This is the story of the Google-YouTube
+    deal: three former PayPal employees, ''Me at the zoo'', Google Video losing the
+    race, the Viacom lawsuit, Content ID, the Partner Program, and what the deal teaches
+    about paying for the future.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Three founders
+    ACT 1: Explosive growth
+    ACT 2: Google makes its move
+    ACT 3: Lawsuits and Content ID
+    PAYOFF: Was it a bargain?
+    TAKEAWAY: Pay for what it could become
+    OUTRO: Outro
+  tags:
+  - Google buys YouTube
+  - YouTube history
+  - YouTube acquisition
+  - Google YouTube deal
+  - YouTube founders
+  - Chad Hurley
+  - Steve Chen
+  - Jawed Karim
+  - Me at the zoo
+  - best acquisitions ever
+  - tech deals
+  - Viacom vs YouTube
+  - business documentary
+  - money lessons
+  - investing lessons
+  - Quiet Wealth
+  hashtags:
+  - '#YouTube'
+  - '#Google'
+  - '#QuietWealth'
+  shorts:
+  - title: $1.65 billion for a 2-year-old website
+    description: '"Losing money, facing lawsuits, and now earning about $36 billion
+      a year in ads. Was it a bargain?"'
+    hashtags:
+    - '#YouTube'
+    - '#Google'
+    - '#Business'
+  - title: The first YouTube video
+    description: '"Nineteen seconds at the San Diego Zoo, in April 2005. Have you
+      watched it?"'
+    hashtags:
+    - '#YouTube'
+    - '#TechHistory'
+    - '#MeAtTheZoo'
+  - title: How YouTube turned enemies into partners
+    description: '"Content ID let media companies share the ad money instead of suing.
+      Smart, or lucky?"'
+    hashtags:
+    - '#YouTube'
+    - '#Business'
+    - '#MoneyLessons'

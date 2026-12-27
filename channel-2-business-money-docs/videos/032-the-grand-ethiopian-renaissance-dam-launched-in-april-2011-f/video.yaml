@@ -60,3 +60,63 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: A NATION OF INVESTORS
+youtube_text:
+  summary: 'Africa''s biggest dam wasn''t paid for mainly by foreign banks. It was
+    paid for largely by Ethiopians themselves. This is the story of how the Grand
+    Ethiopian Renaissance Dam was financed: bonds sold to citizens and the diaspora,
+    wage contributions and donations, a long dispute with Egypt and Sudan, 14 years
+    of construction, a 5,150-megawatt power plant inaugurated in September 2025, and
+    what it teaches about a nation''s own savings.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Blue Nile
+    ACT 1: A disputed river
+    ACT 2: Dam bonds
+    ACT 3: 14 years to build
+    PAYOFF: Africa's biggest power plant
+    TAKEAWAY: Small savings
+    big projects: null
+    OUTRO: Outro
+  tags:
+  - Grand Ethiopian Renaissance Dam
+  - GERD
+  - Ethiopia dam
+  - GERD bonds
+  - Ethiopia economy
+  - Blue Nile dam
+  - Africa's biggest dam
+  - Ethiopian diaspora
+  - diaspora bonds
+  - hydroelectric power Africa
+  - Nile dispute
+  - infrastructure financing
+  - African development
+  - business documentary
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#GERD'
+  - '#Ethiopia'
+  - '#QuietWealth'
+  shorts:
+  - title: A dam paid for by its people
+    description: '"Bonds, wage contributions and donations built Africa''s biggest
+      dam. Would you buy a bond like that?"'
+    hashtags:
+    - '#GERD'
+    - '#Ethiopia'
+    - '#Diaspora'
+  - title: 14 years to build
+    description: '"Started in 2011, aiming for six years, opened in 2025. Worth the
+      wait?"'
+    hashtags:
+    - '#GERD'
+    - '#Ethiopia'
+    - '#Infrastructure'
+  - title: Africa's biggest power plant
+    description: '"About 5,150 megawatts from the Blue Nile. Should Africa build more
+      like it?"'
+    hashtags:
+    - '#GERD'
+    - '#Africa'
+    - '#Energy'

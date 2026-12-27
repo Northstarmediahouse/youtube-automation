@@ -59,3 +59,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: ZIMBABWE'S FIRST BILLIONAIRE
+youtube_text:
+  summary: 'In 1993, a young Zimbabwean engineer asked for permission to start a mobile
+    phone network. The answer was no. This is the story of Strive Masiyiwa and Econet:
+    a five-year legal fight against a state monopoly, near-bankruptcy, refusing to
+    pay bribes, winning the licence in 1998, growing across Africa with fibre, data
+    and mobile money, becoming Zimbabwe''s first billionaire, and his work paying
+    for hundreds of thousands of students'' education.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: An engineer with an idea
+    ACT 1: The answer was no
+    ACT 2: Five years in court
+    ACT 3: Econet grows
+    PAYOFF: Giving and teaching
+    TAKEAWAY: No shortcuts
+    OUTRO: Outro
+  tags:
+  - Strive Masiyiwa
+  - Econet
+  - Econet Wireless
+  - Zimbabwe business
+  - African billionaires
+  - Zimbabwe first billionaire
+  - Cassava Technologies
+  - Liquid Intelligent Technologies
+  - EcoCash
+  - African entrepreneurs
+  - mobile phones Africa
+  - business integrity
+  - billionaire origin stories
+  - business documentary
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#StriveMasiyiwa'
+  - '#Zimbabwe'
+  - '#QuietWealth'
+  shorts:
+  - title: Five years in court for a phone licence
+    description: '"He went to court, nearly went bankrupt, and won. Would you have
+      kept going?"'
+    hashtags:
+    - '#StriveMasiyiwa'
+    - '#Econet'
+    - '#Entrepreneur'
+  - title: He refused to pay bribes
+    description: '"He sold other assets to pay his lawyers rather than pay a bribe.
+      Is integrity good business?"'
+    hashtags:
+    - '#StriveMasiyiwa'
+    - '#Integrity'
+    - '#Business'
+  - title: Africa skipped the wires
+    description: '"Why lay copper wire when you can go straight to mobile? What else
+      could Africa leapfrog?"'
+    hashtags:
+    - '#Africa'
+    - '#Mobile'
+    - '#Tech'
