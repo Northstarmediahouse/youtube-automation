@@ -1,4 +1,4 @@
-# The Richest Man Who Ever Lived Crashed an Economy
+# The Richest King in History Went Home in Debt
 
 <!-- Topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo | about 1423 words, about 9.8 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.

@@ -1,11 +1,12 @@
 topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in
   Cairo
-status: scripted
+status: approved
 created: '2026-12-11'
-title: The Richest Man Who Ever Lived Crashed an Economy
+title: The Richest King in History Went Home in Debt
 title_options:
-- The Richest Man Who Ever Lived Crashed an Economy
-hook: Mansa Musa did not crash Egypt's economy. Here's what your history book left out.
+- The Richest King in History Went Home in Debt
+hook: Mansa Musa did not crash Egypt's economy. Here's what your history book left
+  out.
 publish_at: '2027-01-10T17:00:00Z'
 youtube_id: null
 sources:
@@ -20,11 +21,11 @@ sources:
 - https://en.wikipedia.org/wiki/Atlantic_voyage_of_the_predecessor_of_Mansa_Musa
 - https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/musa-mansa
 ai_imagery_realistic: false
-reviewed_by: null
-angle: One journey, so much gold that Cairo's gold market was still down years later
+reviewed_by: Chol
+angle: One journey, so much gold that prices dipped in Cairo, and a king who borrowed to get home
 pillar: heroes_and_rulers
 idea:
-  angle: One journey, so much gold that Cairo's gold market was still down years later
+  angle: One journey, so much gold that prices dipped in Cairo, and a king who borrowed to get home
   accuracy_notes: '''Richest ever'' cannot be measured: say ''often called''. Cairo
     gold effect is from al-Umari; give his account as the source.'
   search_keywords: []
@@ -33,7 +34,7 @@ shorts_publish_at:
 - '2027-01-12T17:00:00Z'
 - '2027-01-14T17:00:00Z'
 planned_for: '2027-01-10'
-planned_title: The Richest Man Who Ever Lived Crashed an Economy
+planned_title: The Richest King in History Went Home in Debt
 launch: true
 factcheck:
   supported: 7
@@ -64,10 +65,10 @@ thumbnails:
 youtube_text:
   summary: 'In 1324, Mansa Musa, king of the Mali Empire, travelled through Cairo
     on his pilgrimage to Mecca with so much gold that, according to the Arab historian
-    al-Umari, its value there fell and stayed low for about twelve years. This is the story
-    of the hajj that put West Africa on the world map: where Mali''s gold came from,
-    what Cairo saw, the debts on the way home, and why historians think the famous
-    ''economic crash'' may be exaggerated.'
+    al-Umari, its value there fell and stayed low for about twelve years. This is
+    the story of the hajj that put West Africa on the world map: where Mali''s gold
+    came from, what Cairo saw, the debts on the way home, and why historians think
+    the famous ''economic crash'' may be exaggerated.'
   chapter_titles:
     HOOK: Intro
     SETUP: The Mali Empire and its gold
@@ -119,8 +120,9 @@ youtube_text:
     - '#MansaMusa'
     - '#AfricanHistory'
 pinned_comment: 'Al-Umari, writing years after the hajj, is our main source for gold
-  losing its value in Cairo for about twelve years. Historian Warren Schultz
-  studied Cairo''s exchange rates and found a real but short dip, so we give both. The sources are in the description.
+  losing its value in Cairo for about twelve years. Historian Warren Schultz studied
+  Cairo''s exchange rates and found a real but short dip, so we give both. The sources
+  are in the description.
 
 
   Question for you: what do you think Mansa Musa should be remembered for, the gold,

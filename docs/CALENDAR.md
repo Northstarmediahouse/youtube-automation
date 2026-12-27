@@ -9,7 +9,7 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 
 | Date | Chronicles of MotherLand | Quiet Wealth |
 |---|---|---|
-| Sun Jan 10 | **The Richest Man Who Ever Lived Crashed an Economy** (launch)<br>**The Stone City They Said Africans Couldn't Build** (launch) | **How Nokia Lost the Phone Market It Owned** (launch)<br>**How LEGO Came Back From the Edge of Bankruptcy** (launch) |
+| Sun Jan 10 | **The Richest King in History Went Home in Debt** (launch)<br>**The Stone City They Said Africans Couldn't Build** (launch) | **How Nokia Lost the Phone Market It Owned** (launch)<br>**How LEGO Came Back From the Edge of Bankruptcy** (launch) |
 | Mon Jan 11 | 2 Shorts | 2 Shorts |
 | Tue Jan 12 | 2 Shorts | **Blockbuster Could Have Bought Netflix for $50 Million** (launch)<br>1 Short |
 | Wed Jan 13 | **The Queen Who Outplayed Portugal for 40 Years** (launch) | 2 Shorts |
@@ -44,7 +44,7 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 
 | # | Publish | Title | Pillar | Shorts | Script approved | Rendered | Scheduled |
 |---|---|---|---|---|---|---|---|
-| 1 | Sun Jan 10 (launch) | The Richest Man Who Ever Lived Crashed an Economy | heroes and rulers | Jan 11, Jan 12, Jan 14 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
+| 1 | Sun Jan 10 (launch) | The Richest King in History Went Home in Debt | heroes and rulers | Jan 11, Jan 12, Jan 14 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
 | 2 | Sun Jan 10 (launch) | The Stone City They Said Africans Couldn't Build | empires and kingdoms | Jan 11, Jan 12, Jan 16 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
 | 3 | Wed Jan 13 (launch) | The Queen Who Outplayed Portugal for 40 Years | heroes and rulers | Jan 14, Jan 17, Jan 19 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
 | 4 | Fri Jan 15 (launch) | The Lost Empire Behind Jollof Rice | food origins | Jan 16, Jan 17, Jan 21 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
