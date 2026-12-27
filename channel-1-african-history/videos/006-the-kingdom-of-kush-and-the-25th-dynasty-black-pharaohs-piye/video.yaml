@@ -1,11 +1,11 @@
 topic: The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa)
-status: voiced
+status: scripted
 created: '2026-12-11'
 title: When Kush Ruled Egypt
 title_options:
 - When Kush Ruled Egypt
-hook: Around 730 BC, an army from the south marched up the Nile and took the throne
-  of Egypt.
+hook: Stop picturing every pharaoh as Egyptian. Around 730 BC, a king from Sudan took
+  the throne.
 publish_at: '2027-01-20T17:00:00Z'
 youtube_id: null
 sources:
@@ -17,8 +17,16 @@ sources:
 - https://en.wikipedia.org/wiki/El-Kurru
 - https://en.wikipedia.org/wiki/Kerma
 - https://en.wikipedia.org/wiki/Psamtik_II
+- https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/
+- https://www.attalus.org/egypt/piye.html
+- https://en.wikipedia.org/wiki/Shebitku
+- https://research.birmingham.ac.uk/en/publications/the-order-of-the-kushite-kings-according-to-sources-from-the-east/
+- https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt
+- https://www.aljazeera.com/gallery/2026/8/6/sudan-war-threatens-ancient-meroe-pyramids-a-unesco-heritage-site
+- https://wtop.com/world/2026/08/war-and-accumulating-sand-threaten-sudans-meroe-pyramids-in-photos/
+- https://en.wikipedia.org/wiki/Kerma_Museum
 ai_imagery_realistic: true
-reviewed_by: owner
+reviewed_by: null
 angle: The African kingdom south of Egypt that conquered it and ruled as pharaohs
 pillar: empires_and_kingdoms
 idea:
@@ -33,15 +41,15 @@ planned_for: '2027-01-20'
 planned_title: When Kush Ruled Egypt
 launch: false
 factcheck:
-  supported: 5
-  contested: 2
+  supported: 9
+  contested: 4
   unsupported: 0
   incorrect: 0
-words: 1284
-est_minutes: 8.9
+words: 1491
+est_minutes: 10.3
 thumbnail_texts:
-- text: BLACK PHARAOHS
-  accent_word: PHARAOHS
+- text: EGYPT BOWED
+  accent_word: BOWED
 - text: KUSH TOOK EGYPT
   accent_word: KUSH
 - text: SUDAN'S PHARAOHS
@@ -51,7 +59,7 @@ thumbnail_credit: '"Granite Sphinx of Nubian King Taharqo, Napatan, Kushite, 25t
 thumbnails:
   A:
     file: thumbnails/A.jpg
-    text: BLACK PHARAOHS
+    text: EGYPT BOWED
   B:
     file: thumbnails/B.jpg
     text: KUSH TOOK EGYPT
@@ -60,11 +68,11 @@ thumbnails:
     text: SUDAN'S PHARAOHS
 youtube_text:
   summary: Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched
-    north along the Nile and took the throne of Egypt. For about a century, kings
-    from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the
-    Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war
-    with Assyria, and the kingdom that went on building pyramids long after it left
-    Egypt.
+    north along the Nile and took the throne of Egypt. For most of the next seventy
+    years, kings from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often
+    called the Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples,
+    the war with Assyria, and the kingdom that went on building pyramids long after
+    it left Egypt.
   chapter_titles:
     HOOK: Intro
     SETUP: Kush, Nubia and the holy mountain
@@ -138,5 +146,3 @@ cards:
   video: african-history 14
   teaser: 'Aksum: the empire after Kush'
   from: '2027-02-08'
-duration_seconds: 527.7
-voice_provider: elevenlabs
