@@ -1,6 +1,6 @@
 topic: M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending
   money
-status: scripted
+status: approved
 created: '2026-12-11'
 title: How a Text Message Became Kenya's Bank
 title_options:
@@ -25,7 +25,7 @@ sources:
 - https://techcentral.co.za/vodacom-sa-pulls-plug-on-m-pesa/65103/
 - https://www.centralbank.go.ke/wp-content/uploads/2024/12/2024-FinAccess-Household-Survey-Launch-Presentation.pdf
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: A phone-credit transfer service that became the bank for millions who never
   had one
 pillar: diaspora_money
@@ -104,8 +104,8 @@ youtube_text:
   - '#Kenya'
   shorts:
   - title: Kenya's bank is a text message
-    description: Most Kenyans had no bank account. Then a text message became a
-      bank. Do you use mobile money?
+    description: Most Kenyans had no bank account. Then a text message became a bank.
+      Do you use mobile money?
     hashtags:
     - '#MPesa'
     - '#Kenya'
@@ -125,7 +125,8 @@ youtube_text:
     - '#Kenya'
     - '#BusinessLessons'
 pinned_comment: 'The poverty figure comes from Suri and Jack''s 2016 study in Science.
-  Other researchers strongly challenge it, so treat it as an estimate. Sources are in the description.
+  Other researchers strongly challenge it, so treat it as an estimate. Sources are
+  in the description.
 
 
   Do you use M-Pesa or another mobile money app? How has it changed the way you handle
