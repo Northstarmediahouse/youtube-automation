@@ -42,7 +42,7 @@ For each video, read `script.md` and `factcheck.md`. Disputed claims are already
 - [x] How LEGO Came Back From the Edge of Bankruptcy (2 disputed claims): `python -m pipeline approve business-money-docs 2 "Your Name"`
 - [x] Blockbuster Could Have Bought Netflix for $50 Million (4 disputed claims): `python -m pipeline approve business-money-docs 3 "Your Name"`
 - [x] Isaac Newton and the Bubble He Couldn't Calculate (4 disputed claims): `python -m pipeline approve business-money-docs 4 "Your Name"`
-- [ ] How a Text Message Became Kenya's Bank (3 disputed claims): `python -m pipeline approve business-money-docs 5 "Your Name"`
+- [x] How a Text Message Became Kenya's Bank (1 disputed claim): `python -m pipeline approve business-money-docs 5 "Your Name"`
 
 At the same time, review each video's thumbnails (`thumbnails/preview.jpg`), `upload/DESCRIPTION_DRAFT.md` and pinned comment.
 

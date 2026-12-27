@@ -28,6 +28,13 @@ Sources
 - https://nation.africa/kenya/business/treasury-gives-m-pesa-a-clean-bill-of-health--577478
 - https://www.brookings.edu/2014/10/29/mobile-wars-and-political-barriers-to-entry-safaricom-vs-equity-bank/
 - https://new.afi-global.org/wp-content/uploads/publications/afi_casestudy_mpesa_en.pdf
+- https://news.mit.edu/2016/mobile-money-kenyans-out-poverty-1208
+- https://ueaeprints.uea.ac.uk/id/eprint/71521/
+- https://www.gov.uk/government/news/report-on-financial-access-in-kenya-launched
+- https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2012/06/mbiti.pdf
+- https://odihpn.org/en/publication/mobile-phone-based-cash-transfers-lessons-from-the-kenya-emergency-response/
+- https://techcentral.co.za/vodacom-sa-pulls-plug-on-m-pesa/65103/
+- https://www.centralbank.go.ke/wp-content/uploads/2024/12/2024-FinAccess-Household-Survey-Launch-Presentation.pdf
 
 Thumbnail: "M-Pesa on Nokia 1100 20120430" by Rosenfeld Media, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M-Pesa_on_Nokia_1100_20120430.jpg)
 
@@ -43,7 +50,7 @@ M-Pesa, M-Pesa history, mobile money, mobile money Kenya, Safaricom, M-Pesa Keny
 ### Short 1: Kenya's bank is a text message
 
 ```
-In 2007, most Kenyans didn't have a bank account. Then a text message became a bank. Do you use mobile money?
+Most Kenyans had no bank account. Then a text message became a bank. Do you use mobile money?
 
 Full story: {FULL_VIDEO}
 
@@ -81,7 +88,7 @@ Not financial advice.
 Post from the channel once the video is live, then pin it.
 
 ```
-The poverty figure comes from Suri and Jack's 2016 study in Science. Other researchers question it, so we called it debated. Sources are in the description.
+The poverty figure comes from Suri and Jack's 2016 study in Science. Other researchers strongly challenge it, so treat it as an estimate. Sources are in the description.
 
 Do you use M-Pesa or another mobile money app? How has it changed the way you handle money?
 ```

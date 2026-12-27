@@ -26,6 +26,31 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **CONTESTED** Vodafone's M-Pesa in South Africa closed; M-Shwari launched 2012
   - Correction: From my knowledge (South Africa closure 2016); please check.
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session.
+
+- **CONFIRMED** Fewer than one in five adults banked in 2006 (19%, UK government)
+  - https://www.gov.uk/government/news/report-on-financial-access-in-kenya-launched
+- **CONFIRMED** Over a million users: 19,671 active a month after launch, 1,041,522 by November 2007
+  - https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun
+- **FIXED** Agents "tens of thousands": now about 18,000 by April 2010, against 876 bank branches (the date of the branch count is unclear, so the script says "fewer than a thousand")
+  - https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2012/06/mbiti.pdf
+  - https://www.electronicpaymentsinternational.com/?p=6143
+- **CUT** "No identity checks beyond what you already gave to get a phone number": not supported; mobile money sign-up asks for an ID card
+- **FIXED** Banks alarmed it was "moving more money than they were": no source; now about customers they had never reached. Bankers' "pyramid scheme" comparison added.
+  - https://www.brookings.edu/2014/10/29/mobile-wars-and-political-barriers-to-entry-safaricom-vs-equity-bank/
+- **CONFIRMED** Use during the 2007-08 violence (Morawczynski's research; Concern Worldwide sent cash to 570 households in the Kerio Valley)
+  - https://microsoft.com/en-us/research/wp-content/uploads/2016/08/olgamorawczynski.pdf
+  - https://odihpn.org/en/publication/mobile-phone-based-cash-transfers-lessons-from-the-kenya-emergency-response/
+- **CONFIRMED** South Africa: closed 30 June 2016 with 76,000 active users against a goal of 10 million
+  - https://techcentral.co.za/vodacom-sa-pulls-plug-on-m-pesa/65103/
+- **CONTESTED** Suri and Jack's poverty estimate: strongly challenged by Bateman, Duvendack and Loubere (2019)
+  - https://ueaeprints.uea.ac.uk/id/eprint/71521/
+- **ADDED** Mobile money use 82.3% of adults in 2024; 9.8% of users reported losing money
+  - https://www.centralbank.go.ke/wp-content/uploads/2024/12/2024-FinAccess-Household-Survey-Launch-Presentation.pdf
+  - https://standardmedia.co.ke/main-staging/counties/article/2001508182/survey-youth-still-face-financial-exclusion-despite-sector-reforms
+
 ## All pages the search found
 
 - [https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun](https://newsroom.safaricom.co.ke/innovation/the-m-pesa-wonder-how-it-all-begun)

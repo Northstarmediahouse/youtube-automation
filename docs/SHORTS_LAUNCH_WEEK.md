@@ -258,7 +258,7 @@ Not financial advice.
 ### 01/17 20:00: Kenya's bank is a text message
 
 ```
-In 2007, most Kenyans didn't have a bank account. Then a text message became a bank. Do you use mobile money?
+Most Kenyans had no bank account. Then a text message became a bank. Do you use mobile money?
 
 Full story: {FULL_VIDEO}
 
