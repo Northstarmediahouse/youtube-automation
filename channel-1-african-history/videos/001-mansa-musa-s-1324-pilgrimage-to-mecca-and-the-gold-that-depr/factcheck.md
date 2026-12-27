@@ -33,6 +33,19 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Djinguereber Mosque is part of the Timbuktu UNESCO World Heritage Site and is replastered after rains
   - https://whc.unesco.org/en/list/119/
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session.
+
+- **FIXED** Gold low "for about twelve years": al-Umari is the only source for the length. Warren Schultz (2006) found the rate normally moved between about 20 and 25 dirhams, and calls the dip one of many short-term fluctuations. Script now gives both. Schultz's article itself was not read, only summaries of it.
+  - https://mamluk.lib.uchicago.edu/fullview2.php?id=65950
+  - https://findthinklearn.com/2026/11/18/did-mansa-musa-really-crash-the-price-of-gold/
+- **CONTESTED** Many in the caravan were enslaved (500 with gold staffs is the most repeated detail; 12,000 is given in encyclopedias). The first draft said only "servants dressed in silk".
+  - https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/musa-mansa
+- **CONTESTED** The previous king's Atlantic voyage: only in al-Umari, as told by Musa; some historians doubt it
+  - https://en.wikipedia.org/wiki/Atlantic_voyage_of_the_predecessor_of_Mansa_Musa
+- **FIXED** "Still talking about it decades later": al-Umari wrote about twelve years later
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Mansa_Musa](https://en.wikipedia.org/wiki/Mansa_Musa)

@@ -1,17 +1,17 @@
 # The Richest Man Who Ever Lived Crashed an Economy
 
-<!-- Topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo | about 1261 words, about 8.7 min at 145 wpm.
+<!-- Topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo | about 1423 words, about 9.8 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In the summer of 1324, a king rode into Cairo with so much gold that the city's money stopped making sense. He gave it away in the streets. He paid for everything in it. And for years after he left, gold in Egypt was worth less than it had been before he arrived.
+Mansa Musa did not crash Egypt's economy. Here's what your history book left out. In the summer of 1324, a king rode into Cairo with more gold than the city had ever seen one visitor bring. He gave it away. He paid for everything in it. And by the time he was on his way home, he was borrowing money.
 
 > VISUAL: clip | slow cinematic shot of a vast royal caravan of camels and riders in white and gold crossing desert dunes toward a medieval Middle Eastern city at golden hour, painterly, no modern objects | Cairo, 1324
 > VISUAL: archival | Catalan Atlas Mansa Musa
 
-His name was Mansa Musa, ruler of the Mali Empire. He is often called the richest person who ever lived. That claim can't really be measured. But the story of what his gold did to Cairo is written down, by a man who went there to check. And it tells us something about wealth that most people still get wrong.
+Mansa Musa ruled the Mali Empire. He is often called the richest person who ever lived. That claim can't really be measured. But the story of what his gold did to Cairo was written down, about twelve years later, by a man who asked the people who were there. And it tells us something about wealth that most people still get wrong.
 
 > VISUAL: text | Mansa Musa, ruler of Mali | Mansa Musa
 > VISUAL: archival | Catalan Atlas 1375 West Africa detail
@@ -30,6 +30,10 @@ The empire's founding story is told by griots, the hereditary storytellers and h
 
 Much of the gold that circulated in the medieval Mediterranean world came from West Africa. Camel caravans carried it north across the desert, and salt, cloth and copper came south. The rulers of Mali taxed that trade, and they grew powerful on it. Mansa means king. Musa came to the throne around 1312.
 
+> VISUAL: text | Mansa = king | Musa's reign began c. 1312
+
+How he got there is a story in itself. According to the scholar al-Umari, Musa told an official in Cairo that the king before him wanted to find the far side of the Atlantic Ocean. He sent out two hundred ships. Then he set sail himself, with two thousand more, and left Musa in charge. He was never seen again. This is the only record of that voyage, and some historians doubt it ever happened. But that is how Musa said he became king.
+
 > VISUAL: ai | camel caravan crossing the Sahara at dusk carrying bundles of salt slabs and cloth, medieval West Africa, warm painterly light, no text | Trans-Saharan trade
 > VISUAL: archival | salt slabs Taoudenni
 
@@ -39,9 +43,9 @@ Musa was a Muslim, and in 1324 he set out on the hajj, the pilgrimage to Mecca. 
 
 > VISUAL: ai | a West African king in rich robes on horseback leading a long procession out of a mud-brick city, dawn, painterly, historically grounded, no text
 
-The chroniclers who wrote about the caravan give enormous numbers: thousands of people, servants dressed in silk, camels loaded with gold. Those figures were written down later, and they vary from writer to writer, so treat them as impressions, not counts. What every account agrees on is the scale. People in Egypt were still talking about it decades later.
+The accounts of the caravan give enormous numbers. Some say sixty thousand people. Some say a hundred camels loaded with gold. Those figures vary from writer to writer, so treat them as impressions, not counts. But we should be clear about who was in that caravan. Many of the people walking in it were enslaved. One famous detail is five hundred enslaved attendants, each carrying a staff of gold. The splendour that amazed Cairo was carried, in part, by people who had no choice.
 
-> VISUAL: text | Thousands of travellers. Tons of gold? | The numbers vary
+> VISUAL: text | 60,000 people? 100 camels of gold? | The numbers vary
 > VISUAL: archival | medieval caravan manuscript illustration
 
 The caravan crossed the Sahara and reached Cairo in July 1324. Cairo was one of the great cities of the world, the capital of the Mamluk sultans, full of merchants who thought they had seen everything.
@@ -54,13 +58,13 @@ Think about what that crossing meant. The Sahara is roughly the size of the Unit
 > VISUAL: stock | Sahara desert dunes aerial
 > VISUAL: ai | a desert oasis with palm trees and wells, a large caravan resting at night under stars, painterly, medieval
 
-They had not seen Mansa Musa. But the gold was not the first thing Cairo noticed about him.
+They had not seen anyone like Mansa Musa. But the gold was not the first thing Cairo noticed about him.
 
 > VISUAL: ai | silhouette of a crowned figure at the gates of a medieval Cairo palace, torchlight, painterly, no face detail
 
 ## ACT 2
 
-The first thing Cairo noticed was his pride. Musa was invited to meet the sultan, al-Nasir Muhammad. Custom said a visitor should kiss the ground before the sultan. According to the account written by the scholar al-Umari, Musa refused at first. He finally agreed, saying he bowed to God who created him, not to the man on the throne.
+The first thing Cairo noticed was his pride. Musa was invited to meet the sultan, al-Nasir Muhammad. Custom said a visitor should kiss the ground before the sultan. According to al-Umari, Musa refused at first. He finally agreed, saying he bowed to God who created him, not to the man on the throne.
 
 > VISUAL: archival | Mamluk sultan court illustration
 > VISUAL: text | "I prostrate to God who created me" | Al-Umari's account
@@ -75,9 +79,9 @@ About twelve years later, al-Umari came to Cairo and asked people what had happe
 > VISUAL: text | Before: 25+ dirhams. After: 22 or less. | One mithqal of gold
 > VISUAL: archival | medieval gold dinar coin
 
-Some modern historians think other things also pushed the price down, and that the story has grown in the telling. But the core of it comes from a writer who asked people who were there. Which leaves a strange question: what happens to the man who gave it all away?
+That is where the legend comes from. But al-Umari is the only writer who says it lasted twelve years. The historian Warren Schultz went back to Cairo's exchange rates. He found that gold there normally moved between about twenty and twenty-five dirhams. Musa's gold did push the price down. But it looks like one short dip among many, not a twelve-year crash. Which leaves a better question: what happens to the man who gave it all away?
 
-> VISUAL: text | Historians still debate how much | A debated detail
+> VISUAL: text | Normal range: about 20 to 25 dirhams | Warren Schultz's study
 
 From Cairo, Musa travelled on to Mecca and Medina, the holy cities, and completed the pilgrimage. The sources say less about this part of the journey, but the reports that survive describe the same pattern: gifts and alms wherever he went. For Musa, this was the purpose of the whole trip. The gold was a side effect.
 
@@ -113,9 +117,9 @@ Literally on the map. In 1375, mapmakers in Majorca drew the Catalan Atlas. Over
 
 ## PAYOFF
 
-So did one man really crash an economy? Not in the way we would mean it today. Egypt did not collapse. But for years, the value of gold in one of the world's busiest markets moved because of one visitor, and a scholar who checked the prices wrote it down.
+So did one man really crash an economy? Probably not. Egypt did not collapse, and gold prices there went up and down before he came and after he left. But think about what is still true. One visitor from West Africa spent so much that the price of gold moved in one of the world's busiest markets. And twelve years later, people in Cairo were still talking about him.
 
-> VISUAL: text | Gold fell. For about twelve years. | Al-Umari's account
+> VISUAL: text | A dip, not a crash | What the evidence supports
 > VISUAL: archival | Cairo Mamluk mosque
 
 And the money he spent bought Mali something that outlasted it: a reputation, and the scholars who turned Timbuktu into a city of books.
@@ -150,7 +154,7 @@ Later in this series, we follow those manuscripts, and the librarians who smuggl
 
 ## The king who made gold cheap
 
-In 1324, a king's visit changed the price of gold in Cairo. Mansa Musa, ruler of the Mali Empire, stopped in Cairo on his way to Mecca. He and his people spent and gave away so much gold that, according to the scholar al-Umari, its value fell. A mithqal of gold had been worth more than twenty-five silver dirhams. After the visit, it was worth twenty-two or less, and it stayed low for about twelve years. Historians still debate how much was Musa and how much was other causes. But a writer who asked people who were there blamed the king from Mali. The full story, and the twist on his way home, is on the channel.
+Mansa Musa did not crash Egypt's economy. Here's what your history book left out. In 1324, the king of Mali stopped in Cairo on his way to Mecca. He and his people spent and gave away so much gold that, according to the scholar al-Umari, its value fell. A mithqal of gold had been worth more than twenty-five silver dirhams. After the visit, it was worth twenty-two or less, and he said it stayed low for twelve years. But he is the only one who says that. A modern historian checked Cairo's exchange rates and found gold there often moved between twenty and twenty-five. So it was real, but it looks like a dip, not a crash. The full story, and the twist on his way home, is on the channel.
 
 > VISUAL: archival | Catalan Atlas Mansa Musa
 > VISUAL: ai | medieval Cairo market, gold dust on scales, painterly
@@ -158,7 +162,7 @@ In 1324, a king's visit changed the price of gold in Cairo. Mansa Musa, ruler of
 
 ## He refused to bow
 
-When Mansa Musa met the sultan of Egypt, he refused to kiss the ground. It was 1324. Musa, king of Mali, was passing through Cairo on his pilgrimage, and he was invited to the court of Sultan al-Nasir Muhammad. Custom said every visitor kissed the ground before the sultan. According to the scholar al-Umari, Musa refused. When he finally bowed, he made it clear who it was for. He said he bowed to God, who created him. In a court where everyone bowed, the king from Mali made his point without starting a war. Then he went out into Cairo and spent so much gold that its price fell for years. The whole journey is on the channel.
+When Mansa Musa met the sultan of Egypt, he refused to kiss the ground. It was 1324. Musa, king of Mali, was passing through Cairo on his pilgrimage, and he was invited to the court of Sultan al-Nasir Muhammad. Custom said every visitor kissed the ground before the sultan. According to the scholar al-Umari, Musa refused. When he finally bowed, he made it clear who it was for. He said he bowed to God, who created him. In a court where everyone bowed, the king from Mali made his point without starting a war. Then he went out into Cairo and spent so much gold that its price fell. The whole journey is on the channel.
 
 > VISUAL: archival | Mamluk sultan court
 > VISUAL: text | "I prostrate to God who created me"
