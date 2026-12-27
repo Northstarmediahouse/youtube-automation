@@ -24,6 +24,10 @@ Sources
 - https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748
 - https://qz.com/africa/1689421/the-history-of-jollof-rice-in-west-africa-and-the-banter
 - https://whc.unesco.org/en/list/956/
+- https://en.wikipedia.org/wiki/Battle_of_Danki
+- https://www.196flavors.com/jollof-rice/
+- https://www.bellanaija.com/2017/04/lai-mohammed-did-not-say-senegal-makes-the-best-jollof-rice-richard-quest/
+- https://www.africanews.com/2025/09/16/nigeria-hilda-bacis-record-for-largest-pot-of-jollof-rice-confirmed-by-guinness-world-reco/
 
 Thumbnail: "Jollof (Jollof- Rice)" by DromoTetteh, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg)
 

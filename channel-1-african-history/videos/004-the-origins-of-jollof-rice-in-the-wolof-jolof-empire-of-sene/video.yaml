@@ -1,12 +1,11 @@
 topic: The origins of jollof rice in the Wolof (Jolof) Empire of Senegal and how it
   spread across West Africa
-status: scripted
+status: approved
 created: '2026-12-11'
 title: The Lost Empire Behind Jollof Rice
 title_options:
 - The Lost Empire Behind Jollof Rice
-hook: Nigeria and Ghana argue about it every year. But jollof's real home is an empire
-  most people have never heard of.
+hook: Stop fighting about jollof. The name doesn't belong to Nigeria or Ghana.
 publish_at: '2027-01-15T17:00:00Z'
 youtube_id: null
 sources:
@@ -17,8 +16,12 @@ sources:
 - https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748
 - https://qz.com/africa/1689421/the-history-of-jollof-rice-in-west-africa-and-the-banter
 - https://whc.unesco.org/en/list/956/
+- https://en.wikipedia.org/wiki/Battle_of_Danki
+- https://www.196flavors.com/jollof-rice/
+- https://www.bellanaija.com/2017/04/lai-mohammed-did-not-say-senegal-makes-the-best-jollof-rice-richard-quest/
+- https://www.africanews.com/2025/09/16/nigeria-hilda-bacis-record-for-largest-pot-of-jollof-rice-confirmed-by-guinness-world-reco/
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: Everyone argues over whose jollof is best; almost nobody knows the empire it
   is named after
 pillar: food_origins
@@ -36,15 +39,15 @@ planned_for: '2027-01-15'
 planned_title: The Lost Empire Behind Jollof Rice
 launch: true
 factcheck:
-  supported: 9
-  contested: 2
+  supported: 11
+  contested: 4
   unsupported: 0
   incorrect: 0
-words: 1203
-est_minutes: 8.3
+words: 1346
+est_minutes: 9.3
 thumbnail_texts:
-- text: OLDER THAN NIGERIA
-  accent_word: OLDER
+- text: NIGERIA OR GHANA?
+  accent_word: GHANA?
 - text: IT'S FROM SENEGAL
   accent_word: SENEGAL
 - text: AN EMPIRE'S DISH
@@ -54,7 +57,7 @@ thumbnail_credit: '"Jollof (Jollof- Rice)" by DromoTetteh, CC BY-SA 4.0, via Wik
 thumbnails:
   A:
     file: thumbnails/A.jpg
-    text: OLDER THAN NIGERIA
+    text: NIGERIA OR GHANA?
   B:
     file: thumbnails/B.jpg
     text: IT'S FROM SENEGAL

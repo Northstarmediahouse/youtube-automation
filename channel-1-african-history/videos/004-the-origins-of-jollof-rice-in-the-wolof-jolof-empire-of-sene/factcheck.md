@@ -30,6 +30,25 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Saint-Louis: island settlement, first French settlement in West Africa (1659), long capital of French West Africa
   - https://whc.unesco.org/en/list/956/
 
+## Second check, Dec 27 (corrections made in the script)
+
+Read from web search results; the linked pages themselves could not be opened from this session.
+
+- **CONTESTED** How jollof spread: James McCann (Stirring the Pot, 2009) is reported to doubt a simple spread out of Senegal and points to Djula traders. The first draft stated the Senegal route as fact. The name's origin in Jolof is not in dispute. McCann's book itself was not read.
+  - https://www.196flavors.com/jollof-rice/
+  - https://en.wikipedia.org/wiki/Jollof_rice
+- **CONTESTED** Slave traders seeking out rice growers (the "Black rice" debate): Carney argues for African rice knowledge, Eltis, Morgan and Richardson dispute it. Script now says historians still argue.
+  - https://historycooperative.org/journal/african-diaspora/
+- **FIXED** Saint-Louis was capital of French West Africa only until 1902, not "for a long time"; it was capital of Senegal 1872 to 1957
+  - https://whc.unesco.org/en/list/956
+- **REMOVED** "Presidents have been asked": replaced with the documented 2017 CNN interview. Accounts differ on the exact question.
+  - https://www.bellanaija.com/2017/04/lai-mohammed-did-not-say-senegal-makes-the-best-jollof-rice-richard-quest/
+- **OK** Battle of Danki, 1549; the emperor was killed
+  - https://en.wikipedia.org/wiki/Battle_of_Danki
+- **OK** Hilda Baci, 8,780 kg, Lagos, 12 September 2025, Guinness World Records
+  - https://www.africanews.com/2025/09/16/nigeria-hilda-bacis-record-for-largest-pot-of-jollof-rice-confirmed-by-guinness-world-reco/
+- **FIXED** Thumbnail A "OLDER THAN NIGERIA" set the dish against the video's own point that the modern recipe is young. Now "NIGERIA OR GHANA?"
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Jolof_Empire](https://en.wikipedia.org/wiki/Jolof_Empire)
