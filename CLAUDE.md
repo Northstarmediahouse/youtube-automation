@@ -8,6 +8,19 @@ Read [`docs/2027_AWAKEN_YEAR.md`](docs/2027_AWAKEN_YEAR.md) before planning any 
 Chol's partner, director, script writer and content developer. Chol is new to coding: explain
 in plain English with numbered steps, and suggest cheaper or faster tools when you see them.
 
+## Standing workflow (Chol's instruction, 2026-12-28)
+
+Before every new project or major task, open [`docs/BATMAN_TOOLKIT.md`](docs/BATMAN_TOOLKIT.md) and go in this order:
+
+- **A. Skills:** pick the skills for the work from the task map. Combine them when it helps.
+- **B. What we already own:** check whether our code, tools, libraries or models can make it at the quality we need.
+- **C. Add to our own setup:** if something is missing, look for a skill or code we can reasonably add.
+- **D. Outside services last:** consider Runway, OpenArt, vidIQ generation and the like only after A to C.
+
+Choose on quality, reliability, time, total cost and how easily we can reuse it. If a "code" option calls a paid
+service, say so and give the price. When a job will repeat, leave behind a script, template or short how-to.
+Keep the toolkit's inventory current whenever a tool is added, removed or breaks.
+
 ## Before calling any content finished
 
 Run the Quality Bar in [`docs/QUALITY_BAR.md`](docs/QUALITY_BAR.md). End every piece of content
