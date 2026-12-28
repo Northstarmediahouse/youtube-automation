@@ -4,8 +4,7 @@ created: '2026-12-11'
 title: How Enron Hid Billions in Plain Sight
 title_options:
 - How Enron Hid Billions in Plain Sight
-hook: Stop buying what you can't explain. In 2001, one reporter asked how Enron made
-  its money. Nine months later, it was bankrupt.
+hook: "Stop buying what you can't explain. Few people could explain Enron. In 2001, it went bankrupt."
 publish_at: '2027-01-23T15:00:00Z'
 youtube_id: null
 sources:
@@ -50,7 +49,7 @@ factcheck:
   contested: 3
   unsupported: 0
   incorrect: 0
-words: 1728
+words: 1720
 est_minutes: 11.9
 thumbnail_texts:
 - text: READ THE FOOTNOTES
