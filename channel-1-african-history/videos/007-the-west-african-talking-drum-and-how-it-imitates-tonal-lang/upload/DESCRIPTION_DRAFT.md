@@ -28,6 +28,13 @@ Sources
 - https://en.wikipedia.org/wiki/Negro_Act_of_1740
 - https://en.wikipedia.org/wiki/Stono_Rebellion
 - https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9
+- https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.652673/pdf
+- https://www.aesthetics.mpg.de/en/research/former-departments-and-research-groups/department-of-neuroscience/news/news-neurowissenschaften-detail/article/when-drums-talk-1.html
+- https://missiology.org.uk/pdf/e-books/carrington_j-f/talking-drums-of-africa_carrington.pdf
+- https://www.nybooks.com/articles/2011/03/10/how-we-know/
+- https://www.scpronet.com/modjeskaschool/wp-content/uploads/2016/03/9-an-act-for-better-ordering-slavecodes1740.pdf
+- https://en.wikipedia.org/wiki/Aralola_Olamuyiwa
+- https://www.musicinafrica.net/node/363556
 
 Thumbnail: "Yoruba Talking Drum Performer in Nigeria" by Tijani Taofeek Bamidele, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Yoruba_Talking_Drum_Performer_in_Nigeria.jpg)
 
@@ -75,7 +82,7 @@ Full story: {FULL_VIDEO}
 Post from the channel once the video is live, then pin it.
 
 ```
-How far a talking drum could be heard depends on the drum, the land and the weather. We found no measured figure, so we kept to "a few kilometres in good conditions", with longer distances by relay from village to village.
+How far could a drum message travel? John Carrington, who studied the big slit drums of the Congo, put it at about 4 or 5 miles by day and 6 or 7 at night, with longer distances by relay from village to village.
 
 Do you speak a tonal language like Yoruba, Twi, Igbo or Ewe? Have you ever heard a drum "say" something you understood?
 ```

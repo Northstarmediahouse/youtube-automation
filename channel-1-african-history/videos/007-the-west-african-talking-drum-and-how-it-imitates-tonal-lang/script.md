@@ -1,12 +1,12 @@
 # The Drum That Could Talk
 
-<!-- Topic: The West African talking drum and how it imitates tonal languages to carry messages | about 1247 words, about 8.6 min at 145 wpm.
+<!-- Topic: The West African talking drum and how it imitates tonal languages to carry messages | about 1466 words, about 10.1 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-Long before telephones, a village could hear a message from miles away, spoken by a drum. Not a code of long and short beats. Actual words, sentences, even poetry, played on a drum and understood by anyone who knew the language.
+You've heard this drum. You didn't know it was talking. Long before telephones, drums in Africa carried messages for miles. Not a code of long and short beats. Actual words, sentences, even poetry, played on a drum and understood by anyone who knew the language.
 
 > VISUAL: clip | slow cinematic shot of a West African drummer playing an hourglass talking drum held under his arm, curved stick, village at dusk, warm light, shallow depth of field | Long before telephones
 > VISUAL: text | A drum that speaks words
@@ -57,6 +57,11 @@ The dùndún comes in a family of sizes. The lead drum, the ìyá ìlù, or moth
 
 In 2021, a linguist published a study of Yoruba gángan players. He recorded drummers and speakers saying the same sentences, and measured the drum's pitch against spoken Yoruba. He found the drummers matched not only the basic tones of words, but also the small ways tones bend and blend when words run together in real speech. The drum was copying speech closely, not roughly.
 
+Can you hear the difference yourself? That same year, another team played short clips of the dùndún to more than a hundred people, who between them spoke fifteen different first languages. Some clips were music. Some were speech. People who knew the drum did best. But even people who had never known it could tell which was which more often than if they were guessing.
+
+> VISUAL: archival | dundun drummer performing Nigeria
+> VISUAL: text | Music or speech? | Even newcomers beat a guess
+
 > VISUAL: text | 2021 study | The drum copies how tones blend in speech
 > VISUAL: ai | clean scientific graphic of two pitch lines, one labelled speech and one labelled drum, closely following each other, dark background, gold accents
 
@@ -104,24 +109,27 @@ The court drummer was a person of high rank. He recited the history of the kingd
 > VISUAL: archival | Asantehene court drummers Kumasi
 > VISUAL: ai | an Akan court drummer playing a pair of tall atumpan drums with curved sticks, royal umbrellas and gold ornaments behind, festival crowd, warm light, painterly, historically grounded
 
-How far could a drum message travel? Accounts vary, and the honest answer is: it depends. A big drum on a still night, in open country, might be heard several kilometres away. In thick forest or wind, much less. Visitors' stories of drums heard from huge distances were often exaggerated.
+How far could a drum message travel? It depends on the drum, the land and the weather. Carrington studied the big wooden slit drums of the Congo. He put their working range at about four or five miles by day, and six or seven at night, when the air is still. That's around ten kilometres. The very largest could be heard much further along the river, but messages were rarely sent that far. Those were giant drums, though, not the one under a drummer's arm.
 
 > VISUAL: stock | African forest at dusk
-> VISUAL: text | A few kilometres, in good conditions
+> VISUAL: text | Congo slit drums: 4 to 5 miles by day, 6 to 7 at night | J. F. Carrington
 
-But messages could go further by relay. One drummer heard a message and passed it on to the next village, and the next. Carrington and other observers described news crossing long distances this way in a short time, far faster than a runner could carry it.
+But messages could go further by relay. One drummer heard a message and passed it on to the next village, and the next. By one account of Carrington's work, a chain of drums could move a message a hundred miles or more in about an hour. No runner could match that.
 
 > VISUAL: map | village to village relay drum message | Village to village
 > VISUAL: ai | animated-style map of villages connected by glowing lines as a message passes from one to the next, dark background, gold accents
 
-That power worried the people who held Africans in slavery. In the American colonies, enslaved people sometimes used drums to send signals. After the Stono Rebellion of 1739 in South Carolina, the colony passed a law in 1740 that banned enslaved people from using drums. Lawmakers feared drums could call people to revolt.
+That power worried the people who held Africans in slavery. In the American colonies, enslaved people sometimes used drums to send signals. In 1739, during the Stono Rebellion in South Carolina, the rebels marched with drums. The next year, the colony passed a harsh new law. It punished any master who let enslaved people beat drums or blow horns. Nobody can say how many of those drums truly spoke, the way a dùndún does. But the people who wrote that law had understood something. A drum could bring people together.
 
 > VISUAL: archival | South Carolina Negro Act 1740
 > VISUAL: text | 1740 | South Carolina bans drums
 
 ## PAYOFF
 
-The talking drum never went silent. In Nigeria, it became a star of popular music. Jùjú and fújì bands put the talking drum at the front of the stage. Musicians like King Sunny Adé made it famous around the world in the 1980s.
+Not every drum language was so lucky. In the Congo, Carrington saw fewer and fewer young people learning to drum words. But in Nigeria, the talking drum never went silent. It became a star of popular music. Jùjú and fújì bands put the talking drum at the front of the stage. Musicians like King Sunny Adé made it famous around the world in the 1980s. And around the year 2000, a young woman called Ara stepped forward with the drum under her arm. It had long been played almost only by men, and she has said other drummers were slow to teach her. She learned anyway. Today she's widely called Nigeria's first professional female talking drummer.
+
+> VISUAL: archival | Ara Aralola Olamuyiwa talking drum
+> VISUAL: text | Ara | Nigeria's first professional female talking drummer
 
 > VISUAL: archival | King Sunny Ade juju band talking drum
 > VISUAL: text | Jùjú · Fújì
@@ -168,7 +176,7 @@ A talking drum copies the tones of speech, but it cannot play consonants or vowe
 
 ## The law that banned drums
 
-In 1739, enslaved people rose up near the Stono River in South Carolina. It became known as the Stono Rebellion, one of the largest uprisings of enslaved people in the British colonies of North America. The next year, the colony passed a harsh new law. Among many other rules, it banned enslaved people from using drums. Lawmakers feared drums could be used to send signals and call people to revolt. They understood that, in African hands, a drum was never just an instrument. It could carry messages from one plantation to the next. The drum traditions of West Africa, including the famous talking drum, are the story we tell in full on the channel.
+In 1739, enslaved people rose up near the Stono River in South Carolina. It became known as the Stono Rebellion, one of the largest uprisings of enslaved people in the British colonies of North America. The rebels marched with drums. The next year, the colony passed a harsh new law. Among many other rules, it punished any master who let enslaved people beat drums or blow horns. Lawmakers feared loud instruments could give a signal and call people together. Nobody can say how many of those drums truly spoke words. But the fear was real, and it was written into law. The drum traditions of West Africa, including the famous talking drum, are the story we tell in full on the channel.
 
 > VISUAL: archival | South Carolina Negro Act 1740
 > VISUAL: text | 1740 | Drums banned
