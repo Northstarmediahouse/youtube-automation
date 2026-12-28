@@ -45,6 +45,9 @@ Read from web search results; the linked pages and Carrington's book were not op
   - https://en.wikipedia.org/wiki/Aralola_Olamuyiwa
   - https://www.musicinafrica.net/node/363556
 - **TO DO** Use a real, properly licensed recording of a dùndún speaking. The narrator can't demonstrate Yoruba tones, so don't ask the voice to say the four versions of "igba".
+  - Best lead: the 2021 study's 30 clips (15 speech, 15 music, about 7 seconds each, one professional musician). Recordings' license NOT confirmed: the page was blocked from this session. The MIT license on the study's GitHub page does not clearly cover the audio.
+  - https://edmond.mpdl.mpg.de/imeji/collection/ovmWl7rLtIiGSv1v
+  - https://github.com/lkfink/Dundun
 
 ## All pages the search found
 
