@@ -86,7 +86,7 @@ Runway. Picsart has only a small weekly allowance. DaVinci AI has no credits. Ch
 ## Install notes
 
 Skills reinstall in each new session from the environment's setup script, pinned to reviewed commits. The old
-`youtube-automation` environment is archived, so its script no longer applies to new sessions.
+`youtube-automation` environment is archived. Start new sessions on **northstar-studio** (made 2026-12-28).
 
 Added 2026-12-28:
 - **find-skills** (vercel-labs/skills, MIT). Its own search site, skills.sh, is blocked here, so search GitHub instead.
