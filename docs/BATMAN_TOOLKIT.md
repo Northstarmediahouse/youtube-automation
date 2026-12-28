@@ -31,6 +31,7 @@ Free and local. "Ran" means it made a real file that day.
 | Slides, carousels, thumbnails, picture edits | HTML to picture with Playwright, plus Pillow | Ran |
 | Cutting, captions on video, loudness, formats | ffmpeg | Ran |
 | Motion graphics | HyperFrames | Ran |
+| Design check on HTML slides and web pages (contrast, tiny text, cliches) | Impeccable `detect` | Ran |
 | Full faceless videos and Shorts | `python -m pipeline ...` | In use |
 | Checking a finished video | `tools/check_render.py`, `tools/short_timing.py` | In use |
 | Upload packages | `tools/handoff.py` | In use |
@@ -92,8 +93,9 @@ Added 2026-12-28:
 - **find-skills** (vercel-labs/skills, MIT). Its own search site, skills.sh, is blocked here, so search GitHub instead.
 - **task-observer** 3.16.4 (rebelytics/one-skill-to-rule-them-all, CC BY 4.0). Log lives in `/home/user/task-observer`,
   which is temporary. This repo is public, so never commit the log; copy the general lesson into Lessons below.
-- **impeccable** 4.13.22 (pbakaus/impeccable, Apache-2.0). Instructions only. Left out: its hooks, and the launcher that
-  downloads a compiled program.
+- **impeccable** 4.13.22 (pbakaus/impeccable, Apache-2.0). Its checker needs `bash tools/setup_impeccable.sh` once in a
+  fresh session: official v0.1.57, fingerprint-checked, usage reporting and update checks off (Chol approved 2026-12-28).
+  Its automatic hooks stay out. Check a page: `~/.claude/skills/impeccable/scripts/impeccable detect <page.html>`.
 - **superpowers** 7.1.0: already installed and current.
 
 | Skipped | Why |
