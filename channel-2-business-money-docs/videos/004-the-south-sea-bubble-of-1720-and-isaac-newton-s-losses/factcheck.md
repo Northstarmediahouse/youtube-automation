@@ -28,6 +28,7 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Aislabie expelled and sent to the Tower; Walpole rose; company survived
   - https://Www.Wikipedia.org/wiki/South_Sea_Bubble
   - https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble
+- **OK** About £128 to about £1,000 is nearly eight times, not ten; the line that ruined investors took their own lives was removed because no sourced evidence was found (corrected Dec 27)
 
 ## Second review (Dec 23, 2026)
 

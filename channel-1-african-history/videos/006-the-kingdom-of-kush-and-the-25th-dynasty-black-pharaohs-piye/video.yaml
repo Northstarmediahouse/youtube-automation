@@ -141,7 +141,7 @@ cards:
   video: african-history 14
   teaser: 'Aksum: the empire after Kush'
   from: '2027-02-08'
-duration_seconds: 533.3
+duration_seconds: 533.8
 voice_provider: elevenlabs
 render:
   long:

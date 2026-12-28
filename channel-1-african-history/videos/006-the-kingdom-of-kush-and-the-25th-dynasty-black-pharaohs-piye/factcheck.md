@@ -29,6 +29,8 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Kerma was founded about 2450 BC, after the Giza pyramids; Kush ruled Egypt for about seventy years, not a century (both corrected Dec 27)
   - https://kerma.ch/en/history/
   - https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt
+- **OK** The Dukki Gel statues were put on display in the Kerma museum; whether they are there now is unconfirmed because of the war, so the script no longer says they "now stand" there (corrected Dec 27)
+  - https://www.cambridge.org/core/journals/antiquity/article/archaeology-and-cultural-heritage-in-wartime-sudan-20232025/DF3E9D9EC1C8D76146648B96D49DE131
 
 ## All pages the search found
 

@@ -49,7 +49,7 @@ Here's the clever, dangerous part. The higher the share price went, the fewer sh
 > VISUAL: text | Higher price = more profit for the company
 > VISUAL: stock | quill pen signing old document
 
-And it worked. At the start of 1720, a South Sea share cost a little over one hundred pounds. By the summer, the price had climbed to around one thousand pounds. Ten times higher, in a matter of months, with almost no trade to show for it.
+And it worked. At the start of 1720, a South Sea share cost a little over one hundred pounds. By the summer, the price had climbed to around one thousand pounds. Nearly eight times higher, in a matter of months, with almost no trade to show for it.
 
 > VISUAL: text | Early 1720: about £128
 > VISUAL: text | Summer 1720: about £1,000
@@ -102,7 +102,7 @@ Then, in late summer, the bubble burst. Some insiders began quietly selling. Rul
 > VISUAL: stock | glass shattering slow motion
 > VISUAL: text | Late summer 1720: the bubble bursts
 
-By the end of September, South Sea shares had fallen to under two hundred pounds. By December, they were near one hundred and twenty. Months of gains were gone in weeks. Families lost their savings. Banks failed. Some ruined investors took their own lives.
+By the end of September, South Sea shares had fallen to under two hundred pounds. By December, they were near one hundred and twenty. Months of gains were gone in weeks. Families lost their savings. Banks failed.
 
 > VISUAL: text | September 1720: under £200
 > VISUAL: archival | Hogarth South Sea Scheme engraving detail
@@ -177,7 +177,7 @@ You've probably seen this quote from Isaac Newton. "I can calculate the motions 
 
 ## A company nobody knew the purpose of
 
-In 1720, London went crazy for shares. The South Sea Company's price rose about ten times in a few months, and suddenly everyone wanted in. New companies appeared almost daily, raising money for schemes of every kind. One famous story tells of a company formed "for carrying on an undertaking of great advantage, but nobody to know what it is." The story is probably made up. But it survived for three hundred years because it feels true. In every bubble, there comes a moment when people stop asking what they're buying and only ask how fast the price is rising. When you notice that moment, slow down. Follow Quiet Wealth.
+In 1720, London went crazy for shares. The South Sea Company's price rose nearly eight times in a few months, and suddenly everyone wanted in. New companies appeared almost daily, raising money for schemes of every kind. One famous story tells of a company formed "for carrying on an undertaking of great advantage, but nobody to know what it is." The story is probably made up. But it survived for three hundred years because it feels true. In every bubble, there comes a moment when people stop asking what they're buying and only ask how fast the price is rising. When you notice that moment, slow down. Follow Quiet Wealth.
 
 > VISUAL: ai | crowded 18th century London coffee house full of traders waving papers, candlelight, black and gold palette
 > VISUAL: text | "...but nobody to know what it is"

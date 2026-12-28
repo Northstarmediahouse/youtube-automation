@@ -31,6 +31,9 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - https://en.wikipedia.org/wiki/Nokia_N95
 - **OK** Nokia Ovi Store opened in 2009
   - https://en.wikipedia.org/wiki/Ovi_(Nokia)
+- **OK** Nokia's operating profit was about EUR 8.0 billion in 2007, fell 38% in 2008 and another 76% in 2009 (corrected Dec 27)
+  - https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/2008/Enokia2008.pdf
+  - https://sec.gov/Archives/edgar/data/924613/000110465910003552/0001104659-10-003552.txt
 
 ## All pages the search found
 

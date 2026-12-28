@@ -122,7 +122,7 @@ Kush itself was not finished. The kingdom lasted for roughly another thousand ye
 > VISUAL: archival | Meroe pyramids Sudan
 > VISUAL: map | Napata to Meroe Sudan | The capital moves south
 
-Egypt's later rulers tried to erase the memory of the Kushite pharaohs. Their names were chipped off monuments. In 2003, archaeologists at Dukki Gel, near Kerma in Sudan, uncovered a pit of smashed statues of Kushite kings, including Taharqa. They had been broken, it seems, during an Egyptian invasion around 593 BC. Pieced back together, they now stand in a museum in Kerma.
+Egypt's later rulers tried to erase the memory of the Kushite pharaohs. Their names were chipped off monuments. In 2003, archaeologists at Dukki Gel, near Kerma in Sudan, uncovered a pit of smashed statues of Kushite kings, including Taharqa. They had been broken, it seems, during an Egyptian invasion around 593 BC. Pieced back together, they were put on display in a museum in Kerma.
 
 > VISUAL: archival | Dukki Gel statues Kerma Taharqa
 > VISUAL: text | 2003 | Statues found at Dukki Gel
@@ -176,7 +176,7 @@ Around 730 BC, a king from Kush, in today's Sudan, marched north and conquered E
 
 ## The statues buried in a pit
 
-In 2003, archaeologists digging at Dukki Gel, near Kerma in Sudan, found a pit full of broken statues. They were the kings of Kush, including Taharqa, who ruled Egypt as pharaoh around 690 BC. The statues had been smashed on purpose, it seems, during an Egyptian invasion around 593 BC, and then buried. Egypt's later rulers wanted to erase the memory of the kings from the south. It did not work. Archaeologists carefully fitted the pieces back together, and today the statues stand in a museum in Kerma. They show the strong, proud faces of the pharaohs who came from Kush, still wearing their crowns. Their full story is on the channel.
+In 2003, archaeologists digging at Dukki Gel, near Kerma in Sudan, found a pit full of broken statues. They were the kings of Kush, including Taharqa, who ruled Egypt as pharaoh around 690 BC. The statues had been smashed on purpose, it seems, during an Egyptian invasion around 593 BC, and then buried. Egypt's later rulers wanted to erase the memory of the kings from the south. It did not work. Archaeologists carefully fitted the pieces back together, and the statues went on display in a museum in Kerma. They show the strong, proud faces of the pharaohs who came from Kush, still wearing their crowns. Their full story is on the channel.
 
 > VISUAL: archival | Dukki Gel statues Kerma Taharqa
 > VISUAL: text | 2003 | A pit full of kings

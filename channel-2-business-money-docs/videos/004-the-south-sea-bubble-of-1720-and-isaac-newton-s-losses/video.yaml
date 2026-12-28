@@ -1,5 +1,5 @@
 topic: The South Sea Bubble of 1720 and Isaac Newton's losses
-status: thumbnail
+status: voiced
 created: '2026-12-11'
 title: Isaac Newton and the Bubble He Couldn't Calculate
 title_options:
@@ -136,7 +136,7 @@ cards:
   video: business-money-docs 3
   teaser: Netflix in the dot-com crash
   from: '2027-01-12'
-duration_seconds: 558.5
+duration_seconds: 556.0
 voice_provider: kokoro
 voice_approved_by: owner
 voice_approved_on: '2026-12-24'
@@ -161,5 +161,7 @@ render:
   music: 02-warm-optimistic-piano.mp3
 video_approved_by: owner
 video_approved_on: '2026-12-26'
-video_approval_note: Owner approved the video, three Shorts, titles, thumbnail A and the launch dates.
-studio_schedule_note: Owner reported on Dec 26 that Newton is scheduled in Studio; not verified (channel not connected to vidIQ), link still needed.
+video_approval_note: Owner approved the video, three Shorts, titles, thumbnail A and
+  the launch dates.
+studio_schedule_note: Owner reported on Dec 26 that Newton is scheduled in Studio;
+  not verified (channel not connected to vidIQ), link still needed.
