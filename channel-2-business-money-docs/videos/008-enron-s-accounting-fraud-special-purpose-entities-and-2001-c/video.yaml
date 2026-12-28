@@ -1,10 +1,11 @@
 topic: Enron's accounting fraud, special purpose entities and 2001 collapse
-status: scripted
+status: approved
 created: '2026-12-11'
 title: How Enron Hid Billions in Plain Sight
 title_options:
 - How Enron Hid Billions in Plain Sight
-hook: "Stop buying what you can't explain. Few people could explain Enron. In 2001, it went bankrupt."
+hook: Stop buying what you can't explain. Few people could explain Enron. In 2001,
+  it went bankrupt.
 publish_at: '2027-01-23T15:00:00Z'
 youtube_id: null
 sources:
@@ -29,7 +30,7 @@ sources:
 - https://www.bloomberg.com/news/articles/2019-04-08/enron-s-skilling-settles-17-year-old-suit-over-company-collapse
 - https://www.click2houston.com/news/local/2024/12/09/enron-is-clearly-messing-with-us-but-company-insists-its-not-all-a-joke/
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: America's 'most innovative company' and the accounting tricks behind it
 pillar: scams_and_bubbles
 idea:
