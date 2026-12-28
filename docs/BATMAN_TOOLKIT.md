@@ -14,6 +14,7 @@ The A to D order in [CLAUDE.md](../CLAUDE.md) decides what to use. In practice:
 
 1. Find the task below. Load the skills listed for it before starting. When two overlap, use the one listed first.
 2. Look at **What we own** and use it if it reaches the quality bar. Run `python3 tools/studio_check.py` first (free, under a minute).
+   In a fresh session, run `python3 -m pipeline kokoro-setup` once before it to download the voice.
 3. Missing something? Search with find-skills, or GitHub. Read it before installing: clear license, no keys, no unknown
    downloads, nothing sent out. Chol approves each install.
 4. Only then an outside service. Quote the price and get a yes before spending.
