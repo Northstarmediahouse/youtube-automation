@@ -1,11 +1,11 @@
 topic: The West African talking drum and how it imitates tonal languages to carry
   messages
-status: scripted
+status: approved
 created: '2026-12-11'
 title: The Drum That Could Talk
 title_options:
 - The Drum That Could Talk
-hook: "You've heard this drum. You didn't know it was talking."
+hook: You've heard this drum. You didn't know it was talking.
 publish_at: '2027-01-22T17:00:00Z'
 youtube_id: null
 sources:
@@ -27,7 +27,7 @@ sources:
 - https://en.wikipedia.org/wiki/Aralola_Olamuyiwa
 - https://www.musicinafrica.net/node/363556
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: 'Not rhythm: speech. How a drum copies the tones of Yoruba and Akan'
 pillar: music_and_instruments
 idea:
@@ -123,9 +123,9 @@ youtube_text:
     - '#BlackHistory'
     - '#AfricanHistory'
     - '#TalkingDrum'
-pinned_comment: 'How far could a drum message travel? John Carrington, who studied the big slit
-  drums of the Congo, put it at about 4 or 5 miles by day and 6 or 7 at night, with
-  longer distances by relay from village to village.
+pinned_comment: 'How far could a drum message travel? John Carrington, who studied
+  the big slit drums of the Congo, put it at about 4 or 5 miles by day and 6 or 7
+  at night, with longer distances by relay from village to village.
 
 
   Do you speak a tonal language like Yoruba, Twi, Igbo or Ewe? Have you ever heard
