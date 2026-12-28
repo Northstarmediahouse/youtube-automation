@@ -47,7 +47,7 @@ Image: `channel-1-african-history/brand/logo/sankofa_original.png`
 >
 > First two stories: Sunday, 17:00 UTC. A king whose gold, by one account, lowered its value in Cairo for years, and a stone city colonial Rhodesia claimed Africans couldn't have built.
 
-### Sun Jan 10, 19:00: Text post, attach "The Richest Man Who Ever Lived Crashed an Economy"
+### Sun Jan 10, 19:00: Text post, attach "The King Whose Gold Shook Cairo"
 
 > We're live. Two stories to start:
 >

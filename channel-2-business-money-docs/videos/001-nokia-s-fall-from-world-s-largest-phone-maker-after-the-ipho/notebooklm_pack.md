@@ -134,10 +134,10 @@ Later, researchers at INSEAD business school interviewed dozens of Nokia manager
 > VISUAL: text | Fear travelled. Bad news didn't. | INSEAD study
 > VISUAL: stock | empty corporate boardroom glass walls
 
-For a while, the numbers hid the danger. Nokia's sales and profits actually stayed strong for a couple of years after the iPhone launched, because cheap phones in growing markets kept selling. That made it easy to believe the company had time. It didn't.
+For a while, the numbers hid the danger. In 2007, the year the iPhone launched, Nokia's operating profit was about eight billion euros, far more than the year before. That made it easy to believe the company had time. It didn't. In 2008, operating profit fell thirty-eight percent. The year after, it fell another seventy-six percent.
 
-> VISUAL: text | Strong sales hid the problem
 > VISUAL: stock | stock chart rising then falling
+> VISUAL: text | 2008: profit down 38%
 
 If you're enjoying stories like this, you can subscribe. We tell one every Tuesday, Thursday and Saturday. Now, back to Finland, where things were about to get worse.
 

@@ -36,7 +36,7 @@ Where the details live:
 
 For each video, read `script.md` and `factcheck.md`. Disputed claims are already hedged in the script ("by one account", "reportedly"); check you're happy with the wording, then approve:
 
-- [ ] The Richest Man Who Ever Lived Crashed an Economy (4 disputed claims): `python -m pipeline approve african-history 1 "Your Name"`
+- [ ] The King Whose Gold Shook Cairo (4 disputed claims): `python -m pipeline approve african-history 1 "Your Name"`
 - [ ] The Stone City They Said Africans Couldn't Build (3 disputed claims): `python -m pipeline approve african-history 2 "Your Name"`
 - [ ] The Queen Who Outplayed Portugal for 40 Years (2 disputed claims): `python -m pipeline approve african-history 3 "Your Name"`
 - [ ] The Lost Empire Behind Jollof Rice (2 disputed claims): `python -m pipeline approve african-history 4 "Your Name"`
@@ -93,7 +93,7 @@ Goes out on its own (already scheduled):
 
 - 15:00 Quiet Wealth video goes live: **How LEGO Came Back From the Edge of Bankruptcy**
 - 15:00 Quiet Wealth video goes live: **How Nokia Lost the Phone Market It Owned**
-- 17:00 Chronicles video goes live: **The Richest Man Who Ever Lived Crashed an Economy**
+- 17:00 Chronicles video goes live: **The King Whose Gold Shook Cairo**
 - 17:00 Chronicles video goes live: **The Stone City They Said Africans Couldn't Build**
 
 Community posts are scheduled ahead; check they went out:
@@ -104,18 +104,18 @@ By hand:
 
 - [ ] First hour after 15:00: reply to comments on **How LEGO Came Back From the Edge of Bankruptcy**
 - [ ] First hour after 15:00: reply to comments on **How Nokia Lost the Phone Market It Owned**
-- [ ] First hour after 17:00: reply to comments on **The Richest Man Who Ever Lived Crashed an Economy**
+- [ ] First hour after 17:00: reply to comments on **The King Whose Gold Shook Cairo**
 - [ ] First hour after 17:00: reply to comments on **The Stone City They Said Africans Couldn't Build**
 - [ ] Right after 15:00: post and pin the comment on **How LEGO Came Back From the Edge of Bankruptcy** (`upload/STUDIO.md`, step 11)
 - [ ] Right after 15:00: post and pin the comment on **How Nokia Lost the Phone Market It Owned** (`upload/STUDIO.md`, step 11)
-- [ ] Right after 17:00: post and pin the comment on **The Richest Man Who Ever Lived Crashed an Economy** (`upload/STUDIO.md`, step 11)
+- [ ] Right after 17:00: post and pin the comment on **The King Whose Gold Shook Cairo** (`upload/STUDIO.md`, step 11)
 - [ ] Right after 17:00: post and pin the comment on **The Stone City They Said Africans Couldn't Build** (`upload/STUDIO.md`, step 11)
 - [ ] **How LEGO Came Back From the Edge of Bankruptcy**: add the end screen, video element **How Nokia Lost the Phone Market It Owned**
 - [ ] **How LEGO Came Back From the Edge of Bankruptcy**: card at about 9:24 → **How Nokia Lost the Phone Market It Owned**, teaser "A Nordic giant that didn't"
 - [ ] **How Nokia Lost the Phone Market It Owned**: add the end screen, video element **How LEGO Came Back From the Edge of Bankruptcy**
-- [ ] **The Richest Man Who Ever Lived Crashed an Economy**: add the end screen, video element **The Stone City They Said Africans Couldn't Build**
-- [ ] **The Stone City They Said Africans Couldn't Build**: add the end screen, video element **The Richest Man Who Ever Lived Crashed an Economy**
-- [ ] **The Stone City They Said Africans Couldn't Build**: card at about 2:05 → **The Richest Man Who Ever Lived Crashed an Economy**, teaser "Another African gold empire"
+- [ ] **The King Whose Gold Shook Cairo**: add the end screen, video element **The Stone City They Said Africans Couldn't Build**
+- [ ] **The Stone City They Said Africans Couldn't Build**: add the end screen, video element **The King Whose Gold Shook Cairo**
+- [ ] **The Stone City They Said Africans Couldn't Build**: card at about 2:05 → **The King Whose Gold Shook Cairo**, teaser "Another African gold empire"
 
 ### Mon Jan 11
 
@@ -225,7 +225,7 @@ By hand:
 - [ ] First hour after 17:00: reply to comments on **The Lost Empire Behind Jollof Rice**
 - [ ] Right after 17:00: post and pin the comment on **The Lost Empire Behind Jollof Rice** (`upload/STUDIO.md`, step 11)
 - [ ] **The Lost Empire Behind Jollof Rice**: add the end screen, video element **The Queen Who Outplayed Portugal for 40 Years**
-- [ ] **The Lost Empire Behind Jollof Rice**: card at about 2:34 → **The Richest Man Who Ever Lived Crashed an Economy**, teaser "Mali's richest king"
+- [ ] **The Lost Empire Behind Jollof Rice**: card at about 2:34 → **The King Whose Gold Shook Cairo**, teaser "Mali's richest king"
 - [ ] **The Queen Who Outplayed Portugal for 40 Years**: change the end screen video to **The Lost Empire Behind Jollof Rice**
 
 ### Sat Jan 16

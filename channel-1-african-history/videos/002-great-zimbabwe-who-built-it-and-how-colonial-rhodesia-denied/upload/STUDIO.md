@@ -93,9 +93,9 @@ Have you visited Great Zimbabwe, or learned about it at school? Tell us what you
 Add in Studio → the video → Editor (YouTube's API cannot set these).
 
 - **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
-  Video element: **The Richest Man Who Ever Lived Crashed an Economy**. Add on 2027-01-10, once both videos are public.
+  Video element: **The King Whose Gold Shook Cairo**. Add on 2027-01-10, once both videos are public.
   On 2027-01-13: change it to **The Queen Who Outplayed Portugal for 40 Years** (the outro promises Queen Nzinga next).
-- **Card at 1:58** (from the captions, when the narrator says "The rulers controlled the herds and the gold"): video **The Richest Man Who Ever Lived Crashed an Economy**, teaser "Another African gold empire". Add on 2027-01-10, once both videos are public.
+- **Card at 1:58** (from the captions, when the narrator says "The rulers controlled the herds and the gold"): video **The King Whose Gold Shook Cairo**, teaser "Another African gold empire". Add on 2027-01-10, once both videos are public.
 - **Card at 8:18** (from the captions, when the narrator says "Next time: the queen who outplayed Portugal"): video **The Queen Who Outplayed Portugal for 40 Years**, teaser "Watch: the queen vs Portugal". Add on 2027-01-13, once both videos are public.
 
 ## Short 1: `render/short_1.mp4`

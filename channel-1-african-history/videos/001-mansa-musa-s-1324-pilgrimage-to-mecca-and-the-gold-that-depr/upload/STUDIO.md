@@ -8,7 +8,7 @@ Channel: Chronicles of MotherLand (@ChroniclesofMotherLand). Check the channel s
 2. Title:
 
 ```
-The Richest Man Who Ever Lived Crashed an Economy
+The King Whose Gold Shook Cairo
 ```
 
 3. Description:

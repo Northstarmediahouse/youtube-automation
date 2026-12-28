@@ -89,7 +89,7 @@ Add in Studio → the video → Editor (YouTube's API cannot set these).
 - **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
   Video element: **The Queen Who Outplayed Portugal for 40 Years**. Add on 2027-01-15, once both videos are public.
   On 2027-01-18: change it to **How a Spider Became Africa's Greatest Trickster** (the outro promises Anansi next).
-- **Card at 2:26** (from the captions, when the narrator says "from Mali to Senegal and down to Sierra Leone"): video **The Richest Man Who Ever Lived Crashed an Economy**, teaser "Mali's richest king". Add on 2027-01-15, once both videos are public.
+- **Card at 2:26** (from the captions, when the narrator says "from Mali to Senegal and down to Sierra Leone"): video **The King Whose Gold Shook Cairo**, teaser "Mali's richest king". Add on 2027-01-15, once both videos are public.
 - **Card at 3:12** (from the captions, when the narrator says "through the Atlantic trade, from the sixteenth century onward"): video **How a Spider Became Africa's Greatest Trickster**, teaser "Anansi crossed it too". Add on 2027-01-18, once both videos are public.
 - **Card at 7:27** (from the captions, when the narrator says "Food carries history better than most textbooks"): video **Coffee's African Origin Story: Legend vs Evidence**, teaser "Coffee's African origins". Add on 2027-02-05, once both videos are public.
 

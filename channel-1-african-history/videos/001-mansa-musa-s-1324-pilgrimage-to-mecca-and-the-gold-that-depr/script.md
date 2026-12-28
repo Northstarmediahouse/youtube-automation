@@ -1,4 +1,4 @@
-# The Richest Man Who Ever Lived Crashed an Economy
+# The King Whose Gold Shook Cairo
 
 <!-- Topic: Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo | about 1261 words, about 8.7 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.

@@ -1,5 +1,5 @@
 topic: Nokia's fall from world's largest phone maker after the iPhone and Android
-status: thumbnail
+status: voiced
 created: '2026-12-11'
 title: How Nokia Lost the Phone Market It Owned
 title_options:
@@ -142,7 +142,7 @@ cards:
   video: business-money-docs 6
   teaser: Kodak made the same mistake
   from: '2027-01-19'
-duration_seconds: 596.1
+duration_seconds: 602.9
 voice_provider: kokoro
 voice_approved_by: owner
 voice_approved_on: '2026-12-24'
@@ -167,5 +167,7 @@ render:
   music: 01-calm-piano-pads.mp3
 video_approved_by: owner
 video_approved_on: '2026-12-25'
-video_approval_note: Owner approved the video, three Shorts, thumbnail B and the launch dates.
-studio_schedule_note: Owner said on 2026-12-26 that the video and Shorts are scheduled in YouTube Studio. Not verified; link still needed for youtube_id.
+video_approval_note: Owner approved the video, three Shorts, thumbnail B and the launch
+  dates.
+studio_schedule_note: Owner said on 2026-12-26 that the video and Shorts are scheduled
+  in YouTube Studio. Not verified; link still needed for youtube_id.
