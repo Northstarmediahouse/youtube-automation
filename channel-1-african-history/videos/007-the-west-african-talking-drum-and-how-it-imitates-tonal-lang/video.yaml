@@ -5,8 +5,7 @@ created: '2026-12-11'
 title: The Drum That Could Talk
 title_options:
 - The Drum That Could Talk
-hook: Long before telephones, a village could hear a message from miles away, spoken
-  by a drum.
+hook: "You've heard this drum. You didn't know it was talking."
 publish_at: '2027-01-22T17:00:00Z'
 youtube_id: null
 sources:
@@ -20,6 +19,13 @@ sources:
 - https://en.wikipedia.org/wiki/Negro_Act_of_1740
 - https://en.wikipedia.org/wiki/Stono_Rebellion
 - https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9
+- https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.652673/pdf
+- https://www.aesthetics.mpg.de/en/research/former-departments-and-research-groups/department-of-neuroscience/news/news-neurowissenschaften-detail/article/when-drums-talk-1.html
+- https://missiology.org.uk/pdf/e-books/carrington_j-f/talking-drums-of-africa_carrington.pdf
+- https://www.nybooks.com/articles/2011/03/10/how-we-know/
+- https://www.scpronet.com/modjeskaschool/wp-content/uploads/2016/03/9-an-act-for-better-ordering-slavecodes1740.pdf
+- https://en.wikipedia.org/wiki/Aralola_Olamuyiwa
+- https://www.musicinafrica.net/node/363556
 ai_imagery_realistic: false
 reviewed_by: null
 angle: 'Not rhythm: speech. How a drum copies the tones of Yoruba and Akan'
@@ -36,12 +42,12 @@ planned_for: '2027-01-22'
 planned_title: The Drum That Could Talk
 launch: false
 factcheck:
-  supported: 7
-  contested: 1
+  supported: 10
+  contested: 3
   unsupported: 0
   incorrect: 0
-words: 1247
-est_minutes: 8.6
+words: 1466
+est_minutes: 10.1
 thumbnail_texts:
 - text: IT SPEAKS WORDS
   accent_word: WORDS
@@ -117,9 +123,9 @@ youtube_text:
     - '#BlackHistory'
     - '#AfricanHistory'
     - '#TalkingDrum'
-pinned_comment: 'How far a talking drum could be heard depends on the drum, the land
-  and the weather. We found no measured figure, so we kept to "a few kilometres in
-  good conditions", with longer distances by relay from village to village.
+pinned_comment: 'How far could a drum message travel? John Carrington, who studied the big slit
+  drums of the Congo, put it at about 4 or 5 miles by day and 6 or 7 at night, with
+  longer distances by relay from village to village.
 
 
   Do you speak a tonal language like Yoruba, Twi, Igbo or Ewe? Have you ever heard
