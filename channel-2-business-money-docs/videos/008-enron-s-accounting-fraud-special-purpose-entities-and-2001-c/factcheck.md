@@ -28,6 +28,31 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** The Sarbanes-Oxley Act of 2002 required CEO/CFO certification of accounts and tightened auditor rules
   - https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act
 
+## Second check, Dec 28 (corrections made in the script)
+
+Read from web search results; the linked pages were not opened in full.
+
+- **FIXED** "Shares had more than doubled in a single year": they rose about 56% in 1999 and 87% in 2000 (the index fell about 10% in 2000)
+  - https://en.wikipedia.org/wiki/Enron_scandal
+- **FIXED** Blockbuster deal: $111 million booked, almost no revenue, cancelled March 2001; the SEC complaint calls the earnings fictitious. Now OK, no longer CONTESTED.
+  - https://www.sec.gov/litigation/complaints/comp18030.htm
+- **FIXED** "The truth was sitting in the footnotes the whole time" and "nobody" could explain it: too strong. Secret guarantees were not in the footnotes, and some skeptics did speak up.
+- **ADDED** Board waived the code of ethics for LJM1 (June 28, 1999) and LJM2 (Oct 12, 1999). Lay's foreword in the July 2000 edition: "moral and honest manner".
+  - https://picker.uchicago.edu/Enron/Class4.pdf
+  - https://www.justice.gov/archive/enron/exhibit/02-06/BBC-0001/Images/EXH012-02970.PDF
+- **ADDED** McLean's article, Fortune, March 5, 2001: "How exactly does Enron make its money?"
+  - https://fortune.com/2015/12/30/is-enron-overpriced-fortune-2001/
+- **ADDED** 4,000 laid off; over 60% of 401(k) assets in Enron stock; about $1 billion lost
+  - https://money.cnn.com/2001/12/05/companies/enron/index.htm
+  - https://www.govinfo.gov/content/pkg/CHRG-107shrg77706/html/CHRG-107shrg77706.htm
+  - https://money.cnn.com/2001/12/10/401k/q_401k_lawsuits/index.htm
+- **CONTESTED** The 401(k) freeze: Enron said 10 trading days (Oct 29 to Nov 12); employees said it began Oct 17. Script says "for part of that autumn".
+- **ADDED** Investors due over $7.2 billion of about $40 billion claimed (mostly from banks); Skilling released Feb 2019
+  - https://www.foxnews.com/story/three-banks-settle-suit-stemming-from-enron-collapse-for-6-6b.print
+  - https://www.bloomberg.com/news/articles/2019-04-08/enron-s-skilling-settles-17-year-old-suit-over-company-collapse
+- **CONTESTED** Enron trademark bought for $275 in 2020, then relaunched as a parody in Dec 2024: news reports; script says "reportedly". Recheck its status before recording.
+  - https://www.click2houston.com/news/local/2024/12/09/enron-is-clearly-messing-with-us-but-company-insists-its-not-all-a-joke/
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Enron_scandal](https://en.wikipedia.org/wiki/Enron_scandal)

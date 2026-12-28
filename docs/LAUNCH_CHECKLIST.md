@@ -227,7 +227,7 @@ Deadlines for the next videos:
 
 - [x] Chronicles: **The Drum That Could Talk** (live Jan 22) must be script approved today
 - [ ] **Before making The Drum That Could Talk:** have a real talking drum recording we may use on a money-making channel (lead and license notes in its `factcheck.md`)
-- [ ] **Before recording, ask Claude to recheck the facts that change:** Dangote's net worth, share price and petrol share; Kodak's newest results; news on Sudan's museums and pyramids (Kush)
+- [ ] **Before recording, ask Claude to recheck the facts that change:** Dangote's net worth, share price and petrol share; Kodak's newest results; news on Sudan's museums and pyramids (Kush); the Enron parody brand
 - [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be rendered today
 
 By hand:
@@ -253,7 +253,7 @@ Community posts are scheduled ahead; check they went out:
 Deadlines for the next videos:
 
 - [ ] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be rendered today
-- [ ] Quiet Wealth: **How Enron Hid Billions in Plain Sight** (live Jan 23) must be script approved today
+- [x] Quiet Wealth: **How Enron Hid Billions in Plain Sight** (live Jan 23) must be script approved today
 
 By hand:
 

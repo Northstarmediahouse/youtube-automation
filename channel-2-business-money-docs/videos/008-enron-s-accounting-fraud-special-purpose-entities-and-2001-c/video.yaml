@@ -1,11 +1,11 @@
 topic: Enron's accounting fraud, special purpose entities and 2001 collapse
-status: scripted
+status: approved
 created: '2026-12-11'
 title: How Enron Hid Billions in Plain Sight
 title_options:
 - How Enron Hid Billions in Plain Sight
-hook: Fortune called it America's most innovative company six years in a row. It was
-  hiding billions in debt.
+hook: Stop buying what you can't explain. Few people could explain Enron. In 2001,
+  it went bankrupt.
 publish_at: '2027-01-23T15:00:00Z'
 youtube_id: null
 sources:
@@ -19,8 +19,18 @@ sources:
 - https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges
 - https://www.cbsnews.com/news/judge-vacates-kenneth-lay-conviction
 - https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act
+- https://www.sec.gov/litigation/complaints/comp18030.htm
+- https://picker.uchicago.edu/Enron/Class4.pdf
+- https://www.justice.gov/archive/enron/exhibit/02-06/BBC-0001/Images/EXH012-02970.PDF
+- https://fortune.com/2015/12/30/is-enron-overpriced-fortune-2001/
+- https://money.cnn.com/2001/12/10/401k/q_401k_lawsuits/index.htm
+- https://www.govinfo.gov/content/pkg/CHRG-107shrg77706/html/CHRG-107shrg77706.htm
+- https://money.cnn.com/2001/12/05/companies/enron/index.htm
+- https://www.foxnews.com/story/three-banks-settle-suit-stemming-from-enron-collapse-for-6-6b.print
+- https://www.bloomberg.com/news/articles/2019-04-08/enron-s-skilling-settles-17-year-old-suit-over-company-collapse
+- https://www.click2houston.com/news/local/2024/12/09/enron-is-clearly-messing-with-us-but-company-insists-its-not-all-a-joke/
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: America's 'most innovative company' and the accounting tricks behind it
 pillar: scams_and_bubbles
 idea:
@@ -36,19 +46,19 @@ planned_for: '2027-01-23'
 planned_title: How Enron Hid Billions in Plain Sight
 launch: false
 factcheck:
-  supported: 8
-  contested: 1
+  supported: 15
+  contested: 3
   unsupported: 0
   incorrect: 0
-words: 1478
-est_minutes: 10.2
+words: 1720
+est_minutes: 11.9
 thumbnail_texts:
 - text: READ THE FOOTNOTES
   accent_word: FOOTNOTES
 - text: $90 TO UNDER $1
   accent_word: $1
-- text: MOST INNOVATIVE?
-  accent_word: INNOVATIVE?
+- text: WAIVED. TWICE.
+  accent_word: TWICE.
 thumbnail_credit: '"Enron Code of Ethics cover" by Enron Corporation, Public domain,
   via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Enron_Code_of_Ethics_cover.jpg)'
 thumbnails:
@@ -60,7 +70,7 @@ thumbnails:
     text: $90 TO UNDER $1
   C:
     file: thumbnails/C.jpg
-    text: MOST INNOVATIVE?
+    text: WAIVED. TWICE.
 youtube_text:
   summary: 'Fortune called Enron America''s most innovative company six years in a
     row, from 1996 to 2001. It was hiding billions in debt. This documentary explains,

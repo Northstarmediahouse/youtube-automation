@@ -30,6 +30,16 @@ Sources
 - https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges
 - https://www.cbsnews.com/news/judge-vacates-kenneth-lay-conviction
 - https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act
+- https://www.sec.gov/litigation/complaints/comp18030.htm
+- https://picker.uchicago.edu/Enron/Class4.pdf
+- https://www.justice.gov/archive/enron/exhibit/02-06/BBC-0001/Images/EXH012-02970.PDF
+- https://fortune.com/2015/12/30/is-enron-overpriced-fortune-2001/
+- https://money.cnn.com/2001/12/10/401k/q_401k_lawsuits/index.htm
+- https://www.govinfo.gov/content/pkg/CHRG-107shrg77706/html/CHRG-107shrg77706.htm
+- https://money.cnn.com/2001/12/05/companies/enron/index.htm
+- https://www.foxnews.com/story/three-banks-settle-suit-stemming-from-enron-collapse-for-6-6b.print
+- https://www.bloomberg.com/news/articles/2019-04-08/enron-s-skilling-settles-17-year-old-suit-over-company-collapse
+- https://www.click2houston.com/news/local/2024/12/09/enron-is-clearly-messing-with-us-but-company-insists-its-not-all-a-joke/
 
 Thumbnail: "Enron Code of Ethics cover" by Enron Corporation, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Enron_Code_of_Ethics_cover.jpg)
 
