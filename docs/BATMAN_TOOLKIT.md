@@ -10,9 +10,38 @@ Mamba Mentality works inside the rules, never around them:
 
 ## Before every task
 
-1. Find the task below. Load the skills listed for it before starting.
-2. When two skills overlap, use the one listed first.
-3. After the work, add one line to **Lessons** at the bottom: what worked, what to do better next time.
+The A to D order in [CLAUDE.md](../CLAUDE.md) decides what to use. In practice:
+
+1. Find the task below. Load the skills listed for it before starting. When two overlap, use the one listed first.
+2. Look at **What we own** and use it if it reaches the quality bar. Run `python3 tools/studio_check.py` first (free, under a minute).
+3. Missing something? Search with find-skills, or GitHub. Read it before installing: clear license, no keys, no unknown
+   downloads, nothing sent out. Chol approves each install.
+4. Only then an outside service. Quote the price and get a yes before spending.
+5. After the work, add one line to **Lessons**. If the job will repeat, leave a script or template in `tools/`.
+
+## What we own (checked 2026-12-28)
+
+Free and local. "Ran" means it made a real file that day.
+
+| Job | Tool | State |
+|---|---|---|
+| Voiceover | Kokoro, 54 voices (am_michael is Quiet Wealth) | Ran |
+| Captions, transcripts | faster-whisper (needs `av<19`) | Ran |
+| Slides, carousels, thumbnails, picture edits | HTML to picture with Playwright, plus Pillow | Ran |
+| Cutting, captions on video, loudness, formats | ffmpeg | Ran |
+| Motion graphics | HyperFrames | Ran |
+| Full faceless videos and Shorts | `python -m pipeline ...` | In use |
+| Checking a finished video | `tools/check_render.py`, `tools/short_timing.py` | In use |
+| Upload packages | `tools/handoff.py` | In use |
+| 3D scenes and props | Three.js skills, Sculta | Installed, not run in this check |
+| Remotion | Skills only; the program itself is not installed | Needs an npm install |
+| Documents, decks, sheets | LibreOffice, docx, pptx, xlsx and pdf skills | Installed, not run in this check |
+
+**We cannot do these here:** photoreal AI pictures or video, talking characters, or George's and Bill's voices.
+There is no graphics card, so these need a paid service. Music is not set up locally either.
+
+**Paid or limited, in the order to consider them:** vidIQ (George, Bill, AI pictures, HappyWan clips, posting), OpenArt,
+Runway. Picsart has only a small weekly allowance. DaVinci AI has no credits. Check the balance and quote first.
 
 ## Task map
 
@@ -22,8 +51,8 @@ Mamba Mentality works inside the rules, never around them:
 | **Scripts** (Chronicles, Quiet Wealth) | yt-script, script-breakdown*, humanizer, copy-editing. Fact check every claim. |
 | **Hooks** | viral-hook-writer, ab-hook-tester, hook-mining (needs a hook CSV), yt-script hooks, ig-reel hooks, going-viral |
 | **Voiceover** | Chronicles: George through vidIQ (`--provider vidiq`). Quiet Wealth: Kokoro am_michael. Mosaic: vidIQ Bill. ElevenLabs plugin skills when signed in. |
-| **Pictures** | vidIQ image tools, DaVinci AI, OpenArt, Picsart, Runway. canvas-design for stills, theme-factory for looks. |
-| **AI clips** | HappyWan in vidIQ (YouTube channels), Runway Kling 4 Flash (Adiang studio), DaVinci AI |
+| **Pictures** | Designed pictures: HTML to picture, canvas-design, theme-factory (free). Real photos: Wikimedia, then `vidiq_find_broll` (1 credit). AI pictures last: vidIQ, OpenArt, Runway. |
+| **AI clips** | First ask whether motion graphics or a moving still does the job. Then HappyWan in vidIQ (YouTube channels), Runway Kling 4 Flash (Adiang studio) |
 | **Motion graphics, 2D and 3D animation** | hyperframes, hyperframes-registry, style-sampling (explainer styles), remotion-video-creation and the repo's remotion-* skills (maps, captions, render), motion-reel, threejs-agents-scene-builder and the other threejs-* skills, sculta (3D props and objects as .glb for Three.js scenes), algorithmic-art |
 | **Editing and assembly** | the pipeline (`python -m pipeline ...`), yt-edit, video-editing, reverse-any-video, vidIQ compose |
 | **Titles, thumbnails, SEO** | yt-package, title-formulas*, thumbnail-concepts*, yt-seo, yt-chapters, vidIQ title and thumbnail scoring |
@@ -39,6 +68,9 @@ Mamba Mentality works inside the rules, never around them:
 | **Money: sponsors, offers, launches** | sponsor-prospecting*, revenue-maxxing*, influencer-partnerships, creator-outreach, collab-outreach, offers, pricing, launch, lead-magnets, emails, marketing-plan, marketing-psychology |
 | **Writing that sounds human** | humanizer, ig-human, copy-editing |
 | **Docs, decks, sheets** | Claude Docs, docx, pptx, xlsx, pdf, Google Drive, artifacts |
+| **Web pages, landing pages, app screens** | impeccable, frontend-design, web-artifacts-builder |
+| **Finding a new skill** | find-skills, then GitHub search |
+| **Learning from corrections** | task-observer |
 | **Code in this repo** | ponytail, superpowers (brainstorming, systematic-debugging, test-driven-development, verification-before-completion), code-review, Context7 for library docs |
 
 \* Needs a TubeLab account connected (paid). Until then, use the vidIQ tools for the same job.
@@ -52,11 +84,21 @@ Mamba Mentality works inside the rules, never around them:
 
 ## Install notes
 
-All skills reinstall in each new session from the environment's setup script, pinned to reviewed commits.
+Skills reinstall in each new session from the environment's setup script, pinned to reviewed commits. The old
+`youtube-automation` environment is archived, so its script no longer applies to new sessions.
+
+Added 2026-12-28:
+- **find-skills** (vercel-labs/skills, MIT). Its own search site, skills.sh, is blocked here, so search GitHub instead.
+- **task-observer** 3.16.4 (rebelytics/one-skill-to-rule-them-all, CC BY 4.0). Log lives in `/home/user/task-observer`,
+  which is temporary. This repo is public, so never commit the log; copy the general lesson into Lessons below.
+- **impeccable** 4.13.22 (pbakaus/impeccable, Apache-2.0). Instructions only. Left out: its hooks, and the launcher that
+  downloads a compiled program.
+- **superpowers** 7.1.0: already installed and current.
 
 | Skipped | Why |
 |---|---|
 | Ruflo (ruvnet/ruflo) | Installs by downloading and running a large npm program (`npx ruflo init`) that adds hooks, background workers and an MCP server to every session. Too much unreviewed code, and it is for coding swarms, not content. |
+| Claude-MEM (thedotmack/claude-mem) | Runs a second agent in the background on every action, updates itself, sends usage data by default, and installs about 30 packages. Its memory sits on the machine, which cloud sessions lose. We already have built-in memory. |
 | Vox Explainer (CK42BB) | Needs an Atlas Cloud API key and sends scripts to Atlas Cloud |
 | Stickman Video Director (doorlessai) | Needs three outside API keys; scripts download and run packages; 782 MB |
 | 2.5D Stickman, other 3D animation repos | No license |
@@ -83,3 +125,4 @@ One line per finished piece: date, what, the lesson.
 - Dec 27, Chronicles thumbnails: YouTube refused every thumbnail vidIQ sent (custom_thumbnail_permission_denied) and showed video frames instead, with no failure on the post itself. After each vidIQ upload, look at the thumbnail; until vidIQ is accepted, send the owner the files to add in YouTube Studio. The owner added all eight (001-006, 015, 016) by hand and confirmed the words on each.
 - 2026-12-27, Nokia, Kush and Newton facts corrected after approval: a second session's rewrite caught errors my own check missed. Before voicing, test every number against the cards on screen (£128 to £1,000 is eight times, not ten), check every "before", "largest" and "now" against a dated source, and never leave a claim in because it is commonly repeated.
 - Dec 28: a map that already has its own labels gets no on-screen caption; the caption box covered place names on the Kush maps. Look at every map at full size, not just on the contact sheet.
+- 2026-12-28, environment check: captions were broken by a library update while the old check still said fine, because it only looked for the package. Test a tool by making something with it: `python3 tools/studio_check.py`.
