@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched north along the Nile and took the throne of Egypt. For about a century, kings from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war with Assyria, and the kingdom that went on building pyramids long after it left Egypt.
+Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched north along the Nile and took the throne of Egypt. For around seventy years, kings from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war with Assyria, and the kingdom that went on building pyramids long after it left Egypt.
 
 Chapters
 0:00 Intro

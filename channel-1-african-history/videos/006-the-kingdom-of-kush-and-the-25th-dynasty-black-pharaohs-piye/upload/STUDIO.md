@@ -14,17 +14,17 @@ When Kush Ruled Egypt
 3. Description:
 
 ```
-Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched north along the Nile and took the throne of Egypt. For about a century, kings from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war with Assyria, and the kingdom that went on building pyramids long after it left Egypt.
+Around 730 BC, an army from Kush, a kingdom in what is now Sudan, marched north along the Nile and took the throne of Egypt. For around seventy years, kings from Kush ruled as pharaohs of Egypt's Twenty-fifth Dynasty, often called the Black Pharaohs. This is the story of Piye's campaign, Taharqa's temples, the war with Assyria, and the kingdom that went on building pyramids long after it left Egypt.
 
 Chapters
 0:00 Intro
 0:38 Kush, Nubia and the holy mountain
-2:04 Piye marches north
-3:41 Kings of all Egypt
-5:08 Taharqa and Assyria
-7:06 Meroë and the buried statues
-8:15 Look south along the Nile
-8:32 Coming up next
+2:07 Piye marches north
+3:43 Kings of all Egypt
+5:13 Taharqa and Assyria
+7:11 Meroë and the buried statues
+8:21 Look south along the Nile
+8:38 Coming up next
 
 Sources
 - https://en.wikipedia.org/wiki/Piye
@@ -73,8 +73,8 @@ Add in Studio → the video → Editor (YouTube's API cannot set these).
 - **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
   Video element: **The Stone City They Said Africans Couldn't Build**. Add on 2027-01-20, once both videos are public.
   On 2027-01-22: change it to **The Drum That Could Talk** (the outro promises the talking drum next).
-- **Card at 7:51** (from the captions, when the narrator says "many European scholars treated Kush as a pale copy of Egypt"): video **The Stone City They Said Africans Couldn't Build**, teaser "They denied this city too". Add on 2027-01-20, once both videos are public.
-- **Card at 7:08** (from the captions, when the narrator says "The kingdom lasted for roughly another thousand years"): video **Aksum: The African Empire That Minted Its Own Gold**, teaser "Aksum: the empire after Kush". Add on 2027-02-08, once both videos are public.
+- **Card at 7:57** (from the captions, when the narrator says "many European scholars treated Kush as a pale copy of Egypt"): video **The Stone City They Said Africans Couldn't Build**, teaser "They denied this city too". Add on 2027-01-20, once both videos are public.
+- **Card at 7:14** (from the captions, when the narrator says "The kingdom lasted for roughly another thousand years"): video **Aksum: The African Empire That Minted Its Own Gold**, teaser "Aksum: the empire after Kush". Add on 2027-02-08, once both videos are public.
 
 ## Short 1: `render/short_1.mp4`
 
