@@ -23,8 +23,14 @@ Sources
 - https://en.wikipedia.org/wiki/Yaa_Asantewaa
 - https://www.cambridge.org/core/books/the-ashanti-campaign-of-1900/51001BCD246F0DCE4037D583CFA858D0
 - https://en.wikipedia.org/wiki/Golden_Stool
+- https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9D3289217FC580A7310EE7A35E6F50FA/S0001972000094547a.pdf/life_and_afterlife_of_yaa_asantewaa.pdf
+- https://paperspast.natlib.govt.nz/newspapers/ODT19000726.2.26
+- https://www.graphic.com.gh/news/general-news/asante-gold-regalia-to-remain-in-kumasi-as-uk-museums-extend-loan-agreements.html
+- https://manhyiapalace.org/news/asante-artefacts-to-return-home-after-150-years
+- https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/763978
+- https://eaumf.org/ejm-blog/2017/10/17/october-17-1921-yaa-asantewaa-queenmother-of-ejisu-dies-in-the-seychelles
 
-Thumbnail: "Yaa Asantewaa, Queen of Ejisu" by Naula Ayisabun Aningore, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Yaa_Asantewaa%2C_Queen_of_Ejisu.jpg)
+Thumbnail: "Ejisu Roundabout" (photo by Noahalorwu, cropped and background removed), CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ejisu_Roundabout.jpg)
 
 #YaaAsantewaa #AfricanHistory #Ghana
 ```
@@ -48,7 +54,7 @@ Full story: {FULL_VIDEO}
 ### Short 2: The grandmother who led a war
 
 ```
-In 1900, a queen mother in her sixties led the Asante against the British Empire. Who else should we cover?
+In 1900, a queen mother of about sixty led the Asante against the British Empire. Who else should we cover?
 
 Full story: {FULL_VIDEO}
 
@@ -58,7 +64,7 @@ Full story: {FULL_VIDEO}
 ### Short 3: The men who stripped the Golden Stool
 
 ```
-Around 1920, road workers found the hidden stool and took some of its gold. What should the punishment have been?
+In 1921, road workers found the hidden stool and took some of its gold. What should the punishment have been?
 
 Full story: {FULL_VIDEO}
 

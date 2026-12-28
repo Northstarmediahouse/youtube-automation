@@ -24,6 +24,28 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Golden Stool tradition: Okomfo Anokye brought it down from the sky for Osei Tutu around 1700; it holds the nation's sunsum and nobody sits on it
   - https://en.wikipedia.org/wiki/Golden_Stool
 
+## Second check, Dec 28 (corrections made in the script)
+
+Read from web search results; the linked pages were not opened in full.
+
+- **FIXED** "The Asante did not try to storm the stone walls": an assault on the fort failed on 29 April 1900
+  - https://en.wikipedia.org/wiki/War_of_the_Golden_Stool
+- **FIXED** Relief column entered Kumasi on 15 July 1900
+  - https://paperspast.natlib.govt.nz/newspapers/ODT19000726.2.26
+- **FIXED** The road workers found the stool in 1921. The British then promised not to interfere, and it came out of hiding.
+  - https://en.wikipedia.org/wiki/Golden_Stool
+  - https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/763978
+- **REMOVED** "Nobody had been allowed to touch it for two centuries" (Short 3) and the line about officials' written warnings: no source found
+- **CONTESTED** How far Yaa Asantewaa directed the war herself. Adu Boahen credits her with leading it; Tom McCaskie questions how her story grew. Script says it's debated.
+  - https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9D3289217FC580A7310EE7A35E6F50FA/S0001972000094547a.pdf/life_and_afterlife_of_yaa_asantewaa.pdf
+- **CONTESTED** Arrested March 1901, sent to the Seychelles in May 1901 with 15 other leaders; other accounts say she surrendered
+  - https://eaumf.org/ejm-blog/2017/10/17/october-17-1921-yaa-asantewaa-queenmother-of-ejisu-dies-in-the-seychelles
+- **ADDED** 32 objects on loan from the British Museum (15) and the V&A (17) since 2024, extended to 2030 (announced November 2026). Recheck before recording.
+  - https://www.graphic.com.gh/news/general-news/asante-gold-regalia-to-remain-in-kumasi-as-uk-museums-extend-loan-agreements.html
+  - https://manhyiapalace.org/news/asante-artefacts-to-return-home-after-150-years
+- **NOTE** Hodgson's exact words vary between accounts
+- **NOTE** Thumbnail picture is now the Yaa Asantewaa statue in Ejisu (it was a museum model that could pass for a photo of a real person)
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/War_of_the_Golden_Stool](https://en.wikipedia.org/wiki/War_of_the_Golden_Stool)
