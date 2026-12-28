@@ -1,5 +1,5 @@
 topic: The South Sea Bubble of 1720 and Isaac Newton's losses
-status: voiced
+status: thumbnail
 created: '2026-12-11'
 title: Isaac Newton and the Bubble He Couldn't Calculate
 title_options:
@@ -143,8 +143,8 @@ voice_approved_on: '2026-12-24'
 render:
   long:
     file: final.mp4
-    seconds: 580.0
-    captions: 297
+    seconds: 577.5
+    captions: 295
   shorts:
   - file: short_1.mp4
     seconds: 43.2

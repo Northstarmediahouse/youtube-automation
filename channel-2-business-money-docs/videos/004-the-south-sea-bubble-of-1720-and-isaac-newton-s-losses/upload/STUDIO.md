@@ -22,11 +22,11 @@ Chapters
 0:00 Intro
 0:37 War debt and the South Sea Company
 1:51 The 1720 debt scheme
-3:36 Newton buys in
-5:28 The crash
-7:26 Why genius wasn't enough
-8:15 Lessons for your money
-9:02 Outro
+3:37 Newton buys in
+5:29 The crash
+7:23 Why genius wasn't enough
+8:13 Lessons for your money
+8:59 Outro
 
 Sources
 - https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble
@@ -87,8 +87,8 @@ Add in Studio → the video → Editor (YouTube's API cannot set these).
 - **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
   Video element: **Blockbuster Could Have Bought Netflix for $50 Million**. Add on 2027-01-14, once both videos are public.
   On 2027-01-30: change it to **Tulip Mania: The Bubble That Wasn't What You Heard** (Tulip Mania is the next bubble story).
-- **Card at 8:15** (from the captions, when the narrator says "Every bubble since has followed a similar pattern"): video **Tulip Mania: The Bubble That Wasn't What You Heard**, teaser "The tulip bubble myth". Add on 2027-01-30, once both videos are public.
-- **Card at 8:33** (from the captions, when the narrator says "Tech stocks in the late 1990s"): video **Blockbuster Could Have Bought Netflix for $50 Million**, teaser "Netflix in the dot-com crash". Add on 2027-01-14, once both videos are public.
+- **Card at 8:13** (from the captions, when the narrator says "Every bubble since has followed a similar pattern"): video **Tulip Mania: The Bubble That Wasn't What You Heard**, teaser "The tulip bubble myth". Add on 2027-01-30, once both videos are public.
+- **Card at 8:30** (from the captions, when the narrator says "Tech stocks in the late 1990s"): video **Blockbuster Could Have Bought Netflix for $50 Million**, teaser "Netflix in the dot-com crash". Add on 2027-01-14, once both videos are public.
 
 ## Short 1: `render/short_1.mp4`
 
