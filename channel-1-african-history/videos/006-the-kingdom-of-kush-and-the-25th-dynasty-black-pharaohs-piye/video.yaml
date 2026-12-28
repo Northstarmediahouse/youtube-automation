@@ -1,5 +1,5 @@
 topic: The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa)
-status: voiced
+status: rendered
 created: '2026-12-11'
 title: When Kush Ruled Egypt
 title_options:
@@ -146,11 +146,11 @@ voice_provider: elevenlabs
 render:
   long:
     file: final.mp4
-    seconds: 549.2
-    captions: 257
+    seconds: 555.3
+    captions: 263
   shorts:
   - file: short_1.mp4
-    seconds: 45.5
+    seconds: 46.5
     captions: 35
     title: Sudan has more pyramids than Egypt
   - file: short_2.mp4
@@ -158,7 +158,7 @@ render:
     captions: 31
     title: The king who cared about the horses
   - file: short_3.mp4
-    seconds: 48.7
+    seconds: 48.3
     captions: 31
     title: The statues buried in a pit
   music: 03-hopeful-percussive.mp3

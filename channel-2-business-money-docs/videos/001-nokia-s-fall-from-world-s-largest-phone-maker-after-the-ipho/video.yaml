@@ -1,5 +1,5 @@
 topic: Nokia's fall from world's largest phone maker after the iPhone and Android
-status: voiced
+status: thumbnail
 created: '2026-12-11'
 title: How Nokia Lost the Phone Market It Owned
 title_options:
@@ -149,8 +149,8 @@ voice_approved_on: '2026-12-24'
 render:
   long:
     file: final.mp4
-    seconds: 617.6
-    captions: 299
+    seconds: 624.4
+    captions: 303
   shorts:
   - file: short_1.mp4
     seconds: 50.6
