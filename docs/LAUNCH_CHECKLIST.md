@@ -191,7 +191,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be script approved today
+- [x] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be script approved today
 
 By hand:
 
@@ -215,6 +215,7 @@ Community posts are scheduled ahead; check they went out:
 Deadlines for the next videos:
 
 - [ ] Chronicles: **The Drum That Could Talk** (live Jan 22) must be script approved today
+- [ ] **Before recording, ask Claude to recheck the facts that change:** Dangote's net worth, share price and petrol share; Kodak's newest results; news on Sudan's museums and pyramids (Kush)
 - [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be rendered today
 
 By hand:
