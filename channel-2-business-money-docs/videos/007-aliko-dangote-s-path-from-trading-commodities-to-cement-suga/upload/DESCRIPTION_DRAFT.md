@@ -30,6 +30,16 @@ Sources
 - https://en.wikipedia.org/wiki/Wealth_of_Aliko_Dangote
 - https://en.wikipedia.org/wiki/Dangote_Group
 - https://en.wikipedia.org/wiki/Structural_Adjustment_Program_(Nigeria)
+- https://www.forbes.com/profile/aliko-dangote/
+- https://www.billionaires.africa/2026/12/01/africas-richest-man-aliko-dangote-worth-68-3-billion-bloomberg-says-but-forbes-differs/
+- https://www.businessday.co.za/world/international-companies/2026-12-01-dangote-refinery-lists-after-africas-largest-ipo/
+- https://allafrica.com/stories/202602130271.html
+- https://www.thecable.ng/nmdpra-dangote-refinery-supplied-87-of-nigerias-petrol-demand-diesel-imports-hit-zero/
+- https://www.myengineers.com.ng/2026/11/21/petrol-imports-rebound-47-in-october-as-nigerias-refining-gains-prove-uneven/
+- https://www.thisdaylive.com/2025/08/22/dangote-defends-his-firms-against-alleged-monopoly-of-nigerias-business-environment
+- https://news.yahoo.com/cement-prices-threaten-nigerias-economic-133915118.html
+- https://www.thisdaylive.com/2026/02/08/unfinished-business-in-nigerias-cement-sector
+- https://allafrica.com/stories/202510010019.html
 
 Thumbnail: "Aliko Dangote" by World Economic Forum, CC BY-SA 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Aliko_Dangote.jpg)
 
@@ -83,7 +93,7 @@ Not financial advice.
 Post from the channel once the video is live, then pin it.
 
 ```
-Dangote's net worth changes with share prices and the naira, so we used a dated figure: about $24 billion, Forbes's estimate in early 2025. Accounts of his first loan differ on who lent it and how much, so we said that too.
+Dangote's net worth changes with share prices and the naira, so we used a dated figure: about $54 billion, Forbes's estimate in late December 2026. Accounts of his first loan differ on who lent it and how much, so we said that too.
 
 What's something your country imports that you think could be made at home? (Not financial advice, just a question worth asking.)
 ```

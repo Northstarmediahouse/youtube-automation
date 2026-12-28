@@ -1,10 +1,10 @@
 topic: Aliko Dangote's path from trading commodities to cement, sugar and a refinery
-status: scripted
+status: approved
 created: '2026-12-11'
 title: How Aliko Dangote Built Africa's Biggest Fortune
 title_options:
 - How Aliko Dangote Built Africa's Biggest Fortune
-hook: He started by trading cement. Then he decided to make it instead.
+hook: Stop buying what you could make. That one idea built Africa's biggest fortune.
 publish_at: '2027-01-21T15:00:00Z'
 youtube_id: null
 sources:
@@ -18,8 +18,18 @@ sources:
 - https://en.wikipedia.org/wiki/Wealth_of_Aliko_Dangote
 - https://en.wikipedia.org/wiki/Dangote_Group
 - https://en.wikipedia.org/wiki/Structural_Adjustment_Program_(Nigeria)
+- https://www.forbes.com/profile/aliko-dangote/
+- https://www.billionaires.africa/2026/12/01/africas-richest-man-aliko-dangote-worth-68-3-billion-bloomberg-says-but-forbes-differs/
+- https://www.businessday.co.za/world/international-companies/2026-12-01-dangote-refinery-lists-after-africas-largest-ipo/
+- https://allafrica.com/stories/202602130271.html
+- https://www.thecable.ng/nmdpra-dangote-refinery-supplied-87-of-nigerias-petrol-demand-diesel-imports-hit-zero/
+- https://www.myengineers.com.ng/2026/11/21/petrol-imports-rebound-47-in-october-as-nigerias-refining-gains-prove-uneven/
+- https://www.thisdaylive.com/2025/08/22/dangote-defends-his-firms-against-alleged-monopoly-of-nigerias-business-environment
+- https://news.yahoo.com/cement-prices-threaten-nigerias-economic-133915118.html
+- https://www.thisdaylive.com/2026/02/08/unfinished-business-in-nigerias-cement-sector
+- https://allafrica.com/stories/202510010019.html
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: 'Not luck: a decades-long bet on making things Nigeria used to import'
 pillar: billionaire_origins
 idea:
@@ -35,12 +45,12 @@ planned_for: '2027-01-21'
 planned_title: How Aliko Dangote Built Africa's Biggest Fortune
 launch: false
 factcheck:
-  supported: 8
-  contested: 2
+  supported: 13
+  contested: 4
   unsupported: 0
   incorrect: 0
-words: 1492
-est_minutes: 10.3
+words: 1809
+est_minutes: 12.5
 thumbnail_texts:
 - text: MAKE IT AT HOME
   accent_word: HOME
@@ -118,8 +128,8 @@ youtube_text:
     - '#MoneyLessons'
     - '#Investing'
 pinned_comment: 'Dangote''s net worth changes with share prices and the naira, so
-  we used a dated figure: about $24 billion, Forbes''s estimate in early 2025. Accounts
-  of his first loan differ on who lent it and how much, so we said that too.
+  we used a dated figure: about $54 billion, Forbes''s estimate in late December 2026.
+  Accounts of his first loan differ on who lent it and how much, so we said that too.
 
 
   What''s something your country imports that you think could be made at home? (Not

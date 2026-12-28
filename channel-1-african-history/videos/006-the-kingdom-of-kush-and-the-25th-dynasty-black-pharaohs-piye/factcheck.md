@@ -46,7 +46,7 @@ Read from web search results; the linked pages themselves were not opened in ful
 - **OK** The Dukki Gel statues were displayed at Kerma Museum. No report of harm was found, and no report confirming they are safe, so the script no longer says they "now stand" there.
   - https://en.wikipedia.org/wiki/Kerma_Museum
 - **FIXED** "The largest army the region had ever seen" had no source; softened
-- **NOTE** Set back from "voiced" to "scripted": the words changed, and the channel's narrator is now Lewis. The old recording was in George.
+- **NOTE** Set back from "voiced" to "scripted": the words changed, so it needs recording again. The narrator stays George (confirmed by Chol, Dec 27).
 
 ## All pages the search found
 

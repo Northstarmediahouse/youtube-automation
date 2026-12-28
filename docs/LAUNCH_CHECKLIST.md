@@ -24,7 +24,7 @@ Where the details live:
   - Claude is needed for the next batch of scripts, unless you ask me to write them.
 - [ ] **Voice:** list voices with `python -m pipeline voices`, compare them with `python -m pipeline voice-samples <channel> <voice_id> ...`, then set `voice_id` in each `channel.yaml`.
   - Quiet Wealth: **done**. Free Kokoro voice `am_michael` (chosen 2026-12-20). On your computer, run `pip install kokoro-onnx` and `python -m pipeline kokoro-setup` once.
-  - Chronicles of MotherLand: **done**. Free Kokoro voice `bm_lewis` (chosen 2026-12-20), replacing ElevenLabs George.
+  - Chronicles of MotherLand: **done**. ElevenLabs George (confirmed 2026-12-27), to match the finished launch videos.
     Videos 006, 015 and 016 were voiced with George: voice them again (free), then run visuals and assemble again, so every video has the same narrator.
 - [ ] **Music:** put licensed tracks (for example, from the YouTube Audio Library) in `channel-1-african-history/music/` and `channel-2-business-money-docs/music/`. Without them, videos have no music bed.
 - [x] **YouTube uploads:** Google Cloud setup and both channel sign-ins are done (Dec 26). The unlisted test passed.
@@ -50,7 +50,16 @@ At the same time, review each video's thumbnails (`thumbnails/preview.jpg`), `up
 
 ## 3. Make the videos (Jan 1 to Jan 4)
 
-For each of the 10 videos, in order:
+**Dec 27 update: do not make or upload these again.** The 10 launch videos are already finished on the branch
+`claude/daily-stills-progress`, made by the "My ultimate Claude Code Agent" session. Its records show Chronicles 1 to 6
+on YouTube, private and scheduled. Quiet Wealth 1 to 5 are reported as scheduled. Making them again would put duplicates on the channels.
+What is left:
+
+- [ ] Chol: check in Studio that all 10 videos and their Shorts are there, private, with the right dates.
+- [ ] Remake **Kush** (Chronicles 6) from the approved script, in George, and remove the old scheduled copy before the new one is scheduled.
+- [ ] Fix the two **Newton** lines (Quiet Wealth 4): the investor deaths and "ten times higher".
+
+The steps below are for later videos (Kodak onwards):
 
 - [ ] `python -m pipeline voice <channel> <N>`, then listen to `audio/` for mispronounced names.
 - [ ] `python -m pipeline visuals <channel> <N>`, then fix what `assets/REVIEW.md` lists. Then make the clip cues in `clips/CLIPS_TODO.md` with HappyWan in vidIQ (at most about 3 per video).
@@ -59,6 +68,8 @@ For each of the 10 videos, in order:
 - [ ] **Deadline Jan 4:** all 10 rendered.
 
 ## 4. Upload and schedule (Jan 5 to Jan 8)
+
+**For the 10 launch videos, only the Studio checks below still apply** (see the note in section 3). Don't run the upload command for them.
 
 The pipeline uploads the videos. Run it on the computer that has the channel sign-ins and the rendered videos.
 
@@ -191,7 +202,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be script approved today
+- [x] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be script approved today
 
 By hand:
 
@@ -215,6 +226,7 @@ Community posts are scheduled ahead; check they went out:
 Deadlines for the next videos:
 
 - [ ] Chronicles: **The Drum That Could Talk** (live Jan 22) must be script approved today
+- [ ] **Before recording, ask Claude to recheck the facts that change:** Dangote's net worth, share price and petrol share; Kodak's newest results; news on Sudan's museums and pyramids (Kush)
 - [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be rendered today
 
 By hand:

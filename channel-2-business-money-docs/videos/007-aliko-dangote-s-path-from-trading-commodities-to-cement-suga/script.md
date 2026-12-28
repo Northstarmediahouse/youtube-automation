@@ -1,24 +1,24 @@
 # How Aliko Dangote Built Africa's Biggest Fortune
 
-<!-- Topic: Aliko Dangote's path from trading commodities to cement, sugar and a refinery | about 1492 words, about 10.3 min at 145 wpm.
+<!-- Topic: Aliko Dangote's path from trading commodities to cement, sugar and a refinery | about 1809 words, about 12.5 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-He started by trading cement. He bought it from abroad, shipped it into Nigeria, and sold it on. It was a good business. Then he decided to make it instead.
+Stop buying what you could make. That one idea built Africa's biggest fortune. Aliko Dangote started by trading cement. He bought it from abroad, shipped it into Nigeria, and sold it on. It was a good business. Then he decided to make it instead.
 
 > VISUAL: stock | stacks of cement bags in warehouse
 > VISUAL: text | Trade it → make it
 
-That one decision, repeated again and again over forty years, from cement to sugar to salt to fuel, made Aliko Dangote, by Forbes's estimate, the richest person in Africa for more than a decade. This is the story of how he did it, slowly and patiently, by building the things his country was buying from somewhere else.
+That one decision, repeated again and again over forty years, from cement to sugar to salt to fuel, made him, by Forbes's estimate, the richest person in Africa for more than a decade. And in 2026, after four decades of slow building, his fortune roughly doubled in less than a year. This is the story of how he did it, what his critics say, and what it can teach the rest of us.
 
 > VISUAL: archival | Aliko Dangote portrait
-> VISUAL: text | Richest person in Africa | Forbes estimate, 2025
+> VISUAL: text | Richest person in Africa | Forbes estimate, 2026
 
 ## SETUP
 
-Aliko Dangote was born in 1957 in Kano, an old trading city in northern Nigeria. Business ran in his family. His great-grandfather, Alhassan Dantata, was a famous trader in kola nuts and groundnuts, and by some accounts one of the wealthiest men in West Africa in his time.
+Aliko Dangote was born in 1957 in Kano, an old trading city in northern Nigeria. Business ran in his family. His great-grandfather on his mother's side, Alhassan Dantata, was a famous trader in kola nuts and groundnuts, and by some accounts one of the wealthiest men in West Africa in his time.
 
 > VISUAL: map | Kano Nigeria | Kano, northern Nigeria
 > VISUAL: archival | Kano city walls old trading
@@ -87,6 +87,11 @@ Then he took the idea across Africa. Dangote Cement built or bought plants in ma
 > VISUAL: map | Dangote Cement plants Africa countries | Plants across Africa
 > VISUAL: text | Largest cement producer in sub-Saharan Africa
 
+Not everyone tells this story the same way. For much of the last twenty years, Nigeria restricted or banned cement imports, and critics say those rules protected Dangote from competition, and kept cement expensive for ordinary people trying to build a home. Dangote rejects that. He says he doesn't run a monopoly, and that he didn't make his money through government favours. Cement makers blame the high prices on the cost of energy, transport and foreign currency. Both things can be worth knowing. He built the factories, and the rules of the game helped the people who built factories.
+
+> VISUAL: stock | half finished concrete house Nigeria
+> VISUAL: text | Critics: import bans protected him · Dangote: not a monopoly
+
 There's a quiet pattern in all of this. Dangote controlled as much of the chain as he could. The limestone. The plants. The power. Even thousands of his own trucks to deliver the bags. When you own every step, fewer things can go wrong, and more of the profit stays with you.
 
 > VISUAL: stock | fleet of trucks on highway Africa
@@ -124,26 +129,36 @@ The site was the Lekki Free Zone, east of Lagos, on swampy coastal land. Before 
 > VISUAL: map | Lekki Free Zone Lagos Nigeria | Lekki, Lagos
 > VISUAL: archival | Dangote refinery construction Lekki
 
-The project took years longer than planned, and cost far more. Estimates of the final cost are commonly put at around twenty billion dollars, though figures vary. The refinery was officially opened in 2023, and began producing fuel in 2024. It is designed to process about six hundred and fifty thousand barrels of crude oil a day, making it the largest single-train refinery in the world.
+The project took years longer than planned, and cost far more. Estimates of the final cost are commonly put at around twenty billion dollars, though figures vary. The refinery was officially opened in 2023, and began producing fuel in 2024. In February 2026, it was reported to have reached full capacity. It is designed to process about six hundred and fifty thousand barrels of crude oil a day, making it the largest single-train refinery in the world.
 
 > VISUAL: archival | Dangote refinery Lekki aerial
 > VISUAL: text | About 650,000 barrels a day | Opened 2023
 
-The refinery has faced real challenges: getting enough local crude oil, competing with imported fuel, and disagreements over prices and supply. Those questions are still playing out. But if it succeeds, it could change how Nigeria, and much of West Africa, gets its fuel.
+The refinery has faced real challenges: getting enough local crude oil, competing with imported fuel, and disagreements over prices. In 2025, a union went on strike after more than eight hundred workers were let go. The company called it a reorganisation. The union called it punishment for joining. The government stepped in, and the company agreed to move those workers to other jobs in the group.
+
+> VISUAL: stock | oil refinery workers helmets
+> VISUAL: text | 2025 | A strike, then a government-brokered deal
+
+But look at what changed. In May 2026, Nigeria's fuel regulator reported that this one refinery supplied about eighty-seven percent of the country's petrol. That share moves a lot from month to month, and by October imports were climbing again. Still, a country that once shipped in most of its fuel was now making most of it at home.
 
 > VISUAL: stock | fuel station Nigeria queue
-> VISUAL: text | Challenges: crude supply, pricing, competition
+> VISUAL: text | May 2026 | About 87% of Nigeria's petrol, from one refinery
 
 Next to the refinery, his group also built a large fertiliser plant, producing urea for farmers in Nigeria and abroad. Once again: find something the region imports, and make it at home.
+
+Then, on the first of December 2026, he did something new. He sold a small part of the refinery to the public. It raised about two billion dollars, the biggest share sale of its kind Africa had ever seen. More than three million people applied, many of them for just a handful of shares. On paper, at the price they paid, the refinery was worth about forty-eight billion dollars.
+
+> VISUAL: archival | Nigerian Exchange trading floor Lagos
+> VISUAL: text | 1 December 2026 | Africa's biggest IPO: about $2 billion
 
 > VISUAL: archival | Dangote fertiliser plant Lekki
 > VISUAL: text | Fertiliser, made at home
 
 ## PAYOFF
 
-So how big is the fortune? It depends on the day, and on how you value companies that are not all publicly traded. In early 2025, Forbes estimated Dangote's net worth at around twenty-four billion dollars, and ranked him Africa's richest person for the fourteenth year in a row. Later estimates, which put a higher value on his stake in the refinery, came out higher still.
+So how big is the fortune? It depends on the day, and on how you value companies that are not all publicly traded. In March 2026, Forbes put it at twenty-eight and a half billion dollars. By late December, after the refinery's shares began trading, Forbes had it at around fifty-four billion. Bloomberg's figure was even higher at the start of the month, at sixty-eight billion, and then it fell by about ten billion in two weeks. Same man, same factories. What moved was the price of the shares.
 
-> VISUAL: text | Early 2025 | About $24 billion, Forbes estimate
+> VISUAL: text | Late December 2026 | About $54 billion, Forbes estimate
 > VISUAL: stock | city skyline Lagos at night
 
 The fortune has also swung with Nigeria's currency. When the naira lost value against the dollar, the dollar value of his Nigerian companies fell too. Being concentrated in one country, and a few big companies, has a cost as well as a benefit.
@@ -198,7 +213,7 @@ Nigeria is one of Africa's biggest oil producers, but for years it imported most
 
 ## Why his fortune goes up and down
 
-Forbes has ranked Aliko Dangote as Africa's richest person for more than a decade. In early 2025, it estimated his fortune at around twenty-four billion dollars. But that number moves a lot. Why? Because most of his wealth isn't cash. It's his ownership of companies like Dangote Cement and his giant oil refinery. And most of those companies are in Nigeria, earning money in naira. When the naira loses value against the dollar, his fortune in dollars falls too. It's a quiet lesson in concentration. Owning a lot of one thing can make you very rich, and it can also make you very exposed. The full story is on the channel.
+Forbes has ranked Aliko Dangote as Africa's richest person for more than a decade. In March 2026, it put his fortune at about twenty-eight billion dollars. By late December, it was around fifty-four billion. How does that happen? Most of his wealth isn't cash. It's his ownership of companies like Dangote Cement and his giant oil refinery, which started trading on the stock market that December. And most of those companies are in Nigeria, earning money in naira. When the naira loses value against the dollar, his fortune in dollars falls too. It's a quiet lesson in concentration. Owning a lot of one thing can make you very rich, and it can also make you very exposed. The full story is on the channel.
 
 > VISUAL: stock | Nigerian naira banknotes
 > VISUAL: text | Most of the fortune is shares, not cash
