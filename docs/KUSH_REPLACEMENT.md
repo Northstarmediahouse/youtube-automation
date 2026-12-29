@@ -14,3 +14,8 @@ Text: videos/006 upload/youtube.yaml. After the full video is up:
 2. Point the kept Short iEQrCii1Jfw (Jan 22, 2 PM) at the new link (vidiq_update_video, 5 credits: Chol said yes, Dec 28 PT). Change only the link in the description, then check it saved.
 3. Update youtube_id in video.yaml.
 4. Send Chol: add thumbnail 6_Kush.jpg by hand, check, then delete the three old copies.
+
+## Done, Dec 29, 2026
+
+New copies on YouTube: full 0mjf_xg__Q8, Short 1 del5ezZ1KVk, Short 3 vAklFaYdp08. The kept Short iEQrCii1Jfw points at the new full video.
+Left for Chol: add thumbnail 6_Kush.jpg to the new full video, then delete the three old copies.
