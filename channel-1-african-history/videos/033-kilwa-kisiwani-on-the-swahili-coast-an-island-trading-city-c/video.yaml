@@ -41,3 +41,20 @@ factcheck:
   incorrect: 0
 words: 974
 est_minutes: 6.7
+thumbnail_texts:
+- text: THE CITY OF AFRICA'S GOLD
+  accent_word: GOLD
+- text: THEY MINTED THEIR OWN COINS
+  accent_word: COINS
+- text: THE MOST BEAUTIFUL CITY?
+  accent_word: BEAUTIFUL
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE CITY OF AFRICA'S GOLD
+  B:
+    file: thumbnails/B.jpg
+    text: THEY MINTED THEIR OWN COINS
+  C:
+    file: thumbnails/C.jpg
+    text: THE MOST BEAUTIFUL CITY?

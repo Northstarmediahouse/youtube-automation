@@ -41,3 +41,20 @@ factcheck:
   incorrect: 0
 words: 1035
 est_minutes: 7.1
+thumbnail_texts:
+- text: REBUILT BY HAND EVERY YEAR
+  accent_word: EVERY
+- text: A MOSQUE MADE OF MUD
+  accent_word: MUD
+- text: IF THEY STOP, IT MELTS
+  accent_word: MELTS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: REBUILT BY HAND EVERY YEAR
+  B:
+    file: thumbnails/B.jpg
+    text: A MOSQUE MADE OF MUD
+  C:
+    file: thumbnails/C.jpg
+    text: IF THEY STOP, IT MELTS
