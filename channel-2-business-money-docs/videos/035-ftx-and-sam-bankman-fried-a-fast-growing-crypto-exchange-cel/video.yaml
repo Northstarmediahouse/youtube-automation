@@ -1,0 +1,46 @@
+topic: 'FTX and Sam Bankman-Fried: a fast-growing crypto exchange, celebrity ads,
+  the sister trading firm Alameda Research, customer deposits secretly used, the November
+  2022 run and bankruptcy, conviction in November 2023, a 25-year sentence in March
+  2024, and the bankruptcy plan that repaid most customers'
+status: scripted
+created: '2026-12-29'
+title: 'FTX: How $8 Billion of Customer Money Disappeared'
+title_options:
+- 'FTX: How $8 Billion of Customer Money Disappeared'
+hook: In early 2022, FTX was valued at thirty-two billion dollars. By November, customers
+  couldn't get their money out.
+publish_at: '2027-03-27T15:00:00Z'
+youtube_id: null
+sources:
+- https://www.pymnts.com/?p=1430819
+- https://www.cnbc.com/2024/03/28/live-updates-ftx-founder-sam-bankman-fried-sentencing.html
+- https://law.com/delbizcourt/2022/11/17/ceo-hired-for-ftx-restructuring-sees-complete-failure-of-corporate-controls
+- https://www.axios.com/2024/03/28/sam-bankman-fried-ftx-prison-sentence
+- https://news.bloomberglaw.com/crypto/bankman-fried-is-sentenced-to-25-years-in-prison
+- https://www.financemagnates.com/cryptocurrency/ftx-bankruptcy-plan-approved-promising-119-return-to-creditors/
+- https://en.wikipedia.org/wiki/Bankruptcy_of_FTX
+ai_imagery_realistic: false
+reviewed_by: null
+angle: When an exchange quietly lends out your money, the trust is the product
+pillar: scams_and_bubbles
+idea:
+  angle: When an exchange quietly lends out your money, the trust is the product
+  accuracy_notes: Convicted on all seven counts Nov 2023; 25 years on 28 Mar 2024;
+    judge cited over $8bn taken from customers; plan approved Oct 2024 repays most
+    creditors about 119% of claims valued at Nov 2022 prices (customers missed later
+    crypto gains).
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-28T20:00:00Z'
+- '2027-04-01T15:00:00Z'
+- '2027-04-02T15:00:00Z'
+planned_for: '2027-03-27'
+planned_title: 'FTX: How $8 Billion of Customer Money Disappeared'
+launch: false
+factcheck:
+  supported: 6
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 992
+est_minutes: 6.8
