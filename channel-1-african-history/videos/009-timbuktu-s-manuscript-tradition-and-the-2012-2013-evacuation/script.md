@@ -1,17 +1,17 @@
 # The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 
-<!-- Topic: Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts from occupied Timbuktu | about 1239 words, about 8.5 min at 145 wpm.
+<!-- Topic: Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts from occupied Timbuktu | about 1474 words, about 10.2 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In 2012, armed men took Timbuktu. Within months, librarians began moving the city's manuscripts out, in secret. Old books on astronomy, medicine, law and poetry, some of them centuries old, packed into metal trunks and rice sacks, and carried past checkpoints by car and by boat.
+Never trust a rice sack in Timbuktu. In 2012, some of them were full of books. Armed men had taken the city, and librarians were moving its manuscripts out in secret. Astronomy, medicine, law and poetry, some of it centuries old, went past the checkpoints by car and by boat.
 
 > VISUAL: clip | slow cinematic shot of old leather-bound Arabic manuscripts being packed into a dented metal footlocker by careful hands, dim lamplight, dust in the air, no faces | Timbuktu, 2012
 > VISUAL: map | Timbuktu Mali Niger River | Timbuktu, Mali
 
-The people who did it were not soldiers. They were scholars, archivists and family librarians. This is the story of Timbuktu's written treasures, how they came to exist, and how a city's book-keepers risked their lives to save them.
+The people who did it were not soldiers. They were librarians, their young relatives, and an old guard who couldn't read a page of what he saved. This is how the books came to be there, and how the people of Timbuktu got them out.
 
 > VISUAL: archival | Timbuktu manuscripts
 > VISUAL: text | A city of books
@@ -94,17 +94,27 @@ So a plan began. At first, the manuscripts were quietly moved from the libraries
 
 ## ACT 3
 
+Trunks cost money. Abdel Kader Haidara had a grant of twelve thousand dollars from the Ford Foundation, meant to pay for him to study English at Oxford. He asked if he could spend it on saving the manuscripts instead. By his account, the answer came back within three days: yes. He and his nephew, Mohammed Touré, began buying metal footlockers in the markets, a few at a time, so nobody would notice.
+
+> VISUAL: stock | metal trunks market stall Africa
+> VISUAL: text | $12,000 | Meant for English lessons
+
 The method was simple and dangerous. Manuscripts were packed into metal footlockers and rice sacks. Couriers, many of them young relatives of the library families, carried them by car along desert roads, through checkpoints, or by boat down the Niger River.
 
 > VISUAL: ai | a wooden pinasse boat on the Niger River loaded with sacks and metal trunks under a tarp, early morning mist, painterly, historically grounded
 > VISUAL: text | Footlockers, rice sacks, boats
+
+At the old building of the Ahmed Baba Institute, there was a guard named Abba Alhadi. He was seventy-two, and he had spent forty years looking after manuscripts he could not read. News reports from 2013 describe how he filled empty rice and millet sacks with them, then wheeled them out at night on a trolley used for carting vegetables to market.
+
+> VISUAL: ai | an elderly man seen from behind pushing a vegetable trolley stacked with cloth grain sacks down a dark mud-brick street at night, one lantern, painterly, historically grounded
+> VISUAL: text | Abba Alhadi, guard | 40 years caring for books he couldn't read
 
 If they were stopped, the couriers said they were carrying family belongings. By several accounts, there were close calls: boxes searched, couriers questioned, boats held up. Money for the operation came from foreign donors, raised quietly so the militants would not notice.
 
 > VISUAL: stock | desert road checkpoint Africa
 > VISUAL: text | "Just family belongings"
 
-How many manuscripts were moved? The organisers say hundreds of thousands, with figures of around 350,000 often quoted. Other researchers have questioned those numbers, and estimates vary widely. What is not in doubt is that a very large share of Timbuktu's manuscripts reached safety.
+How many manuscripts were moved? The organisers say hundreds of thousands, with figures of around 350,000 often quoted. Other researchers have questioned that. The journalist Charlie English, who wrote a book about the rescue, concluded the real number may have been smaller. What isn't in doubt is that it happened, and that most of the institute's own collection survived.
 
 > VISUAL: text | About 350,000 | The organisers' count; others question it
 > VISUAL: archival | Timbuktu manuscripts Bamako storage
@@ -114,7 +124,7 @@ In January 2013, French and Malian forces moved north to retake the region. As t
 > VISUAL: archival | Ahmed Baba Institute fire 2013 burned manuscripts
 > VISUAL: text | January 2013 | Fire at the institute
 
-It wasn't true. Most of the collection had already been taken away. According to later counts, about four thousand manuscripts were burned or stolen. A painful loss, but far smaller than many had feared.
+It wasn't true. Most of the collection had already been taken away. UNESCO later reported that about four thousand of the institute's manuscripts were burned or stolen, roughly one in ten. A painful loss, but far smaller than many had feared.
 
 > VISUAL: archival | burned manuscripts Timbuktu 2013
 > VISUAL: text | About 4,000 lost | Most were already safe
@@ -131,7 +141,12 @@ In 2016, the International Criminal Court convicted a member of Ansar Dine for h
 > VISUAL: archival | International Criminal Court The Hague
 > VISUAL: text | 2016 | Destroying heritage, judged as a war crime
 
-Most of the evacuated manuscripts stayed in Bamako, kept in climate-controlled rooms, while the north of Mali remained unsafe. Teams have been cleaning, cataloguing and digitising them, and many images are now available online for anyone to read.
+For more than twelve years, the evacuated manuscripts stayed in Bamako. Teams cleaned, catalogued and digitised them, and many images are now online for anyone to read. Then, in August 2025, the first of them went home. More than twenty-seven thousand documents, by one report, went back to the Ahmed Baba Institute in Timbuktu. Officials said they had to be protected from Bamako's damp air.
+
+> VISUAL: map | Bamako to Timbuktu return | August 2025
+> VISUAL: text | August 2025 | The first manuscripts go home
+
+The danger hasn't gone. Armed groups are still active in the region around Timbuktu, and some researchers are still reluctant to travel there. The books are home, and their keepers are watching over them again.
 
 > VISUAL: archival | Timbuktu manuscripts digitization
 > VISUAL: text | Digitised for the world
@@ -143,7 +158,7 @@ For a long time, outsiders described Africa as a place without written history. 
 
 ## TAKEAWAY
 
-Heritage is not only kept by governments and museums. In Timbuktu, it was kept by families, for centuries, and then saved by ordinary people who were willing to take risks for books. Knowledge survives when someone decides it is worth carrying.
+Heritage is not only kept by governments and museums. In Timbuktu, it was kept by families, for centuries, and then saved by ordinary people who were willing to take risks for books. Abba Alhadi couldn't read them. He knew what they were worth, and he carried them anyway.
 
 > VISUAL: ai | close-up of an old manuscript page with Arabic script and a hand-drawn astronomical diagram, soft warm light, painterly
 > VISUAL: text | Knowledge survives when someone carries it
@@ -159,7 +174,7 @@ Next time, we travel to the highlands of Ethiopia, to churches that weren't buil
 
 ## Books hidden in rice sacks
 
-In 2012, armed militants took over Timbuktu, in Mali. They smashed ancient tombs of local saints and threatened the city's heritage, including its old books. So librarians made a plan. They packed old manuscripts, some centuries old, into metal trunks and rice sacks. Then young couriers carried them out, by car through checkpoints and by boat down the Niger River, to the capital, Bamako. If anyone asked, they said they were carrying family belongings. The organisers say hundreds of thousands of manuscripts were saved, though other researchers question that number. When the militants finally burned part of a library in 2013, most of the books were already gone. The full story is on the channel.
+Never trust a rice sack in Timbuktu. In 2012, some of them were full of books. Armed militants had taken the city, in Mali, and they were smashing the tombs of local saints. At the manuscript library, there was a seventy-two-year-old guard named Abba Alhadi. He couldn't read the books. He'd looked after them for forty years. News reports describe how he filled rice sacks with old manuscripts and wheeled them out at night on a vegetable trolley. Others went by car, or by boat down the Niger River, to the capital, Bamako. When the militants set fires at the library in 2013, most of its books were already gone. The full story is on the channel.
 
 > VISUAL: ai | a wooden boat on the Niger River loaded with sacks and metal trunks, early morning mist, painterly
 > VISUAL: text | Smuggled to safety
