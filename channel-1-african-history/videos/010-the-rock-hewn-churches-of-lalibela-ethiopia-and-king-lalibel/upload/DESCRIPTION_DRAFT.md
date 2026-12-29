@@ -25,6 +25,13 @@ Sources
 - https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela
 - https://en.wikipedia.org/wiki/Ezana_of_Axum
 - https://en.wikipedia.org/wiki/Tigray_War
+- https://www.csmonitor.com/1998/0514/051498.intl.intl.5.html
+- https://www.cambridge.org/core/journals/antiquity/article/rockcut-stratigraphy-sequencing-the-lalibela-churches/B53C45E7808B62840E6C5BF3F6380B88
+- https://news.cnrs.fr/node/1425
+- https://whc.unesco.org/document/169702
+- https://haqcheck.org/explainer-potential-impact-of-explosive-weapons-on-the-lalibela-rock-hewn-churches/
+- https://www.timeslive.co.za/news/africa/2026-09-25-flights-suspended-to-ethiopian-holy-town-of-lalibela-as-fighting-expands/
+- https://acleddata.com/ethiopia-alerts-archive
 
 Thumbnail: "Bete Giyorgis 01" by Bernard Gagnon, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg)
 

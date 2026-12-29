@@ -1,17 +1,17 @@
 # The Churches Carved Down Into Solid Rock
 
-<!-- Topic: The rock-hewn churches of Lalibela, Ethiopia, and King Lalibela's 'New Jerusalem' | about 1243 words, about 8.6 min at 145 wpm.
+<!-- Topic: The rock-hewn churches of Lalibela, Ethiopia, and King Lalibela's 'New Jerusalem' | about 1434 words, about 9.9 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-These churches weren't built. They were carved, downward, out of the ground. No bricks, no blocks, no mortar. Each one was cut from a single mass of rock, with its walls, windows, columns and roof all part of the same stone.
+Stop looking for the bricks. These churches don't have any. They were carved downward, out of the ground, starting at the roof. In each one, the walls, windows and columns are all part of the same rock.
 
 > VISUAL: clip | slow cinematic aerial shot descending toward a cross-shaped church carved down into red rock, deep trench around it, highland landscape, morning light, no people | Carved, not built
 > VISUAL: archival | Bete Giyorgis Lalibela aerial
 
-Walk across the hillside, and you might not see them at all, until you reach the edge of a deep trench and look down. They are around eight hundred years old, and they are not ruins. Priests still pray in them every day. This is the story of Lalibela, in the highlands of Ethiopia.
+Walk across the hillside, and you might not see them at all, until you reach the edge of a deep trench and look down. They are usually said to be around eight hundred years old, and they are not ruins. They are still places of prayer. Five hundred years ago, a visiting priest wrote down what he saw here, then swore to God he wasn't making it up. This is the story of Lalibela, in the highlands of Ethiopia.
 
 > VISUAL: archival | Lalibela priests church
 > VISUAL: map | Lalibela Ethiopia Amhara highlands | Lalibela, Ethiopia
@@ -94,10 +94,10 @@ How long did all this take? Tradition says Lalibela finished the churches in his
 
 ## ACT 3
 
-Archaeologists tell a more complicated story. Studying the tool marks and the way the buildings join together, some argue that the complex grew in several phases over a long time. Parts of it may be older than Lalibela, perhaps first cut for other purposes and later turned into churches. Others think more of it dates to his reign. The debate continues.
+Archaeologists tell a more complicated story. When you carve rock, each new cut destroys the one before it, so the site is very hard to date. Many scholars now think it was made in four or five phases, somewhere between the seventh and thirteenth centuries. If so, parts of it are older than Lalibela himself, perhaps first cut for other purposes and later turned into churches. The debate continues.
 
 > VISUAL: archival | Lalibela church carving detail
-> VISUAL: text | Built in phases? | Archaeologists debate
+> VISUAL: text | 7th to 13th century? | Archaeologists debate
 
 What almost everyone agrees on is that the work reached its high point around the time of Lalibela, in the late twelfth and early thirteenth centuries, and that his name has been tied to the site ever since. The town of Roha itself was renamed Lalibela in his honour.
 
@@ -114,6 +114,11 @@ A legend says that when Lalibela had finished his other churches, Saint George h
 > VISUAL: ai | Saint George on a white horse at the edge of a rock trench at dawn, a king bowing, highland mist, painterly, legend-like
 > VISUAL: text | Legend: Saint George asked for a church
 
+In the 1520s, a Portuguese priest named Francisco Álvares came to Ethiopia with an ambassador, and he went to see the churches twice. He described them one by one. Then he stopped. He was weary of writing about these buildings, he said, because he thought he wouldn't be believed. So he swore by God that everything he had written was the truth.
+
+> VISUAL: ai | a sixteenth century Portuguese priest seen from behind, writing in a notebook at the edge of a deep rock-cut trench, carved church below, highland light, painterly, historically grounded
+> VISUAL: text | Francisco Álvares, 1520s | "I shall not be believed"
+
 ## PAYOFF
 
 Lalibela is not a museum. It is a living holy place. Priests and deacons lead services in Ge'ez, the old church language. Many priests keep ancient crosses, books and paintings in the churches, and show them to visitors.
@@ -121,19 +126,24 @@ Lalibela is not a museum. It is a living holy place. Priests and deacons lead se
 > VISUAL: archival | Lalibela priest holding processional cross
 > VISUAL: text | A living holy place
 
-Twice a year, the site fills with pilgrims. At Genna, Ethiopian Christmas on the seventh of January, and at Timket, the feast of Epiphany about two weeks later, tens of thousands of people in white shawls crowd the rim of the trenches, singing through the night.
+Twice a year, the site fills with pilgrims. At Genna, Ethiopian Christmas on the seventh of January, and at Timket, the feast of Epiphany about two weeks later, huge crowds in white shawls gather around the rim of the trenches, singing through the night. Reports speak of tens of thousands of people, and in some years, hundreds of thousands.
 
 > VISUAL: archival | Lalibela Genna pilgrims white
-> VISUAL: text | Genna · Timket | Tens of thousands of pilgrims
+> VISUAL: text | Genna · Timket | Pilgrims in white
 
-In 1978, Lalibela was among the very first places added to UNESCO's World Heritage list. Caring for it is hard. Rain and the seasons wear away the soft stone. In the 2000s, large protective roofs were put up over several churches, and people still debate how best to protect them in the long run. In 2021, during Ethiopia's civil war, fighting reached the town, raising fears for the churches. By later reports, they came through undamaged.
+In 1978, Lalibela was among the very first places added to UNESCO's World Heritage list. Caring for it is hard. Rain and the seasons wear away the soft stone. In 2008, four large protective roofs were put up over some of the churches. They were meant to be temporary. Years later, UNESCO's own experts were worried about the roofs themselves, shaking in the wind above the old stone.
 
 > VISUAL: archival | Lalibela protective roof shelter
 > VISUAL: text | 1978 | UNESCO World Heritage
 
+And there is a danger no roof can stop. War reached Lalibela in 2021, and again in 2023. In late 2026, there was fighting around the town once more, and flights were suspended. After the earlier fighting, a committee that checked the churches was reported as saying they had not been hit. But people who live and pray there have had to fear for their own lives as well as for the stone.
+
+> VISUAL: map | Lalibela Amhara North Wollo Ethiopia | 2021 · 2023 · 2026
+> VISUAL: text | Fighting around a holy town
+
 ## TAKEAWAY
 
-Most monuments are built up, stone on stone. Lalibela was made by taking away, patiently, until only what mattered was left. It was made by a faith that was already eight centuries old, and it is still a place of prayer eight centuries later.
+Most monuments are built up, stone on stone. Lalibela was made by taking away, patiently, until a church was left standing. It was made by a faith that was already eight centuries old. Eight centuries later, people still come here to pray. Francisco Álvares was afraid nobody would believe him. You can go and look at the pictures. He was telling the truth.
 
 > VISUAL: archival | Lalibela church at sunset
 > VISUAL: text | Made by taking away
@@ -149,7 +159,7 @@ Next time, we go to the Kingdom of Benin, in what is now Nigeria, where artists 
 
 ## Carved down, not built up
 
-In the highlands of Ethiopia, there are churches you could walk right past without seeing. They aren't built from bricks or blocks. Each one was carved out of the ground, from a single mass of volcanic rock. First, workers dug deep trenches around a huge block of stone. Then they shaped it from the top down: the roof, the walls, the windows, and finally the inside, with its columns and arches. There was no room for mistakes. You can't put rock back once it's cut away. There are eleven of these churches at Lalibela, around eight hundred years old, and priests still pray in them every day. The full story is on the channel.
+Stop looking for the bricks. These churches don't have any. In the highlands of Ethiopia, each one was carved out of the ground, from a single mass of volcanic rock. First, workers dug deep trenches around a huge block of stone. Then they shaped it from the top down: the roof, the walls, the windows, and finally the inside, with its columns and arches. There was no room for mistakes. You can't put rock back once it's cut away. There are eleven of these churches at Lalibela, around eight hundred years old, and people still pray in them today. The full story is on the channel.
 
 > VISUAL: archival | Bete Giyorgis Lalibela aerial
 > VISUAL: text | Carved, not built

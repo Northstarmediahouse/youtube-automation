@@ -1,10 +1,10 @@
 topic: The rock-hewn churches of Lalibela, Ethiopia, and King Lalibela's 'New Jerusalem'
-status: scripted
+status: approved
 created: '2026-12-11'
 title: The Churches Carved Down Into Solid Rock
 title_options:
 - The Churches Carved Down Into Solid Rock
-hook: These churches weren't built. They were carved, downward, out of the ground.
+hook: Stop looking for the bricks. These churches don't have any.
 publish_at: '2027-01-29T17:00:00Z'
 youtube_id: null
 sources:
@@ -15,8 +15,15 @@ sources:
 - https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela
 - https://en.wikipedia.org/wiki/Ezana_of_Axum
 - https://en.wikipedia.org/wiki/Tigray_War
+- https://www.csmonitor.com/1998/0514/051498.intl.intl.5.html
+- https://www.cambridge.org/core/journals/antiquity/article/rockcut-stratigraphy-sequencing-the-lalibela-churches/B53C45E7808B62840E6C5BF3F6380B88
+- https://news.cnrs.fr/node/1425
+- https://whc.unesco.org/document/169702
+- https://haqcheck.org/explainer-potential-impact-of-explosive-weapons-on-the-lalibela-rock-hewn-churches/
+- https://www.timeslive.co.za/news/africa/2026-09-25-flights-suspended-to-ethiopian-holy-town-of-lalibela-as-fighting-expands/
+- https://acleddata.com/ethiopia-alerts-archive
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: Eleven churches cut downward out of a single rock, still in use 800 years later
 pillar: traditions
 idea:
@@ -33,17 +40,17 @@ planned_for: '2027-01-29'
 planned_title: The Churches Carved Down Into Solid Rock
 launch: false
 factcheck:
-  supported: 7
-  contested: 1
+  supported: 10
+  contested: 2
   unsupported: 0
   incorrect: 0
-words: 1243
-est_minutes: 8.6
+words: 1434
+est_minutes: 9.9
 thumbnail_texts:
 - text: CARVED, NOT BUILT
   accent_word: CARVED
-- text: DUG DOWN INTO ROCK
-  accent_word: DOWN
+- text: NOT ONE BRICK
+  accent_word: BRICK
 - text: ONE SOLID ROCK
   accent_word: SOLID
 thumbnail_credit: '"Bete Giyorgis 01" by Bernard Gagnon, CC BY-SA 3.0, via Wikimedia
@@ -54,7 +61,7 @@ thumbnails:
     text: CARVED, NOT BUILT
   B:
     file: thumbnails/B.jpg
-    text: DUG DOWN INTO ROCK
+    text: NOT ONE BRICK
   C:
     file: thumbnails/C.jpg
     text: ONE SOLID ROCK
