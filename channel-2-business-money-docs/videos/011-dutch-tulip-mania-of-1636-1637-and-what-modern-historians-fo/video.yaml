@@ -4,8 +4,8 @@ created: '2026-12-11'
 title: 'Tulip Mania: The Bubble That Wasn''t What You Heard'
 title_options:
 - 'Tulip Mania: The Bubble That Wasn''t What You Heard'
-hook: A single tulip bulb for the price of a house. That's the story. The records
-  say something else.
+hook: Stop blaming tulips for ruining Holland. A historian looked for one tulip bankruptcy
+  and found zero.
 publish_at: '2027-01-30T15:00:00Z'
 youtube_id: null
 sources:
@@ -16,6 +16,11 @@ sources:
 - https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis
 - https://reviews.history.ac.uk/review/666
 - https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html
+- https://www.history.com/articles/tulip-mania-financial-crash-holland
+- https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/
+- https://fee.org/articles/tulip-mania-not-a-myth/
+- https://wiki.mises.org/wiki/Tulipmania.html
+- https://www.fluwel.com/blogs/news/zomerschoon
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The most famous bubble in history may be mostly myth, and that's the lesson
@@ -33,19 +38,19 @@ planned_for: '2027-01-30'
 planned_title: 'Tulip Mania: The Bubble That Wasn''t What You Heard'
 launch: false
 factcheck:
-  supported: 8
-  contested: 1
+  supported: 10
+  contested: 4
   unsupported: 0
   incorrect: 0
-words: 1456
-est_minutes: 10.0
+words: 1548
+est_minutes: 10.7
 thumbnail_texts:
 - text: A HOUSE FOR A BULB?
   accent_word: BULB?
 - text: THE TULIP MYTH
   accent_word: MYTH
-- text: NOBODY WENT BROKE
-  accent_word: BROKE
+- text: WHO WENT BROKE?
+  accent_word: BROKE?
 thumbnail_credit: '"Twee tulpen met nachtvlinder Present van Jacob Jansse Marcus Aurelius
   (titel op object), RP-T-1950-266-24-2" by Rijksmuseum, CC0, via Wikimedia Commons
   (https://commons.wikimedia.org/wiki/File:Twee_tulpen_met_nachtvlinder_Present_van_Jacob_Jansse_Marcus_Aurelius_(titel_op_object),_RP-T-1950-266-24-2.jpg)'
@@ -58,7 +63,7 @@ thumbnails:
     text: THE TULIP MYTH
   C:
     file: thumbnails/C.jpg
-    text: NOBODY WENT BROKE
+    text: WHO WENT BROKE?
 youtube_text:
   summary: A single tulip bulb for the price of a house, and a whole country ruined.
     That's the famous story of Dutch tulip mania in 1636 and 1637. The records say

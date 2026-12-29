@@ -1,17 +1,17 @@
 # Tulip Mania: The Bubble That Wasn't What You Heard
 
-<!-- Topic: Dutch tulip mania of 1636-1637 and what modern historians found about it | about 1456 words, about 10.0 min at 145 wpm.
+<!-- Topic: Dutch tulip mania of 1636-1637 and what modern historians found about it | about 1548 words, about 10.7 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-A single tulip bulb, sold for the price of a house. People across a whole country, mad with greed, selling everything they owned to buy flowers. Then a sudden crash, and ruin everywhere. That's the famous story of tulip mania, in the Netherlands in the 1630s.
+Stop blaming tulips for ruining Holland. A historian looked for one tulip bankruptcy and found zero. You may know the famous version. A single bulb, sold for the price of a house. A whole country mad with greed. Then, in 1637, a sudden crash, and ruin everywhere.
 
 > VISUAL: clip | slow cinematic close-up of a single red and white flamed tulip in a dark Dutch Golden Age interior, candlelight, a few gold coins on a wooden table beside it, painterly, no people, no text | 1637
 > VISUAL: text | Tulip mania | 1636–1637
 
-It's told again every time a market seems to go crazy. It's in finance books, newspaper articles and classrooms. But when historians went back to the actual records, they found something quite different. This is the story of tulip mania, and of what the archives really say.
+It's told again every time a market seems to go crazy, and people are telling it now about artificial intelligence. But the actual records say something quite different. This is the story of tulip mania, and of what the archives really say.
 
 > VISUAL: archival | Dutch tulip mania 1637 pamphlet
 > VISUAL: text | What do the records say?
@@ -67,15 +67,15 @@ In a sense, these were early futures contracts. Often no money and no bulbs chan
 
 ## ACT 2
 
-Through late 1636 and into early 1637, prices rose fast. Some contracts were sold again and again, each time at a higher price. Then, in early February 1637, in the town of Haarlem, buyers simply stopped showing up. Within days, the trade froze and prices collapsed.
+Through late 1636 and into early 1637, prices rose fast. Some contracts were sold again and again, each time at a higher price. Then, around the third of February 1637, at a tavern sale in the town of Haarlem, the story goes that the auctioneer lowered his price, and lowered it again, and nobody would buy. Within days, the trade froze and prices collapsed.
 
 > VISUAL: text | February 1637 | The buyers stop coming
 > VISUAL: stock | empty old wooden tavern table candle
 
-Just two days later, on the fifth of February, came the most famous sale of all. In the town of Alkmaar, the orphans' chamber auctioned the bulb collection of a tavern keeper who had died, to provide for his children. On paper, the sale brought in around ninety thousand guilders. It's often quoted as proof of the madness. But it was held right at the peak, and historians doubt that all of those sums were ever actually paid.
+Just two days later, on the fifth of February, came the most famous sale of all. A tavern keeper named Wouter Winckel had died, leaving seven children and a remarkable collection of tulips. In the town of Alkmaar, the officials who looked after orphans auctioned his bulbs to provide for them. The sale came to around ninety thousand guilders. On paper, the seven children were rich. Then the market collapsed within days, and historians doubt that all of that money was ever paid.
 
 > VISUAL: archival | Alkmaar 17th century town painting
-> VISUAL: text | Alkmaar, 5 February 1637 | About 90,000 guilders on paper
+> VISUAL: text | Seven orphans | About 90,000 guilders, on paper
 
 That much is true. But the version most people know comes mostly from one book: Extraordinary Popular Delusions and the Madness of Crowds, written by the Scottish journalist Charles Mackay in 1841. Mackay told of a whole nation gripped by tulips, of nobles and chimney sweeps alike, and of a country ruined by the crash.
 
@@ -124,10 +124,10 @@ Second, she couldn't find anyone who went bankrupt because of tulips. Not one ca
 > VISUAL: text | No bankruptcies found
 > VISUAL: archival | Amsterdam 1640s painting prosperous
 
-Not every historian agrees on every detail, and some argue that the losses for individual traders could still be painful. But the picture of a whole country brought to its knees by flowers does not survive a look at the records.
+Not everyone agrees. The economics writer Doug French points out that bankruptcies in Amsterdam doubled between 1635 and 1637, and he thinks the crash did more harm than Goldgar allows. That doesn't prove tulips caused them, and a review of her book notes that very few bankruptcies can be tied to tulips alone. Some traders surely lost money. But the picture of a whole country brought to its knees by flowers does not survive a look at the records.
 
+> VISUAL: text | The other side: Amsterdam bankruptcies doubled, 1635–1637
 > VISUAL: text | Painful for some. Not a national ruin.
-> VISUAL: stock | old ledger handwritten pages
 
 Third, the famous prices were real, but rare. The highest-priced bulbs did sell for around five thousand guilders, roughly the price of a nice house in Amsterdam. But those were the rarest flowers, bought by very wealthy collectors. Most bulbs sold for far less.
 
@@ -141,9 +141,9 @@ The economist Peter Garber made a related point in 1989. Rare new flower varieti
 
 ## PAYOFF
 
-So what did the crash actually damage? According to Goldgar, mostly trust. When buyers refused to pay, sellers were left with broken promises. Disputes dragged on, and many were settled privately for a fraction of the original price. In a society built on credit and reputation, that hurt. Who could you trust, if a signed promise meant nothing?
+So what did the crash actually damage? According to Goldgar, mostly trust. When buyers refused to pay, sellers were left with broken promises. The disputes dragged on for more than a year. In 1638, the city of Haarlem let buyers walk away by paying just three and a half percent of the price. Imagine being owed a hundred guilders, and being handed three and a half. In a society built on credit and reputation, that hurt. Who could you trust, if a signed promise meant nothing?
 
-> VISUAL: text | The real damage: trust
+> VISUAL: text | Haarlem, 1638 | Pay 3.5% and walk away
 > VISUAL: stock | two hands shaking close-up
 
 There really was a sharp rise and a sudden fall in tulip prices in 1637. In that sense, there was a bubble. But it was a short, local event among a fairly small group of traders. It wasn't the nationwide madness of the legend.
@@ -163,7 +163,7 @@ There are two quiet lessons in tulip mania. The first is the one everyone tells:
 > VISUAL: text | Prices can run ahead of value
 > VISUAL: stock | person reviewing budget calmly at kitchen table
 
-You'll still hear tulip mania mentioned whenever something rises fast, from internet shares in the late 1990s to new digital assets today. Sometimes the comparison is fair. Sometimes it's used to dismiss something new without looking at the details.
+You'll still hear tulip mania mentioned whenever something rises fast, from internet shares in the late 1990s to Bitcoin, and now artificial intelligence. Sometimes the comparison is fair. Sometimes it's used to dismiss something new without looking at the details.
 
 > VISUAL: text | "It's just like tulips"
 > VISUAL: stock | stock chart on screen dark room
@@ -175,7 +175,7 @@ The second lesson is quieter. A good story isn't the same as good evidence. The 
 
 ## OUTRO
 
-The tulips were real, and so were a few astonishing prices. The ruined nation was mostly a story, told and retold for two hundred years. Build quietly. This is Quiet Wealth.
+The tulips were real, and so were seven children waiting for money that may never have come. The ruined nation was mostly a story, told and retold for two hundred years. Build quietly. This is Quiet Wealth.
 
 > VISUAL: stock | tulip field Netherlands spring
 > VISUAL: text | Quiet Wealth
@@ -184,7 +184,7 @@ The tulips were real, and so were a few astonishing prices. The ruined nation wa
 
 ## The tulip mania myth
 
-You've probably heard that in 1637 the Dutch went mad for tulips, paid the price of a house for a single bulb, and ruined their country when the market crashed. The historian Anne Goldgar went back to the Dutch archives to check. She could identify only around three hundred and fifty traders, mostly well-off merchants and craftspeople. She found no one who went bankrupt because of tulips. The very highest prices were real, but they were rare exceptions. The ruined nation was mostly a legend, built from moral pamphlets written after the crash and repeated for two hundred years. There was a bubble. It was just much smaller than you heard. The full story is on the channel.
+You've probably heard that in 1637 the Dutch went mad for tulips, paid the price of a house for a single bulb, and ruined their country when the market crashed. The historian Anne Goldgar went back to the Dutch archives to check. She could identify only around three hundred and fifty traders, mostly well-off merchants and craftspeople. She found no one who went bankrupt because of tulips. Some economists still think she plays down the losses. The very highest prices were real, but they were rare exceptions. The ruined nation was mostly a legend, built from moral pamphlets written after the crash and repeated for two hundred years. There was a bubble. It was just much smaller than you heard. The full story is on the channel.
 
 > VISUAL: text | No bankruptcies found
 > VISUAL: stock | tulip field Netherlands spring

@@ -27,6 +27,11 @@ Sources
 - https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis
 - https://reviews.history.ac.uk/review/666
 - https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html
+- https://www.history.com/articles/tulip-mania-financial-crash-holland
+- https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/
+- https://fee.org/articles/tulip-mania-not-a-myth/
+- https://wiki.mises.org/wiki/Tulipmania.html
+- https://www.fluwel.com/blogs/news/zomerschoon
 
 Thumbnail: "Twee tulpen met nachtvlinder Present van Jacob Jansse Marcus Aurelius (titel op object), RP-T-1950-266-24-2" by Rijksmuseum, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Twee_tulpen_met_nachtvlinder_Present_van_Jacob_Jansse_Marcus_Aurelius_(titel_op_object),_RP-T-1950-266-24-2.jpg)
 
