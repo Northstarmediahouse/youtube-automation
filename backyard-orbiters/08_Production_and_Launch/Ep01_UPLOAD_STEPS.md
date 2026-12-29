@@ -2,7 +2,16 @@
 
 Channel: **Star Explorers** (@StarExplorersNSMH). Check the channel name in the top-right corner of YouTube Studio first.
 **Approved by Chol on 2026-12-23:** Episode 1 and its three Shorts, on the dates below, with the titles and descriptions in `YouTube_Metadata/`. Episode 2 is not approved yet.
-**Status 2026-12-24:** Chol uploaded and scheduled Episode 1 and all three Shorts. Links still to be logged; set Related video on each Short once Episode 1 is public.
+**Status 2026-12-29:** uploaded through Upload-Post and scheduled on YouTube. (The Dec 24 "scheduled" note was wrong: the channel had none of these videos.) The dates in the steps below are the old plan; these are the real ones:
+
+| Video | Goes public (Pacific) | Link |
+|---|---|---|
+| The Great Backyard Orbit | Tue, Dec 29, 8:00 AM | https://www.youtube.com/watch?v=8xfLEhN0Q44 |
+| What Is an Orbit? | Tue, Dec 29, 9:00 AM | https://www.youtube.com/shorts/MsP6l8RAHig |
+| Space Pups Fetch | Thu, Dec 31, 9:00 AM | https://www.youtube.com/shorts/_s_PJOEXSZc |
+| Orbit Quiz | Sat, Jan 2, 9:00 AM | https://www.youtube.com/shorts/40wcUyk41qU |
+
+Still to do by hand: set Related video on each Short once Episode 1 is public.
 
 ## Files (in the Adiang studio session, `Ep01_*/final/` and `shorts/`)
 
