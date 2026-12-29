@@ -100,7 +100,14 @@ credits to remake, a drifted keyframe only 20.
 - [ ] **Your approval:** watch the final cut and say yes.
 
 ### Step 5: Before publishing (your steps)
-- [ ] Rights review.
+- [ ] Rights review (nine items in `Ep03_Rights_Review_Checklist.md`, on Drive).
+      Confirmed by the user 2026-12-29: 3 artwork, scripts and logo art owned or permitted;
+      4 no real person's likeness used without permission; 6 "S.S. Star Explorer" stays;
+      7 use "Backyard Orbiters" now, trademark search before merchandise or ads;
+      8 answer "Yes" to YouTube's AI question. Item 5 (sneakers) was approved 2026-12-28.
+      Still open: 1 vidIQ music and sound terms; 2 dated copy of Runway's usage rights;
+      9 YouTube's copyright check, after the private upload.
+      Episode approved for 2027-01-05, Shorts for 2027-01-12, -14 and -16, all 9 AM Pacific.
 - [ ] AI disclosure on YouTube.
 - [ ] Mark the video **Made for Kids**.
 - [ ] Title, description, tags and schedule. Use `08_Production_and_Launch/YouTube_Metadata/`
