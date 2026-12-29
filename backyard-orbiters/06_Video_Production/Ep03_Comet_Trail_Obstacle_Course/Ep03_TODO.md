@@ -105,7 +105,12 @@ credits to remake, a drifted keyframe only 20.
       4 no real person's likeness used without permission; 6 "S.S. Star Explorer" stays;
       7 use "Backyard Orbiters" now, trademark search before merchandise or ads;
       8 answer "Yes" to YouTube's AI question. Item 5 (sneakers) was approved 2026-12-28.
-      Still open: 1 vidIQ music and sound terms; 2 dated copy of Runway's usage rights;
+      1 vidIQ terms (effective 2026-10-19, pasted by the user 2026-12-29), section 14: content you
+      generate may be used "for personal or commercial purposes, including in monetized and
+      promotional content", no credit or active plan needed. Covers the 3 tracks and 29 generated
+      sounds. No warranty against third-party claims. The library slide whistle (about 1:04) is
+      not clearly covered: section 4 limits vidIQ's own audio to non-commercial use.
+      Still open: 1 the slide whistle, replace it or get vidIQ's written OK; 2 dated copy of Runway's usage rights;
       9 YouTube's copyright check, after the private upload.
       Episode approved for 2027-01-05, Shorts for 2027-01-12, -14 and -16, all 9 AM Pacific.
 - [ ] AI disclosure on YouTube.
