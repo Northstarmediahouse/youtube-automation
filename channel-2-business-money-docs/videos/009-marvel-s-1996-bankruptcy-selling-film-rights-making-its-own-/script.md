@@ -1,17 +1,18 @@
 # From Bankruptcy to $4 Billion: The Marvel Comeback
 
-<!-- Topic: Marvel's 1996 bankruptcy, selling film rights, making its own films, and the 2009 Disney deal | about 1487 words, about 10.3 min at 145 wpm.
+<!-- Topic: Marvel's 1996 bankruptcy, selling film rights, making its own films, and the 2009 Disney deal | about 1569 words, about 10.8 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In 1996, Marvel was bankrupt. The company behind Spider-Man, the X-Men and the Hulk could not pay its debts. It had already sold off the movie rights to some of its best-known heroes, for small sums, to whoever would pay.
+You know Marvel's heroes. In 2005, ten of them were collateral for a five hundred and twenty-five million dollar loan. If the movies failed, a bank could take them. And nine years before that, in 1996, the company behind Spider-Man, the X-Men and the Hulk was bankrupt.
 
 > VISUAL: clip | slow cinematic push-in on a dusty stack of old comic books on a wooden table in a dim empty office, single desk lamp, a closed cardboard box beside it, no people, no readable text | 1996
+> VISUAL: text | The heroes were collateral
 > VISUAL: text | December 1996 | Marvel files for bankruptcy
 
-Thirteen years later, Disney paid around four billion dollars for it. How did a broken comic book company become one of the most valuable entertainment businesses in the world? The answer is a quiet lesson about debt, about owning what you make, and about one very risky loan.
+Thirteen years after the bankruptcy, Disney paid around four billion dollars for it. How does a broken comic book company pull that off? It took a fight between billionaires, a toy maker, and one very risky loan.
 
 > VISUAL: text | 2009 | Disney pays about $4 billion
 > VISUAL: stock | city skyline night lights
@@ -72,29 +73,31 @@ What followed was a long and bitter fight between billionaires. On one side was 
 > VISUAL: archival | Carl Icahn 1990s
 > VISUAL: text | Perelman vs. Icahn
 
-In the end, neither of them won. Control went to a smaller company: Toy Biz, a toy maker that had a licence to make Marvel toys. It was run by Isaac Perlmutter, a quiet businessman known for cutting costs, and Avi Arad, a toy designer. In 1998, Toy Biz and Marvel were combined into a new company, Marvel Enterprises.
+In the end, neither of them won. Control went to a smaller company: Toy Biz, a toy maker that had a licence to make Marvel toys. It was led by Isaac Perlmutter, a quiet businessman known for cutting costs, and Avi Arad, a toy designer. According to Dan Raviv's book Comic Wars, Arad pleaded with the bankers not to sell Marvel cheaply. "Spider-Man alone," he told them, "is worth a billion dollars." The bankers came around. In 1998, Toy Biz and Marvel were combined into a new company, Marvel Enterprises.
 
 > VISUAL: archival | Toy Biz Marvel toys 1990s
+> VISUAL: text | "Spider-Man alone is worth a billion dollars" | Avi Arad, in Comic Wars
 > VISUAL: text | 1998 | Toy Biz and Marvel combine
 
-Perlmutter was famous for watching every dollar. Costs were cut hard, and the company focused on what earned money: comics, toys and licensing deals. Slowly, the new Marvel became stable again. It was not glamorous, but it kept the lights on.
+Perlmutter was famous for watching every dollar. Costs were cut hard, and the company focused on what earned money: comics, toys and licensing deals. Slowly, the new Marvel became stable again.
 
 > VISUAL: stock | calculator and receipts on desk
 > VISUAL: text | Watch every dollar
 
-The new Marvel was careful with money. But it needed cash, and it had one asset Hollywood wanted: its characters. So, like Marvel had done before, it licensed film rights to studios. The studio paid for the movie and kept most of the profit. Marvel got a fee and a small share.
+It also had one asset Hollywood wanted: its characters. Marvel had been licensing film rights to studios since before the bankruptcy, and the new owners kept doing it. The studio paid for the movie and kept most of the profit. Marvel got a fee and a small share.
 
 > VISUAL: text | Licensing: the studio takes the risk, and most of the reward
 > VISUAL: stock | film studio lot entrance
 
-The rights were spread out. The X-Men went to Twentieth Century Fox. Spider-Man, after years of legal tangles, went to Sony. Blade went to New Line Cinema. By one widely reported account, Sony was even offered the rights to most of Marvel's other heroes for about twenty-five million dollars in 1998, and turned them down. That story can't be fully confirmed, but it shows how little the characters were valued.
+The rights were spread out. The X-Men had gone to Twentieth Century Fox in the early nineties. Blade went to New Line Cinema. Then came Spider-Man, and Sony. In 1998, according to Ben Fritz's book The Big Picture, Marvel offered Sony the film rights to almost all of its heroes, for about twenty-five million dollars. Iron Man, Thor and Black Panther were in the pile. The Sony executive on the deal remembered his bosses' answer: go back, and do a deal for only Spider-Man.
 
 > VISUAL: map | Marvel character film rights split Fox Sony New Line | Who owned which hero
-> VISUAL: text | By one account: most heroes offered for about $25 million
+> VISUAL: text | 1998 | Almost every hero, offered for about $25 million
 
-And then the films started to work. Blade, in 1998, was a hit. X-Men, in 2000, was a bigger one. Spider-Man, in 2002, earned more than eight hundred million dollars around the world. But the money mostly went to the studios. Marvel's share was small by comparison.
+And then the films started to work. Blade, in 1998, was a hit. X-Men, in 2000, was a bigger one. Spider-Man, in 2002, earned more than eight hundred million dollars around the world. But the money mostly went to the studios. In the quarter Spider-Man opened, Marvel reported about two and a half million dollars from its share of the box office. Toys and other deals brought in more, but the film itself belonged to somebody else.
 
 > VISUAL: text | Spider-Man, 2002 | More than $800 million worldwide
+> VISUAL: text | Marvel's box office share that quarter | About $2.5 million
 > VISUAL: stock | crowded cinema audience watching screen
 
 If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
@@ -109,17 +112,17 @@ A former film executive named David Maisel saw the problem. Marvel was creating 
 > VISUAL: text | Make the films yourself
 > VISUAL: stock | film clapperboard on dark set
 
-There was a catch. Making films costs a fortune, and Marvel did not have a fortune. So in 2005, Marvel arranged a deal with the bank Merrill Lynch. It could borrow up to five hundred and twenty-five million dollars over seven years to make its own films.
+There was a catch. Making films costs a fortune, and Marvel did not have a fortune. So in 2005, Marvel arranged a deal with the bank Merrill Lynch. It could borrow up to five hundred and twenty-five million dollars to make up to ten films of its own.
 
 > VISUAL: text | 2005 | Up to $525 million from Merrill Lynch
 > VISUAL: archival | Merrill Lynch headquarters
 
-The loan was secured by the film rights to about ten Marvel characters, including Captain America, the Avengers, Nick Fury, Doctor Strange, Black Panther and Hawkeye. If the films failed, the bank could take those rights. Marvel was betting some of its heroes on its own ability to make movies.
+The loan was secured by the film rights to about ten Marvel characters, including Captain America, the Avengers, Nick Fury, Doctor Strange, Black Panther and Hawkeye. The loan sat in a separate company, so if the films failed, the bank couldn't come after the rest of Marvel. But it could take those heroes' film rights.
 
 > VISUAL: text | The collateral: the heroes themselves
 > VISUAL: ai | a row of anonymous silhouetted superhero figures standing in shadow on a bank vault floor, gold light from a half-open vault door, cinematic, no logos
 
-Marvel also won back the film rights to Iron Man, which had sat unused at another studio. Iron Man was not a famous hero at the time. He was a second-tier character, little known outside comics fans. Many in Hollywood thought it was an odd choice for a first film.
+That November, Marvel also got back the film rights to Iron Man. New Line had held them for years and never made the film. Iron Man was not a famous hero at the time. He was a second-tier character, little known outside comics fans. Many in Hollywood thought it was an odd choice for a first film.
 
 > VISUAL: text | Iron Man | A second-tier hero
 > VISUAL: stock | metal workshop sparks welding
@@ -151,12 +154,13 @@ The world noticed. On August 31, 2009, Disney announced that it would buy Marvel
 > VISUAL: text | August 31, 2009 | Disney to buy Marvel for about $4 billion
 > VISUAL: archival | Walt Disney Company headquarters Burbank
 
-Some critics thought Disney had paid too much for a comics company. They were wrong. The connected films that followed, ending in Avengers: Endgame in 2019, earned many billions of dollars at the box office. Disney eventually won back rights that had been sold, including the X-Men, when it bought most of Fox in 2019, and reached a sharing deal with Sony for Spider-Man.
+Some critics thought Disney had paid too much for a comics company. Since then, Marvel's connected films have earned more than thirty-six billion dollars in cinemas. In December 2026, Avengers: Doomsday took about nine hundred and seventy-seven million dollars around the world in its first weekend. Only one film has ever opened bigger: Avengers: Endgame. Along the way, Disney won back rights that had been sold, including the X-Men, when it bought most of Fox in 2019, and reached a sharing deal with Sony for Spider-Man.
 
-> VISUAL: text | Avengers: Endgame, 2019 | One of the biggest films ever
+> VISUAL: text | Marvel Studios films | More than $36 billion in cinemas
+> VISUAL: text | Avengers: Doomsday, December 2026 | About $977 million in one weekend
 > VISUAL: stock | packed cinema premiere crowd lights
 
-In thirteen years, Marvel went from bankruptcy to one of the most valuable entertainment businesses on earth. Only a few years earlier, its heroes had been collateral for a loan. The characters had been the same the whole time. What changed was who owned the profits.
+In thirteen years, Marvel went from bankruptcy to a four billion dollar sale. The characters had been there the whole time. What changed was who owned the films.
 
 > VISUAL: text | 1996: bankrupt · 2009: about $4 billion
 > VISUAL: stock | sunrise over city skyline
@@ -180,30 +184,30 @@ The third is about risk. The 2005 loan was a bold bet, and it could have cost Ma
 
 ## OUTRO
 
-Marvel's heroes never changed. The company simply learned, the hard way, to own its own story. Build quietly. This is Quiet Wealth.
+By one account, Marvel once offered nearly all of its heroes for about twenty-five million dollars. Know what you own before you price it. Build quietly. This is Quiet Wealth.
 
-> VISUAL: archival | Marvel logo
+> VISUAL: stock | vintage comic books on a shelf
 > VISUAL: text | Quiet Wealth
 
 # SHORTS
 
 ## Marvel was bankrupt in 1996
 
-In December 1996, Marvel, the company behind Spider-Man and the X-Men, filed for bankruptcy. In the early nineties it had borrowed heavily to buy trading card companies and a comics distributor, during a comics collecting boom. Then the boom collapsed. Sales fell, comic shops closed, and the debt was still there. To survive, Marvel licensed its heroes to Hollywood studios, which kept most of the profits from the hit films. Then, in 2005, it took a huge risk and decided to make its own movies. Thirteen years after the bankruptcy, Disney paid about four billion dollars for it. It's one of the great comebacks in business. The full story is on the channel.
+In December 1996, Marvel, the company behind Spider-Man and the X-Men, filed for bankruptcy. In the early nineties it had borrowed heavily to buy trading card companies and a comics distributor, during a comics collecting boom. Then the boom collapsed. Sales fell, comic shops closed, and the debt was still there. Marvel licensed its heroes to Hollywood studios, which kept most of the profits from the hit films. Then, in 2005, it took a huge risk and decided to make its own movies. Thirteen years after the bankruptcy, Disney paid about four billion dollars for it. The full story is on the channel.
 
 > VISUAL: text | 1996: bankrupt · 2009: about $4 billion
 > VISUAL: stock | vintage comic books on a shelf
 
 ## The loan that bet the heroes
 
-In 2005, Marvel wanted to stop licensing its heroes and make its own films. It didn't have the money. So it borrowed up to five hundred and twenty-five million dollars from Merrill Lynch. The security for the loan was the film rights to about ten of its own characters, including Captain America, Black Panther, Doctor Strange and the Avengers. If the films failed, the bank could take them, and Marvel would lose its own heroes. The first film was Iron Man, starring a second-tier hero and an actor many in Hollywood had written off. It earned more than five hundred and eighty million dollars, and the gamble paid off. Watch the full story on the channel.
+In 2005, Marvel wanted to stop licensing its heroes and make its own films. It didn't have the money. So it borrowed up to five hundred and twenty-five million dollars from Merrill Lynch. The security for the loan was the film rights to about ten of its own characters, including Captain America, Black Panther, Doctor Strange and the Avengers. If the films failed, the bank could take them, and Marvel would lose the right to put its own heroes on screen. The first film was Iron Man, starring a second-tier hero and an actor many in Hollywood had written off. It earned more than five hundred and eighty million dollars, and the gamble paid off. Watch the full story on the channel.
 
 > VISUAL: text | 2005 | Up to $525 million, secured by the heroes
 > VISUAL: stock | film clapperboard on dark set
 
 ## Licensing vs. owning
 
-Spider-Man, in 2002, earned more than eight hundred million dollars around the world. But Marvel didn't own the film. It had licensed Spider-Man to Sony, so the studio kept most of the money, even though Marvel had created the hero. Marvel received a fee and a small share. That's the trade-off of licensing. Someone else takes the risk, and someone else takes most of the reward. Marvel learned from it. A few years later it started making its own films, and its value soared. It's a quiet lesson for any business, or any career. Ask who owns the thing you're building, and who keeps the profit. The full Marvel story is on the channel.
+Spider-Man, in 2002, earned more than eight hundred million dollars around the world. But Marvel didn't own the film. It had licensed Spider-Man to Sony, so the studio kept most of the money, even though Marvel had created the hero. In the quarter the film opened, Marvel reported about two and a half million dollars from its share of the box office. Toys brought in more. That's the trade-off of licensing. Someone else takes the risk, and someone else takes most of the reward. Marvel learned from it. A few years later it started making its own films, and in 2009 Disney bought the company for about four billion dollars. Ask who owns the thing you're building, and who keeps the profit. The full Marvel story is on the channel.
 
 > VISUAL: text | Licensing vs. owning
 > VISUAL: stock | hands writing in notebook

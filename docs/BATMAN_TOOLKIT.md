@@ -42,6 +42,10 @@ Free and local. "Ran" means it made a real file that day.
 **We cannot do these here:** photoreal AI pictures or video, talking characters, or George's and Bill's voices.
 There is no graphics card, so these need a paid service. Music is not set up locally either.
 
+**Upload-Post profile names do not match their channels, and usernames can't be changed.** Use this map (read Dec 29, 2026) and
+confirm the connected YouTube channel with `list_users` before every upload:
+`starexplorers` = Quiet Wealth, `QuietWealth` = Big Chocolate Papi, `default` = Star Explorers. Chronicles is not connected.
+
 **Paid or limited, in the order to consider them:** vidIQ (George, Bill, AI pictures, HappyWan clips, posting), OpenArt,
 Runway. Picsart has only a small weekly allowance. DaVinci AI has no credits. Check the balance and quote first.
 
@@ -129,3 +133,4 @@ One line per finished piece: date, what, the lesson.
 - 2026-12-27, Nokia, Kush and Newton facts corrected after approval: a second session's rewrite caught errors my own check missed. Before voicing, test every number against the cards on screen (£128 to £1,000 is eight times, not ten), check every "before", "largest" and "now" against a dated source, and never leave a claim in because it is commonly repeated.
 - Dec 28: a map that already has its own labels gets no on-screen caption; the caption box covered place names on the Kush maps. Look at every map at full size, not just on the contact sheet.
 - 2026-12-28, environment check: captions were broken by a library update while the old check still said fine, because it only looked for the package. Test a tool by making something with it: `python3 tools/studio_check.py`.
+- 2026-12-29, Marvel script: "ending in Avengers: Endgame" was out of date within weeks of writing. For any story that is still running, search the newest news on the day of review. A ticket or label drawn in HTML makes a strong thumbnail for free when the real pictures are copyrighted.
