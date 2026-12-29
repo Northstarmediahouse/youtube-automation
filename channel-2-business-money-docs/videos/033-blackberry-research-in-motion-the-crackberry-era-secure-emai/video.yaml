@@ -60,3 +60,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THREE YEARS TOO LATE
+youtube_text:
+  summary: 'In 2009, BlackBerry phones were so addictive people called them CrackBerries.
+    Four years later, almost nobody wanted one. This is how Research In Motion won
+    the first smartphone war and lost the second: secure push email, BBM, a peak above
+    20% of the world market, underestimating the iPhone, the PlayBook, the 2011 outage,
+    BlackBerry 10 arriving three years late, the $4.7 billion buyout offer, and the
+    move to software.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Research In Motion
+    ACT 1: The CrackBerry era
+    ACT 2: The iPhone arrives
+    ACT 3: Three years too late
+    PAYOFF: What BlackBerry became
+    TAKEAWAY: Past success can be a trap
+    OUTRO: Outro
+  tags:
+  - BlackBerry
+  - BlackBerry history
+  - what happened to BlackBerry
+  - BlackBerry downfall
+  - Research In Motion
+  - RIM
+  - CrackBerry
+  - BBM
+  - BlackBerry 10
+  - iPhone vs BlackBerry
+  - smartphone history
+  - company collapse
+  - business failure
+  - business documentary
+  - tech history
+  - business case study
+  hashtags:
+  - '#BlackBerry'
+  - '#BusinessHistory'
+  - '#TechHistory'
+  shorts:
+  - title: The CrackBerry
+    description: From over 20% of the smartphone market to under 3% in four years.
+      Did you have one?
+    hashtags:
+    - '#BlackBerry'
+    - '#BusinessHistory'
+    - '#TechHistory'
+  - title: '"Not a threat"'
+    description: Many at BlackBerry thought business users would never give up a real
+      keyboard. Have you ever underestimated a rival?
+    hashtags:
+    - '#BlackBerry'
+    - '#iPhone'
+    - '#BusinessLessons'
+  - title: Three years too late
+    description: BlackBerry had new software in 2010. It took three years to launch.
+      Speed matters.
+    hashtags:
+    - '#BlackBerry'
+    - '#BusinessLessons'
+    - '#TechHistory'

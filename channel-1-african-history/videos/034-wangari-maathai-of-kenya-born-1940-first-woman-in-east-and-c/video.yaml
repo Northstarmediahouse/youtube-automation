@@ -61,3 +61,61 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THEY CALLED HER MAD
+youtube_text:
+  summary: 'In 1989, Kenya''s government planned a sixty-storey tower in Nairobi''s
+    Uhuru Park. One woman stood in the way. This is the story of Wangari Maathai:
+    a girl from the Kenyan highlands who became the first woman in East and Central
+    Africa to earn a PhD, founded the Green Belt Movement, paid rural women to plant
+    trees, stood up to a one-party state, helped save Uhuru Park and Karura Forest,
+    and in 2004 became the first African woman to win the Nobel Peace Prize.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A girl from the highlands
+    ACT 1: The land was changing
+    ACT 2: The Green Belt Movement
+    ACT 3: Standing up
+    PAYOFF: The Nobel Peace Prize
+    TAKEAWAY: The hummingbird
+    OUTRO: Outro
+  tags:
+  - Wangari Maathai
+  - Green Belt Movement
+  - Nobel Peace Prize 2004
+  - Wangari Maathai biography
+  - Kenyan history
+  - Uhuru Park
+  - Karura Forest
+  - Unbowed
+  - African women in history
+  - women who changed history
+  - environmental activist
+  - tree planting
+  - Kenya
+  - African heroes
+  - African history
+  - African history documentary
+  hashtags:
+  - '#WangariMaathai'
+  - '#Kenya'
+  - '#AfricanHistory'
+  shorts:
+  - title: She stopped a skyscraper
+    description: Wangari Maathai took on a sixty-storey tower in Nairobi's biggest
+      park, and won. Would you have spoken up?
+    hashtags:
+    - '#WangariMaathai'
+    - '#Kenya'
+    - '#AfricanHistory'
+  - title: Seven trees, then millions
+    description: It started with seven trees in 1977. Have you ever planted a tree?
+    hashtags:
+    - '#WangariMaathai'
+    - '#GreenBeltMovement'
+    - '#AfricanHistory'
+  - title: The hummingbird
+    description: Wangari Maathai's favourite story about doing the best you can. What's
+      your drop of water?
+    hashtags:
+    - '#WangariMaathai'
+    - '#Inspiration'
+    - '#AfricanHistory'

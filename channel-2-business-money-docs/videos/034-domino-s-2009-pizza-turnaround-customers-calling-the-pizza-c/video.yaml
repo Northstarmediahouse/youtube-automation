@@ -60,3 +60,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: $9 TO $180 A SHARE
+youtube_text:
+  summary: 'In December 2009, Domino''s ran national TV ads quoting customers who
+    said its pizza tasted like cardboard. It became one of the great comebacks in
+    business. This is the story of the Pizza Turnaround: a chain built on fast delivery,
+    flat sales and a viral disaster, a recipe rebuilt from scratch, a reported $75
+    million gamble on honesty, Patrick Doyle, Show Us Your Pizza, the push into ordering
+    technology, and a share price that went from about $9 to over $180.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Built on speed
+    ACT 1: In trouble
+    ACT 2: The Pizza Turnaround
+    ACT 3: It worked
+    PAYOFF: $9 to $180
+    TAKEAWAY: Fix it, then tell the truth
+    OUTRO: Outro
+  tags:
+  - Domino's
+  - Domino's Pizza
+  - Domino's turnaround
+  - Pizza Turnaround
+  - Domino's pizza tastes like cardboard
+  - Patrick Doyle
+  - business comeback
+  - brand turnaround
+  - marketing case study
+  - honest advertising
+  - Domino's stock
+  - restaurant business
+  - business documentary
+  - comeback story
+  - business lessons
+  - business case study
+  hashtags:
+  - '#Dominos'
+  - '#BusinessHistory'
+  - '#Marketing'
+  shorts:
+  - title: '"Tastes like cardboard"'
+    description: Domino's told the whole country its pizza disappointed people. Would
+      you trust a company more if it admitted a mistake?
+    hashtags:
+    - '#Dominos'
+    - '#Marketing'
+    - '#BusinessHistory'
+  - title: A $75 million gamble
+    description: Its boss later said the campaign could have been the end of Domino's.
+      Brave or reckless?
+    hashtags:
+    - '#Dominos'
+    - '#BusinessLessons'
+    - '#Marketing'
+  - title: Show us your pizza
+    description: Domino's promised to use real customer photos in its ads. Would you
+      send in yours?
+    hashtags:
+    - '#Dominos'
+    - '#Marketing'
+    - '#BusinessHistory'
