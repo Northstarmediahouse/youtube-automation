@@ -11,6 +11,6 @@ Channel UCq7V_0kBpqevnX7vqXFW9ig. Category 27, altered content yes, public, sche
 
 Text: videos/006 upload/youtube.yaml. After the full video is up:
 1. Put its link in both Shorts, then upload them.
-2. Point the kept Short iEQrCii1Jfw (Jan 22, 2 PM) at the new link (vidiq_update_video, 5 credits).
+2. Point the kept Short iEQrCii1Jfw (Jan 22, 2 PM) at the new link (vidiq_update_video, 5 credits: Chol said yes, Dec 28 PT). Change only the link in the description, then check it saved.
 3. Update youtube_id in video.yaml.
 4. Send Chol: add thumbnail 6_Kush.jpg by hand, check, then delete the three old copies.
