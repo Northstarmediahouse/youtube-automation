@@ -23,6 +23,28 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Disney regained the X-Men film rights through its 2019 purchase of most of Fox and reached a sharing deal with Sony for Spider-Man.
   - https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages. Marvel's own SEC filings are blocked from this workspace.
+
+- **FIXED** The X-Men film rights went to Fox in the early 1990s (sources say 1993 or 1994), before the bankruptcy, not after it.
+  - https://en.wikipedia.org/wiki/X-Men_(film_series)
+- **FIXED** "Ending in Avengers: Endgame" was out of date. Avengers: Doomsday opened Dec 2026 with about $977 million worldwide, second only to Endgame. **Recheck before recording.**
+  - https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/
+- **CONTESTED** Loan length: Marvel's announcement says seven years, Slate says eight. The script gives no length.
+  - https://www.superherohype.com/news/89471-marvel-launches-independent-film-slate
+- **OK** The loan was made to a Marvel subsidiary and was non-recourse to the parent company.
+- **CONTESTED** The Sony offer comes from Sony executive Yair Landau's memory in Ben Fritz's The Big Picture. The script names the book.
+  - https://qz.com/1209392/sony-turned-down-the-rights-to-black-panther-and-the-avengers-in-1998
+- **CONTESTED** Avi Arad's "Spider-Man alone is worth a billion dollars" is quoted by Slate from Dan Raviv's Comic Wars; other retellings word it differently. The script names the book.
+  - https://www.slate.com/business/2012/09/marvel-comics-and-the-movies-the-business-story-behind-the-avengers.html
+- **OK** Marvel reported $2.5 million in box office share for the quarter Spider-Man opened (April to June 2002), plus toy and other income.
+  - https://icv2.com/articles/comics/view/1723/blockbuster-bucks-buoy-bottom-line
+- **OK** Marvel got the Iron Man film rights back from New Line in November 2005.
+  - https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_One
+- **OK** The connected films have earned over $36 billion. It is unclear whether that total already includes Doomsday, so "more than" is safe.
+  - https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Marvel_Entertainment](https://en.wikipedia.org/wiki/Marvel_Entertainment)

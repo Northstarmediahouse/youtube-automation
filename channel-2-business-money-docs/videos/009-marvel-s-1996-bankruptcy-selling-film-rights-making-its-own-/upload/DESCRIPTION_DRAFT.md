@@ -26,6 +26,14 @@ Sources
 - https://en.wikipedia.org/wiki/Iron_Man_(2008_film)
 - https://en.wikipedia.org/wiki/Acquisition_of_Marvel_Entertainment_by_the_Walt_Disney_Company
 - https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney
+- https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/
+- https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/
+- https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films
+- https://qz.com/1209392/sony-turned-down-the-rights-to-black-panther-and-the-avengers-in-1998
+- https://www.slate.com/business/2012/09/marvel-comics-and-the-movies-the-business-story-behind-the-avengers.html
+- https://icv2.com/articles/comics/view/1723/blockbuster-bucks-buoy-bottom-line
+- https://en.wikipedia.org/wiki/X-Men_(film_series)
+- https://www.superherohype.com/news/89471-marvel-launches-independent-film-slate
 
 #Marvel #BusinessHistory #QuietWealth
 ```
@@ -39,7 +47,7 @@ Marvel bankruptcy, Marvel comeback, Marvel 1996 bankruptcy, how Marvel was saved
 ### Short 1: Marvel was bankrupt in 1996
 
 ```
-Debt, a burst comics bubble, then one of the great comebacks in business. Did you know Marvel went bankrupt?
+Debt, a burst comics bubble, then a $4 billion sale. Did you know Marvel went bankrupt?
 
 Full story: {FULL_VIDEO}
 
@@ -77,7 +85,7 @@ Not financial advice.
 Post from the channel once the video is live, then pin it.
 
 ```
-The story that Sony turned down most of Marvel's heroes for about $25 million in 1998 is widely reported but can't be fully confirmed, so we said so in the video. Sources are in the description.
+The story that Sony turned down almost all of Marvel's heroes for about $25 million in 1998 comes from Ben Fritz's book The Big Picture, and Avi Arad's billion-dollar line comes from Dan Raviv's Comic Wars. Sources are in the description.
 
 What's something you've built that you'd rather own than rent out? (Not financial advice, just a question worth asking.)
 ```
