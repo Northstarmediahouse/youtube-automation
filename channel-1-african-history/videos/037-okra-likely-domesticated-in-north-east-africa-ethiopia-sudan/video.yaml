@@ -39,3 +39,20 @@ factcheck:
   incorrect: 0
 words: 934
 est_minutes: 6.4
+thumbnail_texts:
+- text: GUMBO IS AN AFRICAN WORD
+  accent_word: AFRICAN
+- text: THIS POD CROSSED AN OCEAN
+  accent_word: OCEAN
+- text: THE SLIME IS THE POINT
+  accent_word: SLIME
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: GUMBO IS AN AFRICAN WORD
+  B:
+    file: thumbnails/B.jpg
+    text: THIS POD CROSSED AN OCEAN
+  C:
+    file: thumbnails/C.jpg
+    text: THE SLIME IS THE POINT

@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 922
 est_minutes: 6.4
+thumbnail_texts:
+- text: FROM $31.61 TO A BANK
+  accent_word: BANK
+- text: PENNIES INTO POWER
+  accent_word: POWER
+- text: THE FIRST BLACK WOMAN BANKER
+  accent_word: FIRST
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: FROM $31.61 TO A BANK
+  B:
+    file: thumbnails/B.jpg
+    text: PENNIES INTO POWER
+  C:
+    file: thumbnails/C.jpg
+    text: THE FIRST BLACK WOMAN BANKER

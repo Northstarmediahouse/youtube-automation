@@ -40,3 +40,20 @@ factcheck:
   incorrect: 0
 words: 959
 est_minutes: 6.6
+thumbnail_texts:
+- text: ONLY ONE MAN MAY PLAY IT
+  accent_word: ONE
+- text: GUARDED FOR CENTURIES
+  accent_word: CENTURIES
+- text: A KING'S SECRET XYLOPHONE
+  accent_word: SECRET
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: ONLY ONE MAN MAY PLAY IT
+  B:
+    file: thumbnails/B.jpg
+    text: GUARDED FOR CENTURIES
+  C:
+    file: thumbnails/C.jpg
+    text: A KING'S SECRET XYLOPHONE
