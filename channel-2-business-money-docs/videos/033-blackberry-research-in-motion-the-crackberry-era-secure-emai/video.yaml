@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 977
 est_minutes: 6.7
+thumbnail_texts:
+- text: 20% TO UNDER 3%
+  accent_word: 3%
+- text: THEY CALLED IT CRACKBERRY
+  accent_word: CRACKBERRY
+- text: THREE YEARS TOO LATE
+  accent_word: LATE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 20% TO UNDER 3%
+  B:
+    file: thumbnails/B.jpg
+    text: THEY CALLED IT CRACKBERRY
+  C:
+    file: thumbnails/C.jpg
+    text: THREE YEARS TOO LATE

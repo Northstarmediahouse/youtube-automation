@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 970
 est_minutes: 6.7
+thumbnail_texts:
+- text: '''IT TASTES LIKE CARDBOARD'''
+  accent_word: CARDBOARD
+- text: THEY ADMITTED IT. IT WORKED.
+  accent_word: WORKED
+- text: $9 TO $180 A SHARE
+  accent_word: $180
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: '''IT TASTES LIKE CARDBOARD'''
+  B:
+    file: thumbnails/B.jpg
+    text: THEY ADMITTED IT. IT WORKED.
+  C:
+    file: thumbnails/C.jpg
+    text: $9 TO $180 A SHARE
