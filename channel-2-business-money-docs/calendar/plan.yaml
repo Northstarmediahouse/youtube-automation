@@ -235,3 +235,24 @@ videos:
     angle: "What happens when a nation's teachers, farmers and diaspora become the investors"
     hook: "Africa's biggest dam wasn't paid for mainly by foreign banks. It was paid for largely by teachers, farmers, taxi drivers and Ethiopians living abroad."
     accuracy: "Cost estimates range about $4.2-5 billion; the government says about 91% was financed domestically; some Chinese loans paid for turbines and power lines. Treat the Egypt-Sudan dispute neutrally."
+  - date: 2027-03-23
+    pillar: company_collapses
+    title: "BlackBerry Had Everyone Addicted. Then the iPhone Arrived."
+    topic: "BlackBerry (Research In Motion): the CrackBerry era, secure email and BBM, peak global smartphone share above 20% in 2009, underestimating the iPhone and touchscreens, the three-year delay of BlackBerry 10, share falling to under 3% in 2013, the $4.7 billion Fairfax offer, and the move to software"
+    angle: "A company that won the first smartphone war and lost the second by trusting what had made it successful"
+    hook: "In 2009, BlackBerry phones were so addictive that people called them CrackBerries. Four years later, almost nobody wanted one."
+    accuracy: "Peak share 'over 20%' in late 2009 (Canaccord); 2.9% in Q2 2013 (IDC); the Fairfax deal was announced at $4.7B and later changed; don't state the 2016 phone exit without a source."
+  - date: 2027-03-25
+    pillar: comeback_stories
+    title: "Domino's Admitted Its Pizza Was Bad. It Worked."
+    topic: "Domino's 2009 Pizza Turnaround: customers calling the pizza cardboard, a rebuilt recipe, ads in which the company admitted its pizza disappointed people, Patrick Doyle becoming CEO in 2010, the Show Us Your Pizza campaign, and the long rise of the share price"
+    angle: "The comeback began with saying the thing companies never say"
+    hook: "In December 2009, a pizza company ran ads quoting customers who said its pizza tasted like cardboard."
+    accuracy: "Stock 'from about $9 to over $180 over seven years' per CBS; don't use other price claims. Campaign reported as $75 million. Doyle became CEO March 2010."
+  - date: 2027-03-27
+    pillar: scams_and_bubbles
+    title: "FTX: How $8 Billion of Customer Money Disappeared"
+    topic: "FTX and Sam Bankman-Fried: a fast-growing crypto exchange, celebrity ads, the sister trading firm Alameda Research, customer deposits secretly used, the November 2022 run and bankruptcy, conviction in November 2023, a 25-year sentence in March 2024, and the bankruptcy plan that repaid most customers"
+    angle: "When an exchange quietly lends out your money, the trust is the product"
+    hook: "In early 2022, FTX was valued at thirty-two billion dollars. By November, customers couldn't get their money out."
+    accuracy: "Convicted on all seven counts Nov 2023; 25 years on 28 Mar 2024; judge cited over $8bn taken from customers; plan approved Oct 2024 repays most creditors about 119% of claims valued at Nov 2022 prices (customers missed later crypto gains)."

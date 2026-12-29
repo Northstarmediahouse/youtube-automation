@@ -1,0 +1,462 @@
+{
+  "title": "Wangari Maathai: The Woman Who Planted Millions of Trees",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1989, Kenya's government announced plans for a sixty-storey tower in the middle of Uhuru Park, the biggest public park in Nairobi. It would be the tallest building in Africa, and it would take a large part of the park where ordinary people walked, rested and gathered.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Uhuru Park Nairobi green lawns skyline",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nairobi, 1989",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "One woman decided to stop it. She was a scientist from Kenya's highlands, who had spent twelve years helping women plant trees. Her name was Wangari Maathai. She was mocked, beaten and arrested. And in 2004, she became the first African woman to win the Nobel Peace Prize. This is her story.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Wangari Maathai planting a tree",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Wangari Maathai",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Wangari Maathai was born in 1940 in the village of Ihithe, near Nyeri, in the central highlands of Kenya. Her family were Kikuyu farmers. As a girl, she fetched water from a stream near her home, and played among the frogspawn at its edge. The land was green, and the streams ran clean.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Kenyan central highlands green hills",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Born 1940",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At the time, few girls in Kenya went to school. Her brother asked their mother why Wangari didn't, and she was sent. She did so well that, in 1960, she won a scholarship to study in the United States, as part of a programme that sent hundreds of young East Africans abroad to study.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "1960 East African students airlift to America",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1960: a scholarship",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She studied biology in Kansas and Pittsburgh, then came home to the University of Nairobi. In 1971, she was awarded a doctorate, becoming, many sources say, the first woman in East and Central Africa to earn a PhD. She went on to become a professor and the head of her department.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "University of Nairobi campus",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A doctorate, 1971",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "But when she went back to the countryside, she saw a problem. Forests had been cut down to make way for tea and coffee plantations. The stream she had played in as a child had dried up. Women told her they had to walk further for firewood and water, and that their families were eating poorly.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "deforested hillside Kenya erosion",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The land was changing",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Wangari saw that these problems were connected. Without trees, the soil washed away, streams dried up, and there was no firewood. Her answer was simple: plant trees.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Plant trees",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "tree seedlings in a nursery",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "On World Environment Day in 1977, she and members of the National Council of Women of Kenya planted seven trees in a park in Nairobi. It was the start of what became the Green Belt Movement.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Green Belt Movement early tree planting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1977: seven trees",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The idea was to put the power in women's hands. Women in rural villages would collect seeds, grow seedlings in nurseries, and plant them on their farms, at schools and in churchyards. For every seedling that survived, they received a small payment.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Kenyan women working in a tree nursery",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Women at the centre",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Foresters doubted that women without formal training could grow trees. Wangari's answer was that you didn't need a diploma to plant a tree. The women proved her right. Village by village, the movement spread across Kenya.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "rural women planting trees together",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "No diploma needed",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The trees did more than protect the soil. They gave women income, firewood and fruit. And they gave women confidence. Many who joined began to speak up in their communities about how their land was governed.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "women's community meeting Kenya",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "More than trees",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That made the Green Belt Movement political, whether Wangari meant it to or not. At the time, Kenya was a one-party state under President Daniel arap Moi. Criticising the government could be dangerous.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Nairobi 1980s street",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A one-party state",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "So when the government announced the giant tower in Uhuru Park in 1989, Wangari spoke out. She wrote letters to officials, to the press, and to the foreign investors behind the project.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "woman writing letters at a desk at night, 1980s office, determined",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "She spoke out",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The response was harsh. Members of parliament mocked her in public. She was called a \"mad woman\". Her organisation was thrown out of its government-owned offices.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "parliament building Nairobi",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mocked and evicted",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But the international attention worked. Foreign investors pulled out, and the tower was never built. Uhuru Park is still a park today.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "families relaxing in Uhuru Park",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The tower was never built",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Her fight didn't stop there. In 1992, she joined mothers of political prisoners in a hunger strike at a corner of Uhuru Park, demanding their sons' release. Police broke up the protest, and she was beaten unconscious. Later that year, many of the prisoners were freed.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Freedom Corner Uhuru Park protest 1992",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Freedom Corner",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At the end of the 1990s, she led protests against plans to give away parts of Karura Forest, on the edge of Nairobi, to private developers. Protesters planting trees were attacked, and she was injured. Again, the public outcry helped save the forest.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Karura Forest Nairobi trail",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Karura Forest",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Through all of this, she kept planting. In the hardest years, her own marriage had ended in a painful public divorce, and she lost her job at the university after she tried to run for parliament. She later wrote about these years in her memoir, called Unbowed. The title says a lot about her.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "woman planting seedling in rain Kenya",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Unbowed",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "In 2002, as Kenya's politics opened up, Wangari Maathai was elected to parliament with a huge majority, and became an assistant minister for the environment.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Wangari Maathai in parliament",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Elected, 2002",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 2004, she was awarded the Nobel Peace Prize, for her contribution to sustainable development, democracy and peace. She was the first African woman to receive it. The Nobel committee said that peace on earth depends on our ability to secure our living environment.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Wangari Maathai Nobel Peace Prize 2004",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nobel Peace Prize, 2004",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Wangari Maathai died in 2011, aged seventy-one. The Green Belt Movement she started says it has planted more than fifty million trees in Kenya. And in Nairobi, Karura Forest, the forest she fought to save, is now a protected park, where families walk among the trees.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "young trees growing in rows Kenya",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Over 50 million trees",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Wangari Maathai once told a story about a hummingbird. When a great fire burned in the forest, all the animals ran away, except one tiny bird, which kept flying to the stream and carrying drops of water to the fire. When the other animals laughed, the hummingbird said: I am doing the best I can. That was her message. You don't have to do everything. But you can do something.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "hummingbird carrying a drop of water toward a forest, gentle, symbolic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "I am doing the best I can",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of Yaa Asantewaa, the queen mother who went to war for the Golden Stool. Subscribe for more of Africa's stories, told with care. And tell me in the comments: have you ever planted a tree?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "Asante queen mother in kente, dignified, golden light",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "She stopped a skyscraper",
+      "beats": [
+        {
+          "narration": "In 1989, Kenya's government planned a sixty-storey tower in Nairobi's Uhuru Park. Wangari Maathai spoke out. She was mocked and her organisation was evicted. But investors pulled out, and the tower was never built. Would you have spoken up? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Uhuru Park Nairobi",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The tower was never built",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Seven trees, then millions",
+      "beats": [
+        {
+          "narration": "On World Environment Day in 1977, Wangari Maathai planted seven trees in Nairobi. It became the Green Belt Movement, which paid rural women to grow and plant trees. It says it has planted more than fifty million. Have you ever planted a tree? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "tree seedlings",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Seven trees",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The hummingbird",
+      "beats": [
+        {
+          "narration": "Wangari Maathai told a story about a tiny hummingbird carrying drops of water to a forest fire, while the other animals ran away. When they laughed, it said: I am doing the best I can. What's your drop of water? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "hummingbird with water drop",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Do the best you can",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Born 1940 in Ihithe, Nyeri",
+    "First woman in East and Central Africa to earn a PhD, awarded 1971",
+    "Green Belt Movement began 1977 with seven trees on World Environment Day",
+    "1989 Uhuru Park tower campaign; project dropped",
+    "1992 Freedom Corner hunger strike; Karura Forest protests 1999",
+    "Divorce and loss of university job after parliamentary bid; memoir Unbowed",
+    "Elected MP 2002; Nobel Peace Prize 2004, first African woman",
+    "Green Belt Movement says over 51 million trees"
+  ]
+}
