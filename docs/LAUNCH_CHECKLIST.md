@@ -54,11 +54,12 @@ At the same time, review each video's thumbnails (`thumbnails/preview.jpg`), `up
 `claude/daily-stills-progress`, made by the "My ultimate Claude Code Agent" session. Its records show Chronicles 1 to 6
 on YouTube, private and scheduled. Making them again would put duplicates on the channels.
 
-**Dec 28 update: Quiet Wealth 1 to 5 are finished but NOT on YouTube.** The channel's own upload list shows only a private test video.
-They still need uploading once, by one session, after the Newton and Nokia fixes are in.
+**Dec 29 update: Quiet Wealth 1 to 5 are now on YouTube too**, private and scheduled, with the right dates (read back from the channel).
+5 of their 15 Shorts are up. The other 10 are queued to upload on Dec 30.
 What is left:
 
-- [ ] Upload Quiet Wealth 1 to 5 and their Shorts, private and scheduled. **Aim for Jan 4; they go live from Jan 10.**
+- [x] Upload Quiet Wealth 1 to 5, private and scheduled
+- [ ] Dec 30: check that the last 10 Quiet Wealth Shorts arrived
 - [ ] Chol: then check in Studio that all 10 videos and their Shorts are there, private, with the right dates.
 - [ ] Remake **Kush** (Chronicles 6) from the approved script, in George, and remove the old scheduled copy before the new one is scheduled.
 - [ ] Fix the two **Newton** lines (Quiet Wealth 4): the investor deaths and "ten times higher".
@@ -73,7 +74,7 @@ The steps below are for later videos (Kodak onwards):
 
 ## 4. Upload and schedule (Jan 5 to Jan 8)
 
-**For Chronicles 1 to 5, only the Studio checks below still apply** (see the note in section 3). Don't upload those again. Quiet Wealth 1 to 5 still need uploading once.
+**For the 10 launch videos, only the Studio checks below still apply** (see the note in section 3). Don't upload them again.
 
 The pipeline uploads the videos. Run it on the computer that has the channel sign-ins and the rendered videos.
 
