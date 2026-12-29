@@ -75,8 +75,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 29 | Fri Mar 19 | The Kola Nut: The African Seed Behind the Word 'Cola' | food origins | Mar 20, Mar 21, Mar 25 | Fri Mar 12 | Mon Mar 15 | Wed Mar 17 |
 | 30 | Mon Mar 22 | The Kora: The 21-String Harp of the Griots | music and instruments | Mar 23, Mar 27, Mar 28 | Mon Mar 15 | Thu Mar 18 | Sat Mar 20 |
 | 31 | Wed Mar 24 | Kilwa: The Swahili City That Controlled Africa's Gold | empires and kingdoms | Mar 25, Mar 26, Mar 30 | Wed Mar 17 | Sat Mar 20 | Mon Mar 22 |
-| 32 | Fri Mar 26 | Wangari Maathai: The Woman Who Planted Millions of Trees | heroes and rulers | Mar 27, Mar 31, Apr 1 | Fri Mar 19 | Mon Mar 22 | Wed Mar 24 |
-| 33 | Mon Mar 29 | The Mud Mosque a Whole Town Rebuilds Every Year | traditions | Apr 2, Apr 3, Apr 4 | Mon Mar 22 | Thu Mar 25 | Sat Mar 27 |
+| 32 | Fri Mar 26 | Wangari Maathai: The Woman Who Planted Millions of Trees | heroes and rulers | Mar 27, Mar 28, Apr 1 | Fri Mar 19 | Mon Mar 22 | Wed Mar 24 |
+| 33 | Mon Mar 29 | The Mud Mosque a Whole Town Rebuilds Every Year | traditions | Mar 30, Apr 3, Apr 4 | Mon Mar 22 | Thu Mar 25 | Sat Mar 27 |
+| 34 | Wed Mar 31 | Shango: The King Who Became the God of Thunder | folklore and myth | Apr 1, Apr 2, Apr 6 | Wed Mar 24 | Sat Mar 27 | Mon Mar 29 |
+| 35 | Fri Apr 2 | Okra: The African Pod That Gave Gumbo Its Name | food origins | Apr 3, Apr 7, Apr 8 | Fri Mar 26 | Mon Mar 29 | Wed Mar 31 |
+| 36 | Mon Apr 5 | The Balafon: The Sacred Xylophone One Family Has Guarded for Centuries | music and instruments | Apr 9, Apr 10, Apr 11 | Mon Mar 29 | Thu Apr 1 | Sat Apr 3 |
 
 ## Quiet Wealth: videos and deadlines
 
@@ -115,8 +118,11 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 31 | Thu Mar 18 | He Fought His Own Government for Five Years to Build a Phone Company | billionaire origins | Mar 19, Mar 20, Mar 24 | Thu Mar 11 | Sun Mar 14 | Tue Mar 16 |
 | 32 | Sat Mar 20 | Ethiopia Built Africa's Biggest Dam With Its People's Money | diaspora money | Mar 21, Mar 22, Mar 26 | Sat Mar 13 | Tue Mar 16 | Thu Mar 18 |
 | 33 | Tue Mar 23 | BlackBerry Had Everyone Addicted. Then the iPhone Arrived. | company collapses | Mar 24, Mar 28, Mar 29 | Tue Mar 16 | Fri Mar 19 | Sun Mar 21 |
-| 34 | Thu Mar 25 | Domino's Admitted Its Pizza Was Bad. It Worked. | comeback stories | Mar 26, Mar 30, Mar 31 | Thu Mar 18 | Sun Mar 21 | Tue Mar 23 |
-| 35 | Sat Mar 27 | FTX: How $8 Billion of Customer Money Disappeared | scams and bubbles | Mar 28, Apr 1, Apr 2 | Sat Mar 20 | Tue Mar 23 | Thu Mar 25 |
+| 34 | Thu Mar 25 | Domino's Admitted Its Pizza Was Bad. It Worked. | comeback stories | Mar 26, Mar 27, Mar 31 | Thu Mar 18 | Sun Mar 21 | Tue Mar 23 |
+| 35 | Sat Mar 27 | FTX: How $8 Billion of Customer Money Disappeared | scams and bubbles | Mar 28, Mar 29, Apr 2 | Sat Mar 20 | Tue Mar 23 | Thu Mar 25 |
+| 36 | Tue Mar 30 | The $50,000 Deal That Made Microsoft | wild deals | Mar 31, Apr 4, Apr 5 | Tue Mar 23 | Fri Mar 26 | Sun Mar 28 |
+| 37 | Thu Apr 1 | Nike Started by Selling Shoes at Track Meets | billionaire origins | Apr 2, Apr 6, Apr 7 | Thu Mar 25 | Sun Mar 28 | Tue Mar 30 |
+| 38 | Sat Apr 3 | Maggie Walker: The First Black Woman to Start a Bank in America | diaspora money | Apr 4, Apr 8, Apr 9 | Sat Mar 27 | Tue Mar 30 | Thu Apr 1 |
 
 ## How the weeks run
 

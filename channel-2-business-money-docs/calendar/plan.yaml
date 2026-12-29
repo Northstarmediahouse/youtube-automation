@@ -256,3 +256,24 @@ videos:
     angle: "When an exchange quietly lends out your money, the trust is the product"
     hook: "In early 2022, FTX was valued at thirty-two billion dollars. By November, customers couldn't get their money out."
     accuracy: "Convicted on all seven counts Nov 2023; 25 years on 28 Mar 2024; judge cited over $8bn taken from customers; plan approved Oct 2024 repays most creditors about 119% of claims valued at Nov 2022 prices (customers missed later crypto gains)."
+  - date: 2027-03-30
+    pillar: wild_deals
+    title: "The $50,000 Deal That Made Microsoft"
+    topic: "Microsoft and MS-DOS: IBM's 1980 rush to build a personal computer, Microsoft licensing 86-DOS (QDOS) from Seattle Computer Products and buying all rights in July 1981 for $50,000, the non-exclusive licence that let Microsoft sell MS-DOS to clone makers like Compaq, and how that deal built Microsoft"
+    angle: "The cleverest part of the deal wasn't the price; it was one right that Microsoft kept"
+    hook: "In 1981, Microsoft paid $50,000 for a piece of software. It became the foundation of one of the most valuable companies in history."
+    accuracy: "1980 licence fee reported as $25,000 (Wikipedia), July 1981 full rights $50,000 (CHM); some accounts say $75,000 total. IBM–Digital Research talks: say only that they didn't reach a deal."
+  - date: 2027-04-01
+    pillar: billionaire_origins
+    title: "Nike Started by Selling Shoes at Track Meets"
+    topic: "Phil Knight and Nike: a business school paper about Japanese running shoes, a 1964 handshake with coach Bill Bowerman, Blue Ribbon Sports importing Onitsuka Tiger, selling from his car at track meets, the $35 swoosh by student Carolyn Davidson, the split with Onitsuka and the birth of the Nike brand, Bowerman's waffle-iron sole, and the long rise to global brand"
+    angle: "One of the world's biggest brands began as a side hustle out of a car"
+    hook: "In the 1960s, a young accountant sold running shoes from his car at track meets in Oregon. You know his company today."
+    accuracy: "Founding date 25 Jan 1964 per Nike; $35 swoosh paid to Davidson; first commercial swoosh 1971; Knight counts 1972 split as the real founding; don't state the $500 investment or net worth."
+  - date: 2027-04-03
+    pillar: diaspora_money
+    title: "Maggie Walker: The First Black Woman to Start a Bank in America"
+    topic: "Maggie Lena Walker of Richmond, Virginia: born 1864, rose in the Independent Order of St. Luke, took over in 1899 when it had 1,080 members and $31.61, launched the St. Luke Herald, opened the St. Luke Penny Savings Bank on 2 November 1903 as its president, helped Black families save and buy homes, survived the Depression through a merger into Consolidated Bank and Trust, and her legacy"
+    angle: "Turning pennies into power: a community bank built by people the big banks ignored"
+    hook: "In 1899, a Black women's organisation in Richmond had just thirty-one dollars and sixty-one cents in the bank. Four years later, it opened its own bank."
+    accuracy: "Framing: first Black woman to charter/found and lead a US bank (NPS); Consolidated sold around 2005 per NPS, other dates exist; avoid unverified quotes and family details."

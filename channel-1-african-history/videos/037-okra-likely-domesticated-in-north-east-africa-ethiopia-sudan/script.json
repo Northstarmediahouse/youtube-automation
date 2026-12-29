@@ -1,0 +1,454 @@
+{
+  "title": "Okra: The African Pod That Gave Gumbo Its Name",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "When people in New Orleans sit down to a bowl of gumbo, they're saying an African word. When a cook in Lagos stirs a pot of okra soup, she's making something her ancestors made for centuries. And when someone in Houston fries a plate of okra, they're eating a plant that crossed an ocean.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "bowl of gumbo New Orleans",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "okra soup Nigeria pot",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "One pod, many kitchens",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Okra is one of the humblest vegetables in the world. It's green, it's ribbed, and when you cut it, it's slimy. Plenty of people say they hate it. But its journey from Africa to the world is one of the great food stories. This is the story of okra.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "fresh okra pods on a wooden table",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The story of okra",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Okra is the seed pod of a tall plant in the mallow family, a relative of hibiscus and cotton. It has beautiful pale yellow flowers with a dark red centre. Each flower lasts about a day, and then the pod begins to grow. It's picked young and tender, before it turns hard and woody.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "okra flower yellow close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A cousin of hibiscus",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Okra loves heat. It grows well in hot, dry places where many other vegetables struggle, and it can handle poor soil. That made it a valuable crop for farmers across Africa and, later, the world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "okra plants growing in a hot field",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "It loves heat",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Where did it start? Most scholars point to north-east Africa: the region of today's Ethiopia, Eritrea and Sudan. Wild relatives of okra grow there, including along the White Nile. But like many food origins, the exact story is still debated. Some researchers argue for West Africa or South Asia.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "north-east Africa, Ethiopia, Eritrea, Sudan, White Nile highlighted",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Probably north-east Africa",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Wherever it began, okra spread across Africa and beyond. It reached Egypt, where a Spanish Muslim botanist named Abu al-Abbas al-Nabati described it in the early thirteenth century, writing about how Egyptians ate the young pods.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "medieval botanist sketching plants in a notebook, Cairo market, 1200s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Egypt, 1200s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It travelled to the Middle East and to India, where today it's called bhindi, and where it's one of the most popular vegetables of all.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "bhindi masala Indian dish",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bhindi in India",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In West Africa, okra became a key ingredient in daily cooking. That slime, the thing people complain about, is exactly what makes it useful. When okra is cooked in liquid, it thickens soups and stews and gives them a smooth, silky texture.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "West African woman cooking soup in a pot",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nature's thickener",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In Nigeria, okra soup is a favourite, often eaten with fufu or eba. In Ghana, okro stew is cooked with fish or meat. Across the region, cooks also dry okra and grind it into powder, so it can be stored and used all year.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "okra soup with fufu",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Okra soup and fufu",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Then came the darkest chapter of the story. During the Atlantic slave trade, millions of Africans were taken by force across the ocean to the Americas. With them came African crops, either carried on the ships as food or brought by people who knew how to grow them.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Atlantic slave trade routes from West and Central Africa to the Americas",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Across the Atlantic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Okra was one of those crops. One of the earliest reports of okra in the Americas comes from Brazil in 1658. Over time, it spread to the Caribbean and to the southern United States.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Brazil, 1658",
+              "on_screen": ""
+            },
+            {
+              "kind": "map",
+              "query": "Brazil, Caribbean, southern United States",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Enslaved people grew okra in small garden plots, where they were sometimes allowed to raise their own food. They cooked it the way their families had in Africa: in thick soups and stews. In this way, okra carried memory, skill and identity across an ocean that had torn people from their homes.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "small garden plot with okra plants, a woman tending them, 1700s, respectful",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Carrying memory",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Okra also carried words. In Angola, in Central Africa, the Kimbundu and Umbundu languages have words like ki-ngombo for okra. Many language experts believe that's where the English word gumbo comes from.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Angola, Central Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ki-ngombo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In Louisiana, gumbo became the name of a famous stew, thick with okra, seafood, sausage or chicken, and served over rice. It blends African, French, Spanish and Native American cooking. But its very name points back to Africa.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "gumbo with rice Louisiana",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Gumbo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the word okra itself? It's probably African too. Some experts trace it to the Igbo language of Nigeria, where okra is called okwuru. Others link it to languages spoken in Ghana. Either way, a vegetable and its name made the journey together.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Okwuru?",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "market seller with okra Nigeria",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the Caribbean and Brazil, okra became part of dishes with clear African roots. In Barbados, the national dish is cou-cou and flying fish, and cou-cou is made from cornmeal and okra. In Bahia, in north-east Brazil, a dish called caruru is made with okra, dried shrimp and palm oil, and it's linked to Afro-Brazilian religious celebrations. In Brazil, okra is called quiabo, a word that may also have African roots.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "cou-cou and flying fish Barbados",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "caruru Bahia okra dish",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Cou-cou and caruru",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In some places, okra was even used for things other than food. During the American Civil War, when coffee was scarce in the South, some people roasted and ground okra seeds to make a coffee substitute.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "roasted seeds being ground in an old coffee mill, 1860s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Okra coffee?",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Today, okra is grown all over the warm parts of the world. It's in Indian curries, Greek and Turkish stews, Caribbean callaloo, Brazilian dishes, fried okra in Texas, and okra soup in Lagos and Accra.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "variety of okra dishes from around the world",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A global vegetable",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And in Louisiana, every bowl of gumbo carries an African word, and an African way of cooking, that survived one of the cruellest chapters of history.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "family sharing gumbo at a table",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "An African word",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "And because okra is so easy to grow in heat, it's a crop that matters for the future too. In a warming world, plants that can survive hot, dry conditions may become even more important to farmers.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "farmer harvesting okra in a hot field",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A crop for the future",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Okra reminds us that food is never just food. It carries history, language and people's stories. The enslaved Africans who planted okra in the Americas had almost everything taken from them. But they kept their knowledge, their recipes and their words. And those things are still on our tables today.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Food carries history",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "hands holding fresh okra",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of African rice, and how it crossed the Atlantic. Subscribe for more of Africa's stories, told with care. And tell me in the comments: how do you like your okra, in soup, fried, or not at all?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "rice field West Africa",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "You're saying an African word",
+      "beats": [
+        {
+          "narration": "When you order gumbo in Louisiana, you're saying an African word. Many experts trace it to ki-ngombo, a word for okra in languages of Angola. The pod and its name crossed the Atlantic together. Did you know that? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "gumbo bowl",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Gumbo = okra",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The slime is the point",
+      "beats": [
+        {
+          "narration": "People complain that okra is slimy. But in West African cooking, that's the point. The slime thickens soups and stews and makes them silky, like Nigerian okra soup with fufu. Team okra or no okra? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "sliced okra",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The slime is the point",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Okra coffee?",
+      "beats": [
+        {
+          "narration": "During the American Civil War, coffee ran short in the South. Some people roasted and ground okra seeds to make a coffee substitute. Would you try a cup? The full story of okra, from Africa to the world, is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "roasted okra seeds",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Okra coffee",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Okra likely originated in north-east Africa (Ethiopia, Eritrea, Sudan); debated",
+    "Early Americas report: Brazil 1658",
+    "'Gumbo' from Kimbundu/Umbundu ki-ngombo; 'okra' possibly Igbo or Ghanaian",
+    "Al-Nabati described okra in Egypt in early 13th century",
+    "Okra seed coffee substitute in Civil War; cou-cou in Barbados; caruru in Bahia"
+  ]
+}
