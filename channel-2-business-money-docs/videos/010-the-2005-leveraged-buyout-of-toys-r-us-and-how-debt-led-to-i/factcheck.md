@@ -32,6 +32,29 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Toys R Us bought Baby Superstore in 1996 and turned it into Babies R Us.
   - https://en.wikipedia.org/wiki/Babies_%22R%22_Us
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages (sec.gov and several news sites are blocked from this workspace).
+
+- **OK** Fiscal 2016 (ended January 28, 2017): operating earnings $460 million, net loss $36 million.
+  - https://kidscreen.com/2017/04/13/toys-r-us-earnings-fall-us8-million-in-2016/
+- **CONTESTED** Interest expense that year of $457 million. Found only in a case study that reproduces the company's accounts, so the script says "reported at". It fits the company's own nine-month filing ($347 million in 39 weeks). 457 / 460 = 99.3%. **Check the fiscal 2016 annual report before recording.**
+  - https://www.scribd.com/document/468405745/Toys-r-Us-Bankruptcy-Case-converted
+  - https://www.sec.gov/Archives/edgar/data/1005414/000100541416000127/tru10291610q.htm
+  - https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm (annual report, to check)
+- **OK** The owners agreed to put in $1.2 billion of equity.
+  - https://www.sec.gov/Archives/edgar/data/0001005414/000119312505116686/dex992.htm
+- **CONTESTED** 30% debt before the buyout and 78% after: from a 2018 letter by Democratic lawmakers to the owners, so the script says "according to a letter from lawmakers".
+  - https://www.retaildive.com/news/lawmakers-want-answers-in-the-death-of-toys-r-us/527337
+- **ADDED FOR FAIRNESS** KKR blamed market forces and the lenders, and said it lost many millions even after fees.
+  - https://www.axios.com/2018/03/15/toys-r-us-blame-1521125953
+- **OK** Charles Lazarus died on March 22, 2018, aged 94, a week after the closure was announced.
+  - https://www.cnbc.com/2018/03/22/toys-r-us-founder-charles-lazarus-dies-at-94-as-toy-empire-liquidates.html
+- **OK** The $20 million fund fell short of the roughly $75 million workers' groups said was owed.
+  - https://www.fortune.com/2018/11/20/toys-r-us-workers-20-million-hardship-fund
+- **UPDATED** The brand's return: about 160 US stores for the 2026 holidays (120 new). Whether they stay open is not known. **Recheck before recording.**
+  - https://www.foxbusiness.com/retail/toys-r-us-makes-major-comeback-120-new-stores-opening-across-us-holiday-season
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Charles_Lazarus_(businessman)](https://en.wikipedia.org/wiki/Charles_Lazarus_(businessman))
