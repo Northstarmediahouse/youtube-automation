@@ -58,3 +58,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE MOST BEAUTIFUL CITY?
+youtube_text:
+  summary: 'Around 1331, the traveller Ibn Battuta called an island off Tanzania one
+    of the most beautiful cities in the world. This is the story of Kilwa Kisiwani:
+    the Swahili coast and its monsoon winds, the gold trade from Great Zimbabwe through
+    Sofala, Kilwa''s own copper coins, the Great Mosque and the Husuni Kubwa palace,
+    the Portuguese attack of 1505, and the UNESCO ruins you can still walk through
+    today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Swahili coast
+    ACT 1: Africa's gold
+    ACT 2: A sultan who built
+    ACT 3: The Portuguese arrive
+    PAYOFF: The ruins today
+    TAKEAWAY: A crossroads of the world
+    OUTRO: Outro
+  tags:
+  - Kilwa Kisiwani
+  - Kilwa
+  - Kilwa Sultanate
+  - Swahili coast
+  - Swahili history
+  - Ibn Battuta
+  - Husuni Kubwa
+  - Great Mosque of Kilwa
+  - Great Zimbabwe gold
+  - Sofala
+  - Tanzania history
+  - East African history
+  - Indian Ocean trade
+  - medieval Africa
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Kilwa'
+  - '#SwahiliCoast'
+  - '#AfricanHistory'
+  shorts:
+  - title: The most beautiful city in the world?
+    description: Ibn Battuta visited Kilwa around 1331 and was amazed. Had you heard
+      of this Swahili city?
+    hashtags:
+    - '#Kilwa'
+    - '#IbnBattuta'
+    - '#AfricanHistory'
+  - title: A Kilwa coin in Australia
+    description: Kilwa's sultans minted their own copper coins, and one turned up
+      in Australia. How did it get there?
+    hashtags:
+    - '#Kilwa'
+    - '#History'
+    - '#AfricanHistory'
+  - title: The palace on the cliff
+    description: Husuni Kubwa had more than a hundred rooms and an octagonal pool.
+      Would you visit?
+    hashtags:
+    - '#Kilwa'
+    - '#Tanzania'
+    - '#AfricanHistory'

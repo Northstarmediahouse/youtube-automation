@@ -61,3 +61,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: WHO HELD YOUR MONEY?
+youtube_text:
+  summary: 'In early 2022, FTX was valued at $32 billion, with celebrity ads and its
+    name on an arena. By November, customers couldn''t get their money out. This is
+    the story of FTX and Sam Bankman-Fried: the sister trading firm Alameda Research,
+    a hidden back door to customer deposits, the CoinDesk report and the run that
+    followed, bankruptcy, a 25-year sentence, and why the 119% repayment wasn''t as
+    generous as it sounds.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Two companies, one man
+    ACT 1: The rise of FTX
+    ACT 2: The run
+    ACT 3: The back door
+    PAYOFF: Getting money back
+    TAKEAWAY: Who holds your money?
+    OUTRO: Outro
+  tags:
+  - FTX
+  - FTX collapse
+  - Sam Bankman-Fried
+  - SBF
+  - Alameda Research
+  - FTX explained
+  - FTX bankruptcy
+  - crypto fraud
+  - crypto scandal
+  - cryptocurrency exchange
+  - Caroline Ellison
+  - John J. Ray
+  - financial fraud
+  - scams and bubbles
+  - business documentary
+  - finance documentary
+  hashtags:
+  - '#FTX'
+  - '#Crypto'
+  - '#BusinessHistory'
+  shorts:
+  - title: $32 billion to bankrupt in months
+    description: FTX went from celebrity ads to bankruptcy in a single year. What
+      makes you trust a company with your money?
+    hashtags:
+    - '#FTX'
+    - '#Crypto'
+    - '#BusinessHistory'
+  - title: The hidden back door
+    description: Prosecutors said customer deposits were secretly used by FTX's sister
+      firm. Who holds your money?
+    hashtags:
+    - '#FTX'
+    - '#Crypto'
+    - '#Fraud'
+  - title: Repaid 119%? Not quite
+    description: Claims were valued at November 2022 prices, so many FTX customers
+      missed the later rise. Is that fair?
+    hashtags:
+    - '#FTX'
+    - '#Crypto'
+    - '#Finance'

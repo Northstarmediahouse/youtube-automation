@@ -58,3 +58,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: IF THEY STOP, IT MELTS
+youtube_text:
+  summary: 'Once a year, the people of Djenné in Mali climb all over their mosque
+    and cover it in fresh mud. If they stopped, it would melt. This is the story of
+    the Great Mosque of Djenné, the world''s largest mud-brick building: the ancient
+    town on the Niger''s inland delta, the rebuilding of 1907, ferey bricks, banco
+    plaster and torons, the crépissage festival where everyone has a job, and the
+    conflict that puts it in danger today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Djenné
+    ACT 1: Built and rebuilt
+    ACT 2: Made of mud
+    ACT 3: The crépissage
+    PAYOFF: In danger
+    TAKEAWAY: It lasts because they show up
+    OUTRO: Outro
+  tags:
+  - Great Mosque of Djenné
+  - Djenné
+  - Djenne mosque
+  - crépissage
+  - mud mosque
+  - mud brick architecture
+  - earthen architecture
+  - Mali history
+  - Mali culture
+  - West African history
+  - Sahel
+  - UNESCO World Heritage
+  - African architecture
+  - African traditions
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Djenne'
+  - '#Mali'
+  - '#AfricanHistory'
+  shorts:
+  - title: A mosque made of mud
+    description: The world's largest mud-brick building gets a new coat of mud every
+      year. Would you join in?
+    hashtags:
+    - '#Djenne'
+    - '#Mali'
+    - '#AfricanHistory'
+  - title: Everyone has a job
+    description: Djenné's yearly replastering is part repair, part festival. What
+      tradition does your community keep together?
+    hashtags:
+    - '#Djenne'
+    - '#Mali'
+    - '#AfricanTraditions'
+  - title: Built-in scaffolding
+    description: Those wooden beams on the Djenné mosque aren't decoration. Clever,
+      right?
+    hashtags:
+    - '#Djenne'
+    - '#Architecture'
+    - '#AfricanHistory'
