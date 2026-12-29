@@ -26,6 +26,15 @@ Sources
 - https://abcnews.go.com/Technology/story?id=7830608
 - https://www.bloomberg.com/news/articles/2017-09-19/bain-kkr-vornado-suffer-wipeout-in-toys-r-us-bankruptcy
 - https://en.wikipedia.org/wiki/Babies_%22R%22_Us
+- https://fortune.com/2018/03/09/toys-r-us-bankruptcy-why/
+- https://kidscreen.com/2017/04/13/toys-r-us-earnings-fall-us8-million-in-2016/
+- https://www.scribd.com/document/468405745/Toys-r-Us-Bankruptcy-Case-converted
+- https://www.sec.gov/Archives/edgar/data/0001005414/000119312505116686/dex992.htm
+- https://www.retaildive.com/news/lawmakers-want-answers-in-the-death-of-toys-r-us/527337
+- https://www.axios.com/2018/03/15/toys-r-us-blame-1521125953
+- https://www.cnbc.com/2018/03/22/toys-r-us-founder-charles-lazarus-dies-at-94-as-toy-empire-liquidates.html
+- https://www.fortune.com/2018/11/20/toys-r-us-workers-20-million-hardship-fund
+- https://www.foxbusiness.com/retail/toys-r-us-makes-major-comeback-120-new-stores-opening-across-us-holiday-season
 
 Thumbnail: "Toys "R" Us Store Closing 01" by Talor Berthelson, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_Store_Closing_01.jpg)
 
@@ -79,7 +88,7 @@ Not financial advice.
 Post from the channel once the video is live, then pin it.
 
 ```
-The interest figure differs by source: about $400 million a year is the most-reported number, and some estimates put it near half a billion in some years. We gave the range. Sources are in the description.
+The interest figure differs by source: about $400 million a year is the most-reported number, and in fiscal 2016 it was reported at $457 million, against $460 million of operating earnings. KKR, one of the owners, blamed market forces instead, so we included its side. Sources are in the description.
 
 Did you have a Toys R Us near you growing up? Which debt in your own life takes away the most room to change course? (Not financial advice.)
 ```

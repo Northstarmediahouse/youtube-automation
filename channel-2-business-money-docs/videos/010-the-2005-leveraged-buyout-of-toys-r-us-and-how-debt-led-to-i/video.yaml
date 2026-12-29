@@ -4,7 +4,7 @@ created: '2026-12-11'
 title: It Wasn't Amazon That Killed Toys R Us
 title_options:
 - It Wasn't Amazon That Killed Toys R Us
-hook: When Toys R Us closed, everyone blamed Amazon. The bigger problem was a loan.
+hook: Stop blaming Amazon for Toys R Us. A 2005 loan did more damage.
 publish_at: '2027-01-28T15:00:00Z'
 youtube_id: null
 sources:
@@ -14,6 +14,15 @@ sources:
 - https://abcnews.go.com/Technology/story?id=7830608
 - https://www.bloomberg.com/news/articles/2017-09-19/bain-kkr-vornado-suffer-wipeout-in-toys-r-us-bankruptcy
 - https://en.wikipedia.org/wiki/Babies_%22R%22_Us
+- https://fortune.com/2018/03/09/toys-r-us-bankruptcy-why/
+- https://kidscreen.com/2017/04/13/toys-r-us-earnings-fall-us8-million-in-2016/
+- https://www.scribd.com/document/468405745/Toys-r-Us-Bankruptcy-Case-converted
+- https://www.sec.gov/Archives/edgar/data/0001005414/000119312505116686/dex992.htm
+- https://www.retaildive.com/news/lawmakers-want-answers-in-the-death-of-toys-r-us/527337
+- https://www.axios.com/2018/03/15/toys-r-us-blame-1521125953
+- https://www.cnbc.com/2018/03/22/toys-r-us-founder-charles-lazarus-dies-at-94-as-toy-empire-liquidates.html
+- https://www.fortune.com/2018/11/20/toys-r-us-workers-20-million-hardship-fund
+- https://www.foxbusiness.com/retail/toys-r-us-makes-major-comeback-120-new-stores-opening-across-us-holiday-season
 ai_imagery_realistic: false
 reviewed_by: null
 angle: The debt it was loaded with mattered more than online shopping
@@ -31,19 +40,19 @@ planned_for: '2027-01-28'
 planned_title: It Wasn't Amazon That Killed Toys R Us
 launch: false
 factcheck:
-  supported: 10
-  contested: 1
+  supported: 14
+  contested: 3
   unsupported: 0
   incorrect: 0
-words: 1459
-est_minutes: 10.1
+words: 1669
+est_minutes: 11.5
 thumbnail_texts:
 - text: IT WASN'T AMAZON
   accent_word: AMAZON
 - text: BLAME THE LOAN
   accent_word: LOAN
-- text: BOUGHT WITH DEBT
-  accent_word: DEBT
+- text: $457M IN INTEREST
+  accent_word: $457M
 thumbnail_credit: '"Toys "R" Us Store Closing 01" by Talor Berthelson, CC BY 2.0,
   via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_Store_Closing_01.jpg)'
 thumbnails:
@@ -55,7 +64,7 @@ thumbnails:
     text: BLAME THE LOAN
   C:
     file: thumbnails/C.jpg
-    text: BOUGHT WITH DEBT
+    text: $457M IN INTEREST
 youtube_text:
   summary: 'When Toys R Us closed its American stores in 2018, most people blamed
     Amazon. The bigger problem was a loan. This documentary tells the story: Charles
@@ -114,8 +123,9 @@ youtube_text:
     - '#ToysRUs'
     - '#MoneyExplained'
 pinned_comment: 'The interest figure differs by source: about $400 million a year
-  is the most-reported number, and some estimates put it near half a billion in some
-  years. We gave the range. Sources are in the description.
+  is the most-reported number, and in fiscal 2016 it was reported at $457 million,
+  against $460 million of operating earnings. KKR, one of the owners, blamed market
+  forces instead, so we included its side. Sources are in the description.
 
 
   Did you have a Toys R Us near you growing up? Which debt in your own life takes
