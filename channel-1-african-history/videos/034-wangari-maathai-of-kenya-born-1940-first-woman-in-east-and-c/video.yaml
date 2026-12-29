@@ -125,3 +125,13 @@ pinned_comment: 'Tree counts differ: the Nobel Prize site says the Green Belt Mo
 
 
   Have you ever planted a tree? Tell us where, and what kind.'
+end_screen:
+  launch: african-history 8
+  later: []
+cards:
+- anchor: The idea was to put the power in women's hands.
+  video: african-history 3
+  teaser: Queen Nzinga's long fight
+- anchor: In 2004, she was awarded the Nobel
+  video: african-history 28
+  teaser: A king who built a nation

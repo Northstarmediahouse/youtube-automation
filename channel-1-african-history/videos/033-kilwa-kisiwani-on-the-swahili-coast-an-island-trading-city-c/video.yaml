@@ -124,3 +124,13 @@ pinned_comment: 'Sources date Ibn Battuta''s visit to 1330 or 1331, and they tel
 
 
   Have you visited the Swahili coast, or Kilwa itself? Where are you watching from?'
+end_screen:
+  launch: african-history 2
+  later: []
+cards:
+- anchor: Kilwa's rulers minted their own coins
+  video: african-history 1
+  teaser: The richest king in history
+- anchor: Then, in 1498, a new kind of ship
+  video: african-history 27
+  teaser: The king who begged Portugal

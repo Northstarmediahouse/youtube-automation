@@ -125,3 +125,13 @@ pinned_comment: 'The share price figure, from about $9 to over $180 in seven yea
 
 
   Would you trust a company more if it admitted a mistake? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 2
+  later: []
+cards:
+- anchor: In the late 1990s, Tom Monaghan
+  video: business-money-docs 10
+  teaser: The buyout that sank Toys R Us
+- anchor: In March 2010, Patrick Doyle became
+  video: business-money-docs 28
+  teaser: Starbucks closed 7,000 stores
