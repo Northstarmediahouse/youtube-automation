@@ -29,6 +29,24 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html
   - https://reviews.history.ac.uk/review/666
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages.
+
+- **OK** Goldgar found no one who went bankrupt because of tulips. A 2008 review says very few bankruptcies can be linked to tulips alone.
+  - https://www.history.com/articles/tulip-mania-financial-crash-holland
+  - https://reviews.history.ac.uk/review/666
+- **ADDED FOR FAIRNESS, CONTESTED** Economics writer Doug French says Amsterdam bankruptcies doubled between 1635 and 1637. His 2006 paper itself was not seen. The script gives it as his view and says it doesn't prove tulips were the cause.
+  - https://wiki.mises.org/wiki/Tulipmania.html
+  - https://fee.org/articles/tulip-mania-not-a-myth/
+- **CONTESTED** The failed Haarlem sale of about February 3 may be hearsay, so the script says "the story goes".
+  - https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html
+- **CONTESTED** Wouter Winckel's seven children: the number comes from a bulb grower's history page. The auction, his name and the 90,000 guilders are well sourced. Most sources date it February 5; one says February 7.
+  - https://www.fluwel.com/blogs/news/zomerschoon
+- **OK** Haarlem let buyers cancel for 3.5% of the price in May 1638. No claim is made about the Court of Holland, because sources conflict.
+  - https://en.wikipedia.org/wiki/Tulip_mania
+- **CHANGED** Thumbnail "NOBODY WENT BROKE" claimed more than the evidence shows. Now "WHO WENT BROKE?"
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Tulip_mania](https://en.wikipedia.org/wiki/Tulip_mania)
