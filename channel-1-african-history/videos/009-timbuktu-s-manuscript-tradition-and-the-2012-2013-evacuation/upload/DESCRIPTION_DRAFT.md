@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-In 2012, armed militants took Timbuktu, in northern Mali. Librarians and families began moving the city's old manuscripts out in secret, in metal trunks and rice sacks, by car and by boat down the Niger River to Bamako. This is the story of Timbuktu's centuries of written scholarship: the Sankore scholars, Ahmad Baba's lost library, family collections hidden in walls, and the rescue that saved most of the books before part of a library was burned in 2013. How many manuscripts were moved is debated, and we explain why.
+In 2012, armed militants took Timbuktu, in northern Mali. Librarians and families began moving the city's old manuscripts out in secret, in metal trunks and rice sacks, by car and by boat down the Niger River to Bamako. This is the story of Timbuktu's centuries of written scholarship: the Sankore scholars, Ahmad Baba's lost library, family collections hidden in walls, and the rescue that saved most of the books before part of a library was burned in 2013, and their first journey home in 2025. How many manuscripts were moved is debated, and we explain why.
 
 Chapters
 0:00 Intro
@@ -27,6 +27,12 @@ Sources
 - https://en.wikipedia.org/wiki/Ahmad_al-Faqi_al-Mahdi
 - https://www.csmc.uni-hamburg.de/timbuktu/manuscripts.html
 - https://en.wikipedia.org/wiki/Djinguereber_Mosque
+- https://www.pbs.org/newshour/world/timbuktus-famed-manuscripts-return-home-after-13-years-in-malis-capital
+- https://apanews.net/timbuktu-welcomes-return-of-ancient-manuscripts/
+- https://www.irishtimes.com/news/world/africa/how-the-priceless-manuscripts-in-timbuktu-were-saved-from-destruction-1.1356514
+- https://www.dawn.com/news/783826
+- https://www.dandc.eu/en/article/how-timbuktus-ancient-manuscripts-were-rescued-islamist-destruction-adds-myths-shrouding
+- https://theworld.org/stories/2016/07/30/islamists-have-destroyed-one-tenth-timbuktus-ancient-manuscripts-un-finds
 
 Thumbnail: "Timbuktu Manuscript (48522180467)" by Mark Fischer, CC BY-SA 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Timbuktu_Manuscript_(48522180467).jpg)
 
@@ -42,7 +48,7 @@ Timbuktu, Timbuktu manuscripts, Timbuktu librarians, Mali history, Ahmed Baba In
 ### Short 1: Books hidden in rice sacks
 
 ```
-In 2012, librarians smuggled Timbuktu's old manuscripts past armed checkpoints. Had you heard this story?
+A guard who couldn't read them helped save Timbuktu's old manuscripts. Had you heard this story?
 
 Full story: {FULL_VIDEO}
 
@@ -62,7 +68,7 @@ Full story: {FULL_VIDEO}
 ### Short 3: The scholar who lost 1,600 books
 
 ```
-Ahmad Baba lost his library when Timbuktu fell in 1591, and said it was the smallest in his family. Have you heard of him?
+Ahmad Baba lost his library when Timbuktu fell in 1591, and said it was one of the smallest in his family. Have you heard of him?
 
 Full story: {FULL_VIDEO}
 

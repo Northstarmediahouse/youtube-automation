@@ -29,6 +29,25 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - Correction: Given as tradition in the script.
   - https://en.wikipedia.org/wiki/Djinguereber_Mosque
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages (several news sites are blocked from this workspace).
+
+- **FIXED** "Most of the evacuated manuscripts stayed in Bamako" was out of date. The first batch went back to Timbuktu in August 2025. Reports give 27,000 or 28,000 documents. The rest were due to follow. **Recheck before recording, with the security news.**
+  - https://www.pbs.org/newshour/world/timbuktus-famed-manuscripts-return-home-after-13-years-in-malis-capital
+  - https://apanews.net/timbuktu-welcomes-return-of-ancient-manuscripts/
+- **CONTESTED** The number moved. The organisers say about 350,000 (377,491 in one account); Charlie English's book, as reviewed, admits it may have been smaller. No total is given as fact, and the hook no longer says "hundreds of thousands".
+  - https://www.dandc.eu/en/article/how-timbuktus-ancient-manuscripts-were-rescued-islamist-destruction-adds-myths-shrouding
+- **OK** Abba Alhadi, 72, a guard who could not read, cared for the manuscripts for 40 years and moved them at night in rice and millet sacks on a vegetable trolley (AP report, 2013, carried by several papers).
+  - https://www.irishtimes.com/news/world/africa/how-the-priceless-manuscripts-in-timbuktu-were-saved-from-destruction-1.1356514
+  - https://www.dawn.com/news/783826
+- **CONTESTED** The $12,000 Ford Foundation grant and the three-day answer come from Haidara's own telling. The script says "by his account".
+  - https://www.smithsonianmag.com/history/Race-Save-Mali-Artifacts-180947965/
+- **OK** UNESCO: 4,203 of the institute's 46,000 manuscripts were burned or stolen, about one in ten.
+  - https://theworld.org/stories/2016/07/30/islamists-have-destroyed-one-tenth-timbuktus-ancient-manuscripts-un-finds
+- **OK** Armed groups were still active in the Timbuktu region in December 2026.
+  - https://sahel.watch/en/west-africa-geopolitical-economic-security-overview-december-2026/
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Fall_of_Timbuktu_(2012)](https://en.wikipedia.org/wiki/Fall_of_Timbuktu_(2012))

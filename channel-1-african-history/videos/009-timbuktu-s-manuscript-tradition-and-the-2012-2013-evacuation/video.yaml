@@ -1,12 +1,11 @@
 topic: Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts
   from occupied Timbuktu
-status: scripted
+status: approved
 created: '2026-12-11'
 title: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 title_options:
 - The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
-hook: In 2012, armed men took Timbuktu. Librarians began moving hundreds of thousands
-  of manuscripts out, in secret.
+hook: Never trust a rice sack in Timbuktu. In 2012, some of them were full of books.
 publish_at: '2027-01-27T17:00:00Z'
 youtube_id: null
 sources:
@@ -19,8 +18,14 @@ sources:
 - https://en.wikipedia.org/wiki/Ahmad_al-Faqi_al-Mahdi
 - https://www.csmc.uni-hamburg.de/timbuktu/manuscripts.html
 - https://en.wikipedia.org/wiki/Djinguereber_Mosque
+- https://www.pbs.org/newshour/world/timbuktus-famed-manuscripts-return-home-after-13-years-in-malis-capital
+- https://apanews.net/timbuktu-welcomes-return-of-ancient-manuscripts/
+- https://www.irishtimes.com/news/world/africa/how-the-priceless-manuscripts-in-timbuktu-were-saved-from-destruction-1.1356514
+- https://www.dawn.com/news/783826
+- https://www.dandc.eu/en/article/how-timbuktus-ancient-manuscripts-were-rescued-islamist-destruction-adds-myths-shrouding
+- https://theworld.org/stories/2016/07/30/islamists-have-destroyed-one-tenth-timbuktus-ancient-manuscripts-un-finds
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: Centuries of African scholarship, saved by librarians with footlockers and
   courage
 pillar: traditions
@@ -38,19 +43,19 @@ planned_for: '2027-01-27'
 planned_title: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 launch: false
 factcheck:
-  supported: 8
-  contested: 1
+  supported: 11
+  contested: 2
   unsupported: 0
   incorrect: 0
-words: 1239
-est_minutes: 8.5
+words: 1474
+est_minutes: 10.2
 thumbnail_texts:
 - text: THEY SAVED THE BOOKS
   accent_word: BOOKS
 - text: SMUGGLED TO SAFETY
   accent_word: SAFETY
-- text: THE SECRET RESCUE
-  accent_word: SECRET
+- text: HIDDEN IN RICE SACKS
+  accent_word: RICE
 thumbnail_credit: '"Timbuktu Manuscript (48522180467)" by Mark Fischer, CC BY-SA 2.0,
   via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Timbuktu_Manuscript_(48522180467).jpg)'
 thumbnails:
@@ -62,15 +67,16 @@ thumbnails:
     text: SMUGGLED TO SAFETY
   C:
     file: thumbnails/C.jpg
-    text: THE SECRET RESCUE
+    text: HIDDEN IN RICE SACKS
 youtube_text:
   summary: 'In 2012, armed militants took Timbuktu, in northern Mali. Librarians and
     families began moving the city''s old manuscripts out in secret, in metal trunks
     and rice sacks, by car and by boat down the Niger River to Bamako. This is the
     story of Timbuktu''s centuries of written scholarship: the Sankore scholars, Ahmad
     Baba''s lost library, family collections hidden in walls, and the rescue that
-    saved most of the books before part of a library was burned in 2013. How many
-    manuscripts were moved is debated, and we explain why.'
+    saved most of the books before part of a library was burned in 2013, and their
+    first journey home in 2025. How many manuscripts were moved is debated, and we
+    explain why.'
   chapter_titles:
     HOOK: Intro
     SETUP: A city of scholars
@@ -101,8 +107,8 @@ youtube_text:
   - '#Mali'
   shorts:
   - title: Books hidden in rice sacks
-    description: In 2012, librarians smuggled Timbuktu's old manuscripts past armed
-      checkpoints. Had you heard this story?
+    description: A guard who couldn't read them helped save Timbuktu's old manuscripts.
+      Had you heard this story?
     hashtags:
     - '#Timbuktu'
     - '#Mali'
@@ -116,7 +122,7 @@ youtube_text:
     - '#Manuscripts'
   - title: The scholar who lost 1,600 books
     description: Ahmad Baba lost his library when Timbuktu fell in 1591, and said
-      it was the smallest in his family. Have you heard of him?
+      it was one of the smallest in his family. Have you heard of him?
     hashtags:
     - '#Timbuktu'
     - '#AhmadBaba'
