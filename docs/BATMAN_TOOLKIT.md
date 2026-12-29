@@ -42,6 +42,10 @@ Free and local. "Ran" means it made a real file that day.
 **We cannot do these here:** photoreal AI pictures or video, talking characters, or George's and Bill's voices.
 There is no graphics card, so these need a paid service. Music is not set up locally either.
 
+**Upload-Post profile names do not match their channels, and usernames can't be changed.** Use this map (read Dec 29, 2026) and
+confirm the connected YouTube channel with `list_users` before every upload:
+`starexplorers` = Quiet Wealth, `QuietWealth` = Big Chocolate Papi, `default` = Star Explorers. Chronicles is not connected.
+
 **Paid or limited, in the order to consider them:** vidIQ (George, Bill, AI pictures, HappyWan clips, posting), OpenArt,
 Runway. Picsart has only a small weekly allowance. DaVinci AI has no credits. Check the balance and quote first.
 
