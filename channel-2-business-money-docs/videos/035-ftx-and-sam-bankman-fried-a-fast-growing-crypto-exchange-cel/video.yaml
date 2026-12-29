@@ -126,3 +126,16 @@ pinned_comment: 'The more than $8 billion figure is what the judge said at sente
 
 
   What makes you trust a company with your money? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 29
+  later: []
+cards:
+- anchor: SBF built an image
+  video: business-money-docs 23
+  teaser: The Theranos blood test lie
+- anchor: On the second of November 2022
+  video: business-money-docs 21
+  teaser: The fall of Lehman Brothers
+- anchor: After the collapse, FTX got a new chief executive
+  video: business-money-docs 8
+  teaser: Inside Enron's fraud

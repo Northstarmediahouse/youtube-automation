@@ -124,3 +124,16 @@ pinned_comment: 'The first mosque at Djenné is dated by tradition to the 13th c
 
 
   What tradition does your community keep alive together? Where are you watching from?'
+end_screen:
+  launch: african-history 9
+  later: []
+cards:
+- anchor: Djenné became an important stop
+  video: african-history 31
+  teaser: The seed behind 'Cola'
+- anchor: Tradition says the first great mosque
+  video: african-history 1
+  teaser: The richest king in history
+- anchor: In 1988, the old towns of Djenné
+  video: african-history 10
+  teaser: Churches carved from rock

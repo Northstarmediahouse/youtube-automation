@@ -127,3 +127,13 @@ pinned_comment: 'Market share figures come from analysts: over 20% at the peak i
 
   Did you ever have a BlackBerry? What do you miss about it, if anything? (Not financial
   advice.)'
+end_screen:
+  launch: business-money-docs 1
+  later: []
+cards:
+- anchor: In January 2007, Apple announced
+  video: business-money-docs 16
+  teaser: How Steve Jobs saved Apple
+- anchor: In 2012, Lazaridis and Balsillie stepped down
+  video: business-money-docs 6
+  teaser: Kodak killed its own idea
