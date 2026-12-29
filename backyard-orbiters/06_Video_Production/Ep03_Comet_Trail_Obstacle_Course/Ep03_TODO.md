@@ -113,7 +113,7 @@ credits to remake, a drifted keyframe only 20.
       The whistle was replaced 2026-12-29 with our own (`13_Pipeline/scripts/slide_whistle.py`) in the
       episode and Short 2; new versions await the user's approval. Episode 2 (paper rustle, whistle,
       drum roll) and its Short 3 (drum roll) also used library sounds: old uploads cancelled, new
-      versions await approval. Episode 1 has none. Rule from now on: generated or our own sounds only.
+      versions approved 2026-12-29 and queued for 2026-12-30 (public 2027-01-04 and -10). Episode 1 has none. Rule from now on: generated or our own sounds only.
       All final files, including Short 3, received and checked against their sha256 on 2026-12-29.
       Still open: 1 the user's go-ahead to upload the new versions; 2 dated copy of Runway's usage rights;
       9 YouTube's copyright check, after the private upload.
