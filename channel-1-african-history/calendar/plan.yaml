@@ -242,3 +242,24 @@ videos:
     angle: "A building that survives only because a whole town keeps caring for it"
     hook: "Once a year, thousands of people in a town in Mali climb all over their mosque, covering it in fresh mud. If they stopped, it would melt."
     accuracy: "Original date c.13th century per UNESCO; on UNESCO's danger list since 2016; replastering was held in 2024 and 2025."
+  - date: 2027-03-31
+    pillar: folklore_and_myth
+    title: "Shango: The King Who Became the God of Thunder"
+    topic: "Shango (Sango) of the Yoruba: remembered as an early Alaafin (king) of Oyo with a fiery temper, the legend of lightning destroying his palace, his death at Koso and the cry 'Oba ko so', becoming the orisha of thunder and justice, the double axe (oshe) and thunderstones, his wives Oya, Oshun and Oba, and his worship in Nigeria, Brazil, Cuba and Trinidad"
+    angle: "How a king's story turned into a god's, and travelled across the Atlantic"
+    hook: "The Yoruba say there was once a king whose voice was like thunder and who breathed fire when he spoke."
+    accuracy: "Listed as the third or fourth Alaafin depending on the king list; the lightning and Koso stories vary between tellings; present legend as legend; treat living religion respectfully."
+  - date: 2027-04-02
+    pillar: food_origins
+    title: "Okra: The African Pod That Gave Gumbo Its Name"
+    topic: "Okra: likely domesticated in north-east Africa (Ethiopia, Sudan), grown across West Africa in soups and stews, carried to the Americas through the slave trade, the word gumbo from Kimbundu or Umbundu ki-ngombo, the word okra possibly from Igbo, Louisiana gumbo, and okra today from Lagos to Houston"
+    angle: "A humble pod that carried African words and cooking across an ocean"
+    hook: "When people in Louisiana sit down to a bowl of gumbo, they're saying an African word."
+    accuracy: "Origin region likely north-east Africa but debated; word origins for okra and gumbo are debated (Kimbundu/Umbundu for gumbo; Igbo or Twi for okra); dates of arrival in Americas uncertain (Brazil 1658 is an early report)."
+  - date: 2027-04-05
+    pillar: music_and_instruments
+    title: "The Balafon: The Sacred Xylophone One Family Has Guarded for Centuries"
+    topic: "The balafon of the Mande world: wooden keys, gourd resonators and buzzing membranes, the legend of the Sosso Bala owned by Sumanguru Kanté and passed to Bala Faseke Kouyaté after Sundiata's victory, the original kept at Niagassola in Guinea by the Kouyaté family, UNESCO recognition in 2001, and the balafon today"
+    angle: "An instrument that is also a family's 800-year inheritance"
+    hook: "In a small village in Guinea, inside a round mud hut, there's a wooden instrument that people say is about eight hundred years old."
+    accuracy: "Age of the Sosso Bala is tradition, not tested; the legend varies (made by the king or given by a jinn); UNESCO proclaimed 2001, inscribed 2008; only the guardian (balatigui) plays it on special occasions."
