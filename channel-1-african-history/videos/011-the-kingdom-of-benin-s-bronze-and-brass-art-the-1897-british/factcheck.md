@@ -25,6 +25,31 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** The British Museum holds around 900 Benin objects and says the British Museum Act 1963 prevents permanent disposal.
   - https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages.
+
+- **CORRECTED** The first draft said a new museum opened in Benin City in 2025. It did not. Protesters disrupted the preview on November 9, 2025, and the opening was postponed indefinitely. No later opening was found.
+  - https://www.pbs.org/newshour/arts/protesters-disrupt-opening-of-major-west-african-art-museum-in-nigeria
+  - https://apollo-magazine.com/museum-west-african-art-mowaa-protests-benin-city-oba/
+  - https://guardian.ng/news/mowaa-clarifies-operations-denies-owning-benin-artefacts/
+- **ADDED** Netherlands, 119 pieces, June 2025, described by the palace as the largest return since 1897.
+  - https://www.aljazeera.com/news/2025/6/21/the-netherlands-returns-119-stolen-sculptures-to-nigeria
+  - https://allafrica.com/stories/202506230097.html
+- **ADDED** Switzerland, 18 pieces, June 2026. Sweden, 39 pieces, signed over in Lagos in November 2026; one report says six stay in Stockholm on a ten-year loan, so the script says "signed over".
+  - https://www.euronews.com/culture/2026/06/30/switzerland-returns-18-looted-benin-bronzes-to-nigeria
+  - https://www.theartnewspaper.com/2026/11/09/swedish-museums-restitute-objects-to-nigeria-and-bolivia
+- **CONTESTED** Cambridge transferred ownership of 116 pieces in February 2026. The number comes from a secondary source, and the pieces may not have travelled yet, so the script says "transferred ownership". Recheck before recording.
+  - https://sevics.africa/benin-bronzes-restitution-timeline/
+- **CONTESTED** Phillips's November 1896 letter asking to remove the Oba is cited in the Journal of African History. The ivory line is widely quoted, but Wikipedia marks it "citation needed".
+  - https://en.wikipedia.org/wiki/James_Robert_Phillips
+- **OK** Two of the British party escaped the attack of January 4, 1897. Party size and carrier deaths vary by source, so the script says the deaths were never clearly recorded. London's reply telling Phillips to wait is dated January 9.
+  - https://en.wikipedia.org/wiki/Benin_Expedition_of_1897
+  - https://en.wikipedia.org/wiki/James_Robert_Phillips
+- **CONTESTED** British reports of human sacrifice were used to justify the attack. The script says historians debate them.
+  - https://collections.vam.ac.uk/item/O43989
+- **FIXED** The plaques covered the palace pillars, not the walls.
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Kingdom_of_Benin](https://en.wikipedia.org/wiki/Kingdom_of_Benin)

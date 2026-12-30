@@ -27,6 +27,16 @@ Sources
 - https://en.wikipedia.org/wiki/Ovonramwen
 - https://www.theartnewspaper.com/keywords/benin-bronzes
 - https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes
+- https://www.pbs.org/newshour/arts/protesters-disrupt-opening-of-major-west-african-art-museum-in-nigeria
+- https://apollo-magazine.com/museum-west-african-art-mowaa-protests-benin-city-oba/
+- https://guardian.ng/news/mowaa-clarifies-operations-denies-owning-benin-artefacts/
+- https://www.aljazeera.com/news/2025/6/21/the-netherlands-returns-119-stolen-sculptures-to-nigeria
+- https://allafrica.com/stories/202506230097.html
+- https://sevics.africa/benin-bronzes-restitution-timeline/
+- https://www.euronews.com/culture/2026/06/30/switzerland-returns-18-looted-benin-bronzes-to-nigeria
+- https://www.theartnewspaper.com/2026/11/09/swedish-museums-restitute-objects-to-nigeria-and-bolivia
+- https://en.wikipedia.org/wiki/James_Robert_Phillips
+- https://collections.vam.ac.uk/item/O43989
 
 Thumbnail: "Head of an Oba MET DT9876" by The Metropolitan Museum of Art, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Head_of_an_Oba_MET_DT9876.jpg)
 

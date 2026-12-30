@@ -232,7 +232,7 @@ Deadlines for the next videos:
 
 - [x] Chronicles: **The Drum That Could Talk** (live Jan 22) must be script approved today
 - [ ] **Before making The Drum That Could Talk:** have a real talking drum recording we may use on a money-making channel (lead and license notes in its `factcheck.md`)
-- [ ] **Before recording, ask Claude to recheck the facts that change:** Dangote's net worth, share price and petrol share; Kodak's newest results; news on Sudan's museums and pyramids (Kush); the Enron parody brand; the Asante gold loan (Golden Stool); Marvel film totals and the Avengers: Doomsday record (Marvel); how many manuscripts are back in Timbuktu, and the security news (Timbuktu); how many Toys R Us stores stayed open after Christmas, and the $457 million interest figure in its annual report (Toys R Us); the fighting around Lalibela and the condition of the churches (Lalibela)
+- [ ] **Before recording, ask Claude to recheck the facts that change:** Dangote's net worth, share price and petrol share; Kodak's newest results; news on Sudan's museums and pyramids (Kush); the Enron parody brand; the Asante gold loan (Golden Stool); Marvel film totals and the Avengers: Doomsday record (Marvel); how many manuscripts are back in Timbuktu, and the security news (Timbuktu); how many Toys R Us stores stayed open after Christmas, and the $457 million interest figure in its annual report (Toys R Us); the fighting around Lalibela and the condition of the churches (Lalibela), the latest returns, Cambridge's 116 pieces and the Benin City museum (Benin Bronzes)
 - [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be rendered today
 
 By hand:
