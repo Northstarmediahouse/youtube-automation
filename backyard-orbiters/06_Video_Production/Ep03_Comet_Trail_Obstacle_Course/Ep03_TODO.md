@@ -113,14 +113,17 @@ credits to remake, a drifted keyframe only 20.
       The whistle was replaced 2026-12-29 with our own (`13_Pipeline/scripts/slide_whistle.py`) in the
       episode and Short 2; new versions approved 2026-12-29. Episode 2 (paper rustle, whistle,
       drum roll) and its Short 3 (drum roll) also used library sounds: old uploads cancelled, new
-      versions approved 2026-12-29 and queued for 2026-12-30 (public 2027-01-04 and -10). Episode 1 has none. Rule from now on: generated or our own sounds only.
+      versions approved 2026-12-29 and uploaded 2026-12-30 (public 2027-01-04 and -10). Episode 1 has none. Rule from now on: generated or our own sounds only.
       All final files, including Short 3, received and checked against their sha256 on 2026-12-29.
       2 Runway usage rights (help page pasted by the user 2026-12-29 Pacific): "yours to use without any
       non-commercial restrictions", including "monetized or non-monetized YouTube uploads"; no credit
       needed. Covers "content you upload and generate", so audio is not named but not excluded; both
       pup barks are Runway generations of 2026-12-03. Doesn't cover claims by others.
-      All four videos approved for upload 2026-12-29 (Pacific) and queued for 2026-12-30 as private.
-      Still open: 9 YouTube's copyright check, after the private upload; then the user's sign-off.
+      All four uploaded 2026-12-30 and read back from YouTube: private, right dates, made for kids; the
+      episode has its thumbnail and English captions. IDs: episode LQntFIubGYw, Shorts w_kQ8HgXd4Y,
+      dn6HDdP-oDg, maepSNF9B0g.
+      Still open: 9 YouTube's copyright check (Restrictions column in YouTube Studio, which only the
+      user can see), before 2027-01-05 9 AM Pacific; then the user's sign-off.
       Episode approved for 2027-01-05, Shorts for 2027-01-12, -14 and -16, all 9 AM Pacific.
 - [ ] AI disclosure on YouTube.
 - [ ] Mark the video **Made for Kids**.

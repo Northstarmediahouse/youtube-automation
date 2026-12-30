@@ -1,9 +1,11 @@
-# Quiet Wealth upload check (Dec 29, 2026, 12:10 AM PT)
+# Quiet Wealth upload check (updated Dec 30, 2026, 1:15 AM PT)
 
 Uploaded through Upload-Post and read back from YouTube on @quietwealthnsmh. All private until their time, not made for kids.
 The AI label was sent as on; the read-back does not show it.
 
-## On YouTube (10)
+All 20 are on the channel, with no doubles.
+
+## First night, Dec 29 (10)
 
 | Video | ID | Public (PT) |
 |---|---|---|
@@ -20,20 +22,20 @@ The AI label was sent as on; the read-back does not show it.
 
 The five documentaries have their custom thumbnail and English captions.
 
-## Queued in Upload-Post, uploading Dec 30, 12:30 to 12:48 AM PT (10)
+## Second night, uploaded Dec 30, 12:30 to 12:48 AM PT (10)
 
-| Short | Request ID | Public (PT) |
+| Short | ID | Public (PT) |
 |---|---|---|
-| The LEGO piece budget | 7804e63072c54810a9221a0c8b098007 | Jan 13, noon |
-| Blockbuster could have bought Netflix | 8b8265531b184e6a9c8164a6167432b8 | Jan 14, noon |
-| Did Isaac Newton lose a fortune on stocks? | 6bda55f51a714f94882326be3095224b | Jan 15, noon |
-| The quote Newton probably never said | 55d63254c4614fe4b02944328be6871b | Jan 16, noon |
-| The late fee trap | 20a00847097745ba9702a550f4578f46 | Jan 17, 7 AM |
-| Kenya's bank is a text message | 519dbabf048c4df297168286d24797bf | Jan 17, noon |
-| Blockbuster almost won | 948ba84943154581be8cf485ca48fa03 | Jan 18, 7 AM |
-| M-Pesa's users had a better idea | 609cdff70a26424ea5185a06cd3a539c | Jan 18, noon |
-| A company nobody knew the purpose of | 6362f3559b0c473ab19288bf565fe23f | Jan 20, 7 AM |
-| Shops became bank branches | 631c3870f1cb48c1a58a4a13ed687ef3 | Jan 22, 7 AM |
+| The LEGO piece budget | vDRZRs1P7Cg | Jan 13, noon |
+| Blockbuster could have bought Netflix | n77vD4uZ3wA | Jan 14, noon |
+| Did Isaac Newton lose a fortune on stocks? | d34A52T69-g | Jan 15, noon |
+| The quote Newton probably never said | iYLYc2SGjRQ | Jan 16, noon |
+| The late fee trap | kRWwN1bEukw | Jan 17, 7 AM |
+| Kenya's bank is a text message | OI9H2awOCTk | Jan 17, noon |
+| Blockbuster almost won | RrLp5TS45cA | Jan 18, 7 AM |
+| M-Pesa's users had a better idea | JmWlRe0N8LU | Jan 18, noon |
+| A company nobody knew the purpose of | Pwkt8qtKXn8 | Jan 20, 7 AM |
+| Shops became bank branches | sou4BTVtKXo | Jan 22, 7 AM |
 
 ## Lessons
 
