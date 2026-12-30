@@ -111,7 +111,7 @@ credits to remake, a drifted keyframe only 20.
       sounds. No warranty against third-party claims. The library slide whistle (about 1:04) is
       not clearly covered: section 4 limits vidIQ's own audio to non-commercial use.
       The whistle was replaced 2026-12-29 with our own (`13_Pipeline/scripts/slide_whistle.py`) in the
-      episode and Short 2; new versions await the user's approval. Episode 2 (paper rustle, whistle,
+      episode and Short 2; new versions approved 2026-12-29. Episode 2 (paper rustle, whistle,
       drum roll) and its Short 3 (drum roll) also used library sounds: old uploads cancelled, new
       versions approved 2026-12-29 and queued for 2026-12-30 (public 2027-01-04 and -10). Episode 1 has none. Rule from now on: generated or our own sounds only.
       All final files, including Short 3, received and checked against their sha256 on 2026-12-29.
@@ -119,8 +119,8 @@ credits to remake, a drifted keyframe only 20.
       non-commercial restrictions", including "monetized or non-monetized YouTube uploads"; no credit
       needed. Covers "content you upload and generate", so audio is not named but not excluded; both
       pup barks are Runway generations of 2026-12-03. Doesn't cover claims by others.
-      Still open: the user's go-ahead to upload the new versions;
-      9 YouTube's copyright check, after the private upload.
+      All four videos approved for upload 2026-12-29 (Pacific) and queued for 2026-12-30 as private.
+      Still open: 9 YouTube's copyright check, after the private upload; then the user's sign-off.
       Episode approved for 2027-01-05, Shorts for 2027-01-12, -14 and -16, all 9 AM Pacific.
 - [ ] AI disclosure on YouTube.
 - [ ] Mark the video **Made for Kids**.
