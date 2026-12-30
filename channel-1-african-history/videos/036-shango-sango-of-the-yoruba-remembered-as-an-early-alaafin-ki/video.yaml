@@ -57,3 +57,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: HE CALLED DOWN LIGHTNING
+youtube_text:
+  summary: 'The Yoruba tell of a king of Oyo whose voice was like thunder. Today millions
+    honour him as a god. This is the story of Shango: an early Alaafin of Oyo remembered
+    for his fiery temper, the legend of the lightning that destroyed his palace, his
+    fall at Koso and the cry ''Oba ko so'', the double axe and thunderstones, his
+    wives Oya, Oshun and Oba, and how his worship crossed the Atlantic to Brazil,
+    Cuba and Trinidad.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Kings who became gods
+    ACT 1: The king of Oyo
+    ACT 2: The lightning
+    ACT 3: The king did not hang
+    PAYOFF: Across the Atlantic
+    TAKEAWAY: Power, memory and justice
+    OUTRO: Outro
+  tags:
+  - Shango
+  - Sango
+  - Xango
+  - Chango
+  - Shango orisha
+  - Yoruba mythology
+  - Yoruba religion
+  - orisha of thunder
+  - Oyo Empire
+  - Alaafin of Oyo
+  - Oba Koso
+  - African mythology
+  - African folklore
+  - Candomble
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Shango'
+  - '#Yoruba'
+  - '#AfricanHistory'
+  shorts:
+  - title: The king who became a god
+    description: Shango was remembered as a king of Oyo before he was honoured as
+      the orisha of thunder. Which version did you hear growing up?
+    hashtags:
+    - '#Shango'
+    - '#Yoruba'
+    - '#AfricanHistory'
+  - title: '"The king did not hang"'
+    description: 'The famous answer of Shango''s followers: Oba ko so. Had you heard
+      it before?'
+    hashtags:
+    - '#Shango'
+    - '#Yoruba'
+    - '#AfricanFolklore'
+  - title: From Oyo to Brazil
+    description: Shango's worship crossed the Atlantic and lives on in Brazil, Cuba
+      and Nigeria. Where are you watching from?
+    hashtags:
+    - '#Shango'
+    - '#Candomble'
+    - '#AfricanHistory'

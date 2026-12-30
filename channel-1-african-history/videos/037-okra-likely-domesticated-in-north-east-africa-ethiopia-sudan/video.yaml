@@ -56,3 +56,61 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE SLIME IS THE POINT
+youtube_text:
+  summary: 'When people in Louisiana order gumbo, they''re saying an African word.
+    This is the story of okra: a heat-loving pod that probably began in north-east
+    Africa, became a key ingredient in West African soups, crossed the Atlantic with
+    enslaved Africans, gave English the word gumbo, and is now cooked everywhere from
+    Lagos to Barbados, Bahia and Houston.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Where okra began
+    ACT 1: Across Africa and beyond
+    ACT 2: Across the Atlantic
+    ACT 3: The words it carried
+    PAYOFF: A global vegetable
+    TAKEAWAY: Food carries history
+    OUTRO: Outro
+  tags:
+  - okra
+  - okra history
+  - origin of okra
+  - gumbo
+  - gumbo history
+  - where does gumbo come from
+  - okra soup
+  - African food history
+  - West African food
+  - African food origins
+  - Louisiana gumbo
+  - cou-cou
+  - food history
+  - African diaspora food
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Okra'
+  - '#Gumbo'
+  - '#AfricanHistory'
+  shorts:
+  - title: You're saying an African word
+    description: The word gumbo probably comes from a word for okra in languages of
+      Angola. Did you know that?
+    hashtags:
+    - '#Gumbo'
+    - '#Okra'
+    - '#AfricanHistory'
+  - title: The slime is the point
+    description: In West African cooking, okra's slime is what makes soup silky. Team
+      okra or no okra?
+    hashtags:
+    - '#Okra'
+    - '#NigerianFood'
+    - '#AfricanFood'
+  - title: Okra coffee?
+    description: When coffee ran short in the Civil War South, some people roasted
+      okra seeds instead. Would you try a cup?
+    hashtags:
+    - '#Okra'
+    - '#FoodHistory'
+    - '#AfricanHistory'

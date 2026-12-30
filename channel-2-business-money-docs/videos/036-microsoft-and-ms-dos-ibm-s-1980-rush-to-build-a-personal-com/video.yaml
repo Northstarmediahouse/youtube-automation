@@ -60,3 +60,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: QUICK AND DIRTY
+youtube_text:
+  summary: In 1981, Microsoft paid $50,000 for a program its author had nicknamed
+    the Quick and Dirty Operating System. It became the foundation of one of the most
+    valuable companies in history. This is the story of IBM's rush to build a personal
+    computer, QDOS and Seattle Computer Products, the licence Microsoft didn't make
+    exclusive, the clone makers, and why the terms of a deal can matter more than
+    the price.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: IBM's rush
+    ACT 1: Quick and Dirty
+    ACT 2: The deal
+    ACT 3: The clones
+    PAYOFF: What Microsoft became
+    TAKEAWAY: Terms beat price
+    OUTRO: Outro
+  tags:
+  - Microsoft history
+  - MS-DOS
+  - QDOS
+  - 86-DOS
+  - IBM PC
+  - Bill Gates
+  - Microsoft IBM deal
+  - Seattle Computer Products
+  - Tim Paterson
+  - best business deals
+  - tech history
+  - PC history
+  - wild deals
+  - business documentary
+  - business lessons
+  - business case study
+  hashtags:
+  - '#Microsoft'
+  - '#TechHistory'
+  - '#BusinessHistory'
+  shorts:
+  - title: Quick and Dirty
+    description: The software that made Microsoft started life as QDOS. Bargain of
+      the century?
+    hashtags:
+    - '#Microsoft'
+    - '#TechHistory'
+    - '#BusinessHistory'
+  - title: The right IBM gave away
+    description: Microsoft's licence to IBM wasn't exclusive, so every clone maker
+      paid Microsoft too. What would you have done?
+    hashtags:
+    - '#Microsoft'
+    - '#IBM'
+    - '#BusinessLessons'
+  - title: Read the terms
+    description: In any deal, ask what rights you're giving away. Have you ever signed
+      something too fast?
+    hashtags:
+    - '#BusinessLessons'
+    - '#Microsoft'
+    - '#Money'

@@ -60,3 +60,62 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: THE FIRST BLACK WOMAN BANKER
+youtube_text:
+  summary: 'In 1899, a Black organisation in Richmond, Virginia, had $31.61 in its
+    treasury. Four years later, it opened its own bank. This is the story of Maggie
+    Lena Walker: a laundress''s daughter and former teacher who took over the Independent
+    Order of St. Luke, launched a newspaper, opened the St. Luke Penny Savings Bank
+    in 1903 as its president, helped Black families save and buy homes, and steered
+    the bank through the Great Depression.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Richmond, 1864
+    ACT 1: A society in trouble
+    ACT 2: A bank of their own
+    ACT 3: Every penny counts
+    PAYOFF: Surviving the Depression
+    TAKEAWAY: Pennies into power
+    OUTRO: Outro
+  tags:
+  - Maggie Lena Walker
+  - Maggie Walker
+  - St. Luke Penny Savings Bank
+  - first Black woman bank president
+  - Black banking history
+  - Black-owned banks
+  - Independent Order of St. Luke
+  - Richmond history
+  - Black history
+  - Black women in history
+  - Consolidated Bank and Trust
+  - community banking
+  - financial history
+  - diaspora money
+  - business documentary
+  - money history
+  hashtags:
+  - '#MaggieLenaWalker'
+  - '#BlackHistory'
+  - '#BusinessHistory'
+  shorts:
+  - title: From $31.61 to a bank
+    description: Maggie Walker took over a society with $31.61 and opened a bank four
+      years later. Had you heard of her?
+    hashtags:
+    - '#MaggieLenaWalker'
+    - '#BlackHistory'
+    - '#BusinessHistory'
+  - title: Penny savings
+    description: Her bank welcomed small savers and lent to Black families when other
+      banks wouldn't. What's the smallest amount you save?
+    hashtags:
+    - '#MaggieLenaWalker'
+    - '#Saving'
+    - '#BlackHistory'
+  - title: Surviving the Depression
+    description: Thousands of banks failed. Maggie Walker's survived by merging. What's
+      the secret to lasting?
+    hashtags:
+    - '#MaggieLenaWalker'
+    - '#Banking'
+    - '#BlackHistory'
