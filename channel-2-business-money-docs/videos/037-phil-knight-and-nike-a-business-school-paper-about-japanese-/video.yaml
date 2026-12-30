@@ -42,3 +42,20 @@ factcheck:
   incorrect: 0
 words: 917
 est_minutes: 6.3
+thumbnail_texts:
+- text: THE $35 LOGO
+  accent_word: $35
+- text: SOLD FROM HIS CAR
+  accent_word: CAR
+- text: A SIDE HUSTLE BECAME NIKE
+  accent_word: NIKE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE $35 LOGO
+  B:
+    file: thumbnails/B.jpg
+    text: SOLD FROM HIS CAR
+  C:
+    file: thumbnails/C.jpg
+    text: A SIDE HUSTLE BECAME NIKE

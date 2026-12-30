@@ -40,3 +40,20 @@ factcheck:
   incorrect: 0
 words: 973
 est_minutes: 6.7
+thumbnail_texts:
+- text: THE KING WHO BECAME A GOD
+  accent_word: GOD
+- text: '''THE KING DID NOT HANG'''
+  accent_word: HANG
+- text: HE CALLED DOWN LIGHTNING
+  accent_word: LIGHTNING
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE KING WHO BECAME A GOD
+  B:
+    file: thumbnails/B.jpg
+    text: '''THE KING DID NOT HANG'''
+  C:
+    file: thumbnails/C.jpg
+    text: HE CALLED DOWN LIGHTNING

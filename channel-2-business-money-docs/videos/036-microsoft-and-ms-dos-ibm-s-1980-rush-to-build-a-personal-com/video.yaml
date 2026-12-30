@@ -43,3 +43,20 @@ factcheck:
   incorrect: 0
 words: 925
 est_minutes: 6.4
+thumbnail_texts:
+- text: THE $50,000 DEAL
+  accent_word: $50,000
+- text: IBM GAVE AWAY THE FUTURE
+  accent_word: FUTURE
+- text: QUICK AND DIRTY
+  accent_word: DIRTY
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE $50,000 DEAL
+  B:
+    file: thumbnails/B.jpg
+    text: IBM GAVE AWAY THE FUTURE
+  C:
+    file: thumbnails/C.jpg
+    text: QUICK AND DIRTY
