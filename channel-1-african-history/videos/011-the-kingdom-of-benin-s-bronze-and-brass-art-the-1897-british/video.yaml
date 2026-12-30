@@ -5,8 +5,8 @@ created: '2026-12-11'
 title: 'The Benin Bronzes: Taken in 1897, Fought Over Today'
 title_options:
 - 'The Benin Bronzes: Taken in 1897, Fought Over Today'
-hook: In 1897, British soldiers carried away thousands of works of art. Some are only
-  now going home.
+hook: Stop calling these museum treasures. In 1897, British soldiers took them from
+  a king's palace.
 publish_at: '2027-02-01T17:00:00Z'
 youtube_id: null
 sources:
@@ -19,6 +19,16 @@ sources:
 - https://en.wikipedia.org/wiki/Ovonramwen
 - https://www.theartnewspaper.com/keywords/benin-bronzes
 - https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes
+- https://www.pbs.org/newshour/arts/protesters-disrupt-opening-of-major-west-african-art-museum-in-nigeria
+- https://apollo-magazine.com/museum-west-african-art-mowaa-protests-benin-city-oba/
+- https://guardian.ng/news/mowaa-clarifies-operations-denies-owning-benin-artefacts/
+- https://www.aljazeera.com/news/2025/6/21/the-netherlands-returns-119-stolen-sculptures-to-nigeria
+- https://allafrica.com/stories/202506230097.html
+- https://sevics.africa/benin-bronzes-restitution-timeline/
+- https://www.euronews.com/culture/2026/06/30/switzerland-returns-18-looted-benin-bronzes-to-nigeria
+- https://www.theartnewspaper.com/2026/11/09/swedish-museums-restitute-objects-to-nigeria-and-bolivia
+- https://en.wikipedia.org/wiki/James_Robert_Phillips
+- https://collections.vam.ac.uk/item/O43989
 ai_imagery_realistic: false
 reviewed_by: null
 angle: Masterpieces of a royal court, their removal, and the slow fight to bring them
@@ -38,19 +48,19 @@ planned_for: '2027-02-01'
 planned_title: 'The Benin Bronzes: Taken in 1897, Fought Over Today'
 launch: false
 factcheck:
-  supported: 8
-  contested: 1
+  supported: 11
+  contested: 4
   unsupported: 0
   incorrect: 0
-words: 1251
-est_minutes: 8.6
+words: 1455
+est_minutes: 10.0
 thumbnail_texts:
 - text: TAKEN IN 1897
   accent_word: '1897'
 - text: WHO OWNS THEM?
   accent_word: OWNS
-- text: SOME CAME HOME
-  accent_word: HOME
+- text: 119 WENT HOME
+  accent_word: '119'
 thumbnail_credit: '"Head of an Oba MET DT9876" by The Metropolitan Museum of Art,
   CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Head_of_an_Oba_MET_DT9876.jpg)'
 thumbnails:
@@ -62,7 +72,7 @@ thumbnails:
     text: WHO OWNS THEM?
   C:
     file: thumbnails/C.jpg
-    text: SOME CAME HOME
+    text: 119 WENT HOME
 youtube_text:
   summary: 'In 1897, British forces took Benin City, in what is now southern Nigeria
     (not the Republic of Benin), and carried away thousands of works of royal art.
