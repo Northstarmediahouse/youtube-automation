@@ -115,8 +115,11 @@ credits to remake, a drifted keyframe only 20.
       drum roll) and its Short 3 (drum roll) also used library sounds: old uploads cancelled, new
       versions approved 2026-12-29 and queued for 2026-12-30 (public 2027-01-04 and -10). Episode 1 has none. Rule from now on: generated or our own sounds only.
       All final files, including Short 3, received and checked against their sha256 on 2026-12-29.
-      Still open: 1 the user's go-ahead to upload the new versions; 2 dated copy of Runway's usage rights, which must also cover audio: the studio traced both pup
-      barks to Runway generations of 2026-12-03;
+      2 Runway usage rights (help page pasted by the user 2026-12-29 Pacific): "yours to use without any
+      non-commercial restrictions", including "monetized or non-monetized YouTube uploads"; no credit
+      needed. Covers "content you upload and generate", so audio is not named but not excluded; both
+      pup barks are Runway generations of 2026-12-03. Doesn't cover claims by others.
+      Still open: the user's go-ahead to upload the new versions;
       9 YouTube's copyright check, after the private upload.
       Episode approved for 2027-01-05, Shorts for 2027-01-12, -14 and -16, all 9 AM Pacific.
 - [ ] AI disclosure on YouTube.
