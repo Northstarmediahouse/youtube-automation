@@ -5,7 +5,7 @@ Draft for review. Chapter times are estimates from the script's word count; the 
 ## Description
 
 ```
-Warren Buffett has called buying Berkshire Hathaway one of the worst decisions he ever made, and in a 2010 interview he put the cost at about two hundred billion dollars. It started with a failing New England textile mill, a cheap 'cigar butt' stock, and a buyback offer that came in twelve and a half cents lower than the price he says he had agreed. This is the story, in Buffett's own words: Seabury Stanton, the takeover out of spite, twenty years of keeping the mills going, the insurance float that built an empire, and the lessons about emotion, sunk costs and owning your mistakes.
+Warren Buffett, who died in December 2026 at 96, called Berkshire Hathaway the dumbest stock he ever bought, and in a 2010 interview he put the cost at about two hundred billion dollars. It started with a failing New England textile mill, a cheap 'cigar butt' stock, and a buyback offer that came in twelve and a half cents lower than the price he said he had agreed. This is the story, in Buffett's own words: Seabury Stanton, the takeover out of spite, twenty years of keeping the mills going, the insurance float that built an empire, and the lessons about emotion, sunk costs and owning your mistakes.
 
 Not financial advice.
 
@@ -25,6 +25,11 @@ Sources
 - https://en.wikipedia.org/wiki/Seabury_Stanton
 - https://en.wikipedia.org/wiki/Warren_Buffett
 - https://en.wikipedia.org/wiki/Greg_Abel
+- https://www.berkshirehathaway.com/dec0126.pdf
+- https://www.npr.org/2026/12/02/nx-s1-6060846/investor-warren-buffett-dies-at-96
+- https://www.ibtimes.co.uk/warren-buffett-dies-berkshire-hathaway-legacy-1836143
+- https://qz.com/who-gets-what-in-warren-buffetts-will
+- https://fortune.com/2015/02/28/warren-buffett-my-100-billion-blunder/
 
 #WarrenBuffett #BusinessHistory #QuietWealth
 ```
@@ -69,4 +74,16 @@ Full story: {FULL_VIDEO}
 Not financial advice.
 
 #shorts #WarrenBuffett #BusinessHistory #QuietWealth
+```
+
+## Pinned comment
+
+Post from the channel once the video is live, then pin it.
+
+```
+Warren Buffett died on December 1, 2026. We made this video to share a lesson he told about himself.
+
+The $200 billion figure is Buffett's own rough estimate, from a 2010 interview with CNBC. Some reports of his 2014 letter put it at about $100 billion instead, so treat neither as an exact calculation. The $11.50 handshake is Buffett's own account of what happened. Sources are in the description.
+
+Have you ever made a money decision because you felt insulted or cheated? How did it turn out? (Not financial advice.)
 ```

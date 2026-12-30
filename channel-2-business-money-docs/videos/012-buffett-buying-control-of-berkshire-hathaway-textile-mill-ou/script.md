@@ -1,19 +1,19 @@
 # Warren Buffett's $200 Billion Mistake
 
-<!-- Topic: Buffett buying control of Berkshire Hathaway textile mill out of spite in the 1960s, and his own estimate of the cost | about 1344 words, about 9.3 min at 145 wpm.
+<!-- Topic: Buffett buying control of Berkshire Hathaway textile mill out of spite in the 1960s, and his own estimate of the cost | about 1417 words, about 9.8 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-Warren Buffett is often called the greatest investor of his time. His company, Berkshire Hathaway, became one of the most valuable businesses in the world. And yet Buffett has said that buying Berkshire Hathaway was one of the worst decisions he ever made.
+Stop buying things when you're angry. Warren Buffett did it once. He said it cost two hundred billion dollars. What he bought was Berkshire Hathaway, the company that made him famous. He called it the dumbest stock he ever bought.
 
 > VISUAL: clip | slow cinematic dolly shot through a vast empty 1960s New England textile mill, rows of silent looms, dust in shafts of window light, no people | 1964
-> VISUAL: text | His worst decision?
+> VISUAL: text | "The dumbest stock I ever bought"
 
-In 2010, he put a number on it: about two hundred billion dollars. And he admitted that it started with something very small. A few cents per share, and a feeling of being cheated. This is the story of Warren Buffett's most expensive mistake, in his own words.
+Buffett died on the first of December, 2026, at the age of ninety-six. He was one of the greatest investors in history, and he was unusually open about what he got wrong. This is the story he told about himself. It starts with a few cents per share, and a feeling of being cheated.
 
-> VISUAL: text | About $200 billion | His own estimate
+> VISUAL: text | Warren Buffett | 1930–2026
 > VISUAL: stock | old stock certificates on desk
 
 ## SETUP
@@ -71,11 +71,11 @@ It was a small amount of money. But Buffett was furious. He felt Stanton had gon
 > VISUAL: text | Instead of selling, he bought more
 > VISUAL: ai | an empty boardroom in a 1960s New England mill office, a long wooden table, papers left behind, painterly
 
-Buffett has suggested that if Stanton had simply stuck to eleven and a half dollars, he would have sold, taken a modest profit, and moved on. Berkshire Hathaway might have stayed a small, forgotten mill company.
+Buffett suggested that if Stanton had simply stuck to eleven and a half dollars, he would have sold, taken a modest profit, and moved on. Berkshire Hathaway might have stayed a small, forgotten mill company.
 
 > VISUAL: text | If the price had stayed at $11.50
 
-Buffett has told this story many times. He doesn't tell it as a victory. In his own words, he had now put a large part of his partnership's money into a terrible business that he understood well, and that he knew was in decline.
+Buffett told this story many times. He never told it as a victory. In his own words, he had now put a large part of his partnership's money into a terrible business that he understood well, and that he knew was in decline.
 
 > VISUAL: text | A terrible business he understood well
 
@@ -109,7 +109,7 @@ Buffett's argument goes like this. If he had never bought control of the textile
 
 > VISUAL: text | The best business, inside the worst one
 
-In a 2010 interview with CNBC, he estimated that this cost about two hundred billion dollars in value that his partners and he might otherwise have owned. In his 2014 letter, he called the decision "monumentally stupid". Some reports of that letter put the cost at about one hundred billion dollars instead. Either way, these are his own rough estimates, not an exact calculation.
+In a 2010 interview with CNBC, he estimated that this cost about two hundred billion dollars in value that his partners and he might otherwise have owned. In his 2014 letter, he called his refusal to sell "monumentally stupid". He named a second mistake too: putting the insurance company inside Berkshire. Fortune's report on that letter put the cost at a hundred billion dollars, not two hundred. So treat these as rough estimates, not an exact calculation.
 
 > VISUAL: text | 2010 | "$200 billion" to CNBC
 > VISUAL: text | 2014 | "Monumentally stupid"
@@ -126,19 +126,19 @@ He kept the name of the old textile mill the whole time. Every annual report sti
 > VISUAL: archival | Berkshire Hathaway annual report cover
 > VISUAL: text | He kept the name
 
-Buffett also changed how he invests, partly because of lessons like this one. With his partner Charlie Munger, he moved away from cheap, struggling businesses, and towards buying excellent businesses at fair prices. He has said that the textile years taught him that even a good manager can't do much with a business in a bad industry.
+Buffett also changed how he invested, partly because of lessons like this one. With his partner Charlie Munger, he moved away from cheap, struggling businesses, and towards buying excellent businesses at fair prices. He said the textile years taught him that even a good manager can't do much with a business in a bad industry.
 
 > VISUAL: text | Excellent businesses, at fair prices
 > VISUAL: archival | Warren Buffett Charlie Munger annual meeting
 
-In 2025, at ninety-four, Buffett announced that he would step down as chief executive at the end of the year, handing the role to Greg Abel. The company he had taken over in anger had become his legacy.
+At the end of 2025, Buffett stepped down as chief executive, and Greg Abel took over. In September 2026, he gave up the chairman's seat as well, and his son Howard took it. A few months later, he was gone. Most of his fortune, reported at nearly a hundred and sixty billion dollars, was in shares of the company he had taken over in anger. He left those shares to a family foundation, to be given away.
 
 > VISUAL: archival | Berkshire Hathaway annual meeting Omaha
-> VISUAL: text | 2025 | Handing over
+> VISUAL: text | Nearly $160 billion | Left to be given away
 
 ## TAKEAWAY
 
-There are a few quiet lessons here. The first is about emotion. Buffett made one of his biggest decisions because he felt insulted over an eighth of a dollar per share. If the most disciplined investor alive can be pushed by spite, any of us can. When a money decision feels personal, it's worth waiting a day.
+There are a few quiet lessons here. The first is about emotion. Buffett made one of his biggest decisions because he felt insulted over an eighth of a dollar per share. If one of the most disciplined investors in history could be pushed by spite, any of us can. When a money decision feels personal, it's worth waiting a day.
 
 > VISUAL: text | If it feels personal, wait a day
 > VISUAL: stock | person pausing calmly at desk with coffee
@@ -153,13 +153,13 @@ The second is about where you put your best effort. Hard work poured into a shri
 > VISUAL: text | Where you put your best effort matters
 > VISUAL: stock | seedling growing in soil
 
-And the third is about honesty. Buffett has spent decades telling shareholders about his mistakes, in plain words. Admitting a mistake early is usually cheaper than defending it. This is not financial advice. But owning your errors is a habit worth building.
+And the third is about honesty. Buffett spent decades telling shareholders about his mistakes, in plain words. Admitting a mistake early is usually cheaper than defending it. This is not financial advice. But owning your errors is a habit worth building.
 
 > VISUAL: text | Own your mistakes early
 
 ## OUTRO
 
-A few cents, a bruised ego, and a company name he kept for sixty years. Build quietly. This is Quiet Wealth.
+A few cents, a bruised ego, and a company name he kept for sixty years. He could have hidden the mistake. He told it to everyone, so the rest of us could learn from it. Build quietly. This is Quiet Wealth.
 
 > VISUAL: stock | calm lake at sunrise
 > VISUAL: text | Quiet Wealth
@@ -175,14 +175,14 @@ In 1964, Warren Buffett's partnership owned a big stake in a struggling textile 
 
 ## Buffett's $200 billion estimate
 
-In 2010, Warren Buffett told CNBC that buying Berkshire Hathaway, a failing textile company, cost him about two hundred billion dollars. Here's why. After taking control, he used it to buy an insurance company, then many other businesses. If he'd built all that in a company his partnership owned outright, he says, he'd have kept far more of the value. Instead, it grew inside a company with other shareholders and a struggling mill business. It's his own rough estimate, not an exact figure. But he's told it as a lesson for decades: don't let a bruised ego make a big decision. Watch the full story on the channel.
+In 2010, Warren Buffett told CNBC that buying Berkshire Hathaway, a failing textile company, cost him about two hundred billion dollars. Here's why. After taking control, he used it to buy an insurance company, then many other businesses. If he'd built all that in a company his partnership owned outright, he said, he'd have kept far more of the value. Instead, it grew inside a company with other shareholders and a struggling mill business. It's his own rough estimate, not an exact figure. Buffett died in December 2026, and he told this story against himself for years. The lesson: don't let a bruised ego make a big decision. Watch the full story on the channel.
 
 > VISUAL: text | About $200 billion | His own estimate
 > VISUAL: archival | Berkshire Hathaway New Bedford textile mill
 
 ## Why Berkshire Hathaway has that name
 
-Ever wondered why the company of the world's most famous investor sounds like a cloth maker? Because it was one. Berkshire Hathaway was a textile company in New Bedford, Massachusetts, formed in 1955. Warren Buffett took control of it in 1965, then used it to buy insurers, a railroad and many other businesses. The textile mills closed in 1985. But he kept the name. Today, one of the biggest companies in the world still carries the name of an old New England cloth mill. Its stock market value passed one trillion dollars in 2024. Did you know where the name came from? The full story is on the channel.
+Ever wondered why the company Warren Buffett built sounds like a cloth maker? Because it was one. Berkshire Hathaway was a textile company in New Bedford, Massachusetts, formed in 1955. Buffett took control of it in 1965, then used it to buy insurers, a railroad and many other businesses. The textile mills closed in 1985. But he kept the name. Today, one of the biggest companies in the world still carries the name of an old New England cloth mill. Its stock market value passed one trillion dollars in 2024. Did you know where the name came from? The full story is on the channel.
 
 > VISUAL: archival | Berkshire Hathaway New Bedford textile mill
 > VISUAL: text | 1955 | A cloth company

@@ -26,6 +26,23 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Buffett has said he would have sold had Stanton kept to $11.50.
   - https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages.
+
+- **CORRECTED** Warren Buffett died on December 1, 2026, aged 96. The draft, written in mid-December, called him alive. All present-tense lines about him are now in the past tense.
+  - https://www.berkshirehathaway.com/dec0126.pdf
+  - https://www.npr.org/2026/12/02/nx-s1-6060846/investor-warren-buffett-dies-at-96
+- **OK** He stepped down as CEO at the end of 2025 (Greg Abel) and gave up the chair in September 2026. Several reports name his son Howard as chairman.
+  - https://www.ibtimes.co.uk/warren-buffett-dies-berkshire-hathaway-legacy-1836143
+- **OK** His Berkshire shares, worth nearly $160 billion on December 14, 2026, go to a new family foundation to be given away.
+  - https://qz.com/who-gets-what-in-warren-buffetts-will
+- **CLARIFIED, CONTESTED** The 2014 letter describes two mistakes: refusing to sell, and buying National Indemnity through Berkshire. Fortune's $100 billion belongs to the second. CNBC's 2010 figure is $200 billion.
+  - https://fortune.com/2015/02/28/warren-buffett-my-100-billion-blunder/
+- **OK** Buffett called Berkshire the "dumbest stock" he ever bought in the 2010 CNBC interview.
+  - https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html
+- **CHANGED** Thumbnails "BOUGHT OUT OF SPITE" and "ONE PETTY GRUDGE" were unkind so soon after his death. Now "ALL OVER 12 CENTS" and "HE KEPT THE NAME".
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Berkshire_Hathaway](https://en.wikipedia.org/wiki/Berkshire_Hathaway)

@@ -1,12 +1,12 @@
 topic: Buffett buying control of Berkshire Hathaway textile mill out of spite in the
   1960s, and his own estimate of the cost
-status: scripted
+status: approved
 created: '2026-12-11'
 title: Warren Buffett's $200 Billion Mistake
 title_options:
 - Warren Buffett's $200 Billion Mistake
-hook: Warren Buffett once bought a company because its boss annoyed him. He says it
-  cost him two hundred billion dollars.
+hook: Stop buying things when you're angry. Warren Buffett did it once. He said it
+  cost $200 billion.
 publish_at: '2027-02-02T15:00:00Z'
 youtube_id: null
 sources:
@@ -16,12 +16,17 @@ sources:
 - https://en.wikipedia.org/wiki/Seabury_Stanton
 - https://en.wikipedia.org/wiki/Warren_Buffett
 - https://en.wikipedia.org/wiki/Greg_Abel
+- https://www.berkshirehathaway.com/dec0126.pdf
+- https://www.npr.org/2026/12/02/nx-s1-6060846/investor-warren-buffett-dies-at-96
+- https://www.ibtimes.co.uk/warren-buffett-dies-berkshire-hathaway-legacy-1836143
+- https://qz.com/who-gets-what-in-warren-buffetts-will
+- https://fortune.com/2015/02/28/warren-buffett-my-100-billion-blunder/
 ai_imagery_realistic: false
-reviewed_by: null
-angle: The greatest investor alive calls the name of his company his worst decision
+reviewed_by: Chol
+angle: One of history's greatest investors called his own company his worst decision
 pillar: wild_deals
 idea:
-  angle: The greatest investor alive calls the name of his company his worst decision
+  angle: One of history's greatest investors called his own company his worst decision
   accuracy_notes: The 200 billion estimate is Buffett's own (2010 CNBC); attribute
     it.
   search_keywords: []
@@ -33,38 +38,38 @@ planned_for: '2027-02-02'
 planned_title: Warren Buffett's $200 Billion Mistake
 launch: false
 factcheck:
-  supported: 9
-  contested: 1
+  supported: 11
+  contested: 2
   unsupported: 0
   incorrect: 0
-words: 1344
-est_minutes: 9.3
+words: 1417
+est_minutes: 9.8
 thumbnail_texts:
 - text: HIS $200B MISTAKE
   accent_word: $200B
-- text: BOUGHT OUT OF SPITE
-  accent_word: SPITE
-- text: ONE PETTY GRUDGE
-  accent_word: GRUDGE
+- text: ALL OVER 12 CENTS
+  accent_word: '12'
+- text: HE KEPT THE NAME
+  accent_word: NAME
 thumbnails:
   A:
     file: thumbnails/A.jpg
     text: HIS $200B MISTAKE
   B:
     file: thumbnails/B.jpg
-    text: BOUGHT OUT OF SPITE
+    text: ALL OVER 12 CENTS
   C:
     file: thumbnails/C.jpg
-    text: ONE PETTY GRUDGE
+    text: HE KEPT THE NAME
 youtube_text:
-  summary: 'Warren Buffett has called buying Berkshire Hathaway one of the worst decisions
-    he ever made, and in a 2010 interview he put the cost at about two hundred billion
-    dollars. It started with a failing New England textile mill, a cheap ''cigar butt''
-    stock, and a buyback offer that came in twelve and a half cents lower than the
-    price he says he had agreed. This is the story, in Buffett''s own words: Seabury
-    Stanton, the takeover out of spite, twenty years of keeping the mills going, the
-    insurance float that built an empire, and the lessons about emotion, sunk costs
-    and owning your mistakes.'
+  summary: 'Warren Buffett, who died in December 2026 at 96, called Berkshire Hathaway
+    the dumbest stock he ever bought, and in a 2010 interview he put the cost at about
+    two hundred billion dollars. It started with a failing New England textile mill,
+    a cheap ''cigar butt'' stock, and a buyback offer that came in twelve and a half
+    cents lower than the price he said he had agreed. This is the story, in Buffett''s
+    own words: Seabury Stanton, the takeover out of spite, twenty years of keeping
+    the mills going, the insurance float that built an empire, and the lessons about
+    emotion, sunk costs and owning your mistakes.'
   chapter_titles:
     HOOK: Intro
     SETUP: A dying textile mill
@@ -115,10 +120,14 @@ youtube_text:
     - '#BerkshireHathaway'
     - '#WarrenBuffett'
     - '#BusinessHistory'
-pinned_comment: 'The $200 billion figure is Buffett''s own rough estimate, from a
-  2010 interview with CNBC. Some reports of his 2014 letter put it at about $100 billion
-  instead, so neither is an exact calculation. The $11.50 handshake is Buffett''s
-  own account of what happened. Sources are in the description.
+pinned_comment: 'Warren Buffett died on December 1, 2026. We made this video to share
+  a lesson he told about himself.
+
+
+  The $200 billion figure is Buffett''s own rough estimate, from a 2010 interview
+  with CNBC. Some reports of his 2014 letter put it at about $100 billion instead,
+  so treat neither as an exact calculation. The $11.50 handshake is Buffett''s own
+  account of what happened. Sources are in the description.
 
 
   Have you ever made a money decision because you felt insulted or cheated? How did
@@ -130,6 +139,6 @@ cards:
 - anchor: It was a business in decline
   video: business-money-docs 6
   teaser: Kodak's own slow decline
-- anchor: If the most disciplined investor alive can be pushed by spite
+- anchor: If one of the most disciplined investors in history could be pushed by spite
   video: business-money-docs 4
   teaser: Newton lost money too
