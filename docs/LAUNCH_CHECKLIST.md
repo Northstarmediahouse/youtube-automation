@@ -145,7 +145,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be script approved today
+- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Went Bankrupt.** (live Jan 19) must be script approved today
 
 By hand:
 
@@ -218,7 +218,7 @@ Community posts are scheduled ahead; check they went out:
 Deadlines for the next videos:
 
 - [ ] Chronicles: **The Drum That Could Talk** (live Jan 22) must be script approved today
-- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be rendered today
+- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Went Bankrupt.** (live Jan 19) must be rendered today
 
 By hand:
 
@@ -267,7 +267,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Killed Them.** (live Jan 19) must be scheduled today
+- [ ] Quiet Wealth: **Kodak Invented the Digital Camera. Then It Went Bankrupt.** (live Jan 19) must be scheduled today
 - [ ] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be rendered today
 
 ## 6. Week-one review (Sun Jan 17, evening)

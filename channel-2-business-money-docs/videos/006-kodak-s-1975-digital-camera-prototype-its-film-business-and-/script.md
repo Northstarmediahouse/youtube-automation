@@ -1,4 +1,4 @@
-# Kodak Invented the Digital Camera. Then It Killed Them.
+# Kodak Invented the Digital Camera. Then It Went Bankrupt.
 
 <!-- Topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy | about 1530 words, about 10.6 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.

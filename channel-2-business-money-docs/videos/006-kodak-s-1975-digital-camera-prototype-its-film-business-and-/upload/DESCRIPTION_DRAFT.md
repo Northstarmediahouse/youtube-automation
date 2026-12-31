@@ -1,11 +1,11 @@
-# Kodak Invented the Digital Camera. Then It Killed Them.
+# Kodak Invented the Digital Camera. Then It Went Bankrupt.
 
 Draft for review. Chapter times are estimates from the script's word count; the upload step uses the real times from the render. Video credits (Pexels, Wikimedia) are added under the sources once the visuals are made. To change anything, edit `youtube_text` in video.yaml.
 
 ## Description
 
 ```
-In 1975, a Kodak engineer built the first digital camera. By his own account, his bosses asked him not to talk about it. Thirty-seven years later, Kodak filed for bankruptcy. This documentary tells the real story: the film business that made Kodak rich, Steve Sasson's prototype, why Kodak didn't really ignore digital, how Fujifilm survived the same crisis, and a quiet lesson about letting go of what pays you today.
+In 1975, a Kodak engineer built the first digital camera. By his own account, his bosses asked him not to talk about it. Just over thirty-six years later, Kodak filed for bankruptcy. This documentary tells the real story: the film business that made Kodak rich, Steve Sasson's prototype, why Kodak didn't really ignore digital, how Fujifilm survived the same crisis, and a quiet lesson about letting go of what pays you today.
 
 Not financial advice.
 

@@ -83,7 +83,7 @@ Add in Studio → the video → Editor (YouTube's API cannot set these).
 
 - **End screen:** Subscribe button (channel logo), Video: the one named below, Video: Best for viewer. Use the whole end screen, about 20 seconds.
   Video element: **How Nokia Lost the Phone Market It Owned**. Add on 2027-01-12, once both videos are public.
-  On 2027-01-19: change it to **Kodak Invented the Digital Camera. Then It Killed Them.** (Kodak: another giant that defended the old business).
+  On 2027-01-19: change it to **Kodak Invented the Digital Camera. Then It Went Bankrupt.** (Kodak: another giant that defended the old business).
 - **Card at 3:03** (from the captions, when the narrator says "The dot-com bubble was bursting"): video **Isaac Newton and the Bubble He Couldn't Calculate**, teaser "How bubbles burst". Add on 2027-01-14, once both videos are public.
 - **Card at 7:41** (from the captions, when the narrator says "They were successful people protecting a successful business"): video **How Nokia Lost the Phone Market It Owned**, teaser "Nokia fell the same way". Add on 2027-01-12, once both videos are public.
 

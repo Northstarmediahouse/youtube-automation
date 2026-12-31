@@ -41,7 +41,7 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **FIXED** First picture December 1975, bankruptcy January 2012: just over 36 years, not 37
 - **FIXED** "Innovator's dilemma" is from Clayton Christensen's 1997 book, not "economists". Kodak is not an example in that book, and the script does not say it is
 - **FIXED** "Most valuable brand" had no source; now "best-known"
-- **OPEN** The title says digital "killed" Kodak, but the company still exists
+- **FIXED** Title now says "Went Bankrupt": the company still exists. Script and title approved by Chol, Dec 31, 2026
 
 ## All pages the search found
 

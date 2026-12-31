@@ -18,7 +18,7 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | Sat Jan 16 | 2 Shorts | **How M-Pesa Put a Bank in Every Pocket in Kenya** (launch)<br>1 Short |
 | Sun Jan 17 | 2 Shorts | 2 Shorts |
 | Mon Jan 18 | **How a Spider Became Africa's Greatest Trickster** (launch) | 2 Shorts |
-| Tue Jan 19 | 2 Shorts | **Kodak Invented the Digital Camera. Then It Killed Them.** |
+| Tue Jan 19 | 2 Shorts | **Kodak Invented the Digital Camera. Then It Went Bankrupt.** |
 | Wed Jan 20 | **When Kush Ruled Egypt** | 2 Shorts |
 | Thu Jan 21 | 2 Shorts | **How Aliko Dangote Built Africa's Biggest Fortune** |
 | Fri Jan 22 | **The Drum That Could Talk**<br>1 Short | 2 Shorts |
@@ -68,7 +68,7 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 3 | Tue Jan 12 (launch) | Blockbuster Could Have Bought Netflix for $50 Million | wild deals | Jan 14, Jan 17, Jan 18 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
 | 4 | Thu Jan 14 (launch) | Even Isaac Newton Lost a Fortune in This Bubble | scams and bubbles | Jan 15, Jan 16, Jan 20 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
 | 5 | Sat Jan 16 (launch) | How M-Pesa Put a Bank in Every Pocket in Kenya | diaspora money | Jan 17, Jan 18, Jan 22 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
-| 6 | Tue Jan 19 | Kodak Invented the Digital Camera. Then It Killed Them. | company collapses | Jan 20, Jan 24, Jan 25 | Tue Jan 12 | Fri Jan 15 | Sun Jan 17 |
+| 6 | Tue Jan 19 | Kodak Invented the Digital Camera. Then It Went Bankrupt. | company collapses | Jan 20, Jan 24, Jan 25 | Tue Jan 12 | Fri Jan 15 | Sun Jan 17 |
 | 7 | Thu Jan 21 | How Aliko Dangote Built Africa's Biggest Fortune | billionaire origins | Jan 22, Jan 23, Jan 27 | Thu Jan 14 | Sun Jan 17 | Tue Jan 19 |
 | 8 | Sat Jan 23 | How Enron Hid Billions in Plain Sight | scams and bubbles | Jan 24, Jan 25, Jan 29 | Sat Jan 16 | Tue Jan 19 | Thu Jan 21 |
 | 9 | Tue Jan 26 | From Bankruptcy to $4 Billion: The Marvel Comeback | comeback stories | Jan 27, Jan 31, Feb 1 | Tue Jan 19 | Fri Jan 22 | Sun Jan 24 |

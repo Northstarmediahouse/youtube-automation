@@ -1,9 +1,9 @@
 topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy
-status: scripted
+status: approved
 created: '2026-12-11'
-title: Kodak Invented the Digital Camera. Then It Killed Them.
+title: Kodak Invented the Digital Camera. Then It Went Bankrupt.
 title_options:
-- Kodak Invented the Digital Camera. Then It Killed Them.
+- Kodak Invented the Digital Camera. Then It Went Bankrupt.
 hook: In 1975, a Kodak engineer built the first digital camera. His bosses asked him
   not to talk about it.
 publish_at: '2027-01-19T15:00:00Z'
@@ -19,7 +19,7 @@ sources:
 - https://en.wikipedia.org/wiki/Instagram
 - https://en.wikipedia.org/wiki/Fujifilm
 ai_imagery_realistic: false
-reviewed_by: null
+reviewed_by: Chol
 angle: They built the future in their own lab and protected the past instead
 pillar: company_collapses
 idea:
@@ -31,7 +31,7 @@ shorts_publish_at:
 - '2027-01-24T15:00:00Z'
 - '2027-01-25T15:00:00Z'
 planned_for: '2027-01-19'
-planned_title: Kodak Invented the Digital Camera. Then It Killed Them.
+planned_title: Kodak Invented the Digital Camera. Then It Went Bankrupt.
 launch: false
 factcheck:
   supported: 6
@@ -61,11 +61,11 @@ thumbnails:
     text: 1975. 0.01 MP
 youtube_text:
   summary: 'In 1975, a Kodak engineer built the first digital camera. By his own account,
-    his bosses asked him not to talk about it. Thirty-seven years later, Kodak filed
-    for bankruptcy. This documentary tells the real story: the film business that
-    made Kodak rich, Steve Sasson''s prototype, why Kodak didn''t really ignore digital,
-    how Fujifilm survived the same crisis, and a quiet lesson about letting go of
-    what pays you today.'
+    his bosses asked him not to talk about it. Just over thirty-six years later, Kodak
+    filed for bankruptcy. This documentary tells the real story: the film business
+    that made Kodak rich, Steve Sasson''s prototype, why Kodak didn''t really ignore
+    digital, how Fujifilm survived the same crisis, and a quiet lesson about letting
+    go of what pays you today.'
   chapter_titles:
     HOOK: Intro
     SETUP: Kodak and the film business
