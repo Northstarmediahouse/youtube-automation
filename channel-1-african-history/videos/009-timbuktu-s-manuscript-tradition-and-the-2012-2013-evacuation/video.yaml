@@ -1,12 +1,12 @@
 topic: Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts
   from occupied Timbuktu
-status: approved
+status: voiced
 created: '2026-12-11'
 title: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 title_options:
 - The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
-hook: In 2012, armed men took Timbuktu. Librarians began moving hundreds of thousands
-  of manuscripts out, in secret.
+hook: In 2012, armed men took Timbuktu. Within months, librarians began moving
+  the city's manuscripts out, in secret.
 publish_at: '2027-01-27T17:00:00Z'
 youtube_id: null
 sources:
@@ -44,3 +44,5 @@ factcheck:
   incorrect: 0
 words: 1239
 est_minutes: 8.5
+duration_seconds: 543.9
+voice_provider: vidiq
