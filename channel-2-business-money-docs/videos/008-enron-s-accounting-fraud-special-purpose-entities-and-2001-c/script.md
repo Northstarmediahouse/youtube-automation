@@ -6,7 +6,7 @@
 
 ## HOOK
 
-Fortune called it America's most innovative company six years in a row. It was hiding billions in debt. Its shares had more than doubled in a single year. Its executives were treated like geniuses, and its glass tower in Houston was a symbol of the new economy.
+Fortune called it America's most innovative company six years in a row. It was hiding billions in debt. In the year 2000 alone, its shares rose by almost ninety percent. Its executives were treated like geniuses, and its glass tower in Houston was a symbol of the new economy.
 
 > VISUAL: archival | Enron headquarters Houston tower
 > VISUAL: text | "America's Most Innovative Company" | Fortune, 1996 to 2001
@@ -18,7 +18,7 @@ Then, in a matter of weeks in late 2001, it all fell apart. Enron went from one 
 
 ## SETUP
 
-Enron was born in 1985, from the merger of two natural gas pipeline companies. Its chief executive was Kenneth Lay, an economist with friends in Washington. At first, Enron was a fairly ordinary business. It owned pipelines and moved gas from one place to another.
+Enron was born in 1985, from the merger of two natural gas pipeline companies. Kenneth Lay, an economist with friends in Washington, soon became its chief executive. At first, Enron was a fairly ordinary business. It owned pipelines and moved gas from one place to another.
 
 > VISUAL: archival | Kenneth Lay Enron
 > VISUAL: stock | natural gas pipeline landscape
@@ -87,7 +87,7 @@ Then there were the Raptors. Enron had made investments whose value was falling.
 > VISUAL: ai | a tower of glowing blocks labelled Enron stock holding up a heavy weight labelled losses, cracks forming at the base, dark background, gold accents
 > VISUAL: text | Insuring yourself with your own shares
 
-If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
+If you're enjoying this story, subscribe to Quiet Wealth. Calm, true stories about money, with the facts checked.
 
 > VISUAL: text | Subscribe to Quiet Wealth
 > VISUAL: stock | calm desk with coffee and notebook
@@ -99,7 +99,7 @@ The first public doubts came quietly. In March 2001, a Fortune reporter named Be
 > VISUAL: archival | Fortune magazine Is Enron Overpriced 2001
 > VISUAL: text | March 2001 | "Is Enron Overpriced?"
 
-In February 2001, Skilling had become chief executive. In August, after just six months, he suddenly resigned, citing personal reasons. Lay returned as CEO. Days later, an Enron executive named Sherron Watkins wrote a memo to Lay warning that the company might implode in a wave of accounting scandals.
+In February 2001, Skilling had become chief executive. In August, after just six months, he suddenly resigned, citing personal reasons. Lay returned as CEO. Almost at once, an Enron executive named Sherron Watkins wrote a memo to Lay warning that the company might implode in a wave of accounting scandals.
 
 > VISUAL: archival | Sherron Watkins Enron memo
 > VISUAL: text | August 2001 | A warning memo

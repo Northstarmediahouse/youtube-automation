@@ -83,7 +83,7 @@ Not financial advice.
 Post from the channel once the video is live, then pin it.
 
 ```
-Dangote's net worth changes with share prices and the naira, so we used a dated figure: about $24 billion, Forbes's estimate in early 2025. Accounts of his first loan differ on who lent it and how much, so we said that too.
+Dangote's net worth changes with share prices and the naira, so we used dated estimates: Forbes in March 2026 and Bloomberg in December 2026. Accounts of his first loan differ on who lent it and how much, so we said that too.
 
 What's something your country imports that you think could be made at home? (Not financial advice, just a question worth asking.)
 ```

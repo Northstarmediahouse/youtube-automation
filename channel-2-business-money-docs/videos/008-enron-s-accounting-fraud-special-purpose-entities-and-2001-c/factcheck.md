@@ -40,3 +40,11 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges](https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges)
 - [https://www.cbsnews.com/news/judge-vacates-kenneth-lay-conviction](https://www.cbsnews.com/news/judge-vacates-kenneth-lay-conviction)
 - [https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act](https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **FIXED** "More than doubled in a single year": reported rises are 56% in 1999 and 87 to 89% in 2000, so the script now says almost ninety percent in 2000
+  - https://en.wikipedia.org/wiki/Enron_scandal
+- **FIXED** Lay became chief executive soon after the 1985 merger, not at it (from general knowledge, not searched)
+- **FIXED** Watkins's memo came about a day after Skilling resigned (Aug 14-15, 2001), not "days later"
+  - https://www.govinfo.gov/content/pkg/CHRG-107hhrg77991/html/CHRG-107hhrg77991.htm

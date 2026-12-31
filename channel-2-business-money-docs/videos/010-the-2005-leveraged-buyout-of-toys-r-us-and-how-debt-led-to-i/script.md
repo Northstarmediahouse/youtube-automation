@@ -102,7 +102,7 @@ To understand what that means, think about what four hundred million dollars a y
 > VISUAL: text | What $400 million a year could have bought
 > VISUAL: stock | old worn store interior
 
-If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
+If you're enjoying this story, subscribe to Quiet Wealth. Calm, true stories about money, with the facts checked.
 
 > VISUAL: text | Subscribe to Quiet Wealth
 > VISUAL: stock | calm desk with coffee and notebook

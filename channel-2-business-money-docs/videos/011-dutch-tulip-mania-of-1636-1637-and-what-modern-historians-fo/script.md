@@ -102,7 +102,7 @@ There was even a print showing tulip traders as monkeys, haggling over flowers a
 > VISUAL: archival | Jan Brueghel the Younger satire on tulip mania monkeys
 > VISUAL: text | Satire, read as history
 
-If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
+If you're enjoying this story, subscribe to Quiet Wealth. Calm, true stories about money, with the facts checked.
 
 > VISUAL: text | Subscribe to Quiet Wealth
 > VISUAL: stock | calm desk with coffee and notebook

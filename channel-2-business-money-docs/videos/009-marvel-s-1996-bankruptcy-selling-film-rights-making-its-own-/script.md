@@ -97,7 +97,7 @@ And then the films started to work. Blade, in 1998, was a hit. X-Men, in 2000, w
 > VISUAL: text | Spider-Man, 2002 | More than $800 million worldwide
 > VISUAL: stock | crowded cinema audience watching screen
 
-If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
+If you're enjoying this story, subscribe to Quiet Wealth. Calm, true stories about money, with the facts checked.
 
 > VISUAL: text | Subscribe to Quiet Wealth
 > VISUAL: stock | calm desk with coffee and notebook

@@ -49,3 +49,19 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Wealth_of_Aliko_Dangote](https://en.wikipedia.org/wiki/Wealth_of_Aliko_Dangote)
 - [https://en.wikipedia.org/wiki/Dangote_Group](https://en.wikipedia.org/wiki/Dangote_Group)
 - [https://en.wikipedia.org/wiki/Structural_Adjustment_Program_(Nigeria)](https://en.wikipedia.org/wiki/Structural_Adjustment_Program_(Nigeria))
+
+## Second read, Dec 31, 2026 (web search summaries; the pages themselves could not be opened)
+
+- **FIXED** Net worth was two years old by the air date. Forbes, March 2026: $28.5 billion. Bloomberg, Dec 1-2, 2026: up about $29 billion in a day to about $68.2 billion; about $64.1 billion on Dec 7
+  - https://www.thisdaylive.com/2026/03/11/dangote-dominates-rabius-wealth-doubles-adenuga-otedola-shine-on-forbes-2026-billionaires-list/
+  - https://www.vanguardngr.com/2026/12/dangote-becomes-worlds-27th-richest-man-after-refinery-listing-bloomberg/
+  - https://businessday.ng/africa/article/dangote-loses-4-1bn-as-refinery-shares-retreat-from-listing-peak/
+- **ADDED** Refinery listed on the Nigerian Exchange Dec 1, 2026 after raising about $2.05 billion
+  - https://www.newtimes.co.rw/article/40930/news/international/dangote-records-worlds-biggest-one-day-billionaire-wealth-gain-after-refinery-listing
+- **ADDED** Largest units reached 650,000 barrels a day, February 2026 (company statement)
+  - https://www.bloomberg.com/news/articles/2026-02-12/dangote-says-refinery-units-reach-650-000-barrel-a-day-capacity
+- **ADDED** About 71% of Nigeria's petrol in August 2026 (NMDPRA). The share moves month to month: about 87% in May, about 57% in July
+  - https://freelanews.com/dangote-petrol-supply-nigeria-august-2026/
+- **ADDED, CONTESTED** Critics on market power and cement prices, and the company's reply
+  - https://qz.com/africa/1098137/africas-richest-man-has-a-built-in-advantage-with-nigerias-government
+- **RECHECK** Net worth and the listing, the week before publishing (Jan 21)
