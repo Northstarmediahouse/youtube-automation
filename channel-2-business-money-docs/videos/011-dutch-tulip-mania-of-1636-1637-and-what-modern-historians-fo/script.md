@@ -67,12 +67,12 @@ In a sense, these were early futures contracts. Often no money and no bulbs chan
 
 ## ACT 2
 
-Through late 1636 and into early 1637, prices rose fast. Some contracts were sold again and again, each time at a higher price. Then, in early February 1637, in the town of Haarlem, buyers simply stopped showing up. Within days, the trade froze and prices collapsed.
+Through late 1636 and into early 1637, prices rose fast. Some contracts were sold again and again, each time at a higher price. Then, in early February 1637, a sale in the city of Haarlem went wrong. The buyers simply didn't come. Within days, the trade froze and prices collapsed.
 
 > VISUAL: text | February 1637 | The buyers stop coming
 > VISUAL: stock | empty old wooden tavern table candle
 
-Just two days later, on the fifth of February, came the most famous sale of all. In the town of Alkmaar, the orphans' chamber auctioned the bulb collection of a tavern keeper who had died, to provide for his children. On paper, the sale brought in around ninety thousand guilders. It's often quoted as proof of the madness. But it was held right at the peak, and historians doubt that all of those sums were ever actually paid.
+Just two days later, on the fifth of February, came the most famous sale of all. In the city of Alkmaar, the orphans' chamber auctioned the bulb collection of a tavern keeper who had died, to provide for his children. On paper, the sale brought in around ninety thousand guilders. It's often quoted as proof of the madness. But it was held just as the market was breaking, and historians doubt that all of those sums were ever actually paid.
 
 > VISUAL: archival | Alkmaar 17th century town painting
 > VISUAL: text | Alkmaar, 5 February 1637 | About 90,000 guilders on paper
@@ -97,7 +97,7 @@ Some took the form of imaginary conversations, between a sensible character and 
 > VISUAL: archival | Samenspraeck tussen Waermondt ende Gaergoedt 1637
 > VISUAL: text | Warnings repeated as facts
 
-There was even a print showing tulip traders as monkeys, haggling over flowers and weeping over their losses. It was satire, meant to make people laugh and to shame them. Later writers sometimes treated pictures and pamphlets like these as if they were eyewitness reports.
+There was even a painting, by Jan Brueghel the Younger, showing tulip traders as monkeys, haggling over flowers and weeping over their losses. It was satire, meant to make people laugh and to shame them. Later writers sometimes treated pictures and pamphlets like these as if they were eyewitness reports.
 
 > VISUAL: archival | Jan Brueghel the Younger satire on tulip mania monkeys
 > VISUAL: text | Satire, read as history
@@ -119,7 +119,7 @@ First, she found that the trade was much smaller than the legend says. She was a
 > VISUAL: text | About 350 identified traders
 > VISUAL: stock | old ledger handwritten pages
 
-Second, she couldn't find anyone who went bankrupt because of tulips. Not one case. The Dutch economy kept growing through the 1630s and beyond. There was no national collapse.
+Second, she couldn't find anyone who went bankrupt because of tulips. The Dutch economy kept growing through the 1630s and beyond. There was no national collapse.
 
 > VISUAL: text | No bankruptcies found
 > VISUAL: archival | Amsterdam 1640s painting prosperous
@@ -150,7 +150,7 @@ There really was a sharp rise and a sudden fall in tulip prices in 1637. In that
 
 > VISUAL: text | A real bubble, but a small one
 
-And the tulip itself survived the crash just fine. The Dutch kept growing and trading bulbs, and over the centuries tulips became one of the country's most famous exports. Today, the Netherlands is still the world's leading producer of tulip bulbs, and millions of visitors come each spring to see the fields in bloom.
+And the tulip itself survived the crash just fine. The Dutch kept growing and trading bulbs, and over the centuries tulips became one of the country's most famous exports. Today, the Netherlands is still the world's leading producer of tulip bulbs, and more than a million visitors come each spring to see the fields in bloom.
 
 > VISUAL: stock | aerial tulip fields Netherlands colorful stripes
 > VISUAL: text | The tulip outlived the legend

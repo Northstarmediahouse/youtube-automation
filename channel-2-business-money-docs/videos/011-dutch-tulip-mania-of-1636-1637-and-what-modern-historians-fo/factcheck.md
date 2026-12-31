@@ -38,3 +38,14 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis](https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis)
 - [https://reviews.history.ac.uk/review/666](https://reviews.history.ac.uk/review/666)
 - [https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html](https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **OK** Haarlem sale on 3 February 1637 went badly; Alkmaar auction on 5 February, for the Winkel children, about 90,000 guilders if all had been paid
+  - https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis
+  - https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html
+- **OK** Goldgar found no bankruptcies caused by tulips
+  - https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/
+- **SOFTENED** "Not one case" removed: a review of her book says very few bankruptcies can be blamed on tulips alone
+  - https://reviews.history.ac.uk/review/666
+- **FIXED, from general knowledge, not searched** The monkey picture is a painting by Jan Brueghel the Younger, not a print; visitor numbers now "more than a million"
