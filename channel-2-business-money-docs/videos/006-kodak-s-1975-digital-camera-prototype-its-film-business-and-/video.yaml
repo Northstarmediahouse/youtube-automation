@@ -1,5 +1,5 @@
 topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy
-status: approved
+status: voiced
 created: '2026-12-11'
 title: Kodak Invented the Digital Camera. Then It Went Bankrupt.
 title_options:
@@ -139,3 +139,5 @@ cards:
   video: business-money-docs 1
   teaser: Nokia had the same dilemma
   from: '2027-01-10'
+duration_seconds: 618.9
+voice_provider: kokoro
