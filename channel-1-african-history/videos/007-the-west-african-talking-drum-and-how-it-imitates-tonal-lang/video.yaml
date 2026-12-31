@@ -1,6 +1,6 @@
 topic: The West African talking drum and how it imitates tonal languages to carry
   messages
-status: approved
+status: voiced
 created: '2026-12-11'
 title: The Drum That Could Talk
 title_options:
@@ -139,3 +139,5 @@ cards:
   video: african-history 5
   teaser: Anansi crossed the ocean too
   from: '2027-01-18'
+duration_seconds: 489.9
+voice_provider: vidiq
