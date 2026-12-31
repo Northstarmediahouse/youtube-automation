@@ -32,6 +32,26 @@ def spoken(text: str, prons: dict[str, str]) -> str:
     return text
 
 
+_ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+         "sixteen seventeen eighteen nineteen").split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def years_in_words(text: str) -> str:
+    """Kokoro reads 1957 as "nineteen hundred fifty-seven" and 1970s as "seventy z", so spell years out."""
+    def two(n: int) -> str:
+        return _ONES[n] if n < 20 else _TENS[n // 10] + (f"-{_ONES[n % 10]}" if n % 10 else "")
+
+    def year(m: re.Match) -> str:
+        hi, lo, s = int(m[1]), int(m[2]), m[3]
+        if hi == 20 and lo < 10:
+            return "two thousands" if s and not lo else m[0]   # it already says "two thousand eight"
+        out = f"{two(hi)} " + ("hundred" if lo == 0 else f"oh {two(lo)}" if lo < 10 else two(lo))
+        return (out[:-1] + "ies" if out.endswith("y") else out + "s") if s else out
+    # shortcut: any bare 1100-2099 counts as a year, write quantities with a comma (1,500)
+    return re.sub(r"(?<![\d,.$£€-])\b(1[1-9]|20)(\d\d)(s?)\b(?![,.]\d|%)", year, text)
+
+
 class Voice:
     """One locked voice for a channel. Never mixes providers inside one video."""
 
@@ -150,7 +170,10 @@ def run(channel: Channel, video_dir: Path, provider: str | None = None, **_):
         groups = [[{"section": s["name"], "text": b["narration"], "visuals": b["visuals"]}
                    for b in s["beats"]] for s in groups_src]
         flat = [b for g in groups for b in g]
-        wavs, billed = render_beats(voice, [spoken(b["text"], prons) for b in flat], out_dir / "beats")
+        lines = [spoken(b["text"], prons) for b in flat]
+        if voice.provider == "kokoro":
+            lines = [years_in_words(t) for t in lines]
+        wavs, billed = render_beats(voice, lines, out_dir / "beats")
         total_billed += billed
         return assemble_track(groups, wavs, out_path, vcfg.get("pause_between_paragraphs", 0.35),
                               vcfg.get("pause_between_sections", 0.8))

@@ -84,6 +84,16 @@ def test_spoken_prefers_longest_match():
     assert vo.spoken("Musa and Mansa Musa", {"Musa": "Moo-sah", "Mansa Musa": "MM"}) == "Moo-sah and MM"
 
 
+
+def test_years_in_words():
+    say = vo.years_in_words
+    assert say("In 1957, the 1970s and 1880s") == "In nineteen fifty-seven, the nineteen seventies and eighteen eighties"
+    assert say("1900, 1905, 1912, 1637, 1700s") == ("nineteen hundred, nineteen oh five, nineteen twelve, "
+                                                    "sixteen thirty-seven, seventeen hundreds")
+    assert say("2008, 2000, the 2000s, 2010s, 2026.") == ("2008, 2000, the two thousands, twenty tens, "
+                                                         "twenty twenty-six.")
+    assert say("$1500, 1,500, 650,000, 1637.5, 12000") == "$1500, 1,500, 650,000, 1637.5, 12000"
+
 def fake_wav(text, *a, **k):
     """A real wav (24 kHz, like Kokoro) whose length is 0.01 s per character."""
     r = subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=f=220:r=24000",
