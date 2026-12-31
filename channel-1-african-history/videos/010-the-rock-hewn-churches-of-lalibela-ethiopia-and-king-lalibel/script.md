@@ -6,19 +6,19 @@
 
 ## HOOK
 
-These churches weren't built. They were carved, downward, out of the ground. No bricks, no blocks, no mortar. Each one was cut from a single mass of rock, with its walls, windows, columns and roof all part of the same stone.
+These churches weren't built. They were carved, downward, out of the ground. No bricks, no blocks, no mortar. Each one was cut out of the living rock, with its walls, windows, columns and roof all part of the same stone.
 
 > VISUAL: clip | slow cinematic aerial shot descending toward a cross-shaped church carved down into red rock, deep trench around it, highland landscape, morning light, no people | Carved, not built
 > VISUAL: archival | Bete Giyorgis Lalibela aerial
 
-Walk across the hillside, and you might not see them at all, until you reach the edge of a deep trench and look down. They are around eight hundred years old, and they are not ruins. Priests still pray in them every day. This is the story of Lalibela, in the highlands of Ethiopia.
+Walk across the hillside, and you might not see them at all, until you reach the edge of a deep trench and look down. Most are thought to be around eight hundred years old, and they are not ruins. Priests still pray in them every day. This is the story of Lalibela, in the highlands of Ethiopia.
 
 > VISUAL: archival | Lalibela priests church
 > VISUAL: map | Lalibela Ethiopia Amhara highlands | Lalibela, Ethiopia
 
 ## SETUP
 
-Ethiopia has one of the oldest Christian traditions in the world. In the fourth century, the kingdom of Aksum, in the north of today's Ethiopia and Eritrea, adopted Christianity under King Ezana. That was centuries before most of Europe became Christian.
+Ethiopia has one of the oldest Christian traditions in the world. In the fourth century, the kingdom of Aksum, in the north of today's Ethiopia and Eritrea, adopted Christianity under King Ezana. That was centuries before the faith reached much of northern Europe.
 
 > VISUAL: archival | Aksum stelae Ethiopia
 > VISUAL: text | 4th century | Aksum becomes Christian
@@ -94,7 +94,7 @@ How long did all this take? Tradition says Lalibela finished the churches in his
 
 ## ACT 3
 
-Archaeologists tell a more complicated story. Studying the tool marks and the way the buildings join together, some argue that the complex grew in several phases over a long time. Parts of it may be older than Lalibela, perhaps first cut for other purposes and later turned into churches. Others think more of it dates to his reign. The debate continues.
+Archaeologists tell a more complicated story. Studying the tool marks and the way the buildings join together, some argue that the complex was cut in four or five stages, between the seventh and thirteenth centuries. If they are right, parts of it are older than Lalibela, perhaps made for other purposes and later turned into churches. Others think more of it dates to his reign. The debate continues.
 
 > VISUAL: archival | Lalibela church carving detail
 > VISUAL: text | Built in phases? | Archaeologists debate
@@ -126,7 +126,7 @@ Twice a year, the site fills with pilgrims. At Genna, Ethiopian Christmas on the
 > VISUAL: archival | Lalibela Genna pilgrims white
 > VISUAL: text | Genna · Timket | Tens of thousands of pilgrims
 
-In 1978, Lalibela was among the very first places added to UNESCO's World Heritage list. Caring for it is hard. Rain and the seasons wear away the soft stone. In the 2000s, large protective roofs were put up over several churches, and people still debate how best to protect them in the long run. In 2021, during Ethiopia's civil war, fighting reached the town, raising fears for the churches. By later reports, they came through undamaged.
+In 1978, Lalibela was among the very first places added to UNESCO's World Heritage list. Caring for it is hard. Rain and the seasons wear away the soft stone. In the 2000s, large protective roofs were put up over several churches, and people still debate how best to protect them in the long run. In 2021, during Ethiopia's civil war, fighting reached the town, raising fears for the churches. It came back in 2023. No direct damage was confirmed, but priests worried that the shaking from heavy guns could open cracks. Most people who study the site say rain is the bigger danger.
 
 > VISUAL: archival | Lalibela protective roof shelter
 > VISUAL: text | 1978 | UNESCO World Heritage
@@ -149,7 +149,7 @@ Next time, we go to the Kingdom of Benin, in what is now Nigeria, where artists 
 
 ## Carved down, not built up
 
-In the highlands of Ethiopia, there are churches you could walk right past without seeing. They aren't built from bricks or blocks. Each one was carved out of the ground, from a single mass of volcanic rock. First, workers dug deep trenches around a huge block of stone. Then they shaped it from the top down: the roof, the walls, the windows, and finally the inside, with its columns and arches. There was no room for mistakes. You can't put rock back once it's cut away. There are eleven of these churches at Lalibela, around eight hundred years old, and priests still pray in them every day. The full story is on the channel.
+In the highlands of Ethiopia, there are churches you could walk right past without seeing. They aren't built from bricks or blocks. Each one was carved out of volcanic rock. For the most famous of them, workers first dug deep trenches around a huge block of stone. Then they shaped it from the top down: the roof, the walls, the windows, and finally the inside, with its columns and arches. There was no room for mistakes. You can't put rock back once it's cut away. There are eleven of these churches at Lalibela, most of them thought to be around eight hundred years old, and priests still pray in them every day. The full story is on the channel.
 
 > VISUAL: archival | Bete Giyorgis Lalibela aerial
 > VISUAL: text | Carved, not built
@@ -163,7 +163,7 @@ From above, the church of Bete Giyorgis in Lalibela, Ethiopia, is a perfect cros
 
 ## Ethiopia's New Jerusalem
 
-In 1187, Saladin captured Jerusalem, and for Christians far away, the journey to the holy city became harder. In the highlands of Ethiopia, tradition says King Lalibela had an answer: build a new Jerusalem at home. You can see the idea in the names. A stream running through the site is called the Jordan. Other places are named Golgotha and the Tomb of Adam. Eleven churches were carved straight down into the rock. Archaeologists still debate how long it all took, and whether some parts are older than the king. But one thing is certain: by then, Ethiopia's Christian faith was already eight centuries old. The full story of Lalibela is on the channel.
+In 1187, Saladin captured Jerusalem, and for Christians far away, the journey to the holy city became harder. In the highlands of Ethiopia, tradition says King Lalibela had an answer: build a new Jerusalem at home. You can see the idea in the names. A stream running through the site is called the Jordan. Other places are named Golgotha and the Tomb of Adam. Eleven churches were carved straight down into the rock. Archaeologists still debate how long it all took, and whether some parts are older than the king. But one thing is clear: by the king's time, Ethiopia's Christian faith was already eight centuries old. The full story of Lalibela is on the channel.
 
 > VISUAL: archival | Lalibela Jordan river channel
 > VISUAL: text | A holy land in stone

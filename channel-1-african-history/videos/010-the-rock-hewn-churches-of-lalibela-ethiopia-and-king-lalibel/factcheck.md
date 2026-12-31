@@ -37,3 +37,13 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela](https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela)
 - [https://en.wikipedia.org/wiki/Ezana_of_Axum](https://en.wikipedia.org/wiki/Ezana_of_Axum)
 - [https://en.wikipedia.org/wiki/Tigray_War](https://en.wikipedia.org/wiki/Tigray_War)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **FIXED, OUT OF DATE** Fighting reached Lalibela again in November 2023; a deacon reported "no direct damage" but feared cracks from artillery. Recheck the week of Jan 22-29.
+  - https://www.aljazeera.com/news/2023/11/9/ethiopia-troops-force-armed-group-out-of-orthodox-holy-site-of-lalibela
+  - https://africanarguments.org/2024/02/rocks-in-a-hard-place-lalibela-priests-raise-fears-amid-war-and-weather/
+- **MADE PRECISE** Dating: four or five phases, seventh to thirteenth centuries, still unsettled
+  - https://www.metmuseum.org/en/essays/the-rock-hewn-churches-of-lalibela
+- **SOFTENED** The churches' age; "single mass of rock" for all eleven (some are cut into the cliff); Christianity in Europe
+- **NOT CONFIRMED THIS TIME** Exact reign 1181-1221 (script says "thought to"); the 12 metre depth of Bete Giyorgis (passed the Dec 12 check)
