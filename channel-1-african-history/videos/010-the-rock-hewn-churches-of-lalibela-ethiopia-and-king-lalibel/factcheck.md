@@ -47,3 +47,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - https://www.metmuseum.org/en/essays/the-rock-hewn-churches-of-lalibela
 - **SOFTENED** The churches' age; "single mass of rock" for all eleven (some are cut into the cliff); Christianity in Europe
 - **NOT CONFIRMED THIS TIME** Exact reign 1181-1221 (script says "thought to"); the 12 metre depth of Bete Giyorgis (passed the Dec 12 check)
+
+Script, title and up to 280 vidIQ credits approved by Chol, Dec 31, 2026.
