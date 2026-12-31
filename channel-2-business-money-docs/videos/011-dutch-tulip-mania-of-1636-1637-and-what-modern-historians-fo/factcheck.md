@@ -51,3 +51,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **FIXED** The monkey picture is a painting by Jan Brueghel the Younger, not a print
   - https://www.franshalsmuseum.nl/en/art/satire-of-tulipomania/
 - **NOT CONFIRMED BY SEARCH** "more than a million visitors" each spring
+
+Script and title approved by Chol, Dec 31, 2026.
