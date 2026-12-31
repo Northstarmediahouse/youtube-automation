@@ -1,0 +1,37 @@
+# Running the four YouTube channels with the YouTube agent
+
+Chol, 2026-12-31: use the YouTube agent to run these four channels. It is the `yt-*` skill pack
+(Jakeschincariol/youtube-agent-skill, MIT). There is no `/YouTube-agent` command: call the `/yt-*` ones.
+The pack writes and scores. It cannot post. Posting goes through the tools below, after Chol approves.
+
+| | Quiet Wealth | Chronicles of MotherLand | Big Chocolate Papi | Star Explorers |
+|---|---|---|---|---|
+| Handle | @QuietWealthNSMH | @ChroniclesofMotherLand | @bigchocolatepapi | @StarExplorersNSMH |
+| Makes | Money documentaries, Shorts | African history, Shorts | Cartoon family reels as Shorts | Backyard Orbiters, kids songs and cartoons |
+| Speaking to | Adults 22-45 building wealth | Diaspora and history fans 18-44 | Dads and husbands 28-45 | Children 2-8 and their parents |
+| Voice rules | `channel-2-business-money-docs/prompts/script_style.md` | `channel-1-african-history/prompts/script_style.md` | `big-chocolate-papi/brand/voice.md` | `backyard-orbiters/` series files |
+| Narrator | Kokoro am_michael (free) | George through vidIQ (credits) | Family cast voices | Family cast voices |
+| Posts through | Upload-Post Basic, profile `starexplorers` | vidIQ | Upload-Post Basic, profile `QuietWealth` | Upload-Post Basic, profile `default` |
+| Audience setting | Not for kids | Not for kids | Chol decides with the reels | Made for kids |
+
+The profile names are crossed. Check the handle with `list_users` before every upload.
+The pack reads `~/.claude/youtube/voice.md`, which is Chronicles only. For the other three, use the voice rules above.
+
+## Each week
+
+1. Sunday review: `/yt-audit` with one fix per channel, then `/yt-plan` for the week.
+2. Ideas `/yt-viral`; script `/yt-script`; Chol approves the script before any voice is made.
+3. Video built, then `docs/QUALITY_BAR.md`. `/yt-package`, `/yt-seo`, `/yt-chapters`, `/yt-shorts`.
+4. Chol approves the exact video, title, thumbnail and time. Then upload private with a publish date and read it back.
+5. After it is live: `/yt-comment` drafts replies (Star Explorers has no comments, it is made for kids).
+   `/yt-retention` once a video has enough views and Chol exports the file from YouTube Studio.
+
+`hookscore.py` scores one line of up to 24 words. Do not feed it a paragraph.
+
+## Audit, Dec 31, 2026
+
+- **Biggest fix:** full videos stop after Jan 16 (Quiet Wealth) and Jan 20 (Chronicles, until Feb 10), while both
+  channel descriptions promise three a week. Scripts are drafted for Quiet Wealth 006-011 and Chronicles 007-011.
+- Star Explorers: 2 subscribers, 49 views. Episode 1 read 0 views, its first Short 23. Episode titles run 78 to 97
+  characters and put the search phrase after the cut.
+- The other three channels have no public videos yet.

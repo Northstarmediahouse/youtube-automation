@@ -11,7 +11,7 @@ In 1975, a Kodak engineer built the first digital camera. It was the size of a t
 > VISUAL: archival | Steve Sasson first digital camera 1975 Kodak
 > VISUAL: text | 1975 | The first digital camera
 
-Thirty-seven years later, Kodak filed for bankruptcy, beaten by the very technology it had invented. It's one of the most famous business stories ever told, and usually it's told as a story of foolish managers. The truth is quieter and more useful. Kodak saw digital coming. Its problem was that its old business was simply too good to give up.
+Just over thirty-six years later, Kodak filed for bankruptcy, beaten by the very technology it had invented. It's one of the most famous business stories ever told, and usually it's told as a story of foolish managers. The truth is quieter and more useful. Kodak saw digital coming. Its problem was that its old business was simply too good to give up.
 
 > VISUAL: text | January 2012 | Kodak files for bankruptcy
 > VISUAL: stock | old film camera on wooden table soft light
@@ -33,7 +33,7 @@ In 1900 came the Brownie, a simple box camera that cost one dollar. Now almost e
 > VISUAL: archival | Kodak Brownie camera 1900
 > VISUAL: text | Cheap camera → endless film
 
-It's often compared to razors and blades. Sell the razor cheaply, and earn steadily on the blades for years. For Kodak, the blades were film, and film was enormously profitable. For most of the twentieth century, Kodak was one of the most valuable brands on earth. A "Kodak moment" became an everyday phrase.
+It's often compared to razors and blades. Sell the razor cheaply, and earn steadily on the blades for years. For Kodak, the blades were film, and film was enormously profitable. For most of the twentieth century, Kodak was one of the best-known brands on earth. A "Kodak moment" became an everyday phrase.
 
 > VISUAL: stock | razor and blades close up
 > VISUAL: archival | Kodak moment advertisement
@@ -92,7 +92,7 @@ So, for years, Kodak tried to use digital to help film rather than replace it. I
 > VISUAL: archival | Kodak picture kiosk
 > VISUAL: text | 2001 | Kodak buys Ofoto
 
-If you're enjoying this story, subscribe to Quiet Wealth. Every week, one calm story about money, with the facts checked.
+If you're enjoying this story, subscribe to Quiet Wealth. Calm, true stories about money, with the facts checked.
 
 > VISUAL: text | Subscribe to Quiet Wealth
 > VISUAL: stock | calm desk with coffee and notebook
@@ -141,7 +141,7 @@ And Steve Sasson? He stayed at Kodak for decades. He was named a winner of the N
 > VISUAL: archival | Steve Sasson National Medal of Technology
 > VISUAL: text | National Medal of Technology and Innovation
 
-So did Kodak fail because it ignored digital? Not exactly. It saw digital earlier than almost anyone. It held the patents. It made the cameras. What it couldn't do was let go of the business that had made it great, quickly enough to build the next one. Economists call this the innovator's dilemma. The better your old business, the harder it is to walk away from.
+So did Kodak fail because it ignored digital? Not exactly. It saw digital earlier than almost anyone. It held the patents. It made the cameras. What it couldn't do was let go of the business that had made it great, quickly enough to build the next one. The Harvard professor Clayton Christensen made a name for this famous: the innovator's dilemma. The better your old business, the harder it is to walk away from.
 
 > VISUAL: text | The innovator's dilemma
 > VISUAL: stock | person standing at crossroads path forest

@@ -47,6 +47,8 @@ Runway. Picsart has only a small weekly allowance. DaVinci AI has no credits. Ch
 
 ## Task map
 
+Running the four YouTube channels: see [YOUTUBE_AGENT.md](YOUTUBE_AGENT.md).
+
 | Task | Skills and tools, in order |
 |---|---|
 | **Video ideas and research** (YouTube) | yt-viral, video-ideation*, trend-report*, reverse-engineer-niche*, vidIQ outliers and keyword tools, NotebookLM packs (`tools/notebooklm_pack.py`) |
@@ -130,3 +132,4 @@ One line per finished piece: date, what, the lesson.
 - Dec 28: a map that already has its own labels gets no on-screen caption; the caption box covered place names on the Kush maps. Look at every map at full size, not just on the contact sheet.
 - 2026-12-28, environment check: captions were broken by a library update while the old check still said fine, because it only looked for the package. Test a tool by making something with it: `python3 tools/studio_check.py`.
 - 2026-12-29, sound rights: vidIQ-generated sounds are cleared for monetized videos, its ready-made sound library is not clearly cleared. Use generated or our own code-made sounds, and check the source of every sound before approval.
+- 2026-12-31, Kodak script second read: a fact list marked OK only covers the claims someone listed. Read the whole script again and check the arithmetic, who is credited, and every claim the list skips.

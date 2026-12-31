@@ -31,6 +31,18 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - Correction: Reported account (Vince Barabba); the script says 'by one well-known account'.
   - https://en.wikipedia.org/wiki/Kodak
 
+## Added Dec 31, 2026 (second read, by web search)
+
+- **OK** Sasson received the National Medal of Technology and Innovation (2009 class) from President Obama at the White House on 17 November 2010
+  - https://obamawhitehouse.archives.gov/node/23318
+  - https://physicstoday.aip.org/news/digital-camera-inventor-receives-presidential-award
+- **OK** Kodak sold its digital imaging patents for about $525 million in December 2012; IEEE Spectrum reported a hoped-for $2.6 billion
+  - https://spectrum.ieee.org/kodaks-digital-imaging-patents-sold-for-525-million
+- **FIXED** First picture December 1975, bankruptcy January 2012: just over 36 years, not 37
+- **FIXED** "Innovator's dilemma" is from Clayton Christensen's 1997 book, not "economists". Kodak is not an example in that book, and the script does not say it is
+- **FIXED** "Most valuable brand" had no source; now "best-known"
+- **OPEN** The title says digital "killed" Kodak, but the company still exists
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Steven_Sasson](https://en.wikipedia.org/wiki/Steven_Sasson)
