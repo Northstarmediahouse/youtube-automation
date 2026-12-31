@@ -53,3 +53,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **SOFTENED** How much was saved and how. Counts range from about 25,000 to 377,000; UNESCO gives 4,203 burned or stolen
   - https://whc.unesco.org/en/news/1228
 - **NOT CONFIRMED THIS TIME** "one of the smallest libraries in his family" (Short 3) is widely repeated as his own words, no source found in this read
+
+Script, title and up to 280 vidIQ credits approved by Chol, Dec 31, 2026.

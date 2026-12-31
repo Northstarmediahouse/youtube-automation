@@ -44,3 +44,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **NOT CONFIRMED THIS TIME** The June breakout and July relief dates (they passed the first check on Dec 12)
 
 Script, title and up to 252 vidIQ credits approved by Chol, Dec 31, 2026.
+
+New closing line approved by Chol, Dec 31, 2026, with up to 28 vidIQ credits to re-record it.

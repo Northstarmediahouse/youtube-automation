@@ -145,7 +145,7 @@ The governor saw a stool. The Asante saw their soul. Yaa Asantewaa lost the war,
 
 ## OUTRO
 
-Next time, we travel to Timbuktu, where librarians risked their lives to smuggle hundreds of thousands of old manuscripts to safety. This has been Chronicles of MotherLand.
+Next time, we travel to Timbuktu, where librarians risked their lives to smuggle their city's old manuscripts to safety. This has been Chronicles of MotherLand.
 
 > VISUAL: archival | Timbuktu manuscripts
 > VISUAL: text | Next: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
