@@ -31,3 +31,14 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Yaa_Asantewaa](https://en.wikipedia.org/wiki/Yaa_Asantewaa)
 - [https://www.cambridge.org/core/books/the-ashanti-campaign-of-1900/51001BCD246F0DCE4037D583CFA858D0](https://www.cambridge.org/core/books/the-ashanti-campaign-of-1900/51001BCD246F0DCE4037D583CFA858D0)
 - [https://en.wikipedia.org/wiki/Golden_Stool](https://en.wikipedia.org/wiki/Golden_Stool)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **SOFTENED** Her age: birth year unknown, so "probably in her sixties" everywhere
+- **FIXED** "Nobody had been allowed to touch it for two centuries" was wrong: the stool has attendants
+- **SOFTENED** Speed of the outbreak; the return of her remains; how the stool was found
+- **OK** Hodgson's demand 28 March 1900; her death 17 October 1921; Prempeh's return December 1924
+  - https://en.wikipedia.org/wiki/War_of_the_Golden_Stool
+  - https://www.modernghana.com/news/386160/this-day-in-history-28th-march-1900.html
+- **OK, wording disputed** Her speech and Hodgson's both survive only through retellings; the script says so for hers
+- **NOT CONFIRMED THIS TIME** The June breakout and July relief dates (they passed the first check on Dec 12)

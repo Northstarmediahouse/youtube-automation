@@ -11,7 +11,7 @@ In 1900, a British governor asked to sit on a stool. It started a war. To him, i
 > VISUAL: clip | slow cinematic shot of a carved wooden ceremonial stool covered in gold, glowing in a dark room, dust in a beam of light, no people | 1900
 > VISUAL: archival | Frederic Hodgson governor Gold Coast
 
-To the Asante people of what is now Ghana, it was something far more. It held the soul of their nation. Nobody sat on it, not even their own king. The person who rose to defend it was not a general or a king. She was a grandmother in her sixties, a queen mother named Yaa Asantewaa.
+To the Asante people of what is now Ghana, it was something far more. It held the soul of their nation. Nobody sat on it, not even their own king. The person who rose to defend it was not a general or a king. She was a grandmother, probably in her sixties, a queen mother named Yaa Asantewaa.
 
 > VISUAL: archival | Yaa Asantewaa portrait
 > VISUAL: text | Yaa Asantewaa | Queen mother of Ejisu
@@ -89,7 +89,7 @@ It was extraordinary. A woman, chosen as war leader of the Asante fighting force
 
 ## ACT 3
 
-Within days, the fighting began. Hodgson, his wife Mary, and other British officials, along with soldiers and hundreds of local people who sought safety, took refuge in the small British fort in Kumasi. Asante forces surrounded it. The siege of Kumasi had begun.
+Within weeks, Kumasi was at war. Hodgson, his wife Mary, and other British officials, along with soldiers and hundreds of local people who sought safety, took refuge in the small British fort in Kumasi. Asante forces surrounded it. The siege of Kumasi had begun.
 
 > VISUAL: archival | Kumasi fort 1900 siege
 > VISUAL: map | Kumasi fort siege 1900 | The siege of Kumasi
@@ -116,7 +116,7 @@ By the end of the fighting, Yaa Asantewaa was in British hands. Accounts differ 
 
 ## PAYOFF
 
-Yaa Asantewaa never saw her home again. She died in the Seychelles in October 1921. Three years later, Prempeh was allowed to return to Kumasi, and, by most accounts, her remains were brought home with the other exiles to be buried with honour.
+Yaa Asantewaa never saw her home again. She died in the Seychelles in October 1921. Three years later, Prempeh was allowed to return to Kumasi. By most accounts, he made sure that her remains were brought home too, and buried with honour.
 
 > VISUAL: archival | Seychelles Mahe island historical
 > VISUAL: text | 1921 | She dies in exile
@@ -126,7 +126,7 @@ But there is one thing the British never got. The Golden Stool. They never found
 > VISUAL: archival | Golden Stool Asante
 > VISUAL: text | The stool was never taken
 
-Around 1920, road workers stumbled on the stool's hiding place and stripped some of its gold ornaments. An Asante court sentenced them to death. The British stepped in and changed the sentence to exile. Even under colonial rule, the stool was still sacred.
+Around 1920, by most accounts, road workers stumbled on the stool's hiding place and stripped some of its gold ornaments. An Asante court sentenced them to death. The British stepped in and changed the sentence to exile. Even under colonial rule, the stool was still sacred.
 
 > VISUAL: ai | Akan elders in a tense court gathering under a large tree, a cloth-covered golden stool on its own chair, painterly, historically grounded
 > VISUAL: text | Still sacred
@@ -161,14 +161,14 @@ In Ghana, there is a stool that no one is allowed to sit on, not even the king. 
 
 ## The grandmother who led a war
 
-In 1900, the British governor of the Gold Coast demanded to sit on the Golden Stool, the sacred symbol of the Asante nation. The chiefs met in secret. According to oral tradition, some hesitated. Then a queen mother in her sixties stood up. Her name was Yaa Asantewaa. In the best-known version of the story, she said that if the men would not fight, the women would. The chiefs chose her to lead the war. Her forces surrounded the British fort in Kumasi and besieged it for months, while food and water inside ran short. She lost the war and died in exile, but the British never got the stool. Her full story is on the channel.
+In 1900, the British governor of the Gold Coast demanded to sit on the Golden Stool, the sacred symbol of the Asante nation. The chiefs met in secret. According to oral tradition, some hesitated. Then a queen mother stood up, a grandmother who was probably in her sixties. Her name was Yaa Asantewaa. In the best-known version of the story, she said that if the men would not fight, the women would. The chiefs chose her to lead the war. Her forces surrounded the British fort in Kumasi and besieged it for months, while food and water inside ran short. She lost the war and died in exile, but the British never got the stool. Her full story is on the channel.
 
 > VISUAL: archival | Yaa Asantewaa portrait
 > VISUAL: text | "If the men will not fight, the women will" | Oral tradition
 
 ## The men who stole from the stool
 
-Around 1920, road workers in Ghana found something hidden in the forest. It was the Golden Stool of the Asante, the sacred stool the British had failed to capture during a war in 1900. The workers stripped off some of its gold ornaments to sell. When the Asante found out, an Asante court sentenced them to death. The British colonial government stepped in and changed the punishment to exile. Nobody had been allowed to touch it for two centuries. Even under British rule, the Golden Stool was still the soul of the Asante nation. The story of the queen mother who went to war to protect it is on the channel.
+Around 1920, road workers in what is now Ghana found something that had been carefully hidden. It was the Golden Stool of the Asante, the sacred stool the British had failed to capture during a war in 1900. The workers stripped off some of its gold ornaments to sell. When the Asante found out, an Asante court sentenced them to death. The British colonial government stepped in and changed the punishment to exile. For two centuries, it had been guarded as the most sacred object in the kingdom. Even under British rule, the Golden Stool was still the soul of the Asante nation. The story of the queen mother who went to war to protect it is on the channel.
 
 > VISUAL: archival | Golden Stool Asante
 > VISUAL: text | Around 1920 | The stool is found
