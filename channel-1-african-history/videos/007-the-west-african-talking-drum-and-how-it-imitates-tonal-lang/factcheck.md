@@ -39,3 +39,15 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Negro_Act_of_1740](https://en.wikipedia.org/wiki/Negro_Act_of_1740)
 - [https://en.wikipedia.org/wiki/Stono_Rebellion](https://en.wikipedia.org/wiki/Stono_Rebellion)
 - [https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9](https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **ADDED** The 2021 gángan study is by Samuel Kayode Akinbo, now named
+  - https://www.frontiersin.org/articles/10.3389/fcomm.2021.650382/pdf
+- **ADDED** Carrington's own range: three to seven miles. One editor on Wikipedia's talk page doubts it, so the script says it is his figure
+  - https://en.wikipedia.org/wiki/Drums_in_communication
+- **ADDED** Stono rebels marched with two drums beating (a 1739 account)
+  - https://sites.miamioh.edu/empire/files/2026/01/1739-Account-of-the-Negro-Insurrection-in-South-Carolina.pdf
+- **OK** The atumpan's female drum is the higher one, the male the lower
+  - https://www.instrumentsoftheworld.com/instrument/5-Atumpan.html
+- **REMOVED** "primitive" (never used on this channel) and the unsourced line about messages between plantations

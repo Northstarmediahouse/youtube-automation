@@ -6,7 +6,7 @@
 
 ## HOOK
 
-Long before telephones, a village could hear a message from miles away, spoken by a drum. Not a code of long and short beats. Actual words, sentences, even poetry, played on a drum and understood by anyone who knew the language.
+Long before telephones, a village could hear a message from miles away, spoken by a drum. Not a code of long and short beats. Actual words, sentences, even poetry, played on a drum and understood by people who had learned to listen.
 
 > VISUAL: clip | slow cinematic shot of a West African drummer playing an hourglass talking drum held under his arm, curved stick, village at dusk, warm light, shallow depth of field | Long before telephones
 > VISUAL: text | A drum that speaks words
@@ -55,9 +55,9 @@ The dùndún comes in a family of sizes. The lead drum, the ìyá ìlù, or moth
 > VISUAL: archival | dundun drum ensemble Nigeria
 > VISUAL: text | Ìyá ìlù, the mother drum · Gángan
 
-In 2021, a linguist published a study of Yoruba gángan players. He recorded drummers and speakers saying the same sentences, and measured the drum's pitch against spoken Yoruba. He found the drummers matched not only the basic tones of words, but also the small ways tones bend and blend when words run together in real speech. The drum was copying speech closely, not roughly.
+In 2021, the linguist Samuel Akinbo published a study of the Yoruba gángan. It measured the pitch of the drum against the pitch of spoken Yoruba. The drummers matched not only the basic tones of words, but also the small ways tones bend and blend when words run together in real speech. The drum was copying speech closely, not roughly.
 
-> VISUAL: text | 2021 study | The drum copies how tones blend in speech
+> VISUAL: text | Samuel Akinbo, 2021 | The drum copies how tones blend in speech
 > VISUAL: ai | clean scientific graphic of two pitch lines, one labelled speech and one labelled drum, closely following each other, dark background, gold accents
 
 ## ACT 2
@@ -104,17 +104,17 @@ The court drummer was a person of high rank. He recited the history of the kingd
 > VISUAL: archival | Asantehene court drummers Kumasi
 > VISUAL: ai | an Akan court drummer playing a pair of tall atumpan drums with curved sticks, royal umbrellas and gold ornaments behind, festival crowd, warm light, painterly, historically grounded
 
-How far could a drum message travel? Accounts vary, and the honest answer is: it depends. A big drum on a still night, in open country, might be heard several kilometres away. In thick forest or wind, much less. Visitors' stories of drums heard from huge distances were often exaggerated.
+How far could a drum message travel? Accounts vary, and the honest answer is: it depends. Carrington put it at three to seven miles for a large slit drum. Night and still air helped. Wind and thick forest did not. Visitors' stories of drums heard from huge distances were often exaggerated.
 
 > VISUAL: stock | African forest at dusk
-> VISUAL: text | A few kilometres, in good conditions
+> VISUAL: text | Three to seven miles | By Carrington's account
 
 But messages could go further by relay. One drummer heard a message and passed it on to the next village, and the next. Carrington and other observers described news crossing long distances this way in a short time, far faster than a runner could carry it.
 
 > VISUAL: map | village to village relay drum message | Village to village
 > VISUAL: ai | animated-style map of villages connected by glowing lines as a message passes from one to the next, dark background, gold accents
 
-That power worried the people who held Africans in slavery. In the American colonies, enslaved people sometimes used drums to send signals. After the Stono Rebellion of 1739 in South Carolina, the colony passed a law in 1740 that banned enslaved people from using drums. Lawmakers feared drums could call people to revolt.
+That power worried the people who held Africans in slavery. In 1739, enslaved people rose up near the Stono River in South Carolina. A report from the time says they marched with two drums beating. The next year, the colony passed a law that banned enslaved people from using drums. Lawmakers feared drums could call people to revolt.
 
 > VISUAL: archival | South Carolina Negro Act 1740
 > VISUAL: text | 1740 | South Carolina bans drums
@@ -138,7 +138,7 @@ And the science behind it still fascinates researchers. The talking drum shows s
 
 ## TAKEAWAY
 
-The talking drum was not a primitive substitute for writing. It was a clever technology, built on a deep understanding of language, and it carried news, history and poetry long before the telephone. It is a reminder that people store and send knowledge in many different ways.
+The talking drum was a clever technology, built on a deep understanding of language, and it carried news, history and poetry long before the telephone. It is a reminder that people store and send knowledge in many different ways.
 
 > VISUAL: archival | Yoruba drummer portrait
 > VISUAL: text | Technology made of wood and skin
@@ -161,14 +161,14 @@ Many African languages are tonal. The pitch of your voice, high, middle or low, 
 
 ## How drummers avoid confusion
 
-A talking drum copies the tones of speech, but it cannot play consonants or vowels. So how do listeners know which word is meant, when many words share the same tones? Drummers use longer phrases. A missionary named John Carrington, who lived among the Lokele people of the Congo, wrote about it in 1949. By his account, drummers did not just say "moon". They said something like "the moon looks down at the earth". The extra words make the tone pattern unique, so only one meaning fits. It is a little like spelling out a word over a bad phone line. Watch the full story of the talking drum on the channel.
+A talking drum copies the tones of speech, but it cannot play consonants or vowels. So how do listeners know which word is meant, when many words share the same tones? Drummers use longer phrases. John Carrington, a missionary who lived among the Lokele people of the Congo, wrote about it in 1949. By his account, drummers did not just say "moon". They said something like "the moon looks down at the earth". The extra words make the tone pattern unique, so only one meaning fits. It is a little like spelling out a word over a bad phone line. Watch the full story of the talking drum on the channel.
 
 > VISUAL: archival | Lokele slit drum Congo
 > VISUAL: text | "The moon looks down at the earth"
 
 ## The law that banned drums
 
-In 1739, enslaved people rose up near the Stono River in South Carolina. It became known as the Stono Rebellion, one of the largest uprisings of enslaved people in the British colonies of North America. The next year, the colony passed a harsh new law. Among many other rules, it banned enslaved people from using drums. Lawmakers feared drums could be used to send signals and call people to revolt. They understood that, in African hands, a drum was never just an instrument. It could carry messages from one plantation to the next. The drum traditions of West Africa, including the famous talking drum, are the story we tell in full on the channel.
+In 1739, enslaved people rose up near the Stono River in South Carolina. It became known as the Stono Rebellion, one of the largest uprisings of enslaved people in the British colonies of North America. The next year, the colony passed a harsh new law. Among many other rules, it banned enslaved people from using drums. A report from the time says the rebels had marched with two drums beating, and lawmakers feared drums could call people to revolt. The drum traditions of West Africa, including the famous talking drum, are the story we tell in full on the channel.
 
 > VISUAL: archival | South Carolina Negro Act 1740
 > VISUAL: text | 1740 | Drums banned
