@@ -126,7 +126,7 @@ Twice a year, the site fills with pilgrims. At Genna, Ethiopian Christmas on the
 > VISUAL: archival | Lalibela Genna pilgrims white
 > VISUAL: text | Genna · Timket | Tens of thousands of pilgrims
 
-In 1978, Lalibela was among the very first places added to UNESCO's World Heritage list. Caring for it is hard. Rain and the seasons wear away the soft stone. In the 2000s, large protective roofs were put up over several churches, and people still debate how best to protect them in the long run. In 2021, during Ethiopia's civil war, fighting reached the town, raising fears for the churches. It came back in 2023. No direct damage was confirmed, but priests worried that the shaking from heavy guns could open cracks. Most people who study the site say rain is the bigger danger.
+In 1978, Lalibela was among the very first places added to UNESCO's World Heritage list. Caring for it is hard. Rain and the seasons wear away the soft stone. In the 2000s, large protective roofs were put up over several churches, and people still debate how best to protect them in the long run. In 2021, during Ethiopia's civil war, fighting reached the town, raising fears for the churches. It came back in 2023. No direct damage was confirmed, but priests worried that the shaking from heavy guns could open cracks. Even so, rain may be the bigger danger.
 
 > VISUAL: archival | Lalibela protective roof shelter
 > VISUAL: text | 1978 | UNESCO World Heritage
