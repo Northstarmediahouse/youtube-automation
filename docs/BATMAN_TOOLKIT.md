@@ -133,3 +133,4 @@ One line per finished piece: date, what, the lesson.
 - 2026-12-28, environment check: captions were broken by a library update while the old check still said fine, because it only looked for the package. Test a tool by making something with it: `python3 tools/studio_check.py`.
 - 2026-12-29, sound rights: vidIQ-generated sounds are cleared for monetized videos, its ready-made sound library is not clearly cleared. Use generated or our own code-made sounds, and check the source of every sound before approval.
 - 2026-12-31, Kodak script second read: a fact list marked OK only covers the claims someone listed. Read the whole script again and check the arithmetic, who is credited, and every claim the list skips.
+- 2026-12-31, Papi launch reels: I asked Chol to pay for a redraw another chat had already done and uploaded. Before asking for a fix or credits, read the channel itself and the newest files; old copies in this container go stale.

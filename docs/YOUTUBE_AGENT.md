@@ -12,7 +12,7 @@ The pack writes and scores. It cannot post. Posting goes through the tools below
 | Voice rules | `channel-2-business-money-docs/prompts/script_style.md` | `channel-1-african-history/prompts/script_style.md` | `big-chocolate-papi/brand/voice.md` | `backyard-orbiters/` series files |
 | Narrator | Kokoro am_michael (free) | George through vidIQ (credits) | Family cast voices | Family cast voices |
 | Posts through | Upload-Post Basic, profile `starexplorers` | vidIQ | Upload-Post Basic, profile `QuietWealth` | Upload-Post Basic, profile `default` |
-| Audience setting | Not for kids | Not for kids | Chol decides with the reels | Made for kids |
+| Audience setting | Not for kids | Not for kids | Not for kids | Made for kids |
 
 The profile names are crossed. Check the handle with `list_users` before every upload.
 The pack reads `~/.claude/youtube/voice.md`, which is Chronicles only. For the other three, use the voice rules above.
