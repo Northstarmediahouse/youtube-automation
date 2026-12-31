@@ -48,4 +48,6 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/
 - **SOFTENED** "Not one case" removed: a review of her book says very few bankruptcies can be blamed on tulips alone
   - https://reviews.history.ac.uk/review/666
-- **FIXED, from general knowledge, not searched** The monkey picture is a painting by Jan Brueghel the Younger, not a print; visitor numbers now "more than a million"
+- **FIXED** The monkey picture is a painting by Jan Brueghel the Younger, not a print
+  - https://www.franshalsmuseum.nl/en/art/satire-of-tulipomania/
+- **NOT CONFIRMED BY SEARCH** "more than a million visitors" each spring
