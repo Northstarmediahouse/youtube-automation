@@ -42,3 +42,14 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Ahmad_al-Faqi_al-Mahdi](https://en.wikipedia.org/wiki/Ahmad_al-Faqi_al-Mahdi)
 - [https://www.csmc.uni-hamburg.de/timbuktu/manuscripts.html](https://www.csmc.uni-hamburg.de/timbuktu/manuscripts.html)
 - [https://en.wikipedia.org/wiki/Djinguereber_Mosque](https://en.wikipedia.org/wiki/Djinguereber_Mosque)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **FIXED, OUT OF DATE** The manuscripts began returning to Timbuktu on 11 August 2025: over 200 crates, about 5.5 tonnes, called the first stage. Nothing found from 2026. Recheck the week of Jan 20-27.
+  - https://www.pbs.org/newshour/amp/world/timbuktus-famed-manuscripts-return-home-after-13-years-in-malis-capital
+  - https://www.trtafrika.com/english/article/5c9645156c86
+- **FIXED** Ahmad Baba was arrested around 1593-94, not in 1591
+  - https://encyclopedia.com/history/news-wires-white-papers-and-books/religion-and-philosophy-ahmad-baba
+- **SOFTENED** How much was saved and how. Counts range from about 25,000 to 377,000; UNESCO gives 4,203 burned or stolen
+  - https://whc.unesco.org/en/news/1228
+- **NOT CONFIRMED THIS TIME** "one of the smallest libraries in his family" (Short 3) is widely repeated as his own words, no source found in this read

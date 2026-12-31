@@ -50,7 +50,7 @@ The manuscripts were treasured as family property. Learned families built privat
 > VISUAL: ai | a family library in a Sahel mud-brick house, manuscripts wrapped in leather stacked on shelves and in wooden chests, warm light through a small window, painterly, historically grounded
 > VISUAL: text | Family libraries
 
-The city's most famous scholar was Ahmad Baba, born in 1556. He wrote dozens of works on law and other subjects. When a Moroccan army invaded the Songhay empire in 1591 and took Timbuktu, Ahmad Baba was arrested and taken to Morocco. By his own account, he lost a library of about sixteen hundred books.
+The city's most famous scholar was Ahmad Baba, born in 1556. He wrote dozens of works on law and other subjects. In 1591, a Moroccan army invaded the Songhay empire and took Timbuktu. Within a few years, Ahmad Baba was arrested and taken to Morocco. By his own account, he lost a library of about sixteen hundred books.
 
 > VISUAL: archival | Ahmed Baba Timbuktu scholar
 > VISUAL: text | Ahmad Baba | 1556–1627
@@ -104,7 +104,7 @@ If they were stopped, the couriers said they were carrying family belongings. By
 > VISUAL: stock | desert road checkpoint Africa
 > VISUAL: text | "Just family belongings"
 
-How many manuscripts were moved? The organisers say hundreds of thousands, with figures of around 350,000 often quoted. Other researchers have questioned those numbers, and estimates vary widely. What is not in doubt is that a very large share of Timbuktu's manuscripts reached safety.
+How many manuscripts were moved? The organisers say hundreds of thousands, with figures of around 350,000 often quoted. Other researchers have questioned those numbers, and estimates vary widely. What is not in doubt is that a great many of Timbuktu's manuscripts were saved.
 
 > VISUAL: text | About 350,000 | The organisers' count; others question it
 > VISUAL: archival | Timbuktu manuscripts Bamako storage
@@ -114,7 +114,7 @@ In January 2013, French and Malian forces moved north to retake the region. As t
 > VISUAL: archival | Ahmed Baba Institute fire 2013 burned manuscripts
 > VISUAL: text | January 2013 | Fire at the institute
 
-It wasn't true. Most of the collection had already been taken away. According to later counts, about four thousand manuscripts were burned or stolen. A painful loss, but far smaller than many had feared.
+It wasn't true. Most of the institute's collection survived, much of it because it had already been moved. By UNESCO's count, about four thousand manuscripts were burned or stolen. A painful loss, but far smaller than many had feared.
 
 > VISUAL: archival | burned manuscripts Timbuktu 2013
 > VISUAL: text | About 4,000 lost | Most were already safe
@@ -131,7 +131,7 @@ In 2016, the International Criminal Court convicted a member of Ansar Dine for h
 > VISUAL: archival | International Criminal Court The Hague
 > VISUAL: text | 2016 | Destroying heritage, judged as a war crime
 
-Most of the evacuated manuscripts stayed in Bamako, kept in climate-controlled rooms, while the north of Mali remained unsafe. Teams have been cleaning, cataloguing and digitising them, and many images are now available online for anyone to read.
+For more than a decade, the evacuated manuscripts stayed in Bamako while the north of Mali remained unsafe. Then, in August 2025, the first big shipment went home to Timbuktu: more than two hundred crates, weighing over five tonnes. The danger in Mali is not over, but some of the books are back where they began. Teams have been cleaning, cataloguing and digitising them, and many images are now available online for anyone to read.
 
 > VISUAL: archival | Timbuktu manuscripts digitization
 > VISUAL: text | Digitised for the world
@@ -159,7 +159,7 @@ Next time, we travel to the highlands of Ethiopia, to churches that weren't buil
 
 ## Books hidden in rice sacks
 
-In 2012, armed militants took over Timbuktu, in Mali. They smashed ancient tombs of local saints and threatened the city's heritage, including its old books. So librarians made a plan. They packed old manuscripts, some centuries old, into metal trunks and rice sacks. Then young couriers carried them out, by car through checkpoints and by boat down the Niger River, to the capital, Bamako. If anyone asked, they said they were carrying family belongings. The organisers say hundreds of thousands of manuscripts were saved, though other researchers question that number. When the militants finally burned part of a library in 2013, most of the books were already gone. The full story is on the channel.
+In 2012, armed militants took over Timbuktu, in Mali. They smashed ancient tombs of local saints and threatened the city's heritage, including its old books. So librarians made a plan. They packed old manuscripts, some centuries old, into metal trunks and rice sacks. Then young couriers carried them out, by car through checkpoints and by boat down the Niger River, to the capital, Bamako. If anyone asked, they said they were carrying family belongings. The organisers say hundreds of thousands of manuscripts were saved, though other researchers question that number. When the militants finally burned part of a library in 2013, most of its collection survived. The full story is on the channel.
 
 > VISUAL: ai | a wooden boat on the Niger River loaded with sacks and metal trunks, early morning mist, painterly
 > VISUAL: text | Smuggled to safety
@@ -173,7 +173,7 @@ When people imagine African history, many think it was only passed on by word of
 
 ## The scholar who lost 1,600 books
 
-Ahmad Baba was born in Timbuktu in 1556, and became the city's most famous scholar. He wrote dozens of works on law, grammar and other subjects, and students came from far away to learn from him. Then, in 1591, a Moroccan army invaded the Songhay empire and captured Timbuktu. Ahmad Baba was arrested and taken to Morocco. By his own account, he lost his library of about sixteen hundred books, and he said it was one of the smallest libraries in his family. Centuries later, Timbuktu's main manuscript research centre was named after him, the Ahmed Baba Institute. The story of how its books were saved from militants in 2012 is on the channel.
+Ahmad Baba was born in Timbuktu in 1556, and became the city's most famous scholar. He wrote dozens of works on law, grammar and other subjects, and students came from far away to learn from him. Then, in 1591, a Moroccan army invaded the Songhay empire and captured Timbuktu. Within a few years, Ahmad Baba was arrested and taken to Morocco. By his own account, he lost his library of about sixteen hundred books, and he said it was one of the smallest libraries in his family. Centuries later, Timbuktu's main manuscript research centre was named after him, the Ahmed Baba Institute. The story of how its books were saved from militants in 2012 is on the channel.
 
 > VISUAL: archival | Ahmed Baba Institute Timbuktu
 > VISUAL: text | 1,600 books lost
