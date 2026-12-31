@@ -87,7 +87,7 @@ The new Marvel was careful with money. But it needed cash, and it had one asset 
 > VISUAL: text | Licensing: the studio takes the risk, and most of the reward
 > VISUAL: stock | film studio lot entrance
 
-The rights were spread out. The X-Men went to Twentieth Century Fox. Spider-Man, after years of legal tangles, went to Sony. Blade went to New Line Cinema. By one widely reported account, Sony was even offered the rights to most of Marvel's other heroes for about twenty-five million dollars in 1998, and turned them down. That story can't be fully confirmed, but it shows how little the characters were valued.
+The rights were spread out. The X-Men had already gone to Twentieth Century Fox in the early 1990s. Blade was with New Line Cinema. And around 1998, after years of legal tangles, Spider-Man went to Sony. By one widely reported account, Sony was even offered the rights to most of Marvel's other heroes for about twenty-five million dollars in 1998, and turned them down. That story can't be fully confirmed, but it shows how little the characters were valued.
 
 > VISUAL: map | Marvel character film rights split Fox Sony New Line | Who owned which hero
 > VISUAL: text | By one account: most heroes offered for about $25 million
@@ -134,7 +134,7 @@ The director was Jon Favreau. The lead was Robert Downey Jr., an actor whose car
 > VISUAL: archival | Jon Favreau Robert Downey Jr Iron Man premiere
 > VISUAL: text | A gamble on a gamble
 
-In May 2008, Iron Man opened. It was a huge success, earning more than five hundred and eighty million dollars around the world. And in a short scene after the credits, Nick Fury appeared and mentioned something called the "Avengers Initiative". Marvel was not making a film. It was building a connected world.
+In May 2008, Iron Man opened. It was a huge success, earning more than five hundred and eighty million dollars around the world. And in a short scene after the credits, Nick Fury appeared and mentioned something called the "Avengers Initiative". Marvel was building a connected world.
 
 > VISUAL: clip | cinematic slow reveal of a dark cinema theatre after the credits, audience silhouettes still in their seats, the screen glowing white, light dust in the projector beam, no readable text | May 2008
 > VISUAL: text | Iron Man | More than $580 million worldwide
@@ -151,12 +151,12 @@ The world noticed. On August 31, 2009, Disney announced that it would buy Marvel
 > VISUAL: text | August 31, 2009 | Disney to buy Marvel for about $4 billion
 > VISUAL: archival | Walt Disney Company headquarters Burbank
 
-Some critics thought Disney had paid too much for a comics company. They were wrong. The connected films that followed, ending in Avengers: Endgame in 2019, earned many billions of dollars at the box office. Disney eventually won back rights that had been sold, including the X-Men, when it bought most of Fox in 2019, and reached a sharing deal with Sony for Spider-Man.
+Some critics thought Disney had paid too much for a comics company. They were wrong. The connected films that followed, including Avengers: Endgame in 2019, earned many billions of dollars at the box office. Disney eventually won back rights that had been sold, including the X-Men, when it bought most of Fox in 2019, and reached a sharing deal with Sony for Spider-Man.
 
 > VISUAL: text | Avengers: Endgame, 2019 | One of the biggest films ever
 > VISUAL: stock | packed cinema premiere crowd lights
 
-In thirteen years, Marvel went from bankruptcy to one of the most valuable entertainment businesses on earth. Only a few years earlier, its heroes had been collateral for a loan. The characters had been the same the whole time. What changed was who owned the profits.
+In thirteen years, Marvel went from bankruptcy to a price of four billion dollars. Only a few years earlier, its heroes had been collateral for a loan. The characters had been the same the whole time. What changed was who owned the profits.
 
 > VISUAL: text | 1996: bankrupt · 2009: about $4 billion
 > VISUAL: stock | sunrise over city skyline

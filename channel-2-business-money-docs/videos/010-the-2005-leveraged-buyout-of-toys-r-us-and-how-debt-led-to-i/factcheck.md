@@ -43,3 +43,13 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://www.foxbusiness.com/markets/toys-r-us-bankruptcy-how-5b-debt-caught-up-to-toy-retailer](https://www.foxbusiness.com/markets/toys-r-us-bankruptcy-how-5b-debt-caught-up-to-toy-retailer)
 - [https://www.bloomberg.com/news/articles/2017-09-19/bain-kkr-vornado-suffer-wipeout-in-toys-r-us-bankruptcy](https://www.bloomberg.com/news/articles/2017-09-19/bain-kkr-vornado-suffer-wipeout-in-toys-r-us-bankruptcy)
 - [https://en.wikipedia.org/wiki/Babies_%22R%22_Us](https://en.wikipedia.org/wiki/Babies_%22R%22_Us)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **FIXED** The $470 million is fees and interest, not fees alone; the owners put in about $1.3 billion and lost it
+  - https://www.cfo.com/news/pe-firms-role-in-toys-r-us-collapse-questioned/658864/
+  - https://www.bloomberg.com/news/articles/2017-09-19/bain-kkr-vornado-suffer-wipeout-in-toys-r-us-bankruptcy
+- **ADDED** The company had some debt before 2005 (lawmakers' letter: about 30% of its capital before, 78% after)
+- **ADDED** 120 new standalone stores announced September 17, 2026
+  - https://www.forbes.com/sites/joanverdon/2026/09/17/toys-r-us-opening-120-new-us-stores-in-time-for-the-holiday-season/
+- **OPEN** The title says Amazon did not kill it; the script says Amazon was part of it. Proposed: "It Wasn't Just Amazon That Killed Toys R Us"

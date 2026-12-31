@@ -40,7 +40,7 @@ The company grew in other directions too. In 1996 it bought Baby Superstore and 
 
 ## ACT 1
 
-But the giant was not standing still in a quiet world. By the late 1990s, discount chains like Walmart and Target were selling toys too, often at very low prices, sometimes even at a loss, to bring parents into the store. Around 1998, Walmart passed Toys R Us as the biggest toy seller in America.
+But the world around the giant was changing. By the late 1990s, discount chains like Walmart and Target were selling toys too, often at very low prices, sometimes even at a loss, to bring parents into the store. Around 1998, Walmart passed Toys R Us as the biggest toy seller in America.
 
 > VISUAL: stock | big box discount store exterior parking lot
 > VISUAL: text | Around 1998 | Walmart takes the top spot
@@ -92,7 +92,7 @@ Why would buyers do this? Because borrowing magnifies the result. If the company
 > VISUAL: text | Small stake, big debt, magnified result
 > VISUAL: stock | balance scale gold coins
 
-After the deal, Toys R Us carried around five billion dollars of debt. Paying the interest alone cost it, by most reports, around four hundred million dollars a year. Some estimates put it higher, at close to half a billion in some years.
+Toys R Us already had some debt. After the deal, it carried around five billion dollars. Paying the interest alone cost it, by most reports, around four hundred million dollars a year. Some estimates put it higher, at close to half a billion in some years.
 
 > VISUAL: text | About $5 billion of debt
 > VISUAL: text | About $400 million a year in interest | Estimates vary
@@ -129,9 +129,9 @@ The company kept selling billions of dollars of toys each year. It wasn't empty.
 > VISUAL: text | Busy stores, little profit
 > VISUAL: stock | calendar pages turning
 
-The owners, meanwhile, were not left empty-handed during these years. According to Bloomberg, the three firms collected more than four hundred and seventy million dollars in fees from Toys R Us over the life of their ownership. When the company eventually failed, they lost their original investment. But the fees had already been paid.
+The owners, meanwhile, were not left empty-handed during these years. According to Bloomberg, the three firms collected more than four hundred and seventy million dollars in fees and interest from Toys R Us over the life of their ownership. When the company eventually failed, they and their partners lost the money they had put in, about one point three billion dollars. But the fees had already been paid.
 
-> VISUAL: text | Over $470 million in fees | Bloomberg
+> VISUAL: text | Over $470 million in fees and interest | Bloomberg
 > VISUAL: stock | fountain pen signing document
 
 By 2017, a big repayment was approaching, and suppliers were growing nervous. Some began asking to be paid in cash upfront. In September 2017, just before the holiday season, Toys R Us filed for Chapter 11 bankruptcy protection, with about five billion dollars of debt.
@@ -156,7 +156,7 @@ There was one more painful detail. When the stores closed, many workers received
 > VISUAL: text | A $20 million fund for former workers
 > VISUAL: stock | empty store parking lot dusk
 
-The name, and Geoffrey the giraffe, have since come back in smaller forms, with new owners, smaller shops and online sales. But the toy giant that once ruled the industry is gone.
+The name, and Geoffrey the giraffe, have since come back in smaller forms, with new owners, smaller shops and online sales. In September 2026, the brand announced a hundred and twenty new stores for the holidays, most of them a fraction of the old size. But the toy giant that once ruled the industry is gone.
 
 > VISUAL: text | The name came back. The giant didn't.
 > VISUAL: stock | plush giraffe toy on shelf
@@ -198,7 +198,7 @@ In 2000, Toys R Us made a deal with Amazon. For ten years, it would be the only 
 
 ## What is a leveraged buyout?
 
-A leveraged buyout is when investors buy a company mostly with borrowed money, and the debt is placed on the company they bought. Think of buying a house with a small deposit and a huge mortgage, except the house has to pay its own mortgage. If things go well, the buyers win big. That's what happened to Toys R Us in 2005. Afterwards it carried about five billion dollars of debt, and reportedly around four hundred million dollars a year in interest. When the market changed, it had little room to adapt. In 2018, its American stores closed, and around thirty thousand people lost their jobs. Watch the full story on the channel.
+A leveraged buyout is when investors buy a company mostly with borrowed money, and the debt is placed on the company they bought. Think of buying a house with a small deposit and a huge mortgage, except the house has to pay its own mortgage. If things go well, the buyers win big. If not, the company is stuck with the debt. Toys R Us was bought this way in 2005. Afterwards it carried about five billion dollars of debt, and reportedly around four hundred million dollars a year in interest. When the market changed, it had little room to adapt. In 2018, its American stores closed, and around thirty thousand people lost their jobs. Watch the full story on the channel.
 
 > VISUAL: text | Leveraged buyout
 > VISUAL: stock | house keys on mortgage paperwork

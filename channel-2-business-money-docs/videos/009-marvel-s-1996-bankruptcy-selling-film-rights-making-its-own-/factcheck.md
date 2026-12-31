@@ -32,3 +32,12 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Iron_Man_(2008_film)](https://en.wikipedia.org/wiki/Iron_Man_(2008_film))
 - [https://en.wikipedia.org/wiki/Acquisition_of_Marvel_Entertainment_by_the_Walt_Disney_Company](https://en.wikipedia.org/wiki/Acquisition_of_Marvel_Entertainment_by_the_Walt_Disney_Company)
 - [https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney](https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **FIXED** Film rights order: Fox took the X-Men in 1993-94, before the bankruptcy; Sony licensed Spider-Man around 1998
+  - https://bookriot.com/whats-the-deal-with-marvel-movies/
+- **FIXED** The connected films did not end with Endgame; and a $4 billion price is not "one of the most valuable entertainment businesses on earth"
+- **OK** Merrill Lynch facility: up to $525 million over seven years, secured on ten characters' film rights
+  - https://www.superherohype.com/news/89471-marvel-launches-independent-film-slate
+- **NOT RECHECKED** Iron Man's film rights coming back from another studio (the search did not cover it)
