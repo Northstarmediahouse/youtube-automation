@@ -36,3 +36,17 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Ovonramwen](https://en.wikipedia.org/wiki/Ovonramwen)
 - [https://www.theartnewspaper.com/keywords/benin-bronzes](https://www.theartnewspaper.com/keywords/benin-bronzes)
 - [https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes](https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes)
+
+## Second read, Dec 31, 2026 (web search summaries)
+
+- **FIXED, WRONG** The new Benin City museum (MOWAA) did not open in November 2025; protests led to a postponement until further notice. No 2026 opening found. Recheck the week of Jan 25 - Feb 1.
+  - https://wearemowaa.org/news-and-ideas/press-statement-10november
+  - https://www.domusweb.it/en/architecture/gallery/2026/01/21/museum-nigeria-david-adjaye-modernism-west-africa.html
+- **ADDED** Netherlands, 119 pieces, June 2025; Cambridge, title to 116, February 2026 (physical return not confirmed); three Swiss museums, 18 pieces, June 2026
+  - https://www.aljazeera.com/news/2025/6/21/the-netherlands-returns-119-stolen-sculptures-to-nigeria
+  - https://www.cam.ac.uk/stories/benin-artefacts-return
+  - https://www.euronews.com/culture/2026/06/30/switzerland-returns-18-looted-benin-bronzes-to-nigeria
+- **ADDED** Phillips's November 1896 request to remove the Oba and pay with palace ivory; he left before the reply
+  - https://en.wikipedia.org/wiki/James_Robert_Phillips
+- **SOFTENED** "More than a century" of requests; London as the single largest group
+- **NOT CONFIRMED THIS TIME** British Museum count of about 900 (passed the Dec 12 check)

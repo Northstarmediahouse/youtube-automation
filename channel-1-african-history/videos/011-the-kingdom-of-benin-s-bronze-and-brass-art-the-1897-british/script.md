@@ -6,12 +6,12 @@
 
 ## HOOK
 
-In 1897, British soldiers carried away thousands of works of art from a royal palace in West Africa. Heads of kings cast in brass. Carved ivory tusks. Hundreds of metal plaques that once covered the palace walls. They were shipped to London, sold at auction, and spread across museums around the world.
+In 1897, British soldiers carried away thousands of works of art from a royal palace in West Africa. Heads of kings cast in brass. Carved ivory tusks. Hundreds of metal plaques that once decorated the palace. They were shipped to London, sold at auction, and spread across museums around the world.
 
 > VISUAL: clip | slow cinematic shot along a dark museum display case lit from above, brass relief plaques and a cast brass royal head behind glass, dust in the light, no people | 1897
 > VISUAL: archival | Benin Bronze plaque British Museum
 
-They became known as the Benin Bronzes. For more than a century, the people they were taken from have asked for them back. Some are only now going home. This is the story of a royal art, a violent raid, and a debate that is still going on.
+They became known as the Benin Bronzes. For generations, the people they were taken from have asked for them back. Some are only now going home. This is the story of a royal art, a violent raid, and a debate that is still going on.
 
 > VISUAL: archival | Benin Bronze head
 > VISUAL: text | The Benin Bronzes
@@ -82,7 +82,7 @@ By the late 1800s, Britain wanted control of the trade in palm oil and rubber in
 > VISUAL: archival | Oba Ovonramwen
 > VISUAL: map | Niger Coast Protectorate Benin 1890s | British pressure grows
 
-In January 1897, a British official, James Phillips, set out for Benin City with a small party of British officers and a large group of African carriers. He had been told that the Oba could not receive visitors because of a sacred festival. He went anyway. On the road, the party was attacked, and nearly all of them were killed.
+In January 1897, a British official, James Phillips, set out for Benin City with a small party of British officers and a large group of African carriers. Weeks earlier, he had written to London asking permission to remove the Oba from power, and suggested that the palace's ivory might pay for it. He left without waiting for the answer. On the way, he was told that the Oba could not receive visitors because of a sacred festival. He kept going. On the road, the party was attacked, and nearly all of them were killed.
 
 > VISUAL: ai | a column of colonial officials and carriers walking on a narrow forest path in West Africa in 1897, tense mood, dim light, painterly, historically grounded
 > VISUAL: text | January 1897
@@ -104,7 +104,7 @@ The Oba, Ovonramwen, was captured and sent into exile in Calabar, in the south-e
 > VISUAL: map | Benin Bronzes museums worldwide London Berlin | Spread across the world
 > VISUAL: archival | Oba Ovonramwen exile
 
-Europeans who had called Africa "primitive" were stunned by the art. Some refused to believe Africans had made it, and looked for outside sources. They were wrong. The Benin Bronzes were made in Benin, by Edo artists, for the Oba.
+Many Europeans were stunned by the art. Some refused to believe Africans had made it, and looked for outside sources. They were wrong. The Benin Bronzes were made in Benin, by Edo artists, for the Oba.
 
 > VISUAL: archival | Benin Bronze museum display Berlin
 > VISUAL: text | Made by Edo artists
@@ -116,17 +116,17 @@ Benin did not end in 1897. In 1914, the same year Ovonramwen died, his son was c
 
 ## PAYOFF
 
-For decades, Nigeria asked for the objects back. In the 2020s, things finally began to move. In 2021, a Cambridge college and a Scottish university returned single pieces. In 2022, Germany agreed to transfer ownership of more than a thousand Benin objects to Nigeria, and began handing some over. The Smithsonian in Washington and the Horniman Museum in London also agreed returns.
+For decades, Nigeria asked for the objects back. In the 2020s, things finally began to move. In 2021, a Cambridge college and a Scottish university returned single pieces. In 2022, Germany agreed to transfer ownership of more than a thousand Benin objects to Nigeria, and began handing some over. The Smithsonian in Washington and the Horniman Museum in London also agreed returns. In 2025, the Netherlands handed back 119 pieces. And in 2026, the University of Cambridge signed over ownership of 116 more, while three Swiss museums sent eighteen pieces home.
 
 > VISUAL: archival | Benin Bronzes return ceremony 2022
 > VISUAL: text | 2021–2022 | Returns begin
 
-In 2023, Nigeria's president issued a decree naming the Oba of Benin as the owner of the returned bronzes. That raised new questions about where they should be kept and shown. A new museum in Benin City opened in 2025, without the bronzes, while the debate went on. Other returns have followed, and the situation keeps changing, so check the latest news.
+In 2023, Nigeria's president issued a decree naming the Oba of Benin as the owner of the returned bronzes. That raised new questions about where they should be kept and shown. In 2025, a new museum in Benin City was due to open, but protesters said it should answer to the Oba, and the opening was put off.
 
 > VISUAL: archival | Oba of Benin Ewuare II
 > VISUAL: text | The situation keeps changing
 
-The British Museum still holds around nine hundred Benin objects. It says a 1963 law stops it from permanently giving away items in its collection. For now, the largest single group of Benin Bronzes remains in London.
+The British Museum still holds around nine hundred Benin objects. It says a 1963 law stops it from permanently giving away items in its collection. For now, one of the largest collections of Benin art in the world remains in London.
 
 > VISUAL: archival | British Museum Benin gallery
 > VISUAL: text | About 900 still in London
