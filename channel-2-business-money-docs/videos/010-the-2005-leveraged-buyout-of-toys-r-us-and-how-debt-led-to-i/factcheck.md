@@ -52,4 +52,6 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **ADDED** The company had some debt before 2005 (lawmakers' letter: about 30% of its capital before, 78% after)
 - **ADDED** 120 new standalone stores announced September 17, 2026
   - https://www.forbes.com/sites/joanverdon/2026/09/17/toys-r-us-opening-120-new-us-stores-in-time-for-the-holiday-season/
-- **OPEN** The title says Amazon did not kill it; the script says Amazon was part of it. Proposed: "It Wasn't Just Amazon That Killed Toys R Us"
+- **FIXED** Title now says "Just": Amazon was part of the story. Approved by Chol, Dec 31, 2026
+
+Script approved by Chol, Dec 31, 2026.

@@ -27,7 +27,7 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | Mon Jan 25 | **The Queen Mother Who Went to War for the Golden Stool** | 2 Shorts |
 | Tue Jan 26 | 2 Shorts | **From Bankruptcy to $4 Billion: The Marvel Comeback** |
 | Wed Jan 27 | **The Librarians Who Smuggled Timbuktu's Manuscripts to Safety** | 2 Shorts |
-| Thu Jan 28 | 2 Shorts | **It Wasn't Amazon That Killed Toys R Us** |
+| Thu Jan 28 | 2 Shorts | **It Wasn't Just Amazon That Killed Toys R Us** |
 | Fri Jan 29 | **The Churches Carved Down Into Solid Rock**<br>1 Short | 2 Shorts |
 | Sat Jan 30 | 2 Shorts | **Tulip Mania: The Bubble That Wasn't What You Heard**<br>1 Short |
 | Sun Jan 31 | 2 Shorts | 2 Shorts |
@@ -72,7 +72,7 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 7 | Thu Jan 21 | How Aliko Dangote Built Africa's Biggest Fortune | billionaire origins | Jan 22, Jan 23, Jan 27 | Thu Jan 14 | Sun Jan 17 | Tue Jan 19 |
 | 8 | Sat Jan 23 | How Enron Hid Billions in Plain Sight | scams and bubbles | Jan 24, Jan 25, Jan 29 | Sat Jan 16 | Tue Jan 19 | Thu Jan 21 |
 | 9 | Tue Jan 26 | From Bankruptcy to $4 Billion: The Marvel Comeback | comeback stories | Jan 27, Jan 31, Feb 1 | Tue Jan 19 | Fri Jan 22 | Sun Jan 24 |
-| 10 | Thu Jan 28 | It Wasn't Amazon That Killed Toys R Us | company collapses | Jan 29, Jan 30, Feb 3 | Thu Jan 21 | Sun Jan 24 | Tue Jan 26 |
+| 10 | Thu Jan 28 | It Wasn't Just Amazon That Killed Toys R Us | company collapses | Jan 29, Jan 30, Feb 3 | Thu Jan 21 | Sun Jan 24 | Tue Jan 26 |
 | 11 | Sat Jan 30 | Tulip Mania: The Bubble That Wasn't What You Heard | scams and bubbles | Jan 31, Feb 1, Feb 5 | Sat Jan 23 | Tue Jan 26 | Thu Jan 28 |
 | 12 | Tue Feb 2 | Warren Buffett's $200 Billion Mistake | wild deals | Feb 3, Feb 7, Feb 8 | Tue Jan 26 | Fri Jan 29 | Sun Jan 31 |
 | 13 | Thu Feb 4 | How Sara Blakely Turned $5,000 Into Spanx | billionaire origins | Feb 5, Feb 9, Feb 10 | Thu Jan 28 | Sun Jan 31 | Tue Feb 2 |

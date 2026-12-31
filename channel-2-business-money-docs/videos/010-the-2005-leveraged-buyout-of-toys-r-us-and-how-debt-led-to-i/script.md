@@ -1,4 +1,4 @@
-# It Wasn't Amazon That Killed Toys R Us
+# It Wasn't Just Amazon That Killed Toys R Us
 
 <!-- Topic: The 2005 leveraged buyout of Toys R Us and how debt led to its 2017-2018 bankruptcy | about 1459 words, about 10.1 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.

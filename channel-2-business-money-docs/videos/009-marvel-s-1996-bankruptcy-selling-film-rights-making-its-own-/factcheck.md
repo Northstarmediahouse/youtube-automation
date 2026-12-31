@@ -40,4 +40,7 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **FIXED** The connected films did not end with Endgame; and a $4 billion price is not "one of the most valuable entertainment businesses on earth"
 - **OK** Merrill Lynch facility: up to $525 million over seven years, secured on ten characters' film rights
   - https://www.superherohype.com/news/89471-marvel-launches-independent-film-slate
-- **NOT RECHECKED** Iron Man's film rights coming back from another studio (the search did not cover it)
+- **OK** Iron Man's film rights returned to Marvel from New Line Cinema in late 2005
+  - https://www.gamesradar.com/au/marvel-gets-its-man-back/
+
+Script approved by Chol, Dec 31, 2026.
