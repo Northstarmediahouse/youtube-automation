@@ -50,3 +50,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
   - https://en.wikipedia.org/wiki/James_Robert_Phillips
 - **SOFTENED** "More than a century" of requests; London as the single largest group
 - **NOT CONFIRMED THIS TIME** British Museum count of about 900 (passed the Dec 12 check)
+
+Script, title and up to 280 vidIQ credits approved by Chol, Dec 31, 2026.
