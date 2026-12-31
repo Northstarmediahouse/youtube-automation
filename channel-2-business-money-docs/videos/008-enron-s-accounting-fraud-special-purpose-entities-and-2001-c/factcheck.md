@@ -48,3 +48,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **FIXED** Lay became chief executive soon after the 1985 merger, not at it (from general knowledge, not searched)
 - **FIXED** Watkins's memo came about a day after Skilling resigned (Aug 14-15, 2001), not "days later"
   - https://www.govinfo.gov/content/pkg/CHRG-107hhrg77991/html/CHRG-107hhrg77991.htm
+
+Script approved by Chol, Dec 31, 2026.

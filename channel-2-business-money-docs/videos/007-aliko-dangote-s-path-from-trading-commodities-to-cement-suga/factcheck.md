@@ -65,3 +65,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **ADDED, CONTESTED** Critics on market power and cement prices, and the company's reply
   - https://qz.com/africa/1098137/africas-richest-man-has-a-built-in-advantage-with-nigerias-government
 - **RECHECK** Net worth and the listing, the week before publishing (Jan 21)
+
+Script approved by Chol, Dec 31, 2026.
