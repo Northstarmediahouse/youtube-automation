@@ -51,3 +51,5 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** The atumpan's female drum is the higher one, the male the lower
   - https://www.instrumentsoftheworld.com/instrument/5-Atumpan.html
 - **REMOVED** "primitive" (never used on this channel) and the unsourced line about messages between plantations
+
+Script, title and up to 252 vidIQ credits approved by Chol, Dec 31, 2026.
