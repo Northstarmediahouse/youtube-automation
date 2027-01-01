@@ -203,7 +203,8 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         src_stamp = [st.st_size, int(st.st_mtime)]
     key = hashlib.sha256(json.dumps(["v3", kind, a.get("file"), src_stamp, backdrop, caption,
                                      card_lines(shot) + ("w3",) if kind == "text" else "", "c2" if shot.get("close") else "m1" if low_map else False, n_frames, idx % 4, shot.get("label"), "u1" if upright else "", "t1" if kind == "image" and not sty.vertical and not low_map else "", sty.w, sty.h,
-                                     sty.bg, sty.accent, str(sty.title_font)] + ([shot["seek"]] if shot.get("seek") else [])).encode()).hexdigest()[:16]
+                                     sty.bg, sty.accent, str(sty.title_font)] + ([shot["seek"]] if shot.get("seek") else [])
+                                    + ([f"focus{shot['focus']}"] if sty.vertical and "focus" in shot else [])).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
     if seg.exists():
         return seg
@@ -249,7 +250,8 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
                                   "white", "h*0.72" if shot.get("label") == "low" else "h*0.12", box=True, fade=True)
     src = assets / a["file"]
     if kind == "video":
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+        fx = float(shot.get("focus", 0.5))      # where the subject sits, 0 left to 1 right
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:'clip(iw*{fx}-ow/2,0,iw-ow)':(ih-oh)/2,fps={FPS},"
               f"setsar=1{overlay},format=yuv420p")
         audio.run(["ffmpeg", "-y", "-v", "error", "-ss", str(shot.get("seek", 0)), "-stream_loop", "-1",
                    "-i", str(src), "-vf", vf, *enc])

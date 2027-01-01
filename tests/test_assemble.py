@@ -246,3 +246,17 @@ def test_cards_sit_over_footage_and_reused_clips_carry_on(tmp_path):
                           title_font=asm.FONTS / "Inter-Bold.otf")
     seg = asm.render_shot(out[1], 30, 1, sty, tmp_path, tmp_path)
     assert abs(audio.duration(seg) - 1) < 0.1
+
+
+def test_vertical_crop_follows_the_subject(tmp_path):
+    ff("-f", "lavfi", "-i", "color=black:s=1600x900:d=1", "-vf", "drawbox=x=0:w=300:h=900:color=white:t=fill",
+       str(tmp_path / "left.mp4"))
+    sty = asm.Style(config.load_channel("business-money-docs"), vertical=True)
+
+    def brightness(**extra):
+        shot = {"kind": "stock", "on_screen": "", "asset": {"file": "left.mp4", "media_type": "video"}, **extra}
+        seg = asm.render_shot(shot, 5, 0, sty, tmp_path, tmp_path)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(seg), "-frames:v", "1", "-vf", "scale=1:1",
+                              "-pix_fmt", "gray", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+        return raw[0]
+    assert brightness() < 40 and brightness(focus=0.1) > 100
