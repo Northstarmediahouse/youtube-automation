@@ -33,6 +33,7 @@ Free and local. "Ran" means it made a real file that day.
 | Motion graphics | HyperFrames | Ran |
 | Design check on HTML slides and web pages (contrast, tiny text, cliches) | Impeccable `detect` | Ran |
 | Full faceless videos and Shorts | `python -m pipeline ...` | In use |
+| Pictures for a voiced video | `tools/cutlist.py` with a `cuts.py` in the video folder; `tools/commons_find.py`, `tools/commons_get.py` (slow on purpose); `tools/quiet_wealth_drawings.py` for maps and diagrams | In use |
 | Checking a finished video | `tools/check_render.py`, `tools/short_timing.py` | In use |
 | Upload packages | `tools/handoff.py` | In use |
 | 3D scenes and props | Three.js skills, Sculta | Installed, not run in this check |
@@ -138,3 +139,5 @@ One line per finished piece: date, what, the lesson.
 - 2026-12-31, Kodak script second read: a fact list marked OK only covers the claims someone listed. Read the whole script again and check the arithmetic, who is credited, and every claim the list skips.
 - 2026-12-31, Papi launch reels: I asked Chol to pay for a redraw another chat had already done and uploaded. Before asking for a fix or credits, read the channel itself and the newest files; old copies in this container go stale.
 - 2026-12-31, Dangote voiceover: the free voice said "DANG-goat" for Dangote, and I had queued four recordings without the name check this list already asks for. Run every name through the phonemizer BEFORE starting any recording. Also search the latest news on any living person or company before sending the script.
+- 2026-12-31, pictures for Dangote and Enron: Wikimedia blocks fast searching, so run one slow queue and never two. Search by a person's category, not only their name: that is where the free Dangote portraits were. 30 vidIQ stock searches covered two ten-minute videos.
+- 2026-12-31, uploads: Upload-Post's YouTube limit is shared by all its customers and resets at midnight Pacific, so upload soon after midnight. Its profile names are crossed: check the channel with list_users before every upload.
