@@ -40,7 +40,7 @@ Buffett had a name for these investments. He called them cigar butts. Picture a 
 
 ## ACT 1
 
-Berkshire Hathaway looked like a perfect cigar butt. Each time it closed a plant, it often used some of the cash to buy back its own shares. In December 1962, Buffett's partnership started buying the stock, at about seven dollars and fifty cents a share. The plan was simple. Wait for the next buyback, sell to the company, and move on.
+Berkshire Hathaway looked like a perfect cigar butt. Each time it closed a plant, it sometimes used some of the cash to buy back its own shares. In December 1962, Buffett's partnership started buying the stock, at about seven dollars and fifty cents a share. The plan was simple. Wait for the next buyback, sell to the company, and move on.
 
 > VISUAL: text | December 1962 | About $7.50 a share
 > VISUAL: stock | vintage stock ticker tape paper

@@ -33,5 +33,5 @@ Checked by web search on 2026-12-31. The 2014 and 1985 letters and the CNBC page
 Read against full-text copies of the 1985 and 2014 letters on GitHub (pzponge/Yestoday). Berkshire's own site is blocked in this session.
 
 - **OK** monumentally stupid decision; childish behavior; $7.50; $11.50; $11.375; 225,000 shares; 7%; nine plants; $55M to $22M; more than 25%; $8.6M; 61/39; $100 billion; collection of strangers; 48 years; leaking boat (paraphrased, so no quote marks on screen); $163,122; no blame for the workers.
-- **FIX, needs Chol's yes** Script: "it often used some of the cash to buy back its own shares". Letter: "sometimes using the liquidation proceeds to repurchase shares". Change "often" to "sometimes".
+- **FIXED Jan 1, approved by Chol** Script had: "it often used some of the cash to buy back its own shares". Letter: "sometimes using the liquidation proceeds to repurchase shares". Now says "sometimes".
 - **SEARCH ONLY** CNBC 2010 "dumbest stock" and "another $200 billion": confirmed in search summaries, page not opened.
