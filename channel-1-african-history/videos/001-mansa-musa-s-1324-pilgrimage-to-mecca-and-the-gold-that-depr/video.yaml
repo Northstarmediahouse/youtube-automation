@@ -126,18 +126,18 @@ pinned_comment: 'Al-Umari, writing years after the hajj, is our main source for 
 end_screen:
   launch: african-history 2
   later:
-  - from: '2027-01-27'
+  - from: '2027-02-01'
     video: african-history 9
     why: the outro promises the Timbuktu manuscripts story
 cards:
 - anchor: the Mali Empire stretched across West Africa
   video: african-history 12
   teaser: Who founded the Mali Empire?
-  from: '2027-02-03'
+  from: '2027-02-08'
 - anchor: Timbuktu grew into a centre of Islamic learning
   video: african-history 9
   teaser: Saving Timbuktu's books
-  from: '2027-01-27'
+  from: '2027-02-01'
 duration_seconds: 501.1
 voice_provider: vidiq
 render:
@@ -162,4 +162,5 @@ render:
 video_approved_by: owner
 video_approved_on: '2026-12-24'
 video_approval_note: Owner approved the Dec 24 cut and its three Shorts.
-schedule_note: 'Scheduled Dec 26 through vidIQ. Shorts on YouTube: wrBcsHwWL2Y, dtAzFEBqQd8, 3knH3UnToCI.'
+schedule_note: 'Scheduled Dec 26 through vidIQ. Shorts on YouTube: wrBcsHwWL2Y, dtAzFEBqQd8,
+  3knH3UnToCI.'

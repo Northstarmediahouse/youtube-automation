@@ -2,7 +2,7 @@
 
 Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. Edit the plan, not this file. Times are UTC.
 
-- **Chronicles of MotherLand**: 14 long videos and 36 Shorts in the 30 days, at 17:00 UTC.
+- **Chronicles of MotherLand**: 14 long videos and 37 Shorts in the 30 days, at 17:00 UTC.
 - **Quiet Wealth**: 14 long videos and 38 Shorts in the 30 days, at 15:00 UTC.
 
 ## Day by day
@@ -24,21 +24,21 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | Fri Jan 22 | **The Drum That Could Talk**<br>1 Short | 2 Shorts |
 | Sat Jan 23 | 2 Shorts | **How Enron Hid Billions in Plain Sight**<br>1 Short |
 | Sun Jan 24 | 2 Shorts | 2 Shorts |
-| Mon Jan 25 | **The Queen Mother Who Went to War for the Golden Stool** | 2 Shorts |
+| Mon Jan 25 | **Two Brothers, One Stolen Calf: A South Sudan Origin Story** | 2 Shorts |
 | Tue Jan 26 | 2 Shorts | **From Bankruptcy to $4 Billion: The Marvel Comeback** |
-| Wed Jan 27 | **The Librarians Who Smuggled Timbuktu's Manuscripts to Safety** | 2 Shorts |
+| Wed Jan 27 | **The Long Road to Independence** | 2 Shorts |
 | Thu Jan 28 | 2 Shorts | **It Wasn't Just Amazon That Killed Toys R Us** |
-| Fri Jan 29 | **The Churches Carved Down Into Solid Rock**<br>1 Short | 2 Shorts |
+| Fri Jan 29 | **The Queen Mother Who Went to War for the Golden Stool**<br>1 Short | 2 Shorts |
 | Sat Jan 30 | 2 Shorts | **Tulip Mania: The Bubble That Wasn't What You Heard**<br>1 Short |
 | Sun Jan 31 | 2 Shorts | 2 Shorts |
-| Mon Feb 1 | **The Benin Bronzes: Taken in 1897, Fought Over Today** | 2 Shorts |
+| Mon Feb 1 | **The Librarians Who Smuggled Timbuktu's Manuscripts to Safety** | 2 Shorts |
 | Tue Feb 2 | 2 Shorts | **Warren Buffett's $200 Billion Mistake** |
-| Wed Feb 3 | **The Lion Prince Who Founded the Mali Empire** | 2 Shorts |
+| Wed Feb 3 | **The Churches Carved Down Into Solid Rock** | 2 Shorts |
 | Thu Feb 4 | 2 Shorts | **How Sara Blakely Turned $5,000 Into Spanx** |
-| Fri Feb 5 | **Coffee's African Origin Story: Legend vs Evidence**<br>1 Short | 2 Shorts |
+| Fri Feb 5 | **The Benin Bronzes: Taken in 1897, Fought Over Today**<br>1 Short | 2 Shorts |
 | Sat Feb 6 | 2 Shorts | **Susu: The Savings Circle That Built Immigrant Wealth** |
-| Sun Feb 7 | 1 Short | 2 Shorts |
-| Mon Feb 8 | **Aksum: The African Empire That Minted Its Own Gold** | 1 Short |
+| Sun Feb 7 | 2 Shorts | 2 Shorts |
+| Mon Feb 8 | **The Lion Prince Who Founded the Mali Empire** | 1 Short |
 
 ## Chronicles of MotherLand: videos and deadlines
 
@@ -51,13 +51,15 @@ Made by `python -m pipeline calendar` from each channel's `calendar/plan.yaml`. 
 | 5 | Mon Jan 18 (launch) | How a Spider Became Africa's Greatest Trickster | folklore and myth | Jan 19, Jan 23, Jan 24 | Thu Dec 31 | Mon Jan 4 | Fri Jan 8 |
 | 6 | Wed Jan 20 | When Kush Ruled Egypt | empires and kingdoms | Jan 21, Jan 22, Jan 26 | Wed Jan 13 | Sat Jan 16 | Mon Jan 18 |
 | 7 | Fri Jan 22 | The Drum That Could Talk | music and instruments | Jan 23, Jan 24, Jan 28 | Fri Jan 15 | Mon Jan 18 | Wed Jan 20 |
-| 8 | Mon Jan 25 | The Queen Mother Who Went to War for the Golden Stool | heroes and rulers | Jan 26, Jan 30, Jan 31 | Mon Jan 18 | Thu Jan 21 | Sat Jan 23 |
-| 9 | Wed Jan 27 | The Librarians Who Smuggled Timbuktu's Manuscripts to Safety | traditions | Jan 28, Jan 29, Feb 2 | Wed Jan 20 | Sat Jan 23 | Mon Jan 25 |
-| 10 | Fri Jan 29 | The Churches Carved Down Into Solid Rock | traditions | Jan 30, Jan 31, Feb 4 | Fri Jan 22 | Mon Jan 25 | Wed Jan 27 |
-| 11 | Mon Feb 1 | The Benin Bronzes: Taken in 1897, Fought Over Today | empires and kingdoms | Feb 2, Feb 6, Feb 7 | Mon Jan 25 | Thu Jan 28 | Sat Jan 30 |
-| 12 | Wed Feb 3 | The Lion Prince Who Founded the Mali Empire | folklore and myth | Feb 4, Feb 5, Feb 9 | Wed Jan 27 | Sat Jan 30 | Mon Feb 1 |
-| 13 | Fri Feb 5 | Coffee's African Origin Story: Legend vs Evidence | food origins | Feb 6, Feb 10, Feb 11 | Fri Jan 29 | Mon Feb 1 | Wed Feb 3 |
-| 14 | Mon Feb 8 | Aksum: The African Empire That Minted Its Own Gold | empires and kingdoms | Feb 12, Feb 13, Feb 14 | Mon Feb 1 | Thu Feb 4 | Sat Feb 6 |
+| 8 | Mon Jan 25 | Two Brothers, One Stolen Calf: A South Sudan Origin Story | folklore and myth | Jan 26, Jan 30, Jan 31 | Mon Jan 18 | Thu Jan 21 | Sat Jan 23 |
+| 9 | Wed Jan 27 | The Long Road to Independence | empires and kingdoms | Jan 28, Jan 29, Feb 2 | Wed Jan 20 | Sat Jan 23 | Mon Jan 25 |
+| 10 | Fri Jan 29 | The Queen Mother Who Went to War for the Golden Stool | heroes and rulers | Jan 30, Jan 31, Feb 4 | Fri Jan 22 | Mon Jan 25 | Wed Jan 27 |
+| 11 | Mon Feb 1 | The Librarians Who Smuggled Timbuktu's Manuscripts to Safety | traditions | Feb 2, Feb 6, Feb 7 | Mon Jan 25 | Thu Jan 28 | Sat Jan 30 |
+| 12 | Wed Feb 3 | The Churches Carved Down Into Solid Rock | traditions | Feb 4, Feb 5, Feb 9 | Wed Jan 27 | Sat Jan 30 | Mon Feb 1 |
+| 13 | Fri Feb 5 | The Benin Bronzes: Taken in 1897, Fought Over Today | empires and kingdoms | Feb 6, Feb 7, Feb 11 | Fri Jan 29 | Mon Feb 1 | Wed Feb 3 |
+| 14 | Mon Feb 8 | The Lion Prince Who Founded the Mali Empire | folklore and myth | Feb 9, Feb 13, Feb 14 | Mon Feb 1 | Thu Feb 4 | Sat Feb 6 |
+| 15 | Wed Feb 10 | Coffee's African Origin Story: Legend vs Evidence | food origins | Feb 11, Feb 15, Feb 16 | Wed Feb 3 | Sat Feb 6 | Mon Feb 8 |
+| 16 | Fri Feb 12 | Aksum: The African Empire That Minted Its Own Gold | empires and kingdoms | Feb 13, Feb 17, Feb 18 | Fri Feb 5 | Mon Feb 8 | Wed Feb 10 |
 
 ## Quiet Wealth: videos and deadlines
 

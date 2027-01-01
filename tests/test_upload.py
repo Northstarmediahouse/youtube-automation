@@ -282,3 +282,9 @@ def test_pexels_credits_become_one_line():
     got = up.short_credits("Credits:\nA.jpg by B, CC BY 2.0\nVideo by Kelly on Pexels (x)\nVideo by Kelly on Pexels (y)\nVideo by Al on Pexels (z)")
     assert got == "Credits:\nA.jpg by B, CC BY 2.0\nStock video from Pexels by Al, Kelly"
     assert up.short_credits("") == ""
+
+
+def test_many_commons_credits_name_the_source_once():
+    got = up.short_credits("Credits:\n" + "\n".join(f"Photo {i} {'x' * 60} by Ann {i}, CC BY 2.0, via Wikimedia Commons" for i in range(16)))
+    assert got.count("Wikimedia Commons") == 1
+    assert all(f"by Ann {i}, CC BY 2.0" in got for i in range(16)) and "x" * 50 not in got

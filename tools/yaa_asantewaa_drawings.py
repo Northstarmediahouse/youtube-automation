@@ -5,7 +5,7 @@ def dot(a,lo,la,n,X,Y,size=32,c=INK):
     a.plot(lo,la,'o',ms=20,mfc=GOLD,mec=INK,mew=2,zorder=8); a.plot([lo,X],[la,Y],c=GOLD,lw=3,zorder=7); txt(a,X,Y,n,size,c=c)
 for v in (False,True):
     f,a=page('Asante, in today\'s Ghana',v,(-5.2,3.2) if v else (-9.2,7.2),(3.6,11.9) if v else (3.9,11.9)); a.set_aspect('equal'); land(a,{'Ghana':'#a5762a'})
-    txt(a,-1.2,9.4,'Ghana',38); dot(a,-1.62,6.69,'Kumasi',-3.6,7.5,36,GOLD); dot(a,-1.47,6.72,'Ejisu',1.0,7.6,36,GOLD); dot(a,-1.25,5.11,'Cape Coast',-1.25,4.3,30)
+    txt(a,-1.2,9.4,'Ghana',38); dot(a,-1.62,6.69,'Kumasi',-4.5,7.5,36,GOLD); dot(a,-1.47,6.72,'Ejisu',2.0,7.6,36,GOLD); dot(a,-1.25,5.11,'Cape Coast',-1.25,4.3,30)
     txt(a,1.9 if v else 3.6,4.9,'Atlantic\nOcean' if v else 'Atlantic Ocean',24,c=BLUE); save(f,'map_asante',v)
     f,a=page('Sent into exile',v,(-24,66),(-42,48) if v else (-14,24)); a.set_aspect('equal'); land(a,{n:'#a5762a' for n in ('Ghana','Sierra Leone')})
     K,F,M=(-1.62,6.69),(-13.23,8.48),(55.45,-4.68)

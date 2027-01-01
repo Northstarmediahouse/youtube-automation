@@ -128,13 +128,13 @@ end_screen:
   launch: african-history 5
   later:
   - from: '2027-01-25'
-    video: african-history 8
-    why: the outro promises Yaa Asantewaa next
+    video: african-history 15
+    why: the outro promises Two Brothers, One Stolen Calf next
 cards:
 - anchor: At the court of the Asante kings
   video: african-history 8
   teaser: The Asante queen mother's war
-  from: '2027-01-25'
+  from: '2027-01-29'
 - anchor: enslaved people sometimes used drums to send signals
   video: african-history 5
   teaser: Anansi crossed the ocean too

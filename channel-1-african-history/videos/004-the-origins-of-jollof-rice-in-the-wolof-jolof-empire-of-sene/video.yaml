@@ -140,7 +140,7 @@ cards:
 - anchor: Food carries history better than most textbooks
   video: african-history 13
   teaser: Coffee's African origins
-  from: '2027-02-05'
+  from: '2027-02-10'
 duration_seconds: 481.6
 voice_provider: vidiq
 render:
@@ -166,4 +166,5 @@ video_approved_by: owner
 video_approved_on: '2026-12-26'
 video_approval_note: Owner approved the final video, three Shorts, thumbnail A and
   dates.
-schedule_note: 'On YouTube Dec 27 through vidIQ: Q_ywKfe_1M4. Shorts 1-3 on YouTube (checked Dec 29, private, right dates): vAu1z2lfz88, AGyGMTZbpBI, rLLtxQc15yY.'
+schedule_note: 'On YouTube Dec 27 through vidIQ: Q_ywKfe_1M4. Shorts 1-3 on YouTube
+  (checked Dec 29, private, right dates): vAu1z2lfz88, AGyGMTZbpBI, rLLtxQc15yY.'

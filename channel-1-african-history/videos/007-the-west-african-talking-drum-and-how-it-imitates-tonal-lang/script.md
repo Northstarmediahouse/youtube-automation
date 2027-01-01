@@ -145,10 +145,10 @@ The talking drum was a clever technology, built on a deep understanding of langu
 
 ## OUTRO
 
-Next time, we go to the Asante kingdom in 1900, where a British governor asked to sit on the Golden Stool, and a queen mother answered by going to war. This has been Chronicles of MotherLand.
+Next time, we go to South Sudan, for an old story about how the Dinka and the Nuer became rivals. It begins with two brothers, and one stolen calf. Watch Two Brothers, One Stolen Calf next. This has been Chronicles of MotherLand.
 
-> VISUAL: archival | Yaa Asantewaa portrait
-> VISUAL: text | Next: The Queen Mother Who Went to War for the Golden Stool
+> VISUAL: ai | two brothers before their father in a cattle camp (the picture from video 15)
+> VISUAL: text | Next: Two Brothers, One Stolen Calf
 
 # SHORTS
 

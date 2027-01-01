@@ -137,6 +137,14 @@ def short_credits(credits: str) -> str:
     lines = credits.strip().splitlines()
     names = sorted({" ".join(m[1].split()) for l in lines if (m := pex.match(l.strip()))})
     keep = [l for l in lines if not pex.match(l.strip())]
+    wm = ", via Wikimedia Commons"
+    if sum(wm in l for l in keep) > 15:          # photo-heavy video: say the source once, trim long file titles
+        def trim(line: str) -> str:
+            line = re.sub(r"[Uu]nknown author ?[Uu]nknown author", "unknown author", line).replace(wm, "")
+            title, by, rest = line.rpartition(" by ")
+            return title[:44].rstrip(" ,-(") + "…" + by + rest if len(title) > 46 else line
+        photos = [trim(l) for l in keep if wm in l]
+        keep = [l for l in keep if wm not in l] + ["Photos via Wikimedia Commons, some cropped:"] + photos
     return "\n".join(keep + (["Stock video from Pexels by " + ", ".join(names)] if names else []))
 
 

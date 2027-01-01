@@ -5,7 +5,9 @@ UA={'User-Agent':'faceless-doc-pipeline/0.1 (python-requests; open-source video 
 def url(u,w):
     u=u.split('?')[0]
     m=re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/(\w/\w\w)/([^/]+)$',u)
-    return f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/{w}px-{m[2]}' if m else u
+    if not m: return u
+    tif=re.search(r'\.tiff?$',m[2],re.I)  # Commons serves a TIFF only as a JPEG of its first page
+    return f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/{'lossy-page1-' if tif else ''}{w}px-{m[2]}{'.jpg' if tif else ''}"
 todo=[n for n in L if not os.path.exists(f'{out}/{n}.jpg')]; tries={}
 while todo:
     n=todo.pop(0); r=requests.get(url(L[n]['download_url'],(1920,1280,960)[min(tries.get(n,0),2)]),headers=UA,timeout=60)

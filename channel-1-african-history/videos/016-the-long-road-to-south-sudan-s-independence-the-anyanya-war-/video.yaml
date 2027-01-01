@@ -10,7 +10,7 @@ title_options:
 - The Day a New Flag Rose Over Juba
 hook: It is the ninth of January, 2011. Before dawn, across southern Sudan, people
   are already standing in line.
-publish_at: '2027-02-12T17:00:00Z'
+publish_at: '2027-01-27T17:00:00Z'
 youtube_id: IyoWFC_b_94
 sources:
 - https://en.wikipedia.org/wiki/Torit_mutiny
@@ -133,11 +133,13 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: 56 YEARS TO FREEDOM
-planned_for: '2027-02-12'
+planned_for: '2027-01-27'
 shorts_publish_at:
-- '2027-02-14T22:00:00Z'
-- '2027-02-16T17:00:00Z'
-- '2027-02-17T17:00:00Z'
+- '2027-01-28T22:00:00Z'
+- '2027-01-29T22:00:00Z'
+- '2027-02-02T17:00:00Z'
 end_screen:
   launch: african-history 15
-schedule_note: 'Scheduled through vidIQ. Shorts 1-3 on YouTube: waD_FHtfBfo, 7vLVunTkns0, TmIMeiN1iB4.'
+schedule_note: 'Scheduled through vidIQ. Shorts 1-3 on YouTube: waD_FHtfBfo, 7vLVunTkns0,
+  TmIMeiN1iB4.'
+planned_title: The Long Road to Independence
