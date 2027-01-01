@@ -1,6 +1,6 @@
 topic: Buffett buying control of Berkshire Hathaway textile mill out of spite in the
   1960s, and his own estimate of the cost
-status: approved
+status: voiced
 created: '2026-12-11'
 title: Warren Buffett's $200 Billion Mistake
 title_options:
@@ -37,3 +37,5 @@ shorts_publish_at:
 planned_for: '2027-02-02'
 planned_title: Warren Buffett's $200 Billion Mistake
 launch: false
+duration_seconds: 531.0
+voice_provider: kokoro
