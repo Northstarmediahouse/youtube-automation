@@ -1,0 +1,139 @@
+topic: 'Mami Wata, the water spirit of West and Central Africa and the diaspora: older
+  African water spirits, the mermaid and the 1880s Hamburg snake-charmer print, her
+  shrines and offerings, and her spread to the Americas'
+status: scripted
+created: '2026-12-26'
+title: 'Mami Wata: The Water Spirit Who Crossed Oceans'
+title_options:
+- 'Mami Wata: The Water Spirit Who Crossed Oceans'
+hook: Her most famous picture was printed in Germany in the 1880s, as a poster for
+  a snake charmer. Across Africa, it became the face of a goddess.
+publish_at: '2027-03-03T17:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Mami_Wata
+- https://www.si.edu/object/nmafa_2009-16-1
+- https://www.horniman.ac.uk/object/1998.113
+- https://www.ebsco.com/research-starters/religion-and-philosophy/mami-wata-african-myth
+- https://en.wikipedia.org/wiki/La_Sirene
+ai_imagery_realistic: false
+reviewed_by: null
+angle: An African spirit whose most famous portrait came from a German circus poster,
+  and why that makes her more African, not less
+pillar: folklore_and_myth
+idea:
+  angle: An African spirit whose most famous portrait came from a German circus poster,
+    and why that makes her more African, not less
+  accuracy_notes: Treat Mami Wata as living religious practice, respectfully. Scholars
+    debate how old the concept is (older water spirits, 15th-century encounters, 19th-century
+    image). Practices vary by region.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-04T22:00:00Z'
+- '2027-03-05T22:00:00Z'
+- '2027-03-09T17:00:00Z'
+planned_for: '2027-03-03'
+planned_title: 'Mami Wata: The Water Spirit Who Crossed Oceans'
+launch: false
+factcheck:
+  supported: 6
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1064
+est_minutes: 7.3
+thumbnail_texts:
+- text: THE POSTER GODDESS
+  accent_word: POSTER
+- text: MOTHER WATER
+  accent_word: WATER
+- text: SHE CROSSED THE OCEAN
+  accent_word: OCEAN
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE POSTER GODDESS
+  B:
+    file: thumbnails/B.jpg
+    text: MOTHER WATER
+  C:
+    file: thumbnails/C.jpg
+    text: SHE CROSSED THE OCEAN
+youtube_text:
+  summary: 'Her most famous picture began as a German poster of a snake charmer, printed
+    in the 1880s. Across West and Central Africa, people saw in it a powerful spirit
+    of the water: Mami Wata, Mother Water. This is her story: older African water
+    spirits, mermaids from European ships, the Hamburg print that travelled along
+    trade routes, her shrines, mirrors and offerings, the bargain she offers, and
+    how her family of water spirits crossed the ocean to Haiti and Brazil.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Spirits of the water
+    ACT 1: Mermaids and a poster
+    ACT 2: Why her face caught on
+    ACT 3: Shrines and the diaspora
+    PAYOFF: African where it matters
+    TAKEAWAY: What people make of it
+    OUTRO: Outro
+  tags:
+  - Mami Wata
+  - Mami Wata history
+  - Mother Water
+  - African water spirit
+  - Mami Wata origin
+  - West African religion
+  - Vodun
+  - African folklore
+  - African mythology
+  - La Sirene
+  - Yemanja
+  - African diaspora religion
+  - Henry Drewal
+  - African spirituality
+  - African history
+  - African history documentary
+  hashtags:
+  - '#MamiWata'
+  - '#AfricanFolklore'
+  - '#AfricanHistory'
+  shorts:
+  - title: Her face came from a poster
+    description: A snake charmer poster printed in Hamburg in the 1880s became the
+      face of an African water spirit. Had you heard this?
+    hashtags:
+    - '#MamiWata'
+    - '#AfricanHistory'
+    - '#Folklore'
+  - title: Mother Water
+    description: Wealth and beauty in return for loyalty. Did you grow up hearing
+      about Mami Wata?
+    hashtags:
+    - '#MamiWata'
+    - '#WestAfrica'
+    - '#AfricanFolklore'
+  - title: She crossed the ocean
+    description: 'La Sirène in Haiti, Yemanjá in Brazil: one family of water spirits
+      that began in Africa. Which do you know?'
+    hashtags:
+    - '#MamiWata'
+    - '#Yemanja'
+    - '#AfricanDiaspora'
+pinned_comment: 'Mami Wata is part of living religious practice in countries like
+  Togo, Benin, Ghana and Nigeria, and practices vary a lot by region. Scholars still
+  debate how old the idea of her is: older African water spirits, early encounters
+  with European sailors, or both. The Hamburg poster gave her one famous face, not
+  her meaning. Sources are in the description.
+
+
+  What stories about water spirits did you grow up with, and what were they called
+  where you''re from?'
+end_screen:
+  launch: african-history 5
+  later: []
+cards:
+- anchor: European sailors brought ships carved with mermaids
+  video: african-history 3
+  teaser: She outplayed Portugal
+- anchor: Enslaved Africans carried their spirits of the water
+  video: african-history 20
+  teaser: Rice that crossed the Atlantic

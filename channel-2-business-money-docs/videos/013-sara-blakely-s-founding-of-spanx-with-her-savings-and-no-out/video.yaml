@@ -1,5 +1,5 @@
 topic: Sara Blakely's founding of Spanx with her savings and no outside investors
-status: idea
+status: scripted
 created: '2026-12-11'
 title: How Sara Blakely Turned $5,000 Into Spanx
 title_options:
@@ -7,7 +7,12 @@ title_options:
 hook: She sold fax machines door to door. Then she cut the feet off her tights.
 publish_at: '2027-02-04T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Sara_Blakely
+- https://www.gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast
+- https://en.wikipedia.org/wiki/Spanx
+- https://fortune.com/2024/02/27/sara-blakely-spanx-billion-dollar-idea-oprah-5000-savings-billionaire/
+- https://www.entrepreneur.com/article/238846
 ai_imagery_realistic: false
 reviewed_by: null
 angle: No investors, no business degree, and keeping 100 percent for 12 years
@@ -23,3 +28,104 @@ shorts_publish_at:
 planned_for: '2027-02-04'
 planned_title: How Sara Blakely Turned $5,000 Into Spanx
 launch: false
+factcheck:
+  supported: 9
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1274
+est_minutes: 8.8
+thumbnail_texts:
+- text: $5,000 TO $1.2B
+  accent_word: $1.2B
+- text: SHE CUT HER TIGHTS
+  accent_word: TIGHTS
+- text: 20 YEARS, NO INVESTORS
+  accent_word: INVESTORS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $5,000 TO $1.2B
+  B:
+    file: thumbnails/B.jpg
+    text: SHE CUT HER TIGHTS
+  C:
+    file: thumbnails/C.jpg
+    text: 20 YEARS, NO INVESTORS
+youtube_text:
+  summary: 'In 1998, Sara Blakely cut the feet off a pair of tights before a party.
+    She was selling fax machines door to door. Two years later she launched Spanx
+    with five thousand dollars of her own savings, and for about twenty years she
+    owned all of it, with no outside investors. This is how she did it: writing her
+    own patent research, the mills that said no, the pitch in a Neiman Marcus ladies''
+    room, Oprah''s Favorite Things, and the 2021 Blackstone deal that valued Spanx
+    at about $1.2 billion. Plus quiet lessons on rejection, ownership and keeping
+    your day job while you test an idea.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Seven years selling fax machines
+    ACT 1: Building Spanx on $5,000
+    ACT 2: Neiman Marcus and Oprah
+    ACT 3: Twenty years, no investors
+    PAYOFF: The $1.2 billion deal
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Sara Blakely
+  - Spanx
+  - Spanx story
+  - how Sara Blakely started Spanx
+  - Sara Blakely $5000
+  - bootstrapping
+  - bootstrapped business
+  - no outside investors
+  - self-made billionaire
+  - female founder
+  - Blackstone Spanx
+  - startup story
+  - business documentary
+  - side hustle to business
+  hashtags:
+  - '#SaraBlakely'
+  - '#Entrepreneur'
+  - '#QuietWealth'
+  shorts:
+  - title: She cut the feet off her tights
+    description: A pair of scissors before a party in 1998, and the idea for Spanx.
+      What problem of your own could you solve?
+    hashtags:
+    - '#SaraBlakely'
+    - '#Spanx'
+    - '#Entrepreneur'
+  - title: No investors for twenty years
+    description: Sara Blakely grew Spanx from her own savings and its own profits,
+      and kept the whole company. Would you rather grow fast or keep control?
+    hashtags:
+    - '#SaraBlakely'
+    - '#Bootstrapping'
+    - '#BusinessLessons'
+  - title: The pitch in the ladies' room
+    description: To win over a Neiman Marcus buyer, she showed the before and after
+      herself. What's the boldest pitch you've ever made?
+    hashtags:
+    - '#SaraBlakely'
+    - '#Spanx'
+    - '#Sales'
+pinned_comment: 'Some sources describe a later Oprah endorsement in 2006; we used
+  the November 2000 "Favorite Things" date. The QVC sales and the first-class tickets
+  for employees come from interviews and press reports, so we said "reportedly". Sources
+  are in the description.
+
+
+  What''s a problem in your own life you''ve thought about solving? Would you keep
+  your job while you tried it? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 7
+  later: []
+cards:
+- anchor: Most fast-growing companies raise money from outside investors
+  video: business-money-docs 9
+  teaser: Why Marvel fought to own
+- anchor: Spanx had to keep making new products to stay ahead
+  video: business-money-docs 2
+  teaser: How LEGO nearly went broke

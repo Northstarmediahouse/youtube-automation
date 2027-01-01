@@ -1,0 +1,459 @@
+{
+  "title": "Shango: The King Who Became the God of Thunder",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "The Yoruba people of West Africa tell of a king whose voice was like thunder. When he spoke in anger, they say, fire came out of his mouth. He ruled the great city of Oyo, he was a fearless warrior, and he had a temper as fierce as a storm.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "powerful West African king in red and white robes, storm clouds behind him, lightning, dramatic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The thunder king",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His name was Shango. And according to the legend, his reign ended in fire and tragedy. But that's not where his story stops. Because today, millions of people in Nigeria, Brazil, Cuba and beyond honour Shango not as a king, but as a god: the orisha of thunder, lightning and justice. This is how a king became a god.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "lightning over a city at night",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Shango, orisha of thunder",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The Yoruba are one of Africa's largest peoples, living mostly in south-western Nigeria and in parts of Benin and Togo. Their traditional religion honours one supreme god, Olodumare, and many orishas: spirits or deities who each look after part of the world and of human life.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Yoruba lands in south-western Nigeria, Benin and Togo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Yoruba",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Some orishas are said to have existed from the beginning. Others, the tradition says, were once human beings: kings, heroes and ancestors whose lives were so remarkable that they were raised to the status of gods after they died. Shango is one of the most famous of these.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "carved wooden Yoruba figures of orishas in a shrine, soft light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kings who became gods",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His story is linked to Oyo, a Yoruba kingdom in the grasslands north of the forest. Over the centuries, Oyo grew into one of the most powerful states in West Africa, famous for its cavalry. Its king was called the Alaafin.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Oyo kingdom north of the forest, Nigeria",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The kingdom of Oyo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In later centuries, as Oyo grew into an empire, the worship of Shango became closely tied to the power of its kings. Shango's priests held an important place in the kingdom's religious life, and the king's authority and the thunder god's were often linked together.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Oyo palace courtyard with priests in red and white, drums, 1700s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A royal god",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "In Yoruba history, Shango is remembered as one of Oyo's earliest kings. Some king lists name him as the third Alaafin, others as the fourth. Either way, he belongs to a time long before written records, so what we know comes from oral tradition, passed down by priests, praise singers and storytellers.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Yoruba praise singer performing before a crowd, drums, evening fire",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Third or fourth Alaafin",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The stories describe him as brave, proud and quick to anger. He led his armies into battle and fought with great power. His praise poems call him the one who strikes, the one who splits the wall, the king who fights with fire.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "warrior king leading horsemen across a grassland, dust and storm sky",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A warrior king",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He was also said to have three wives, who later became orishas too: Oya, linked with the wind and the Niger River; Oshun, linked with rivers, love and beauty; and Oba, linked with the Oba River. Many stories tell of rivalry and jealousy between them.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "three Yoruba queens in different coloured robes, symbolic, dignified",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Oya, Oshun and Oba",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The best-known legend of his fall goes like this. Shango was fascinated by magic and was said to have a charm that could call down lightning. One day, so the story goes, he tested it from a hill near his palace.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "king on a hilltop raising his arms to a dark sky, lightning gathering",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A charm for lightning",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The lightning came. But it struck his own palace. Fire spread through the buildings, and in many versions of the story, members of his own family were killed.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "palace compound burning at night after a lightning strike, dramatic but not graphic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The palace burned",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Grief-stricken and disgraced, Shango left Oyo. Many versions say he went to a place called Koso, just outside the city, and there he took his own life by hanging from a tree.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "lone tree on a hill at dusk, empty, solemn",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Koso",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Other versions tell it differently. They say that he did not die at all, but rose into the sky or went down into the earth, to become the power of thunder itself.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "figure rising into a stormy sky, lightning around him, mythic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Another version",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Here, the legend takes a remarkable turn. His enemies mocked him, saying the king had hanged. His followers answered with a famous phrase: Oba ko so. The king did not hang.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Oba ko so",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "crowd of devotees raising their hands toward a stormy sky",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "When storms came and lightning struck, Shango's followers said it was Shango showing his power, punishing those who had insulted him. So he became known as Oba Koso, the king of Koso, and was worshipped as the orisha of thunder and lightning.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "lightning bolt hitting a tree",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Oba Koso",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Shango also became the orisha of justice. Lightning is seen as his judgement on liars, thieves and wrongdoers. When lightning struck a house, his priests would come to search for thunderstones, smooth stones believed to be the bolts he had thrown.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "smooth polished stones in a hand",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Thunderstones",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His great symbol is the oshe Shango, a double-headed axe. Carvings often show it balanced on the head of a kneeling worshipper. His colours are red and white, and his drum is the bata.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "oshe Shango dance wand carving museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The double axe",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Shango is also honoured through music and dance. His drummers play the bata, and his dancers move with strength and fire. At his shrines, carvings show his worshippers, his double axe, and the twin thunderbolts that are his sign. Many of these carvings are now treasured in museums around the world.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Yoruba Shango shrine carving museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Art for a god",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Shango's worship did not stay in Africa. During the slave trade, many Yoruba people were taken to the Americas. They carried their faith with them, often hiding it behind Catholic saints.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Atlantic routes from Yoruba lands to Brazil, Cuba and Trinidad",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Across the Atlantic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today, in Brazil, he is honoured as Xangô in the Candomblé religion. In Cuba, he is Changó in Santería, also called Regla de Ocha. In Trinidad, there was even a tradition known as the Shango faith. And in Nigeria, his festival in Oyo still draws crowds every year.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Candomblé ceremony Brazil white clothes",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Xangô, Changó, Shango",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In recent years, Brazil's Supreme Federal Court even added a sculpture of Xangô's double axe to its collection, as a symbol of justice.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Brazil Supreme Federal Court building Brasília",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A symbol of justice",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Shango's story is full of contradictions. He was a king who destroyed his own home, and a god who stands for justice. He was mocked in defeat, and worshipped for centuries afterwards. Maybe that's why his story has lasted. It reminds us that power can be dangerous, and that the way people remember a leader can matter as much as what he actually did.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Power, memory and justice",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "red and white cloth with a carved double axe, shrine, candlelight",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the legend of Moremi, the Yoruba queen who let herself be captured to save her city. Subscribe for more of Africa's stories, told with care. And tell me in the comments: which version of Shango's story did you grow up with?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "Yoruba queen with a torch, dignified, golden light",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The king who became a god",
+      "beats": [
+        {
+          "narration": "The Yoruba say Shango was an early king of Oyo with a voice like thunder. After lightning destroyed his palace, his story turned into legend, and he became the orisha of thunder and justice. Which version did you hear growing up? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "thunder king with lightning",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Shango",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "\"The king did not hang\"",
+      "beats": [
+        {
+          "narration": "After Shango's fall, his enemies mocked him, saying the king had hanged. His followers answered: Oba ko so. The king did not hang. When lightning struck, they said it was Shango's power. Had you heard this phrase before? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "lightning strike",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Oba ko so",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "From Oyo to Brazil",
+      "beats": [
+        {
+          "narration": "Shango's worship crossed the Atlantic with enslaved Yoruba people. Today he is Xangô in Brazil's Candomblé, Changó in Cuba's Santería, and he is still honoured every year at his festival in Oyo, Nigeria. Where are you watching from? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Candomblé ceremony",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Xangô, Changó",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Shango remembered as third or fourth Alaafin of Oyo, deified as orisha of thunder",
+    "Legend: lightning destroyed his palace; death at Koso; 'Oba ko so'",
+    "Oshe double axe, thunderstones",
+    "Brazil's Supreme Federal Court added Xangô's double axe sculpture as symbol of justice",
+    "Wives Oya, Oshun, Oba; worship as Xangô (Candomblé), Changó (Santería), Trinidad Shango; bata drums"
+  ]
+}

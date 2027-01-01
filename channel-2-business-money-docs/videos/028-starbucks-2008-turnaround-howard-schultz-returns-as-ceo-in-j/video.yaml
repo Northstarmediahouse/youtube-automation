@@ -1,0 +1,133 @@
+topic: 'Starbucks'' 2008 turnaround: Howard Schultz returns as CEO in January 2008,
+  the 26 February 2008 three-hour closure of about 7,100 US stores to retrain baristas,
+  store closures, refocusing on coffee, and the recovery'
+status: scripted
+created: '2026-12-27'
+title: The Day Starbucks Closed 7,000 Stores to Teach Coffee
+title_options:
+- The Day Starbucks Closed 7,000 Stores to Teach Coffee
+hook: On the 26th of February, 2008, more than seven thousand Starbucks stores in
+  America closed their doors for about three hours. Nobody was on strike.
+publish_at: '2027-03-11T15:00:00Z'
+youtube_id: null
+sources:
+- https://content.time.com/time/subscriber/article/0,33009,1725973-2,00.html
+- https://www.npr.org/2011/03/25/134857975/excerpt-onward
+- https://www.entrepreneur.com/business-news/tall-order/195182
+ai_imagery_realistic: false
+reviewed_by: null
+angle: Sometimes the comeback starts with admitting you lost what made you special
+pillar: comeback_stories
+idea:
+  angle: Sometimes the comeback starts with admitting you lost what made you special
+  accuracy_notes: 'Closure length: three hours in most sources; store count about
+    7,000-7,100; don''t use unverified store-closure figures.'
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-12T20:00:00Z'
+- '2027-03-16T15:00:00Z'
+- '2027-03-17T15:00:00Z'
+planned_for: '2027-03-11'
+planned_title: The Day Starbucks Closed 7,000 Stores to Teach Coffee
+launch: false
+factcheck:
+  supported: 6
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 903
+est_minutes: 6.2
+thumbnail_texts:
+- text: CLOSED 7,000 STORES
+  accent_word: CLOSED
+- text: THE 3-HOUR SHUTDOWN
+  accent_word: 3-HOUR
+- text: BACK TO COFFEE
+  accent_word: COFFEE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: CLOSED 7,000 STORES
+  B:
+    file: thumbnails/B.jpg
+    text: THE 3-HOUR SHUTDOWN
+  C:
+    file: thumbnails/C.jpg
+    text: BACK TO COFFEE
+youtube_text:
+  summary: 'On February 26, 2008, Starbucks closed about 7,100 US stores for about
+    three hours to retrain its baristas how to make espresso. This is the story of
+    the Starbucks comeback: Howard Schultz''s dream of Italian espresso bars, explosive
+    growth, the 2007 memo about watering down the experience, Schultz''s return as
+    CEO, the shutdown, getting back to coffee, painful store closures, and how the
+    company recovered.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: From Seattle to everywhere
+    ACT 1: Losing the magic
+    ACT 2: The three-hour shutdown
+    ACT 3: Back to basics
+    PAYOFF: The recovery
+    TAKEAWAY: Remember why they came
+    OUTRO: Outro
+  tags:
+  - Starbucks
+  - Starbucks history
+  - Starbucks turnaround
+  - Howard Schultz
+  - Starbucks 2008
+  - Starbucks closes stores
+  - Starbucks comeback
+  - Onward Howard Schultz
+  - business comeback stories
+  - company turnaround
+  - coffee business
+  - leadership lessons
+  - business documentary
+  - money lessons
+  - brand strategy
+  - Quiet Wealth
+  hashtags:
+  - '#Starbucks'
+  - '#HowardSchultz'
+  - '#QuietWealth'
+  shorts:
+  - title: Starbucks closed 7,000 stores for 3 hours
+    description: '"About 7,100 stores, about three hours, 135,000 baristas retrained.
+      Stunt, or smart?"'
+    hashtags:
+    - '#Starbucks'
+    - '#Business'
+    - '#Leadership'
+  - title: The memo
+    description: '"In 2007, Howard Schultz warned that Starbucks had watered down
+      its experience. What brand has lost its magic?"'
+    hashtags:
+    - '#Starbucks'
+    - '#HowardSchultz'
+    - '#Branding'
+  - title: Remember why they came
+    description: '"Grinding beans in stores, lower espresso machines, a new everyday
+      roast. What would you go back to basics on?"'
+    hashtags:
+    - '#Starbucks'
+    - '#Business'
+    - '#MoneyLessons'
+pinned_comment: 'Some accounts say the February 2008 shutdown lasted three and a half
+  hours; the sources we checked say about three hours. The 7,100 stores were company-owned
+  US stores, not licensed ones. We didn''t give an exact number for the stores closed
+  later in 2008, because we couldn''t confirm it. Sources are in the description.
+
+
+  What''s a brand you think has lost its magic, and what should it go back to? (Not
+  financial advice.)'
+end_screen:
+  launch: business-money-docs 16
+  later: []
+cards:
+- anchor: But growth came at a cost
+  video: business-money-docs 15
+  teaser: Sears was Amazon first
+- anchor: More changes followed.
+  video: business-money-docs 2
+  teaser: How LEGO came back

@@ -24,3 +24,8 @@ Also to do:
 - [ ] Any playlist made by hand in YouTube Studio: put it in the order above (our tools can't see Chronicles playlists).
 - [x] Timbuktu: uploaded, 90fHAoO3e6Y, public Feb 1 17:00 UTC. Short 1 nTypGWsPONs (Feb 2 22:00).
 - [ ] Timbuktu Shorts 2 (Feb 6 17:00) and 3 (Feb 7 17:00): held by YouTube's daily limit, vidIQ sends them after Jan 2 18:43 UTC (posts c4829f68-3dd3-4a83-97e4-3b246feff744, a9281efa-c77b-49d9-bf1e-b7e68dab66b8).
+- [ ] Aksum (014, Feb 12, draft): outro promised the Dinka and Nuer story, which now runs on Jan 25. The draft now promises kente (Feb 15). Chol approves it with the full script.
+
+## Two approved versions of the same scripts (merged Jan 1, 2027)
+
+Two sessions reworked the scripts in parallel. The versions approved Dec 31 to Jan 1 are the ones recorded and uploaded, so they are the ones in the folders. Main's earlier versions (approved Dec 26 to 30) are in git at commit d8ad1ca. For Lalibela, Benin and Buffett, which aren't edited yet, they are also saved beside the script as `script-dec30-version.md` and `factcheck-dec30-version.md`.

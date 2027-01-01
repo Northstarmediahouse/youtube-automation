@@ -55,18 +55,19 @@ credits to remake, a drifted keyframe only 20.
 
 ### Step 2: Fix the look (about 540 credits)
 - [ ] Make Maria's green turnaround sheet. Save it to `03_Characters/Current_References/`. *(20)*
-- [ ] Re-upload the character sheets if the links in `13_Pipeline/data/refmap.json` have expired.
-      They are signed links and expire. *(free)*
+- [ ] Right before the remake, re-upload the character sheets to Runway and put the new links in
+      `13_Pipeline/data/refmap.json`, then run `13_Pipeline/scripts/kf3.py`. The links only last
+      about a day and a half, and this repo's copy of `refmap.json` has its tokens removed, so do
+      this in the Backyard_Orbiters folder. Point Maria's link at the green sheet from the step
+      above. *(free)*
 - [ ] Remake the 22 Maria keyframes. The prompts are already updated in
       `13_Pipeline/data/kf3_prompts.json`. Shots: 2, 4, 5, 8, 10, 18, 21, 24, 25, 27, 28, 37, 38,
       39, 42, 44, 45, 46, 50, 52, 54, 55. *(440)*
-  - **Warning:** use `13_Pipeline/data/kf3_prompts.json` as it is, and don't rerun
-    `13_Pipeline/scripts/kf3.py` to rebuild it. Until 2026-12-13 the script still had Maria's
-    old lavender outfit, and rerunning it would have put lavender back into her 22 shots. It now
-    has the green outfit (checked 2026-12-13: all 55 prompts it builds match the JSON exactly),
-    but it also reads scratch files from the first session and writes to old paths, so the JSON
-    stays the master copy. Before rerunning any copy, search it for "lavender": the only matches
-    should be Anyiel's helmet stars and tutu.
+  - **Note:** `13_Pipeline/scripts/kf3.py` is safe to rerun. Since 2026-12-22 it reads
+    `13_Pipeline/data/refmap.json` and writes `13_Pipeline/data/kf3_prompts.json` and this
+    folder's `shotlist.json`, from any folder. It has Maria's green outfit (checked 2026-12-22:
+    it rebuilds the same 55 prompts, only the links differ). Before rerunning any older copy,
+    search it for "lavender": the only matches should be Anyiel's helmet stars and tutu.
 - [ ] While remaking those, fold in the fixes that land on the same shots:
   - [ ] Shot 4: waist-up framing for lip-sync.
   - [ ] Shot 5: show the toy rocket being handed to Maria clearly.

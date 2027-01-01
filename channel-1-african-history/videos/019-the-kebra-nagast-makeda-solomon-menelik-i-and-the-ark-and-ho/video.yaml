@@ -1,0 +1,144 @@
+topic: 'The Kebra Nagast: Makeda, Solomon, Menelik I and the Ark, and how the story
+  legitimised Ethiopia''s Solomonic dynasty from 1270 to 1974'
+status: scripted
+created: '2026-12-25'
+title: The Queen of Sheba, Solomon, and the Kings of Ethiopia
+title_options:
+- The Queen of Sheba, Solomon, and the Kings of Ethiopia
+hook: For seven hundred years, the emperors of Ethiopia said they descended from a
+  queen and a king who met three thousand years ago.
+publish_at: '2027-02-19T17:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Queen_of_Sheba
+- https://en.wikipedia.org/wiki/Yeha
+- https://en.wikipedia.org/wiki/Dʿmt
+- https://en.wikipedia.org/wiki/Kebra_Nagast
+- https://www.worldhistory.org/article/1875/solomonic-descent-in-ethiopian-history/
+- https://en.wikipedia.org/wiki/Church_of_Our_Lady_Mary_of_Zion
+- https://en.wikipedia.org/wiki/Timkat
+- https://en.wikipedia.org/wiki/Menelik_I
+- https://en.wikipedia.org/wiki/Solomonic_dynasty
+- https://en.wikipedia.org/wiki/Yekuno_Amlak
+- https://en.wikipedia.org/wiki/Battle_of_Adwa
+- https://en.wikipedia.org/wiki/Rastafari
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A story that kings ruled by for seven hundred years
+pillar: folklore_and_myth
+idea:
+  angle: A story that kings ruled by for seven hundred years
+  accuracy_notes: Kebra Nagast is 14th-century; the descent is tradition, not evidence;
+    Sheba's location (Ethiopia or Yemen) is debated; the Ark claim is faith.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-20T22:00:00Z'
+- '2027-02-24T17:00:00Z'
+- '2027-02-25T17:00:00Z'
+planned_for: '2027-02-19'
+planned_title: The Queen of Sheba, Solomon, and the Kings of Ethiopia
+launch: false
+factcheck:
+  supported: 10
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1193
+est_minutes: 8.2
+thumbnail_texts:
+- text: THE QUEEN OF SHEBA
+  accent_word: SHEBA
+- text: 700 YEARS OF KINGS
+  accent_word: '700'
+- text: WHERE IS THE ARK?
+  accent_word: ARK?
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE QUEEN OF SHEBA
+  B:
+    file: thumbnails/B.jpg
+    text: 700 YEARS OF KINGS
+  C:
+    file: thumbnails/C.jpg
+    text: WHERE IS THE ARK?
+youtube_text:
+  summary: 'A queen travels north with gold and spices to test a famous king. In Ethiopia,
+    the story of the Queen of Sheba does not end with her visit. In the Kebra Nagast,
+    she is Makeda, her son with King Solomon is Menelik, and the Ark of the Covenant
+    comes to Ethiopia. This is that story, told as tradition, and how it shaped a
+    nation: the debate over where Sheba was, the Solomonic dynasty from 1270, Timkat
+    and the tabot, Menelik II and Adwa, and the end of the line with Haile Selassie
+    in 1974.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The queen in the Bible
+    ACT 1: Makeda and Solomon
+    ACT 2: Menelik and the Ark
+    ACT 3: A dynasty built on a story
+    PAYOFF: The end of the line
+    TAKEAWAY: The power of a story
+    OUTRO: Outro
+  tags:
+  - Queen of Sheba
+  - Makeda
+  - Kebra Nagast
+  - King Solomon
+  - Menelik I
+  - Ark of the Covenant
+  - Ark of the Covenant Ethiopia
+  - Solomonic dynasty
+  - Ethiopian history
+  - Haile Selassie
+  - Aksum
+  - Timkat
+  - Bilqis
+  - Ethiopian Orthodox Church
+  - East African history
+  - African history documentary
+  hashtags:
+  - '#QueenOfSheba'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: The cup of water
+    description: In the Kebra Nagast, a cup of water changes the history of Ethiopia's
+      kings. Had you heard this story?
+    hashtags:
+    - '#QueenOfSheba'
+    - '#Ethiopia'
+    - '#AfricanHistory'
+  - title: Where is the Ark?
+    description: The Ethiopian Orthodox Church teaches that the Ark rests in Aksum,
+      seen only by one guardian monk. What do you believe?
+    hashtags:
+    - '#ArkOfTheCovenant'
+    - '#Ethiopia'
+    - '#Aksum'
+  - title: Yemen or Ethiopia?
+    description: Was the Queen of Sheba from Yemen or Ethiopia? Makeda or Bilqis?
+      Which story did you grow up with?
+    hashtags:
+    - '#QueenOfSheba'
+    - '#Ethiopia'
+    - '#Yemen'
+pinned_comment: 'The story of Makeda, Solomon and Menelik comes from the Kebra Nagast,
+  written in the 1300s, so we told it as tradition. Historians find no evidence for
+  Menelik or for the Ark''s journey, and whether the Ark is in Aksum is a matter of
+  faith. Where Sheba was, Ethiopia or Yemen, is still debated. Sources are in the
+  description.
+
+
+  How was the story of the Queen of Sheba told in your family? Do you know her as
+  Makeda, or as Bilqis?'
+end_screen:
+  launch: african-history 3
+  later: []
+cards:
+- anchor: the kings who had built the rock churches of Lalibela
+  video: african-history 10
+  teaser: Lalibela's rock churches
+- anchor: the Ethiopian Orthodox Church teaches that the Ark rests in a chapel in
+    Aksum
+  video: african-history 14
+  teaser: Aksum minted its own gold

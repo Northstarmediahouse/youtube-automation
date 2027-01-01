@@ -1,0 +1,137 @@
+topic: Charles Ponzi's 1920 postal reply coupon scheme in Boston, how it worked, how
+  it collapsed, and why the name stuck
+status: scripted
+created: '2026-12-24'
+title: 'Charles Ponzi: The Man Behind the Name'
+title_options:
+- 'Charles Ponzi: The Man Behind the Name'
+hook: In 1920, a man in Boston promised to pay you fifty percent interest in forty-five
+  days. Thousands of people believed him.
+publish_at: '2027-02-13T15:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Charles_Ponzi
+- https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/
+- https://www.biography.com/crime/a22055179/charles-ponzi
+- https://en.wikipedia.org/wiki/International_reply_coupon
+- https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme
+- https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme
+- https://en.wikipedia.org/wiki/William_McMasters
+- https://www.adweek.com/digital/the-publicist-who-dropped-a-dime-on-charles-ponzi/
+- https://www.biography.com/crime/a65149261/charles-ponzi-florida-real-estate-scam
+- https://en.wikipedia.org/wiki/Ponzi_scheme
+- https://en.wikipedia.org/wiki/Bernie_Madoff
+ai_imagery_realistic: false
+reviewed_by: null
+angle: The scheme was named after him, but the real lesson is why people believed
+pillar: scams_and_bubbles
+idea:
+  angle: The scheme was named after him, but the real lesson is why people believed
+  accuracy_notes: Amounts taken vary widely by source ($7M to $15M); give a range.
+    The coupon idea was real but impossible at scale.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-14T20:00:00Z'
+- '2027-02-18T15:00:00Z'
+- '2027-02-19T15:00:00Z'
+planned_for: '2027-02-13'
+planned_title: 'Charles Ponzi: The Man Behind the Name'
+launch: false
+factcheck:
+  supported: 7
+  contested: 4
+  unsupported: 0
+  incorrect: 0
+words: 1175
+est_minutes: 8.1
+thumbnail_texts:
+- text: 50% IN 45 DAYS
+  accent_word: 50%
+- text: TOO GOOD TO BE TRUE
+  accent_word: 'TRUE'
+- text: THE ORIGINAL SCHEME
+  accent_word: ORIGINAL
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 50% IN 45 DAYS
+  B:
+    file: thumbnails/B.jpg
+    text: TOO GOOD TO BE TRUE
+  C:
+    file: thumbnails/C.jpg
+    text: THE ORIGINAL SCHEME
+youtube_text:
+  summary: Fifty percent in forty-five days. In 1920 thousands of people in Boston
+    handed their savings to Charles Ponzi, a man with a story about postal reply coupons.
+    This is how the scheme worked, why the idea sounded real, how new money paid old
+    investors, the reporter and the financial writer who did the arithmetic, the run
+    he paid out, the collapse that took banks with it, and what happened to Ponzi
+    after. Plus the warning signs that still tell you a scheme from an investment
+    today.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A man with a past
+    ACT 1: The coupon idea
+    ACT 2: 50% in 45 days
+    ACT 3: The arithmetic and the collapse
+    PAYOFF: The name that lived on
+    TAKEAWAY: How to spot a scheme
+    OUTRO: Outro
+  tags:
+  - Charles Ponzi
+  - Ponzi scheme
+  - what is a Ponzi scheme
+  - Ponzi scheme explained
+  - history of the Ponzi scheme
+  - international reply coupons
+  - Boston 1920
+  - financial fraud
+  - investment scams
+  - how to spot a scam
+  - Bernie Madoff
+  - scams and bubbles
+  - business documentary
+  - true crime finance
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#PonziScheme'
+  - '#Scams'
+  - '#QuietWealth'
+  shorts:
+  - title: 50% in 45 days
+    description: In 1920 Charles Ponzi promised 50% in 45 days, and thousands of people
+      believed him. Would you have?
+    hashtags:
+    - '#PonziScheme'
+    - '#Scams'
+    - '#Shorts'
+  - title: He just did the arithmetic
+    description: One financial writer looked at Ponzi's numbers and saw they could
+      not work. Here's the simple maths.
+    hashtags:
+    - '#PonziScheme'
+    - '#MoneyTips'
+    - '#Scams'
+  - title: How a Ponzi scheme works
+    description: New money pays old investors, until the new money stops. Here's the
+      whole scheme in under a minute.
+    hashtags:
+    - '#PonziScheme'
+    - '#Investing'
+    - '#Scams'
+pinned_comment: 'Ponzi''s own records were a mess, so the numbers are estimates: the
+  total taken is put at about $7 million to $15 million, from tens of thousands of
+  investors. Sources are in the description.
+
+
+  Have you ever been offered a "guaranteed" return that sounded too good to be true?
+  What tipped you off? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later: []
+cards:
+- anchor: The biggest of all was run by Bernie Madoff
+  video: business-money-docs 8
+  teaser: Enron's fraud, step by step

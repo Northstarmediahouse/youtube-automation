@@ -28,7 +28,7 @@ videos:
     title: "Blockbuster Could Have Bought Netflix for $50 Million"
     topic: "The 2000 meeting where Netflix offered itself to Blockbuster, and what happened next"
     angle: "The meeting both sides remember, and why saying no made sense at the time"
-    hook: "In 2000, two founders flew to Dallas to sell their company for $50 million. They were laughed out of the room."
+    hook: "Blockbuster turned down Netflix for $50 million. Here's why you might have too."
     accuracy: "The 'laughed' detail comes from Netflix founders' accounts; attribute it."
   - date: 2027-01-14
     launch: true
@@ -36,7 +36,7 @@ videos:
     title: "Even Isaac Newton Lost a Fortune in This Bubble"
     topic: "The South Sea Bubble of 1720 and Isaac Newton's losses"
     angle: "The smartest man in England, the hottest stock in London, and the oldest lesson in investing"
-    hook: "He worked out the laws of gravity. He could not work out when to sell."
+    hook: "You're probably not smarter than Isaac Newton. He lost a fortune on one stock."
     accuracy: "Newton's loss (often 20,000 pounds) and the 'madness of people' quote are traditionally attributed; say so."
   - date: 2027-01-16
     launch: true
@@ -44,49 +44,49 @@ videos:
     title: "How M-Pesa Put a Bank in Every Pocket in Kenya"
     topic: "M-Pesa's launch in Kenya in 2007 and how mobile money changed saving and sending money"
     angle: "A phone-credit transfer service that became the bank for millions who never had one"
-    hook: "In 2007, most Kenyans didn't have a bank account. Within a few years, most of them had something better."
+    hook: "You don't need a bank to move money. Kenya proved it with a text message."
     accuracy: "Adoption and poverty-reduction figures: cite the study (Suri and Jack, 2016)."
   - date: 2027-01-19
     pillar: company_collapses
     title: "Kodak Invented the Digital Camera. Then It Went Bankrupt."
     topic: "Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy"
     angle: "They built the future in their own lab and protected the past instead"
-    hook: "In 1975, a Kodak engineer built the first digital camera. His bosses asked him not to talk about it."
+    hook: "Stop blaming Kodak for missing digital. Kodak built the first digital camera in 1975."
     accuracy: "Steve Sasson's account of management reaction: attribute it."
   - date: 2027-01-21
     pillar: billionaire_origins
     title: "How Aliko Dangote Built Africa's Biggest Fortune"
     topic: "Aliko Dangote's path from trading commodities to cement, sugar and a refinery"
     angle: "Not luck: a decades-long bet on making things Nigeria used to import"
-    hook: "He started by trading cement. Then he decided to make it instead."
+    hook: "Stop buying what you could make. That one idea built Africa's biggest fortune."
     accuracy: "Net worth changes; use 'one of' and date any figure. Avoid unproven allegations."
   - date: 2027-01-23
     pillar: scams_and_bubbles
     title: "How Enron Hid Billions in Plain Sight"
     topic: "Enron's accounting fraud, special purpose entities and 2001 collapse"
     angle: "America's 'most innovative company' and the accounting tricks behind it"
-    hook: "Fortune called it America's most innovative company six years in a row. It was hiding billions in debt."
+    hook: "Stop buying what you can't explain. Few people could explain Enron. In 2001, it went bankrupt."
     accuracy: "Stick to court findings and convictions; name people only as the record does."
   - date: 2027-01-26
     pillar: comeback_stories
     title: "From Bankruptcy to $4 Billion: The Marvel Comeback"
     topic: "Marvel's 1996 bankruptcy, selling film rights, making its own films, and the 2009 Disney deal"
     angle: "A comic company that sold its best characters to survive, then bet on the ones it had left"
-    hook: "In 1996, Marvel was bankrupt. Thirteen years later, Disney paid four billion dollars for it."
+    hook: "You know Marvel's heroes. In 2005, ten of them were collateral for a $525 million loan."
     accuracy: "Check the 2005 film-financing deal and the 4 billion figure."
   - date: 2027-01-28
     pillar: company_collapses
     title: "It Wasn't Just Amazon That Killed Toys R Us"
     topic: "The 2005 leveraged buyout of Toys R Us and how debt led to its 2017-2018 bankruptcy"
     angle: "The debt it was loaded with mattered more than online shopping"
-    hook: "When Toys R Us closed, everyone blamed Amazon. The bigger problem was a loan."
+    hook: "Stop blaming Amazon for Toys R Us. A 2005 loan did more damage."
     accuracy: "Annual interest figure (about 400 million) needs a source; Amazon deal history too."
   - date: 2027-01-30
     pillar: scams_and_bubbles
     title: "Tulip Mania: The Bubble That Wasn't What You Heard"
     topic: "Dutch tulip mania of 1636-1637 and what modern historians found about it"
     angle: "The most famous bubble in history may be mostly myth, and that's the lesson"
-    hook: "A single tulip bulb for the price of a house. That's the story. The records say something else."
+    hook: "Stop blaming tulips for ruining Holland. A historian looked for one tulip bankruptcy and found zero."
     accuracy: "Use Anne Goldgar's research; separate pamphlet legends from archival evidence."
   - date: 2027-02-02
     pillar: wild_deals
@@ -109,3 +109,171 @@ videos:
     angle: "A savings system older than banks that still funds homes and businesses"
     hook: "No bank, no interest, no paperwork. Just ten friends and a promise."
     accuracy: "Names and origins of each tradition need sources; note the risks honestly."
+  - date: 2027-02-09
+    pillar: company_collapses
+    title: "Sears Was Amazon Before Amazon. Here's What Happened."
+    topic: "Sears from 1886 watch seller and mail-order catalog to America's biggest retailer, its decline, the Kmart merger and the 2018 bankruptcy"
+    angle: "It invented shopping from home a century early, then missed the internet"
+    hook: "A hundred years before Amazon, Americans could order almost anything from one catalog, even a house."
+    accuracy: "Dates differ by source (Walmart passing Sears 1990/1991; Kmart deal announced 2004, closed 2005). Avoid blaming one person as fact."
+  - date: 2027-02-11
+    pillar: comeback_stories
+    title: "Apple Was 90 Days From Running Out of Money"
+    topic: "Apple's 1997 crisis, Steve Jobs's return, the Microsoft investment, cutting the product line, and the iMac comeback"
+    angle: "The comeback started with saying no"
+    hook: "In 1997, Apple lost about a billion dollars in a single year. Its old rival Microsoft helped keep it going."
+    accuracy: "'90 days' is Jobs's own later account; attribute it. Microsoft's $150M was non-voting stock."
+  - date: 2027-02-13
+    pillar: scams_and_bubbles
+    title: "Charles Ponzi: The Man Behind the Name"
+    topic: "Charles Ponzi's 1920 postal reply coupon scheme in Boston, how it worked, how it collapsed, and why the name stuck"
+    angle: "The scheme was named after him, but the real lesson is why people believed"
+    hook: "In 1920, a man in Boston promised to pay you fifty percent interest in forty-five days. Thousands of people believed him."
+    accuracy: "Amounts taken vary widely by source ($7M to $15M); give a range. The coupon idea was real but impossible at scale."
+  - date: 2027-02-16
+    pillar: billionaire_origins
+    title: "He Built Africa's Phone Network and Refused to Pay Bribes"
+    topic: "Mo Ibrahim: from engineer at Cellnet to MSI, founding Celtel in 1998, the 2005 sale for $3.4 billion, the no-bribes rule, and the Ibrahim Prize"
+    angle: "Proof you can build big in hard markets without cutting the corners everyone says you must"
+    hook: "When he started a phone company in Africa, people told him he'd have to pay bribes. He says he never paid a single dollar."
+    accuracy: "The no-bribes claim is Ibrahim's own; attribute it. His personal proceeds from the sale vary by source; avoid a figure."
+  - date: 2027-02-18
+    pillar: wild_deals
+    title: "America Paid 2 Cents an Acre for Alaska"
+    topic: "The 1867 Alaska Purchase: why Russia sold, Seward and Stoeckl's deal for $7.2 million, the 'Seward's Folly' myth, and gold and oil later"
+    angle: "The deal people supposedly laughed at, and why the laughing is partly a myth"
+    hook: "In 1867, the United States bought a piece of land twice the size of Texas for about two cents an acre."
+    accuracy: "How unpopular the deal was is debated; 'Seward's Folly' was a label used by critics, not majority opinion. Klondike gold was in Canada."
+  - date: 2027-02-20
+    pillar: diaspora_money
+    title: "The Money Sent Home Is Bigger Than Foreign Aid"
+    topic: "Remittances: how money sent home by migrants grew larger than aid and investment combined, what it costs to send, and how to send smarter"
+    angle: "The biggest flow of money into poorer countries is ordinary people sending a little at a time"
+    hook: "Every year, migrants send home more money than all the foreign aid in the world, several times over."
+    accuracy: "Use World Bank estimates and give years; costs are averages and vary by corridor."
+  - date: 2027-02-23
+    pillar: company_collapses
+    title: "Lehman Brothers: From a Cotton Store to the Biggest Bankruptcy in US History"
+    topic: "Lehman Brothers: from an Alabama dry goods store in the 1840s to Wall Street giant, the mortgage bet, Repo 105, the failed rescue talks, and the bankruptcy of 15 September 2008"
+    angle: "The firm survived the Civil War and the Great Depression, and borrowed its way to collapse in under two years"
+    hook: "On a Monday morning in September 2008, a firm that was more than 150 years old filed for the biggest bankruptcy in American history."
+    accuracy: "Founding is dated 1844 (Henry's store) or 1850 (Lehman Brothers name); say 'in the 1840s'. Leverage figures vary; Repo 105 figure is up to $50B per the examiner."
+  - date: 2027-02-25
+    pillar: comeback_stories
+    title: "Nintendo's Worst Console Led to Its Best One"
+    topic: "Nintendo's comeback from the Wii U to the Switch: operating losses, Iwata's pay cut, his death in 2015, and the Switch launch on 3 March 2017"
+    angle: "A failure that taught a company exactly what to build next"
+    hook: "In 2014, Nintendo's president cut his own pay in half to take the blame for a console that wasn't selling."
+    accuracy: "Wii U lifetime 13.56M units; Switch 'best-selling Nintendo console' depends on how DS variants are counted; say 'one of the best-selling consoles ever'."
+  - date: 2027-02-27
+    pillar: scams_and_bubbles
+    title: "Theranos: The $9 Billion Blood Test That Didn't Work"
+    topic: "Theranos and Elizabeth Holmes: the promise of tests from a finger-prick, the Edison device, the 2015 Wall Street Journal investigation, and the 2022 fraud conviction"
+    angle: "How a story beat the science, and the warning signs investors missed"
+    hook: "She said one drop of blood from your finger could run hundreds of tests. Investors valued her company at about nine billion dollars."
+    accuracy: "Peak valuation is given as $9B or $10B by different sources; she was convicted of defrauding investors and acquitted on patient counts; sentence 11 years 3 months."
+  - date: 2027-03-02
+    pillar: billionaire_origins
+    title: "Madam C.J. Walker: From Washerwoman to Millionaire"
+    topic: "Madam C.J. Walker: born Sarah Breedlove in 1867 to formerly enslaved parents, a washerwoman, Annie Malone, her hair care company, Walker agents, Indianapolis, and her philanthropy"
+    angle: "She didn't just sell products; she built a sales army of Black women who earned their own money"
+    hook: "She was born on a Louisiana plantation two years after slavery ended. She died one of the richest Black women in America."
+    accuracy: "'First self-made female millionaire' is Guinness's listing but her personal estate was about $600,000; the company may have pushed it over $1M (Bundles). Agent numbers vary (20,000 to 40,000)."
+  - date: 2027-03-04
+    pillar: wild_deals
+    title: "Facebook Paid $1 Billion for an App With 13 Employees"
+    topic: "Facebook's 2012 purchase of Instagram: Systrom and Krieger, 13 employees, about 30 million users, $1 billion in cash and stock, and why it became one of the best deals in tech"
+    angle: "Everyone said it was crazy money for a photo app; the real story is what Facebook was afraid of"
+    hook: "In April 2012, Facebook paid a billion dollars for a photo app that had thirteen employees and no revenue."
+    accuracy: "The headline was $1B, but the stock part fell, so the final value was lower (reports say about $715M to $750M). The FTC case ended in Meta's favour in November 2025."
+  - date: 2027-03-06
+    pillar: diaspora_money
+    title: "Black Wall Street: The Neighbourhood That Built Its Own Wealth"
+    topic: "Greenwood in Tulsa: O.W. Gurley and J.B. Stradford, the dollar that circulated inside the community, the 1921 massacre, rebuilding, urban renewal, and lessons on community wealth"
+    angle: "A neighbourhood built wealth by keeping money circulating, rebuilt after a massacre, and lost it again to a highway"
+    hook: "In 1921, a mob burned 35 blocks of a Black neighbourhood in Tulsa. Within a few years, its people had rebuilt much of it."
+    accuracy: "Death toll: 36 to 39 confirmed, estimates up to about 300; never claim an exact number. Insurance claims were denied. 'Black Wall Street' name origin is uncertain."
+  - date: 2027-03-09
+    pillar: company_collapses
+    title: "WeWork: From $47 Billion to Bankruptcy"
+    topic: "WeWork: Adam Neumann, renting offices long and subletting short, SoftBank's money, the $47 billion valuation, the 2019 IPO filing that fell apart, Neumann's exit, the SPAC, the 2023 bankruptcy and the 2024 restructuring"
+    angle: "A landlord that convinced investors it was a tech company"
+    hook: "In January 2019, WeWork was valued at forty-seven billion dollars. Less than five years later, it filed for bankruptcy."
+    accuracy: "Neumann left with a large payout but wasn't charged with any crime; don't imply fraud. Exit valuation estimates vary."
+  - date: 2027-03-11
+    pillar: comeback_stories
+    title: "The Day Starbucks Closed 7,000 Stores to Teach Coffee"
+    topic: "Starbucks' 2008 turnaround: Howard Schultz returns as CEO in January 2008, the 26 February 2008 three-hour closure of about 7,100 US stores to retrain baristas, store closures, refocusing on coffee, and the recovery"
+    angle: "Sometimes the comeback starts with admitting you lost what made you special"
+    hook: "On the 26th of February, 2008, more than seven thousand Starbucks stores in America closed their doors for about three hours. Nobody was on strike."
+    accuracy: "Closure length: three hours in most sources; store count about 7,000-7,100; don't use unverified store-closure figures."
+  - date: 2027-03-13
+    pillar: scams_and_bubbles
+    title: "Bernie Madoff: The Biggest Ponzi Scheme in History"
+    topic: "Bernie Madoff: Nasdaq chairman, steady returns, the feeder funds, Harry Markopolos's warnings to the SEC, the December 2008 confession to his sons, the 150-year sentence, and Irving Picard's recovery of most of the cash lost"
+    angle: "The red flag wasn't huge returns; it was returns that never went down"
+    hook: "For decades, Bernie Madoff's investors made steady returns, year after year, in good markets and bad. That was the problem."
+    accuracy: "Paper losses about $65 billion, but actual cash lost by investors was about $20 billion; recovery about $13-14 billion by 2018-19."
+  - date: 2027-03-16
+    pillar: wild_deals
+    title: "Google Bought YouTube for $1.65 Billion. Was It a Bargain?"
+    topic: "Google's October 2006 all-stock purchase of YouTube for $1.65 billion: founders Chad Hurley, Steve Chen and Jawed Karim, Google Video's failure, the copyright fears, and YouTube's $36 billion in ad revenue in 2024"
+    angle: "A deal people called crazy that turned out to be one of the best buys in tech"
+    hook: "In 2006, Google paid one point six five billion dollars for a website that was less than two years old, losing money, and facing lawsuits."
+    accuracy: "Deal was all-stock, announced 9 Oct 2006. YouTube's 2024 ad revenue $36.15 billion; don't call it profit. Founding month varies by source (Feb 2005 domain, launched later in 2005)."
+  - date: 2027-03-18
+    pillar: billionaire_origins
+    title: "He Fought His Own Government for Five Years to Build a Phone Company"
+    topic: "Strive Masiyiwa and Econet: the 1993 licence refusal, a five-year legal battle against the state monopoly, near-bankruptcy, the 1998 licence, refusing to pay bribes, building Econet across Africa, Zimbabwe's first billionaire, and his philanthropy"
+    angle: "A fortune built on refusing to cut corners, and on not giving up"
+    hook: "In 1993, a young Zimbabwean engineer asked for permission to start a mobile phone company. It took him five years in court to get it."
+    accuracy: "Court sequence and dates vary by source; say 'about five years' and that he won in court. Forbes first listed him as a billionaire in 2018; net worth changes, so don't give a current figure."
+  - date: 2027-03-20
+    pillar: diaspora_money
+    title: "Ethiopia Built Africa's Biggest Dam With Its People's Money"
+    topic: "The Grand Ethiopian Renaissance Dam: launched in April 2011, financed mostly at home through bonds sold to citizens and the diaspora, salary contributions and donations, 5,150 megawatts, inaugurated September 2025, and the dispute with Egypt and Sudan"
+    angle: "What happens when a nation's teachers, farmers and diaspora become the investors"
+    hook: "Africa's biggest dam wasn't paid for mainly by foreign banks. It was paid for largely by teachers, farmers, taxi drivers and Ethiopians living abroad."
+    accuracy: "Cost estimates range about $4.2-5 billion; the government says about 91% was financed domestically; some Chinese loans paid for turbines and power lines. Treat the Egypt-Sudan dispute neutrally."
+  - date: 2027-03-23
+    pillar: company_collapses
+    title: "BlackBerry Had Everyone Addicted. Then the iPhone Arrived."
+    topic: "BlackBerry (Research In Motion): the CrackBerry era, secure email and BBM, peak global smartphone share above 20% in 2009, underestimating the iPhone and touchscreens, the three-year delay of BlackBerry 10, share falling to under 3% in 2013, the $4.7 billion Fairfax offer, and the move to software"
+    angle: "A company that won the first smartphone war and lost the second by trusting what had made it successful"
+    hook: "In 2009, BlackBerry phones were so addictive that people called them CrackBerries. Four years later, almost nobody wanted one."
+    accuracy: "Peak share 'over 20%' in late 2009 (Canaccord); 2.9% in Q2 2013 (IDC); the Fairfax deal was announced at $4.7B and later changed; don't state the 2016 phone exit without a source."
+  - date: 2027-03-25
+    pillar: comeback_stories
+    title: "Domino's Admitted Its Pizza Was Bad. It Worked."
+    topic: "Domino's 2009 Pizza Turnaround: customers calling the pizza cardboard, a rebuilt recipe, ads in which the company admitted its pizza disappointed people, Patrick Doyle becoming CEO in 2010, the Show Us Your Pizza campaign, and the long rise of the share price"
+    angle: "The comeback began with saying the thing companies never say"
+    hook: "In December 2009, a pizza company ran ads quoting customers who said its pizza tasted like cardboard."
+    accuracy: "Stock 'from about $9 to over $180 over seven years' per CBS; don't use other price claims. Campaign reported as $75 million. Doyle became CEO March 2010."
+  - date: 2027-03-27
+    pillar: scams_and_bubbles
+    title: "FTX: How $8 Billion of Customer Money Disappeared"
+    topic: "FTX and Sam Bankman-Fried: a fast-growing crypto exchange, celebrity ads, the sister trading firm Alameda Research, customer deposits secretly used, the November 2022 run and bankruptcy, conviction in November 2023, a 25-year sentence in March 2024, and the bankruptcy plan that repaid most customers"
+    angle: "When an exchange quietly lends out your money, the trust is the product"
+    hook: "In early 2022, FTX was valued at thirty-two billion dollars. By November, customers couldn't get their money out."
+    accuracy: "Convicted on all seven counts Nov 2023; 25 years on 28 Mar 2024; judge cited over $8bn taken from customers; plan approved Oct 2024 repays most creditors about 119% of claims valued at Nov 2022 prices (customers missed later crypto gains)."
+  - date: 2027-03-30
+    pillar: wild_deals
+    title: "The $50,000 Deal That Made Microsoft"
+    topic: "Microsoft and MS-DOS: IBM's 1980 rush to build a personal computer, Microsoft licensing 86-DOS (QDOS) from Seattle Computer Products and buying all rights in July 1981 for $50,000, the non-exclusive licence that let Microsoft sell MS-DOS to clone makers like Compaq, and how that deal built Microsoft"
+    angle: "The cleverest part of the deal wasn't the price; it was one right that Microsoft kept"
+    hook: "In 1981, Microsoft paid $50,000 for a piece of software. It became the foundation of one of the most valuable companies in history."
+    accuracy: "1980 licence fee reported as $25,000 (Wikipedia), July 1981 full rights $50,000 (CHM); some accounts say $75,000 total. IBM–Digital Research talks: say only that they didn't reach a deal."
+  - date: 2027-04-01
+    pillar: billionaire_origins
+    title: "Nike Started by Selling Shoes at Track Meets"
+    topic: "Phil Knight and Nike: a business school paper about Japanese running shoes, a 1964 handshake with coach Bill Bowerman, Blue Ribbon Sports importing Onitsuka Tiger, selling from his car at track meets, the $35 swoosh by student Carolyn Davidson, the split with Onitsuka and the birth of the Nike brand, Bowerman's waffle-iron sole, and the long rise to global brand"
+    angle: "One of the world's biggest brands began as a side hustle out of a car"
+    hook: "In the 1960s, a young accountant sold running shoes from his car at track meets in Oregon. You know his company today."
+    accuracy: "Founding date 25 Jan 1964 per Nike; $35 swoosh paid to Davidson; first commercial swoosh 1971; Knight counts 1972 split as the real founding; don't state the $500 investment or net worth."
+  - date: 2027-04-03
+    pillar: diaspora_money
+    title: "Maggie Walker: The First Black Woman to Start a Bank in America"
+    topic: "Maggie Lena Walker of Richmond, Virginia: born 1864, rose in the Independent Order of St. Luke, took over in 1899 when it had 1,080 members and $31.61, launched the St. Luke Herald, opened the St. Luke Penny Savings Bank on 2 November 1903 as its president, helped Black families save and buy homes, survived the Depression through a merger into Consolidated Bank and Trust, and her legacy"
+    angle: "Turning pennies into power: a community bank built by people the big banks ignored"
+    hook: "In 1899, a Black women's organisation in Richmond had just thirty-one dollars and sixty-one cents in the bank. Four years later, it opened its own bank."
+    accuracy: "Framing: first Black woman to charter/found and lead a US bank (NPS); Consolidated sold around 2005 per NPS, other dates exist; avoid unverified quotes and family details."

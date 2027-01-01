@@ -1,0 +1,139 @@
+topic: 'BlackBerry (Research In Motion): the CrackBerry era, secure email and BBM,
+  peak global smartphone share above 20% in 2009, underestimating the iPhone and touchscreens,
+  the three-year delay of BlackBerry 10, share falling to under 3% in 2013, the $4.7
+  billion Fairfax offer, and the move to software'
+status: scripted
+created: '2026-12-29'
+title: BlackBerry Had Everyone Addicted. Then the iPhone Arrived.
+title_options:
+- BlackBerry Had Everyone Addicted. Then the iPhone Arrived.
+hook: In 2009, BlackBerry phones were so addictive that people called them CrackBerries.
+  Four years later, almost nobody wanted one.
+publish_at: '2027-03-23T15:00:00Z'
+youtube_id: null
+sources:
+- https://www.npr.org/2013/09/23/225480565/blackberry-agrees-to-sell-itself-for-4-7-billion
+- https://www.huffingtonpost.co.uk/amp/entry/blackberry-sale_n_3979966/
+- https://phys.org/news/2013-09-once-cool-blackberry-pace-rivals.pdf
+- https://en.wikipedia.org/wiki/BlackBerry_Limited
+- https://m.gsmarena.com/blackberry_reports_a_fiscal_q2_loss_of_almost_1_billion-news-6868.php
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A company that won the first smartphone war and lost the second by trusting
+  what had made it successful
+pillar: company_collapses
+idea:
+  angle: A company that won the first smartphone war and lost the second by trusting
+    what had made it successful
+  accuracy_notes: Peak share 'over 20%' in late 2009 (Canaccord); 2.9% in Q2 2013
+    (IDC); the Fairfax deal was announced at $4.7B and later changed; don't state
+    the 2016 phone exit without a source.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-24T20:00:00Z'
+- '2027-03-28T15:00:00Z'
+- '2027-03-29T15:00:00Z'
+planned_for: '2027-03-23'
+planned_title: BlackBerry Had Everyone Addicted. Then the iPhone Arrived.
+launch: false
+factcheck:
+  supported: 5
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 977
+est_minutes: 6.7
+thumbnail_texts:
+- text: 20% TO UNDER 3%
+  accent_word: 3%
+- text: THEY CALLED IT CRACKBERRY
+  accent_word: CRACKBERRY
+- text: THREE YEARS TOO LATE
+  accent_word: LATE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 20% TO UNDER 3%
+  B:
+    file: thumbnails/B.jpg
+    text: THEY CALLED IT CRACKBERRY
+  C:
+    file: thumbnails/C.jpg
+    text: THREE YEARS TOO LATE
+youtube_text:
+  summary: 'In 2009, BlackBerry phones were so addictive people called them CrackBerries.
+    Four years later, almost nobody wanted one. This is how Research In Motion won
+    the first smartphone war and lost the second: secure push email, BBM, a peak above
+    20% of the world market, underestimating the iPhone, the PlayBook, the 2011 outage,
+    BlackBerry 10 arriving three years late, the $4.7 billion buyout offer, and the
+    move to software.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Research In Motion
+    ACT 1: The CrackBerry era
+    ACT 2: The iPhone arrives
+    ACT 3: Three years too late
+    PAYOFF: What BlackBerry became
+    TAKEAWAY: Past success can be a trap
+    OUTRO: Outro
+  tags:
+  - BlackBerry
+  - BlackBerry history
+  - what happened to BlackBerry
+  - BlackBerry downfall
+  - Research In Motion
+  - RIM
+  - CrackBerry
+  - BBM
+  - BlackBerry 10
+  - iPhone vs BlackBerry
+  - smartphone history
+  - company collapse
+  - business failure
+  - business documentary
+  - tech history
+  - business case study
+  hashtags:
+  - '#BlackBerry'
+  - '#BusinessHistory'
+  - '#TechHistory'
+  shorts:
+  - title: The CrackBerry
+    description: From over 20% of the smartphone market to under 3% in four years.
+      Did you have one?
+    hashtags:
+    - '#BlackBerry'
+    - '#BusinessHistory'
+    - '#TechHistory'
+  - title: '"Not a threat"'
+    description: Many at BlackBerry thought business users would never give up a real
+      keyboard. Have you ever underestimated a rival?
+    hashtags:
+    - '#BlackBerry'
+    - '#iPhone'
+    - '#BusinessLessons'
+  - title: Three years too late
+    description: BlackBerry had new software in 2010. It took three years to launch.
+      Speed matters.
+    hashtags:
+    - '#BlackBerry'
+    - '#BusinessLessons'
+    - '#TechHistory'
+pinned_comment: 'Market share figures come from analysts: over 20% at the peak in
+  late 2009 (Canaccord Genuity) and 2.9% in mid-2013 (IDC). The $4.7 billion Fairfax
+  offer from 2013 didn''t go through as announced and was replaced by a $1 billion
+  investment. Sources are in the description.
+
+
+  Did you ever have a BlackBerry? What do you miss about it, if anything? (Not financial
+  advice.)'
+end_screen:
+  launch: business-money-docs 1
+  later: []
+cards:
+- anchor: In January 2007, Apple announced
+  video: business-money-docs 16
+  teaser: How Steve Jobs saved Apple
+- anchor: In 2012, Lazaridis and Balsillie stepped down
+  video: business-money-docs 6
+  teaser: Kodak killed its own idea

@@ -1,6 +1,6 @@
 topic: Rotating savings clubs (susu, esusu, tontine, partner hand) from West Africa
   and the Caribbean to the diaspora
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'Susu: The Savings Circle That Built Immigrant Wealth'
 title_options:
@@ -8,7 +8,16 @@ title_options:
 hook: No bank, no interest, no paperwork. Just ten friends and a promise.
 publish_at: '2027-02-06T15:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Rotating_savings_and_credit_association
+- https://en.wikipedia.org/wiki/Susu_(informal_loan_club)
+- https://www.taylorfrancis.com/books/9780203794050/chapters/10.4324/9780203794050-6
+- https://en.wikipedia.org/wiki/Osusu
+- https://en.wikipedia.org/wiki/Susu_collectors
+- https://www.cbc.ca/radio/thecurrent/remaking-a-living-surviving-the-covid-19-economy-a-special-edition-of-the-current-1.5781493/how-an-old-tradition-is-helping-people-weather-the-pandemic-s-financial-storm-1.5781670
+- https://re.public.polimi.it/bitstream/11311/1100012/1/Enforcement_Roscas_EJDR_Feb2019_pre-print.pdf
+- https://en.wikipedia.org/wiki/Tontine
+- https://www.missionassetfund.org/lending-circles/
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A savings system older than banks that still funds homes and businesses
@@ -25,3 +34,102 @@ shorts_publish_at:
 planned_for: '2027-02-06'
 planned_title: 'Susu: The Savings Circle That Built Immigrant Wealth'
 launch: false
+factcheck:
+  supported: 10
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1268
+est_minutes: 8.7
+thumbnail_texts:
+- text: NO BANK NEEDED
+  accent_word: BANK
+- text: TEN FRIENDS. ONE POT.
+  accent_word: POT
+- text: THE SAVINGS CIRCLE
+  accent_word: CIRCLE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: NO BANK NEEDED
+  B:
+    file: thumbnails/B.jpg
+    text: TEN FRIENDS. ONE POT.
+  C:
+    file: thumbnails/C.jpg
+    text: THE SAVINGS CIRCLE
+youtube_text:
+  summary: 'No bank, no interest, no credit check. Just a group of people who trust
+    each other, a fixed amount every month, and a promise. In Ghana it''s susu, among
+    the Yoruba esusu, in Jamaica partner, in Trinidad sou-sou, in Haiti sol, in Cameroon
+    tontine. This is the rotating savings circle: how the pot moves round, why it
+    works like an interest-free loan for the first member and a savings plan for the
+    last, the susu collectors of Ghana''s markets, how the circles travelled to London,
+    New York and Toronto, and the real risks, from default to dishonest organisers.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: How a savings circle works
+    ACT 1: A loan for some, savings for others
+    ACT 2: Susu, esusu, partner and tontine
+    ACT 3: From village to city to app
+    PAYOFF: The risks
+    TAKEAWAY: Little by little
+    OUTRO: Outro
+  tags:
+  - susu
+  - esusu
+  - sou-sou
+  - partner hand
+  - Jamaican partner
+  - tontine
+  - savings circle
+  - rotating savings club
+  - ROSCA
+  - susu collector
+  - how to save money
+  - saving money without a bank
+  - immigrant wealth
+  - personal finance documentary
+  hashtags:
+  - '#Susu'
+  - '#SavingMoney'
+  - '#QuietWealth'
+  shorts:
+  - title: How a savings circle works
+    description: Ten people, a hundred dollars each a month, and one person takes
+      the whole pot each month. Have you ever been in one?
+    hashtags:
+    - '#Susu'
+    - '#SavingMoney'
+    - '#PersonalFinance'
+  - title: Throw a hand
+    description: In Jamaica, the savings circle is called partner, and members throw
+      a hand. What's it called where you're from?
+    hashtags:
+    - '#Partner'
+    - '#Jamaica'
+    - '#Susu'
+  - title: The risks of a savings circle
+    description: Default, a dishonest organiser, and money that earns nothing while
+      you wait. What rules would you want before joining?
+    hashtags:
+    - '#Susu'
+    - '#SavingMoney'
+    - '#PersonalFinance'
+pinned_comment: 'It''s often said that enslaved West Africans carried the savings
+  circle to the Caribbean. The names suggest a link, but historians say it''s hard
+  to prove, so we didn''t state it as fact. Sources are in the description.
+
+
+  What''s the savings circle called where you or your family are from: susu, partner,
+  sou-sou, sol, tontine? Has one ever helped you? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 5
+  later: []
+cards:
+- anchor: Compare that with borrowing a thousand dollars on a credit card
+  video: business-money-docs 10
+  teaser: What debt did to Toys R Us
+- anchor: It can start with a small amount, set aside regularly
+  video: business-money-docs 13
+  teaser: Spanx began with $5,000

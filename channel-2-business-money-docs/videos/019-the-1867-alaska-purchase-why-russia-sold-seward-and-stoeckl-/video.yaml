@@ -1,0 +1,143 @@
+topic: 'The 1867 Alaska Purchase: why Russia sold, Seward and Stoeckl''s deal for
+  $7.2 million, the ''Seward''s Folly'' myth, and gold and oil later'
+status: scripted
+created: '2026-12-25'
+title: America Paid 2 Cents an Acre for Alaska
+title_options:
+- America Paid 2 Cents an Acre for Alaska
+hook: In 1867, the United States bought a piece of land twice the size of Texas for
+  about two cents an acre.
+publish_at: '2027-02-18T15:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Alaska_Purchase
+- https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska
+- https://history.state.gov/milestones/1866-1898/alaska-purchase
+- https://www.archives.gov/publications/prologue/1994/winter/alaska-check
+- https://www.eb.com/summary/Alaska-Purchase
+- https://en.wikipedia.org/wiki/Danish_West_Indies
+- https://en.wikipedia.org/wiki/Klondike_Gold_Rush
+- https://www.nps.gov/yuch/learn/historyculture/klondike-alaska-gold-rush.htm
+- https://en.wikipedia.org/wiki/Nome_Gold_Rush
+- https://en.wikipedia.org/wiki/Prudhoe_Bay_Oil_Field
+- https://www.history.com/this-day-in-history/march-12/oil-discovered-alaska-prudhoe-bay
+- https://en.wikipedia.org/wiki/Trans-Alaska_Pipeline_System
+- https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+- https://en.wikipedia.org/wiki/Alaska_Native_Claims_Settlement_Act
+ai_imagery_realistic: false
+reviewed_by: null
+angle: The deal people supposedly laughed at, and why the laughing is partly a myth
+pillar: wild_deals
+idea:
+  angle: The deal people supposedly laughed at, and why the laughing is partly a myth
+  accuracy_notes: How unpopular the deal was is debated; 'Seward's Folly' was a label
+    used by critics, not majority opinion. Klondike gold was in Canada.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-19T20:00:00Z'
+- '2027-02-23T15:00:00Z'
+- '2027-02-24T15:00:00Z'
+planned_for: '2027-02-18'
+planned_title: America Paid 2 Cents an Acre for Alaska
+launch: false
+factcheck:
+  supported: 9
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1134
+est_minutes: 7.8
+thumbnail_texts:
+- text: 2 CENTS AN ACRE
+  accent_word: 2 CENTS
+- text: SIGNED AT 4 A.M.
+  accent_word: 4 A.M.
+- text: THE FOLLY MYTH
+  accent_word: MYTH
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 2 CENTS AN ACRE
+  B:
+    file: thumbnails/B.jpg
+    text: SIGNED AT 4 A.M.
+  C:
+    file: thumbnails/C.jpg
+    text: THE FOLLY MYTH
+youtube_text:
+  summary: 'In 1867, the United States bought Alaska from Russia for $7.2 million,
+    nearly 600,000 square miles at about two cents an acre. This is the story of the
+    deal: why Russia wanted to sell after the Crimean War, Seward and Stoeckl''s treaty
+    signed in the early hours, the ''Seward''s Folly'' jokes and why historians say
+    they are partly a myth, the gold rushes, Prudhoe Bay oil, the Alaska Permanent
+    Fund, and the 1971 settlement with Alaska Native peoples. Plus what the deal teaches
+    about value, headlines and thinking in decades.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Russian America
+    ACT 1: Why Russia sold
+    ACT 2: The midnight treaty
+    ACT 3: Seward's Folly and gold
+    PAYOFF: Oil and the Permanent Fund
+    TAKEAWAY: Think in decades
+    OUTRO: Outro
+  tags:
+  - Alaska Purchase
+  - Seward's Folly
+  - Alaska history
+  - William Seward
+  - Russia sold Alaska
+  - 1867 Alaska
+  - why did Russia sell Alaska
+  - best deals in history
+  - Klondike gold rush
+  - Nome gold rush
+  - Prudhoe Bay oil
+  - Alaska Permanent Fund
+  - wild deals
+  - business documentary
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#AlaskaPurchase'
+  - '#History'
+  - '#QuietWealth'
+  shorts:
+  - title: Two cents an acre
+    description: The US bought Alaska in 1867 for about two cents an acre. Then came
+      gold, and oil. Deal of the century?
+    hashtags:
+    - '#AlaskaPurchase'
+    - '#History'
+    - '#Shorts'
+  - title: Seward's Folly was a myth?
+    description: Did Americans really laugh at the Alaska deal? Historians say the
+      story is partly a myth.
+    hashtags:
+    - '#AlaskaPurchase'
+    - '#History'
+    - '#MythBusting'
+  - title: Signed at four in the morning
+    description: Why wait? As the story goes, Seward wanted the Alaska treaty signed
+      that night. Would you have signed?
+    hashtags:
+    - '#AlaskaPurchase'
+    - '#History'
+    - '#WildDeals'
+pinned_comment: 'The story of Seward signing the treaty that same night is how it
+  is usually told, from later accounts. How unpopular the deal really was is debated:
+  historians have found much of the 1867 press in favour. And the Klondike gold rush
+  was in Canada, reached through Alaska. Sources are in the description.
+
+
+  What do you think was the best deal in history? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 3
+  later: []
+cards:
+- anchor: Some accounts say Stoeckl helped things along
+  video: business-money-docs 18
+  teaser: He refused to pay bribes
+- anchor: the value of something is not always clear on the day you buy it
+  video: business-money-docs 12
+  teaser: Buffett's worst deal, he said

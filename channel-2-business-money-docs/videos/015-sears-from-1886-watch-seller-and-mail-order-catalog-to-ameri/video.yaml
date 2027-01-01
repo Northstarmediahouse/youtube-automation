@@ -1,0 +1,145 @@
+topic: Sears from 1886 watch seller and mail-order catalog to America's biggest retailer,
+  its decline, the Kmart merger and the 2018 bankruptcy
+status: scripted
+created: '2026-12-24'
+title: Sears Was Amazon Before Amazon. Here's What Happened.
+title_options:
+- Sears Was Amazon Before Amazon. Here's What Happened.
+hook: A hundred years before Amazon, Americans could order almost anything from one
+  catalog, even a house.
+publish_at: '2027-02-09T15:00:00Z'
+youtube_id: null
+sources:
+- https://www.history.com/articles/history-of-sears
+- https://en.wikipedia.org/wiki/Sears
+- https://www.smithsonianmag.com/history/rise-and-fall-sears-180964181/
+- https://www.npr.org/2018/10/16/657923126/how-the-sears-catalog-was-revolutionary-in-the-jim-crow-era
+- https://www.history.com/articles/sears-catalog-houses-hubcaps
+- https://en.wikipedia.org/wiki/Sears_Catalog_Home
+- https://fortune.com/2018/10/15/the-rise-and-fall-of-sears-a-timeline-from-its-founding-to-its-bankruptcy/
+- https://ebsco.com/research-starters/history/prodigy-introduces-dial-service
+- https://en.wikipedia.org/wiki/Prodigy_(online_service)
+- https://en.wikipedia.org/wiki/Willis_Tower
+- https://en.wikipedia.org/wiki/Sears_Holdings
+- https://money.cnn.com/2017/01/05/investing/sears-sells-craftsman-stanley-black-decker/
+- https://www.retailtouchpoints.com/features/news-briefs/sears-files-for-bankruptcy-after-failing-to-adapt-to-retail-s-transformation
+- https://fortune.com/2018/10/15/sears-bankruptcy-filing-debt/
+- https://en.wikipedia.org/wiki/Transformco
+ai_imagery_realistic: false
+reviewed_by: null
+angle: It invented shopping from home a century early, then missed the internet
+pillar: company_collapses
+idea:
+  angle: It invented shopping from home a century early, then missed the internet
+  accuracy_notes: Dates differ by source (Walmart passing Sears 1990/1991; Kmart deal
+    announced 2004, closed 2005). Avoid blaming one person as fact.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-10T20:00:00Z'
+- '2027-02-14T15:00:00Z'
+- '2027-02-15T15:00:00Z'
+planned_for: '2027-02-09'
+planned_title: Sears Was Amazon Before Amazon. Here's What Happened.
+launch: false
+factcheck:
+  supported: 12
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1249
+est_minutes: 8.6
+thumbnail_texts:
+- text: AMAZON BEFORE AMAZON
+  accent_word: BEFORE
+- text: A HOUSE BY MAIL
+  accent_word: MAIL
+- text: IT QUIT IN 1993
+  accent_word: '1993'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: AMAZON BEFORE AMAZON
+  B:
+    file: thumbnails/B.jpg
+    text: A HOUSE BY MAIL
+  C:
+    file: thumbnails/C.jpg
+    text: IT QUIT IN 1993
+youtube_text:
+  summary: Long before Amazon, one American company sold almost everything by mail,
+    including whole houses. Sears started in 1886 with a box of watches, built a catalogue
+    that reached farms across America, sold tens of thousands of kit homes, opened
+    stores, built the Sears Tower, and even co-owned an early online service. Then
+    the catalogue stopped in 1993, just before online shopping took off. This is how
+    Sears rose, what it missed, the Kmart merger, the sale of its best brands, the
+    2018 bankruptcy, and the lessons for anyone building something to last.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A box of watches
+    ACT 1: The catalogue that reached every farm
+    ACT 2: Stores, insurance and a tower
+    ACT 3: Kmart, brands and the long decline
+    PAYOFF: Amazon before Amazon
+    TAKEAWAY: Lessons for your business
+    OUTRO: Outro
+  tags:
+  - Sears
+  - Sears history
+  - Sears bankruptcy
+  - what happened to Sears
+  - Sears catalog
+  - Sears kit homes
+  - Sears Roebuck
+  - Richard Sears
+  - Kmart
+  - Eddie Lampert
+  - retail collapse
+  - business documentary
+  - company collapse
+  - Amazon
+  - business lessons
+  - Quiet Wealth
+  hashtags:
+  - '#Sears'
+  - '#BusinessHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: A house from a catalogue
+    description: Sears once sold whole houses by mail. The parts arrived by train,
+      ready to build. Have you seen a Sears house?
+    hashtags:
+    - '#Sears'
+    - '#BusinessHistory'
+    - '#Shorts'
+  - title: The box of watches
+    description: In 1886 a railway station agent found a way to sell a box of watches.
+      That was the start of Sears.
+    hashtags:
+    - '#Sears'
+    - '#Entrepreneur'
+    - '#BusinessHistory'
+  - title: It stopped the catalogue in 1993
+    description: Sears ended its big catalogue in 1993, just before online shopping
+      took off. What would you have done?
+    hashtags:
+    - '#Sears'
+    - '#Amazon'
+    - '#BusinessHistory'
+pinned_comment: 'Why Sears fell is still argued over. Critics say it was starved of
+  investment under Eddie Lampert; Lampert says his money kept it alive longer. We
+  gave both sides. The year Walmart passed Sears is usually put around 1990. Sources
+  are in the description.
+
+
+  Did your family ever order from the Sears catalogue, or live in a Sears kit house?
+  (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 3
+  later: []
+cards:
+- anchor: In the late 1980s, it co-owned an early online service
+  video: business-money-docs 6
+  teaser: Kodak saw the future too
+- anchor: When Sears and Kmart merged
+  video: business-money-docs 10
+  teaser: What debt did to Toys R Us

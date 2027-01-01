@@ -1,6 +1,6 @@
 topic: The Epic of Sundiata Keita as told by griots, and the founding of the Mali
   Empire
-status: idea
+status: scripted
 created: '2026-12-11'
 title: The Lion Prince Who Founded the Mali Empire
 title_options:
@@ -9,7 +9,14 @@ hook: He couldn't walk until he was seven. He grew up to found one of the greate
   empires on Earth.
 publish_at: '2027-02-08T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Griot
+- https://en.wikipedia.org/wiki/Epic_of_Sundiata
+- https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic
+- https://en.wikipedia.org/wiki/Sundiata_Keita
+- https://ich.unesco.org/en/RL/manden-charter-proclaimed-in-kurukan-fuga-00290
+- https://en.wikipedia.org/wiki/Kouroukan_Fouga
+- https://en.wikipedia.org/wiki/Mansa_Musa
 ai_imagery_realistic: false
 reviewed_by: null
 angle: A boy who could not walk becomes the founder of an empire, and griots kept
@@ -28,3 +35,109 @@ shorts_publish_at:
 planned_for: '2027-02-08'
 planned_title: The Lion Prince Who Founded the Mali Empire
 launch: false
+factcheck:
+  supported: 9
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1230
+est_minutes: 8.5
+thumbnail_texts:
+- text: HE COULD NOT WALK
+  accent_word: WALK
+- text: THE LION PRINCE
+  accent_word: LION
+- text: KEPT BY GRIOTS
+  accent_word: GRIOTS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HE COULD NOT WALK
+  B:
+    file: thumbnails/B.jpg
+    text: THE LION PRINCE
+  C:
+    file: thumbnails/C.jpg
+    text: KEPT BY GRIOTS
+youtube_text:
+  summary: 'As a child, Sundiata Keita could not walk. The griots, West Africa''s
+    hereditary historians, say he stood up on an iron bar that bent under him, went
+    into exile, came home to defeat the sorcerer-king Sumanguru of the Sosso, and
+    founded the Mali Empire. This is the Epic of Sundiata as griots tell it: Sogolon
+    and her son, the years in Mema, the rooster''s spur, the battle of Kirina, and
+    the Kurukan Fuga assembly. Then we check the epic against the written record,
+    from Ibn Khaldun''s Mari Jata to what historians still debate.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Who are the griots?
+    ACT 1: The boy who could not walk
+    ACT 2: Exile, and the sorcerer-king
+    ACT 3: Kirina and Kurukan Fuga
+    PAYOFF: How much is history?
+    TAKEAWAY: History kept in memory
+    OUTRO: Coming up next
+  tags:
+  - Sundiata Keita
+  - Epic of Sundiata
+  - Sundiata
+  - Mali Empire
+  - founder of the Mali Empire
+  - griots
+  - griot
+  - Battle of Kirina
+  - Sumanguru Kante
+  - Kurukan Fuga
+  - Manden Charter
+  - Mande history
+  - kora
+  - Mansa Musa
+  - West African history
+  - African history documentary
+  hashtags:
+  - '#Sundiata'
+  - '#MaliEmpire'
+  - '#AfricanHistory'
+  shorts:
+  - title: The boy who could not walk
+    description: The griots say Sundiata stood on an iron bar so heavy it bent. Then
+      he founded the Mali Empire. Had you heard his story?
+    hashtags:
+    - '#Sundiata'
+    - '#MaliEmpire'
+    - '#AfricanHistory'
+  - title: 'Griots: Africa''s living historians'
+    description: Historians, storytellers and advisers to kings, with the history
+      kept in memory and music. Are there griots in your family's tradition?
+    hashtags:
+    - '#Griot'
+    - '#AfricanHistory'
+    - '#Kora'
+  - title: The arrow with a rooster's spur
+    description: In the epic, Sumanguru's magic had one weakness, and his own wife
+      revealed it. Which version of the story do you know?
+    hashtags:
+    - '#Sundiata'
+    - '#MaliEmpire'
+    - '#AfricanHistory'
+pinned_comment: 'Every griot tells the Epic of Sundiata a little differently, and
+  we followed the version Djibril Tamsir Niane recorded from Mamadou Kouyaté. The
+  battle of Kirina is usually dated to around 1235, but the exact year isn''t certain,
+  and the written Manden Charter is a modern reconstruction of the oral tradition.
+  Sources are in the description.
+
+
+  Which version of Sundiata''s story did you grow up with? Is there a griot, or a
+  family storyteller, in your family''s tradition?'
+end_screen:
+  launch: african-history 1
+  later:
+  - from: '2027-02-10'
+    video: african-history 13
+    why: the outro promises coffee and the dancing goats next
+cards:
+- anchor: In the Mande world of West Africa, a griot
+  video: african-history 7
+  teaser: The drum that could talk
+- anchor: his successor Mansa Musa made his famous pilgrimage
+  video: african-history 1
+  teaser: Mansa Musa's famous journey

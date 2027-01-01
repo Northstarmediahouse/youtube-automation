@@ -1,0 +1,475 @@
+{
+  "title": "Maggie Walker: The First Black Woman to Start a Bank in America",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1899, a Black organisation in Richmond, Virginia, was nearly broke. It had just over a thousand members, thirty-one dollars and sixty-one cents in its treasury, and four hundred dollars of unpaid bills.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "old ledger book with small numbers, 1899, close-up, warm light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$31.61",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Four years later, that same organisation opened its own bank. The woman who led it became the first African American woman to found and run a bank in the United States. Her name was Maggie Lena Walker. And her story is about how a community that the big banks ignored built its own.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Maggie Lena Walker portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Maggie Lena Walker",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Maggie Lena Walker was born in Richmond, Virginia, in 1864, during the American Civil War. Her mother had been enslaved. After the war, her mother worked as a laundress, washing clothes for white families, and young Maggie helped by collecting and delivering the laundry.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Richmond Virginia 1870s street",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Richmond, 1864",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She did well at school and trained as a teacher. But in those days, married women were often not allowed to keep teaching. After she married, she had to leave her job. So she put her energy somewhere else.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "old schoolhouse",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A teacher",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She married a man named Armstead Walker in 1886, and that ended her teaching career, because her school had a rule against employing married women. They had sons together, and she threw herself into the work of the order.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "old wedding photo 1880s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1886",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "As a teenager, she had joined the Independent Order of St. Luke. It was a mutual aid society: a group where Black members paid small dues, and in return, the society helped them when they were sick, and helped pay for funerals when they died.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "members of a mutual aid society meeting in a church hall, 1880s, dignified",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Order of St. Luke",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Why did people need societies like this? Because after slavery ended, Black Americans faced discrimination almost everywhere. Many white-owned banks and insurance companies wouldn't serve them, or treated them unfairly. So Black communities built their own institutions to protect each other.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "old bank building exterior",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Shut out",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Maggie Walker rose through the order, taking on bigger roles over the years. In 1899, she was elected its leader, with the title of Right Worthy Grand Secretary. It was a big title for an organisation in deep trouble.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "1899: in charge",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Maggie Walker early 1900s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "When she took over, the order had fifty-seven local councils, one thousand and eighty members, thirty-one dollars and sixty-one cents, and four hundred dollars in debts. She would lead it for the rest of her life.",
+          "visuals": [
+            {
+              "kind": "chart",
+              "query": "1,080 members, $31.61 in treasury, $400 debts",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A society in trouble",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Walker had a plan. She wanted the order to do more than pay for funerals. She wanted it to help Black families build wealth while they were alive.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Build wealth while alive",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "family in front of a small house",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "First, she started a newspaper, the St. Luke Herald, in 1902. It spread news of the order, encouraged members to save, and spoke out against injustice.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "St. Luke Herald newspaper",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The St. Luke Herald",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then came her boldest idea: a bank. The order's members, and the wider Black community of Richmond, needed a safe place to save their money, and a lender that would actually lend to them.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A bank of their own",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "coins in a jar",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "On the second of November 1903, the St. Luke Penny Savings Bank opened its doors in the order's headquarters on St. James Street in Richmond. Maggie Walker was its president.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "St. Luke Penny Savings Bank Richmond",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "2 November 1903",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "The name said it all. Penny savings. The bank welcomed small savers, including children. It encouraged people to save even a few pennies at a time, and helped them add up to something real.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "child putting coins in a piggy bank",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Every penny counts",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The bank also lent money to Black families to buy homes, people who would often have been turned away elsewhere. Over the years, it helped many in Richmond become homeowners. Owning a home meant security, and wealth that could be passed down.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "historic row houses Richmond Jackson Ward",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Homes of their own",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Walker also had to fight back against people who wanted Black businesses to fail. The order even opened a department store, the St. Luke Emporium, so Black shoppers could shop with dignity and Black women could find work. White store owners opposed it, and it struggled from the start. It closed after about six years. But the bank kept growing.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "early 1900s department store interior, Black shop assistants, dignified",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The St. Luke Emporium",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "There were obstacles from the state too. Virginia introduced a rule that the order and its bank had to be separated. Walker adapted, and the bank continued as its own institution.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Virginia state capitol Richmond",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A new rule",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "As it grew, the bank moved to bigger buildings, first in 1905, then again in 1911.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "St. Luke Bank building First and Marshall Streets",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Growing",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Then came the Great Depression. Thousands of American banks failed. To survive, the St. Luke bank merged with other Black-owned banks in Richmond. In 1930, the new bank opened as the Consolidated Bank and Trust Company, with Walker as chairman of its board.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Great Depression bank run crowd",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Consolidated Bank and Trust",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Maggie Walker died in 1934. But the bank she helped build lasted for decades longer. According to the US National Park Service, it survived as an independent, Black-owned bank until it was bought in 2005, making it one of the longest-running Black-owned banks in American history.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Lasting for decades",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "historic bank interior",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today, her home in Richmond is a National Historic Site, and a statue of her stands in the city.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Maggie Walker statue Richmond",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Remembered",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "And notice how she did it. She didn't start with rich investors. She started with an organisation of ordinary people paying small dues, built trust through a newspaper, and only then asked them to save. Trust came first, and the money followed.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Trust first, money second",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "handshake community",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Here's the lesson. When the system shut people out, Maggie Walker didn't wait for it to change. She helped her community pool its money and build its own bank. Small savings, collected together and lent wisely, can change lives. Pennies, added up, can become power. This is not financial advice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Pennies can become power",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "community members together",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of Madam C.J. Walker, who built a fortune from hair care after being born to formerly enslaved parents. Subscribe for more stories about money and business. And tell me in the comments: does your community have a savings group or a bank of its own?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "Madam C.J. Walker portrait",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "From $31.61 to a bank",
+      "beats": [
+        {
+          "narration": "In 1899, the Order of St. Luke in Richmond had thirty-one dollars and sixty-one cents. Its new leader, Maggie Walker, turned it around. In 1903, it opened its own bank, with her as president. Had you heard of her? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Maggie Walker",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$31.61",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Penny savings",
+      "beats": [
+        {
+          "narration": "Maggie Walker's bank was called the St. Luke Penny Savings Bank. It welcomed small savers, even children, and lent to Black families to buy homes when other banks wouldn't. What's the smallest amount you save? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "piggy bank",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Every penny counts",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Surviving the Depression",
+      "beats": [
+        {
+          "narration": "When the Great Depression hit, thousands of banks failed. Maggie Walker's bank merged with other Black-owned banks and survived, lasting as an independent bank until 2005. What's the secret to lasting? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Depression bank",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "It survived",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Order had 57 councils, 1,080 members, $31.61, $400 debts in 1899",
+    "St. Luke Penny Savings Bank opened 2 Nov 1903 at 900 St. James St; Walker president; first Black woman to found and lead a US bank",
+    "Taught; career ended on marriage 1886 under rule against married teachers; mother a laundress",
+    "St. Luke Herald 1902; Emporium 1905-1911 opposed by white store owners; state rule separating order and bank",
+    "Merged into Consolidated Bank and Trust 1930; Walker chairman; independent until bought 2005 (NPS)",
+    "Died 1934; home is a National Historic Site; statue in Richmond"
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "title": "The Balafon: The Sacred Xylophone One Family Has Guarded for Centuries",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In a small village in northern Guinea, near the border with Mali, there's a round mud hut. Inside it is a wooden instrument that, according to tradition, is around eight hundred years old.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "round mud hut village Guinea",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Niagassola, Guinea",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Only one man is allowed to play it, and only on special occasions. His family has guarded it, the story says, since the days of the great king Sundiata, founder of the Mali Empire. The instrument is called the Sosso Bala. It's a balafon, a West African xylophone. And this is its story.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Sosso Bala balafon Niagassola",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Sosso Bala",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "A balafon is made of wooden keys, or slats, laid in a row on a frame. Each key is a different length, so each one plays a different note. The player strikes them with two sticks, often padded with rubber.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "balafon player close-up mallets",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The balafon",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Under each key hangs a calabash, a dried gourd. The gourd acts like a speaker, making the sound louder and richer. Bigger gourds sit under the lower notes, smaller ones under the higher notes.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "balafon gourds underneath keys",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Gourd resonators",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And here's the clever part. Many balafons have small holes cut in the gourds, covered with a thin membrane. Traditionally, this was often the silk of a spider's egg sac. When the key is struck, the membrane vibrates and buzzes. That buzz gives the balafon its warm, lively sound.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "close-up of a gourd with a small hole covered by a thin membrane, macro",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The buzz",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The balafon is played across West Africa, from Senegal and Guinea to Mali, Burkina Faso and Côte d'Ivoire. Its name comes from the Mande languages. Bala is the instrument, and fo means to play or to speak. So balafon can mean playing the bala, or making the bala speak.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "West Africa, Mande world highlighted, Guinea, Mali, Burkina Faso",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bala + fo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The balafon isn't only found among the Mande. The Senufo people of Mali, Burkina Faso and Côte d'Ivoire have their own balafon traditions, which UNESCO also recognises. In northern Ghana, a related instrument called the gyil is played by the Dagara people, especially at funerals, where its music helps guide the dead. Each region has its own tunings, rhythms and rules.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "gyil xylophone Ghana player",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Many balafons",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "To understand the Sosso Bala, we have to go back to the early thirteenth century, to the story of Sundiata. At that time, the Mande people were ruled by Sumanguru Kanté, the powerful king of Sosso. In the epic, he's a feared sorcerer king.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "fearsome sorcerer king on a throne in a dark mud palace, 13th century, West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sumanguru, king of Sosso",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "According to tradition, Sumanguru owned a remarkable balafon. Some say he made it himself. Others say it was given to him by a jinn, a spirit. He kept it in a secret chamber, and no one else was allowed to play it.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "wooden balafon in a dark secret chamber, mysterious light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A secret balafon",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, the young prince Sundiata had a griot, a musician and keeper of history, named Bala Faseke Kouyaté. The griot was sent to Sumanguru's court.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young West African griot travelling on foot, 13th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bala Faseke Kouyaté",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The story says that one day, when Sumanguru was away, Bala Faseke found the secret room. He saw the balafon, and he couldn't resist. He sat down and began to play.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "griot secretly playing a balafon in a dark chamber, candlelight",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "He couldn't resist",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Sumanguru heard the music from far away and rushed back, furious. But as he came closer, the griot began to sing his praises. The music was so beautiful, and the praise so fine, that Sumanguru's anger melted. He kept Bala Faseke as his own griot, and forbade him to leave.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "angry king entering a room, then listening, calm, music in the air",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Anger melted",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That made the war between Sundiata and Sumanguru personal. Sundiata gathered his allies, and in about 1235, at the Battle of Kirina, he defeated the king of Sosso. Sumanguru vanished, and the Mali Empire was born.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "battle of Kirina, cavalry charge on a plain, epic, not graphic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kirina, about 1235",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The tradition says the great balafon then passed to Bala Faseke and his family, the Kouyatés. Sundiata made them its guardians. And ever since, the story goes, the Kouyaté griots have been the balafon's keepers.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "king handing a balafon to a griot family, ceremony, golden light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Kouyaté family",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Today, the Sosso Bala is kept in Niagassola, a village in northern Guinea. It's about one and a half metres long, with twenty wooden keys and gourds fixed below them.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Sosso Bala balafon close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "20 keys",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It's guarded by the Dökala family, a branch of the Kouyaté griots. The head of the family, called the balatigui, the master of the bala, is its guardian. He alone may play it, and only on special occasions, such as the Muslim New Year and funerals.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "elder griot Guinea traditional dress",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The balatigui",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nobody has tested its age scientifically, so we can't be sure how old it really is. What we know is that it's treated as sacred, and as a living link to the Epic of Sundiata. It's not just an instrument. It's a family's inheritance and a people's memory.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A living link",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "griots gathered under a tree",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Learning the balafon in a griot family usually starts in childhood. Children watch and listen to their elders, then begin on simple patterns, slowly building up to the long, complex pieces that accompany the old stories. The music, the history and the family name are passed down together.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "child learning balafon from an elder",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Learned from childhood",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "In 2001, UNESCO named the cultural space of the Sosso Bala one of the first Masterpieces of the Oral and Intangible Heritage of Humanity. It was added to UNESCO's Representative List in 2008. UNESCO also warned of a threat: fewer young people were staying in the village to learn, as many moved away to cities.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "UNESCO intangible heritage logo style",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "UNESCO, 2001",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, the balafon itself has travelled the world. Kouyaté musicians now play it on concert stages in Europe and the Americas. In 2019, the balafon player Balla Kouyaté, who lives in the United States, received a National Heritage Fellowship, America's highest honour for folk and traditional artists.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "balafon player on a concert stage",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Around the world",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Most instruments are made to be played as often as possible. The Sosso Bala is the opposite. It's kept safe, played rarely, and passed down carefully, because what matters most isn't the sound. It's the story. It reminds us that in many African traditions, music isn't only entertainment. It's history, kept alive by the people who carry it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Music as history",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "balafon at sunset silhouette",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the Epic of Sundiata, the story of the lion king of Mali that the griots still tell. Subscribe for more of Africa's stories, told with care. And tell me in the comments: have you ever heard a balafon played live?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "young lion prince of Mali standing tall, golden light",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "An instrument only one man may play",
+      "beats": [
+        {
+          "narration": "In a village in Guinea, a balafon called the Sosso Bala is kept in a mud hut. Tradition says it's about eight hundred years old, and only the family's elder may play it, on special occasions. Would you want to hear it? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Sosso Bala",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Sosso Bala",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The griot who couldn't resist",
+      "beats": [
+        {
+          "narration": "The legend says the griot Bala Faseke Kouyaté found a king's secret balafon and started to play. The furious king came running, but the music and praise calmed him. Have you heard this story? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "griot playing balafon secretly",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "He couldn't resist",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The spider silk buzz",
+      "beats": [
+        {
+          "narration": "Many balafons have small holes in their gourds, covered with a thin membrane, traditionally spider egg sac silk. When a key is struck, it buzzes, giving the balafon its warm, lively sound. Clever, right? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "balafon gourds",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The buzz",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Sosso Bala kept at Niagassola, Guinea, by Dökala/Kouyaté family; ~1.5 m, 20 slats; balatigui plays on special occasions",
+    "Legend: owned by Sumanguru Kanté (made by him or given by a jinn); passed to Bala Faseke Kouyaté",
+    "UNESCO proclaimed 2001, inscribed 2008; rural exodus threat",
+    "Balla Kouyaté National Heritage Fellowship 2019",
+    "Age ~800 years is tradition, untested; Kirina c.1235; spider-silk membranes; gyil of Dagara; Senufo balafon recognised by UNESCO"
+  ]
+}

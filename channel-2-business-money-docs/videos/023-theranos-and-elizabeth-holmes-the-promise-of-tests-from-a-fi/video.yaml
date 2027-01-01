@@ -1,0 +1,136 @@
+topic: 'Theranos and Elizabeth Holmes: the promise of tests from a finger-prick, the
+  Edison device, the 2015 Wall Street Journal investigation, and the 2022 fraud conviction'
+status: scripted
+created: '2026-12-25'
+title: 'Theranos: The $9 Billion Blood Test That Didn''t Work'
+title_options:
+- 'Theranos: The $9 Billion Blood Test That Didn''t Work'
+hook: She said one drop of blood from your finger could run hundreds of tests. Investors
+  valued her company at about nine billion dollars.
+publish_at: '2027-02-27T15:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Elizabeth_Holmes
+- https://en.wikipedia.org/wiki/Theranos
+- https://fortune.com/2016/05/19/theranos-void-edison-results/
+- https://time.com/4341219/theranos-invalidated-blood-test-results/
+- https://www.nbcnews.com/business/business-news/elizabeth-holmes-sentenced-theranos-trial-rcna57344
+ai_imagery_realistic: false
+reviewed_by: null
+angle: How a story beat the science, and the warning signs investors missed
+pillar: scams_and_bubbles
+idea:
+  angle: How a story beat the science, and the warning signs investors missed
+  accuracy_notes: Peak valuation is given as $9B or $10B by different sources; she
+    was convicted of defrauding investors and acquitted on patient counts; sentence
+    11 years 3 months.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-28T20:00:00Z'
+- '2027-03-04T15:00:00Z'
+- '2027-03-05T15:00:00Z'
+planned_for: '2027-02-27'
+planned_title: 'Theranos: The $9 Billion Blood Test That Didn''t Work'
+launch: false
+factcheck:
+  supported: 6
+  contested: 1
+  unsupported: 1
+  incorrect: 0
+words: 999
+est_minutes: 6.9
+thumbnail_texts:
+- text: ONE DROP OF BLOOD
+  accent_word: DROP
+- text: THE TEST THAT FAILED
+  accent_word: FAILED
+- text: $9 BILLION, NO PROOF
+  accent_word: NO PROOF
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: ONE DROP OF BLOOD
+  B:
+    file: thumbnails/B.jpg
+    text: THE TEST THAT FAILED
+  C:
+    file: thumbnails/C.jpg
+    text: $9 BILLION, NO PROOF
+youtube_text:
+  summary: 'Elizabeth Holmes said a few drops of blood from your fingertip could run
+    a whole range of medical tests. Investors valued Theranos at about nine billion
+    dollars. But the machine didn''t do what she said. This is the story of Theranos:
+    the promise, the famous backers, the secrecy, the whistleblowers, the 2015 Wall
+    Street Journal investigation, voided test results, and her 2022 conviction for
+    defrauding investors. Plus the red flags to watch for before you trust anything
+    with your money.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The big promise
+    ACT 1: The pitch and the backers
+    ACT 2: Behind the curtain
+    ACT 3: The fall
+    PAYOFF: The real cost
+    TAKEAWAY: Three red flags
+    OUTRO: Outro
+  tags:
+  - Theranos
+  - Elizabeth Holmes
+  - Theranos scandal
+  - Theranos explained
+  - Silicon Valley fraud
+  - startup fraud
+  - Bad Blood
+  - John Carreyrou
+  - Edison blood test
+  - investor fraud
+  - red flags investing
+  - scams and frauds
+  - business documentary
+  - money lessons
+  - startup lessons
+  - Quiet Wealth
+  hashtags:
+  - '#Theranos'
+  - '#ElizabethHolmes'
+  - '#QuietWealth'
+  shorts:
+  - title: A few drops of blood
+    description: A $9 billion valuation, and a blood test that didn't work as claimed.
+      Would you have believed her?
+    hashtags:
+    - '#Theranos'
+    - '#ElizabethHolmes'
+    - '#Startups'
+  - title: The whistleblowers
+    description: Young employees at Theranos spoke up and faced legal threats. Would
+      you speak up at work?
+    hashtags:
+    - '#Theranos'
+    - '#Whistleblower'
+    - '#Business'
+  - title: Three red flags
+    description: Famous backers but few experts, secrecy, and pressure on people who
+      ask questions. Which red flag would you spot?
+    hashtags:
+    - '#Theranos'
+    - '#MoneyLessons'
+    - '#RedFlags'
+pinned_comment: 'Sources put Theranos''s peak value at about $9 billion or $10 billion.
+  Elizabeth Holmes was convicted of defrauding investors and acquitted of the charges
+  of defrauding patients. Her former partner, Sunny Balwani, was also convicted. Sources
+  are in the description.
+
+
+  What''s the biggest red flag you''ve ever spotted in an investment or a business
+  pitch? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later: []
+cards:
+- anchor: Holmes was a gifted fundraiser
+  video: business-money-docs 17
+  teaser: The original Ponzi scheme
+- anchor: Theranos was also extremely secretive
+  video: business-money-docs 8
+  teaser: How Enron hid billions

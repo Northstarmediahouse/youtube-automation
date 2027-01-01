@@ -1,0 +1,139 @@
+topic: 'Google''s October 2006 all-stock purchase of YouTube for $1.65 billion: founders
+  Chad Hurley, Steve Chen and Jawed Karim, Google Video''s failure, the copyright
+  fears, and YouTube''s $36 billion in ad revenue in 2024'
+status: scripted
+created: '2026-12-27'
+title: Google Bought YouTube for $1.65 Billion. Was It a Bargain?
+title_options:
+- Google Bought YouTube for $1.65 Billion. Was It a Bargain?
+hook: In 2006, Google paid one point six five billion dollars for a website that was
+  less than two years old, losing money, and facing lawsuits.
+publish_at: '2027-03-16T15:00:00Z'
+youtube_id: null
+sources:
+- https://money.cnn.com/2006/10/09/technology/googleyoutube_deal/index.htm
+- https://www.poynter.org/reporting-editing/2014/today-in-media-history-google-buys-youtube-in-2006
+- https://www.thewrap.com/youtube-ad-revenue-q4-2024/
+- https://musicbusinessworldwide.com/youtubes-quarterly-ad-revenues-top-10b-for-the-first-time-in-q4-2024
+- https://www.eweek.com/cloud/google-viacom-settle-suit-regarding-youtube/
+- https://insurancejournal.com/news/national/2014/03/19/323679.htm
+- https://www.npr.org/2006/10/10/6229733/google-youtube-purchase-a-shift-in-strategy
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A deal people called crazy that turned out to be one of the best buys in tech
+pillar: wild_deals
+idea:
+  angle: A deal people called crazy that turned out to be one of the best buys in
+    tech
+  accuracy_notes: Deal was all-stock, announced 9 Oct 2006. YouTube's 2024 ad revenue
+    $36.15 billion; don't call it profit. Founding month varies by source (Feb 2005
+    domain, launched later in 2005).
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-17T20:00:00Z'
+- '2027-03-21T15:00:00Z'
+- '2027-03-22T15:00:00Z'
+planned_for: '2027-03-16'
+planned_title: Google Bought YouTube for $1.65 Billion. Was It a Bargain?
+launch: false
+factcheck:
+  supported: 5
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 895
+est_minutes: 6.2
+thumbnail_texts:
+- text: $1.65 BILLION BARGAIN?
+  accent_word: BARGAIN?
+- text: PEOPLE CALLED IT CRAZY
+  accent_word: CRAZY
+- text: NOW $36B A YEAR
+  accent_word: $36B
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $1.65 BILLION BARGAIN?
+  B:
+    file: thumbnails/B.jpg
+    text: PEOPLE CALLED IT CRAZY
+  C:
+    file: thumbnails/C.jpg
+    text: NOW $36B A YEAR
+youtube_text:
+  summary: 'In October 2006, Google paid $1.65 billion in shares for a website that
+    was less than two years old, losing money and facing lawsuits. In 2024, YouTube
+    earned about $36 billion from advertising. This is the story of the Google-YouTube
+    deal: three former PayPal employees, ''Me at the zoo'', Google Video losing the
+    race, the Viacom lawsuit, Content ID, the Partner Program, and what the deal teaches
+    about paying for the future.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Three founders
+    ACT 1: Explosive growth
+    ACT 2: Google makes its move
+    ACT 3: Lawsuits and Content ID
+    PAYOFF: Was it a bargain?
+    TAKEAWAY: Pay for what it could become
+    OUTRO: Outro
+  tags:
+  - Google buys YouTube
+  - YouTube history
+  - YouTube acquisition
+  - Google YouTube deal
+  - YouTube founders
+  - Chad Hurley
+  - Steve Chen
+  - Jawed Karim
+  - Me at the zoo
+  - best acquisitions ever
+  - tech deals
+  - Viacom vs YouTube
+  - business documentary
+  - money lessons
+  - investing lessons
+  - Quiet Wealth
+  hashtags:
+  - '#YouTube'
+  - '#Google'
+  - '#QuietWealth'
+  shorts:
+  - title: $1.65 billion for a 2-year-old website
+    description: '"Losing money, facing lawsuits, and now earning about $36 billion
+      a year in ads. Was it a bargain?"'
+    hashtags:
+    - '#YouTube'
+    - '#Google'
+    - '#Business'
+  - title: The first YouTube video
+    description: '"Nineteen seconds at the San Diego Zoo, in April 2005. Have you
+      watched it?"'
+    hashtags:
+    - '#YouTube'
+    - '#TechHistory'
+    - '#MeAtTheZoo'
+  - title: How YouTube turned enemies into partners
+    description: '"Content ID let media companies share the ad money instead of suing.
+      Smart, or lucky?"'
+    hashtags:
+    - '#YouTube'
+    - '#Business'
+    - '#MoneyLessons'
+pinned_comment: 'The $36 billion is YouTube''s advertising revenue in 2024, not its
+  profit: YouTube shares a big part of that money with creators and pays to run huge
+  data centres. The deal was paid in Google shares, not cash. The Viacom lawsuit settled
+  in 2014, with no money changing hands, according to reports. Sources are in the
+  description.
+
+
+  What''s the best deal you''ve ever seen a company make? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 25
+  later: []
+cards:
+- anchor: Google had its own video service
+  video: business-money-docs 6
+  teaser: Kodak killed its own invention
+- anchor: Then came smartphones.
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead

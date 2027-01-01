@@ -1,5 +1,7 @@
-import json
-S=json.load(open('/home/user/adiang/episode2/shotlist.json')); R=json.load(open('tight_report.json'))
+# Run in the folder that holds tight_report.json; ep2_edl.json is written there. Optional argument: path to the Episode 2 shot list.
+import json,os,sys
+SL=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../06_Video_Production/Ep02_The_Cardboard_Starship/shotlist.json')
+S=json.load(open(SL,encoding='utf-8')); R=json.load(open('tight_report.json'))
 L={}
 for n,(d,_) in R.items():
     c,s=n[:-4].split('_shot'); L.setdefault(int(s),[]).append((c,d))

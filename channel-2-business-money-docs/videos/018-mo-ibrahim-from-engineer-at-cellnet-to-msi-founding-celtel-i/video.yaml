@@ -1,0 +1,142 @@
+topic: 'Mo Ibrahim: from engineer at Cellnet to MSI, founding Celtel in 1998, the
+  2005 sale for $3.4 billion, the no-bribes rule, and the Ibrahim Prize'
+status: scripted
+created: '2026-12-25'
+title: He Built Africa's Phone Network and Refused to Pay Bribes
+title_options:
+- He Built Africa's Phone Network and Refused to Pay Bribes
+hook: When he started a phone company in Africa, people told him he'd have to pay
+  bribes. He says he never paid a single dollar.
+publish_at: '2027-02-16T15:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Mo_Ibrahim
+- https://en.wikipedia.org/wiki/O2_(UK)
+- https://www.cnbc.com/mo-ibrahim-african-entrepreneur-and-founder-of-the-ibrahim-index/
+- https://en.wikipedia.org/wiki/Celtel
+- https://pages.stern.nyu.edu/~igiddy/cases/celtel.htm
+- https://www.clearygottlieb.com/news-and-insights/news-listing/mobile-telecommunications-in-%2434-billion-acquisition-of-celtel-international31
+- https://en.wikipedia.org/wiki/M-Pesa
+- https://www.encyclopedia.com/education/news-wires-white-papers-and-books/ibrahim-mo
+- https://en.wikipedia.org/wiki/Ibrahim_Prize_for_Achievement_in_African_Leadership
+- https://monocle.com/magazine/issues/6/life-lines
+ai_imagery_realistic: false
+reviewed_by: null
+angle: Proof you can build big in hard markets without cutting the corners everyone
+  says you must
+pillar: billionaire_origins
+idea:
+  angle: Proof you can build big in hard markets without cutting the corners everyone
+    says you must
+  accuracy_notes: The no-bribes claim is Ibrahim's own; attribute it. His personal
+    proceeds from the sale vary by source; avoid a figure.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-17T20:00:00Z'
+- '2027-02-21T15:00:00Z'
+- '2027-02-22T15:00:00Z'
+planned_for: '2027-02-16'
+planned_title: He Built Africa's Phone Network and Refused to Pay Bribes
+launch: false
+factcheck:
+  supported: 9
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1153
+est_minutes: 8.0
+thumbnail_texts:
+- text: NOT A SINGLE BRIBE
+  accent_word: BRIBE
+- text: SOLD FOR $3.4 BILLION
+  accent_word: $3.4
+- text: THE BANKS SAID NO
+  accent_word: 'NO'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: NOT A SINGLE BRIBE
+  B:
+    file: thumbnails/B.jpg
+    text: SOLD FOR $3.4 BILLION
+  C:
+    file: thumbnails/C.jpg
+    text: THE BANKS SAID NO
+youtube_text:
+  summary: 'When Mo Ibrahim set out to build mobile phone networks across Africa,
+    the big telecom companies thought he was wasting his time, and the banks would
+    not lend. Seven years later, Celtel had more than twenty million customers in
+    fourteen countries and sold for $3.4 billion. And Ibrahim says it never paid a
+    single bribe. This is how he did it: from engineer at Cellnet to MSI, building
+    Celtel country by country with prepaid phones and patient investors, and the Ibrahim
+    Prize for African leadership that is often not given at all.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The engineer from Sudan
+    ACT 1: Africa without phones
+    ACT 2: Rule one, no bribes
+    ACT 3: Sold for $3.4 billion
+    PAYOFF: The Ibrahim Prize
+    TAKEAWAY: Lessons for your business
+    OUTRO: Outro
+  tags:
+  - Mo Ibrahim
+  - Celtel
+  - Mo Ibrahim Foundation
+  - Ibrahim Prize
+  - African billionaire
+  - African entrepreneur
+  - mobile phones in Africa
+  - telecom history
+  - no bribes business
+  - corruption in business
+  - Zain
+  - billionaire origin story
+  - business documentary
+  - business lessons
+  - Africa business
+  - Quiet Wealth
+  hashtags:
+  - '#MoIbrahim'
+  - '#AfricaBusiness'
+  - '#QuietWealth'
+  shorts:
+  - title: Not a single dollar
+    description: Mo Ibrahim says his phone company never paid a single bribe, and
+      it still sold for $3.4 billion. Could you keep that rule?
+    hashtags:
+    - '#MoIbrahim'
+    - '#Entrepreneur'
+    - '#AfricaBusiness'
+  - title: The prize no one wins
+    description: $5 million for a great African leader, and in many years no one qualifies.
+      Who would you nominate?
+    hashtags:
+    - '#MoIbrahim'
+    - '#Leadership'
+    - '#Africa'
+  - title: Why the banks said no
+    description: Banks thought Africa was too risky for mobile phones. Mo Ibrahim
+      built the networks anyway. Where do you see a hidden opportunity?
+    hashtags:
+    - '#MoIbrahim'
+    - '#Entrepreneur'
+    - '#BusinessLessons'
+pinned_comment: '"Not a single dollar" in bribes is Mo Ibrahim''s own account, which
+  he has repeated in many interviews. It can''t be independently proven, so we presented
+  it as his claim. Reports of how much he personally made from the Celtel sale vary,
+  so we didn''t give a figure. Sources are in the description.
+
+
+  Have you ever had to choose between a shortcut and your own rules? What did you
+  do? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 5
+  later: []
+cards:
+- anchor: Back then, a mobile phone was the size of a brick
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead
+- anchor: He had become one of the richest people born in Africa
+  video: business-money-docs 7
+  teaser: How Dangote built his empire

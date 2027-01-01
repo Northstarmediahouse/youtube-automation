@@ -38,11 +38,16 @@ Free and local. "Ran" means it made a real file that day.
 | Checking a finished video | `tools/check_render.py`, `tools/short_timing.py` | In use |
 | Upload packages | `tools/handoff.py` | In use |
 | 3D scenes and props | Three.js skills, Sculta | Installed, not run in this check |
+| 3D animated shots, no AI credits (630 looks, C++) | code-to-video-cpp (`bash tools/setup_cpp_styles.sh` once per fresh session) | Ran Dec 30 |
 | Remotion | Skills only; the program itself is not installed | Needs an npm install |
 | Documents, decks, sheets | LibreOffice, docx, pptx, xlsx and pdf skills | Installed, not run in this check |
 
 **We cannot do these here:** photoreal AI pictures or video, talking characters, or George's and Bill's voices.
 There is no graphics card, so these need a paid service. Music is not set up locally either.
+
+**Upload-Post profile names do not match their channels, and usernames can't be changed.** Use this map (read Dec 29, 2026) and
+confirm the connected YouTube channel with `list_users` before every upload:
+`starexplorers` = Quiet Wealth, `QuietWealth` = Big Chocolate Papi, `default` = Star Explorers. Chronicles is not connected.
 
 **Paid or limited, in the order to consider them:** vidIQ (George, Bill, AI pictures, HappyWan clips, posting), OpenArt,
 Runway. Picsart has only a small weekly allowance. DaVinci AI has no credits. Check the balance and quote first.
@@ -59,7 +64,7 @@ Running the four YouTube channels: see [YOUTUBE_AGENT.md](YOUTUBE_AGENT.md).
 | **Voiceover** | Chronicles: George through vidIQ (`--provider vidiq`). Quiet Wealth: Kokoro am_michael. Mosaic: vidIQ Bill. ElevenLabs plugin skills when signed in. |
 | **Pictures** | Designed pictures: HTML to picture, canvas-design, theme-factory (free). Real photos: Wikimedia, then `vidiq_find_broll` (1 credit). AI pictures last: vidIQ, OpenArt, Runway. |
 | **AI clips** | First ask whether motion graphics or a moving still does the job. Then HappyWan in vidIQ (YouTube channels), Runway Kling 4 Flash (Adiang studio) |
-| **Motion graphics, 2D and 3D animation** | hyperframes, hyperframes-registry, style-sampling (explainer styles), remotion-video-creation and the repo's remotion-* skills (maps, captions, render), motion-reel, threejs-agents-scene-builder and the other threejs-* skills, sculta (3D props and objects as .glb for Three.js scenes), algorithmic-art |
+| **Motion graphics, 2D and 3D animation** | code-to-video-cpp (stylised 3D shots, free), hyperframes, hyperframes-registry, style-sampling (explainer styles), remotion-video-creation and the repo's remotion-* skills (maps, captions, render), motion-reel, threejs-agents-scene-builder and the other threejs-* skills, sculta (3D props and objects as .glb for Three.js scenes), algorithmic-art |
 | **Editing and assembly** | the pipeline (`python -m pipeline ...`), yt-edit, video-editing, reverse-any-video, vidIQ compose |
 | **Titles, thumbnails, SEO** | yt-package, title-formulas*, thumbnail-concepts*, yt-seo, yt-chapters, vidIQ title and thumbnail scoring |
 | **Shorts and Reels** | yt-shorts, ig-reel, reel-scripter, reel-builder, on-screen-text-writer, cta-writer, b-roll-shot-list |
@@ -101,6 +106,14 @@ Added 2026-12-28:
   fresh session: official v0.1.57, fingerprint-checked, usage reporting and update checks off (Chol approved 2026-12-28).
   Its automatic hooks stay out. Check a page: `~/.claude/skills/impeccable/scripts/impeccable detect <page.html>`.
 - **superpowers** 7.1.0: already installed and current.
+
+Added 2026-12-30:
+- **code-to-video-cpp** (petergpt/cpp-3d-styles, MIT, pinned to 21d98c1; Chol asked for it). 630 animated looks as C++ code. No keys,
+  no internet use, no credits. Search: `python3 ~/.claude/skills/code-to-video-cpp/scripts/styles.py find "gold coins"`.
+  A 6-second silent clip 1,920 wide took 7 to 8 minutes here with two rendering at once; one test frame takes about 20 seconds.
+  Adapt a look to our own scene; don't publish the sample clips as ours, since anyone can download them. The licence asks that its
+  notice stay with copies of the code. The skill wants a GPT model with a video plugin as reviewer; we don't have it, so our
+  Quality Bar and Chol are the review. Not for photoreal shots or likenesses of real people.
 
 | Skipped | Why |
 |---|---|
@@ -155,3 +168,5 @@ One line per finished piece: date, what, the lesson.
 - Talking Drum (re-check): a photo that passed by its subject still showed children's faces beside him. Look at the whole frame at full size, and at every use in the Shorts. Crop first, soften faces second, drop the photo if the blur becomes the thing you see.
 - Toys R Us (Jan 1): the first render died because the disk was full. Once a video is uploaded, delete its render/_segments folder (1 to 2 GB each); the finished video stays.
 - Tulip Mania (Jan 1): museum artist names from Commons came with dates and spellings attached and pushed the description past YouTube's 5,000 bytes. `tidy_artist` in pipeline/stages/upload.py now trims them.
+- 2026-12-29, Marvel script: "ending in Avengers: Endgame" was out of date within weeks of writing. For any story that is still running, search the newest news on the day of review. A ticket or label drawn in HTML makes a strong thumbnail for free when the real pictures are copyrighted.
+- 2026-12-30, Buffett script: he had died on December 1, before the script was written, and it still called him alive. For any living person, search for news of them on the day of writing and again on the day of review.

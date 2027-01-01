@@ -1,0 +1,134 @@
+topic: 'The kola nut: native to West African forests, traded north across the Sahara
+  for centuries, its role in hospitality and ceremony, caffeine and theobromine, and
+  its place in the original 1880s Coca-Cola recipe'
+status: scripted
+created: '2026-12-27'
+title: 'The Kola Nut: The African Seed Behind the Word ''Cola'''
+title_options:
+- 'The Kola Nut: The African Seed Behind the Word ''Cola'''
+hook: In much of West Africa, a guest is welcomed with a bitter little nut. The same
+  nut gave its name to the world's most famous drink.
+publish_at: '2027-03-19T17:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Kola_nut
+- https://wellcomecollection.org/stories/colas-complicated-roots
+- https://angusalive.scot/museums-galleries/world-cultures-collection/coca-cola-and-the-kola-nut/
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A small bitter seed that carried welcome, trade and faith across West Africa,
+  and gave its name to the world's best-known drink
+pillar: food_origins
+idea:
+  angle: A small bitter seed that carried welcome, trade and faith across West Africa,
+    and gave its name to the world's best-known drink
+  accuracy_notes: Coca-Cola's current formula is secret; say only that the original
+    used kola extract and that the company no longer lists it. Dates of trade are
+    approximate.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-20T22:00:00Z'
+- '2027-03-24T17:00:00Z'
+- '2027-03-25T17:00:00Z'
+planned_for: '2027-03-19'
+planned_title: 'The Kola Nut: The African Seed Behind the Word ''Cola'''
+launch: false
+factcheck:
+  supported: 5
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 941
+est_minutes: 6.5
+thumbnail_texts:
+- text: THE SEED BEHIND 'COLA'
+  accent_word: COLA
+- text: A SEED OF WELCOME
+  accent_word: WELCOME
+- text: ALMOST LIKE MONEY
+  accent_word: MONEY
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE SEED BEHIND 'COLA'
+  B:
+    file: thumbnails/B.jpg
+    text: A SEED OF WELCOME
+  C:
+    file: thumbnails/C.jpg
+    text: ALMOST LIKE MONEY
+youtube_text:
+  summary: 'In much of West Africa, guests are welcomed with a bitter little nut.
+    The same nut gave its name to the world''s most famous drink. This is the story
+    of the kola nut: where it grows, how traders carried it north across the Sahel
+    for centuries, its role in hospitality, prayer and ceremony, the caffeine inside
+    it, and how it ended up in the original 1886 recipe for Coca-Cola.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A seed from the forest
+    ACT 1: The kola trade
+    ACT 2: A seed of welcome
+    ACT 3: From tonic to Coca-Cola
+    PAYOFF: Still shared today
+    TAKEAWAY: A way of saying welcome
+    OUTRO: Outro
+  tags:
+  - kola nut
+  - kola nut history
+  - cola nut
+  - Coca-Cola history
+  - origin of cola
+  - West African food history
+  - Igbo kola nut
+  - kola nut culture
+  - African trade history
+  - trans-Saharan trade
+  - Nigerian culture
+  - African food origins
+  - history of caffeine
+  - African traditions
+  - African history
+  - African history documentary
+  hashtags:
+  - '#KolaNut'
+  - '#WestAfrica'
+  - '#AfricanHistory'
+  shorts:
+  - title: The African nut behind 'cola'
+    description: '"Coca-Cola was named after coca leaves and the West African kola
+      nut. Did you know where ''cola'' came from?"'
+    hashtags:
+    - '#KolaNut'
+    - '#CocaCola'
+    - '#AfricanHistory'
+  - title: He who brings kola brings life
+    description: '"How kola is offered, blessed and shared to welcome guests. Is kola
+      still shared where your family is from?"'
+    hashtags:
+    - '#KolaNut'
+    - '#Igbo'
+    - '#AfricanCulture'
+  - title: Almost like money
+    description: '"For centuries, kola nuts were carried north as gifts, tribute and
+      trade. What would you trade for one?"'
+    hashtags:
+    - '#KolaNut'
+    - '#AfricanHistory'
+    - '#Trade'
+pinned_comment: 'Coca-Cola''s current formula is a trade secret, so we''ve only said
+  that the original 1886 drink used kola extract and that the company no longer lists
+  it. The dates for the early kola trade are approximate. Sources are in the description.
+
+
+  Is kola still offered to guests where your family is from? What prayer or saying
+  goes with it?'
+end_screen:
+  launch: african-history 13
+  later: []
+cards:
+- anchor: So kola was carried north
+  video: african-history 21
+  teaser: West Africa's biggest empire
+- anchor: Kola also travelled across the Atlantic.
+  video: african-history 20
+  teaser: Rice that crossed the Atlantic

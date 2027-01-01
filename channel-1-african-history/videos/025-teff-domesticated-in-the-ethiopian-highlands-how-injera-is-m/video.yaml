@@ -1,0 +1,138 @@
+topic: Teff, domesticated in the Ethiopian highlands, how injera is made and eaten,
+  why teff is valued abroad as gluten-free, and Ethiopia's 2006 export ban
+status: scripted
+created: '2026-12-26'
+title: 'Teff: Ethiopia''s Tiny Grain and the Bread Called Injera'
+title_options:
+- 'Teff: Ethiopia''s Tiny Grain and the Bread Called Injera'
+hook: In 2006, Ethiopia banned the export of one of its own crops. Foreigners wanted
+  too much of it.
+publish_at: '2027-03-05T17:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Teff
+- https://theconversation.com/amp/ethiopia-needs-to-improve-production-of-its-golden-crop-teff-heres-how-112987
+- https://link.springer.com/article/10.1186/s40066-021-00329-2
+ai_imagery_realistic: false
+reviewed_by: null
+angle: One of the world's tiniest grains, and the reason Ethiopia once refused to
+  sell it
+pillar: food_origins
+idea:
+  angle: One of the world's tiniest grains, and the reason Ethiopia once refused to
+    sell it
+  accuracy_notes: Domestication dates are a wide range (4000 to 1000 BC); the 2006
+    ban covered raw teff and was partly lifted in 2015; don't claim 'the smallest
+    grain' outright.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-06T22:00:00Z'
+- '2027-03-10T17:00:00Z'
+- '2027-03-11T17:00:00Z'
+planned_for: '2027-03-05'
+planned_title: 'Teff: Ethiopia''s Tiny Grain and the Bread Called Injera'
+launch: false
+factcheck:
+  supported: 6
+  contested: 1
+  unsupported: 1
+  incorrect: 0
+words: 1038
+est_minutes: 7.2
+thumbnail_texts:
+- text: BANNED FROM EXPORT
+  accent_word: BANNED
+- text: A TINY GRAIN
+  accent_word: TINY
+- text: ETHIOPIA'S BREAD
+  accent_word: BREAD
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BANNED FROM EXPORT
+  B:
+    file: thumbnails/B.jpg
+    text: A TINY GRAIN
+  C:
+    file: thumbnails/C.jpg
+    text: ETHIOPIA'S BREAD
+youtube_text:
+  summary: In 2006, Ethiopia banned the export of one of its own crops. This is the
+    story of teff, a tiny grain domesticated in the Ethiopian highlands thousands
+    of years ago, and injera, the spongy sourdough flatbread made from it. How teff
+    is grown and threshed, how injera is fermented and baked on the mitad, eating
+    from one platter and the gursha, why health food shops abroad wanted teff, and
+    why Ethiopia said no.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The highlands
+    ACT 1: A tough little crop
+    ACT 2: How injera is made
+    ACT 3: The export ban
+    PAYOFF: Feed Ethiopia first
+    TAKEAWAY: Africa's gifts to the world
+    OUTRO: Outro
+  tags:
+  - teff
+  - injera
+  - Ethiopian food
+  - teff grain
+  - how injera is made
+  - Ethiopian injera
+  - Eritrean food
+  - teff export ban
+  - gluten free grain
+  - ancient grains
+  - gursha
+  - Ethiopian culture
+  - African food history
+  - Ethiopia history
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Injera'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: Ethiopia banned this grain
+    description: In 2006, Ethiopia stopped exports of raw teff to protect prices at
+      home. Would you have done the same?
+    hashtags:
+    - '#Teff'
+    - '#Ethiopia'
+    - '#AfricanFood'
+  - title: How injera is made
+    description: Teff, water, two or three days of fermenting and a clay griddle.
+      Have you ever made injera?
+    hashtags:
+    - '#Injera'
+    - '#EthiopianFood'
+    - '#AfricanFood'
+  - title: Gursha
+    description: Feeding someone a mouthful with your own hand, as a sign of love
+      and respect. Who would you give a gursha to?
+    hashtags:
+    - '#Gursha'
+    - '#Ethiopia'
+    - '#AfricanCulture'
+pinned_comment: 'Scientists date teff''s domestication to a wide range, roughly 4000
+  to 1000 BC, so we didn''t give one date. The 2006 ban covered raw teff, not injera,
+  and it was only partly lifted in 2015. Teff is among the smallest cereal grains,
+  but we didn''t call it the smallest because we couldn''t confirm that. Sources are
+  in the description.
+
+
+  What''s your favourite wot to eat with injera? And do you make injera at home?'
+end_screen:
+  launch: african-history 13
+  later: []
+cards:
+- anchor: Ethiopia is a land of high plateaus
+  video: african-history 14
+  teaser: Aksum minted its own gold
+- anchor: fast on Wednesdays and Fridays
+  video: african-history 10
+  teaser: Churches carved into rock
+- anchor: It gave the world crops of its own
+  video: african-history 20
+  teaser: Rice that crossed the Atlantic

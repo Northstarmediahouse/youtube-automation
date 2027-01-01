@@ -1,0 +1,506 @@
+{
+  "title": "Moshoeshoe: The King Who Built a Nation From Refugees",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Tradition says that when a band of cannibals captured and ate his grandfather, the young chief Moshoeshoe had the men brought before him. His people expected him to kill them. Instead, he spared them. They had eaten his grandfather, he reasoned, so their bodies were now his grandfather's grave, and a grave must not be disturbed.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Basotho chief in blanket standing on mountain plateau at dawn, dignified, painted style",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Southern Africa, 1820s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It's an extraordinary story. And it tells you a lot about the man who would turn scattered refugees into one of Africa's most remarkable nations. His name was Moshoeshoe. His nation is Lesotho.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lesotho mountains landscape",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Moshoeshoe I",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Moshoeshoe was born around 1786, in the highlands of what is now Lesotho. He was the son of a minor chief, Mokhachane, and his childhood name was Lepoqo.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lesotho highlands village round houses",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Born around 1786",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He got the name Moshoeshoe as a young man, after a daring cattle raid. The name is said to mean \"the shaver\", because he had shaved a rival chief's herds clean, like a razor.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young Basotho warrior driving cattle across a grassland, 1800s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"The shaver\"",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He was also a skilled fighter and a natural organiser. He gathered young men around him, and by his twenties he was already a leader in his own right.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young southern African leader with group of warriors, 1810s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A natural leader",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "As a young man, he learned from a wise and famous chief named Mohlomi, who taught that a leader wins more with generosity than with force. Moshoeshoe never forgot it.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "elder chief teaching a young man under a tree, southern Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mohlomi",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "In the early 1800s, southern Africa was thrown into chaos. Historians call this period the Difaqane, or Mfecane: years of drought, wars and forced migrations, linked in part to the rise of the Zulu kingdom under Shaka. Whole communities were driven from their land.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "southern Africa 1820s Zulu kingdom and highveld",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Difaqane",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Moshoeshoe's people lived on a hill called Butha-Buthe. When it became too dangerous, in 1824 he led them on a long march south to a flat-topped mountain called Thaba Bosiu.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "route from Butha-Buthe to Thaba Bosiu Lesotho",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The march, 1824",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Thaba Bosiu means \"mountain at night\". Tradition says they arrived in darkness, and the mountain seemed to grow taller by morning. Its cliffs made it a natural fortress, with only a few narrow paths to the top. It was never taken by force.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Thaba Bosiu plateau Lesotho",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Thaba Bosiu",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "It was on the march to Thaba Bosiu that his grandfather, Peete, was captured and eaten by a hungry band led by a man named Rakotsoane. Famine during the Difaqane had driven some people to cannibalism. Moshoeshoe's mercy won the men over, and tradition says they became loyal followers.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "chief speaking to kneeling men, his warriors watching, mountain behind",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mercy",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "That mercy became a policy. Moshoeshoe welcomed refugees from many different groups. He gave them land and cattle, and protection on his mountain. In return, they gave him loyalty. Step by step, people of many origins became one people: the Basotho.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "families arriving at a mountain village with cattle, being welcomed, 1830s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Basotho",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Marriage was diplomacy too. Moshoeshoe married many wives from different families and groups, and each marriage tied another community to him, a common practice among leaders of his time.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "wedding celebration southern Africa 1830s, cattle and dancers",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Marriage as diplomacy",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He also lent out cattle to poorer families, a system called mafisa, which bound them to him while letting them build their own herds. It was politics, economics and kindness all at once.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "cattle herd in Lesotho highlands",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mafisa",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Life on Thaba Bosiu was busy. Herds grazed on the plateau, crops grew in the valleys below, and people climbed the mountain to ask the king for help, or to settle disputes in his open-air court.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lesotho valley farmland below mountain",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Life on the mountain",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1833, he invited French Protestant missionaries to settle near him. Eugène Casalis and Thomas Arbousset arrived that year. Moshoeshoe didn't fully convert for most of his life, but he used the missionaries as advisers, letter-writers and go-betweens with the Europeans who were coming.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Eugène Casalis missionary portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The missionaries, 1833",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "And they were coming. Boer settlers moved onto the fertile lands west of the mountains, and the British pushed into the region too. Moshoeshoe now had to deal with two European powers that wanted his land.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Boer ox wagons trek 1840s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Boers and British",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In 1852, a British army attacked. Moshoeshoe's forces held them off at the Battle of Berea. Then, instead of celebrating, he sent the British commander a polite letter, asking for peace and saying he hoped they had punished him enough. The British took the chance to withdraw.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "19th-century British soldiers retreating across grassland, mountain fortress behind",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Berea, 1852",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The lesson he took was that winning a battle wasn't enough. A small nation had to avoid making enemies it couldn't beat.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Don't make enemies you can't beat",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "mountain fortress cliffs",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The Boers of the Orange Free State were harder to stop. In a series of wars, the Basotho lost much of their best farmland. By the mid-1860s, Moshoeshoe was old, and his people were in danger.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Lesotho territory lost to Orange Free State 1860s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Losing land",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The land lost in those wars is still remembered in Lesotho as the Conquered Territory. Much of it lies inside South Africa's Free State province today.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Lesotho and Free State border Caledon River",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Conquered Territory",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So he made a final, difficult choice. He asked Britain for protection. In March 1868, Britain agreed, and his land became Basutoland. It wasn't independence. But it kept the Basotho from being swallowed up.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Basutoland 1868 British proclamation",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Basutoland, 1868",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Moshoeshoe died on the eleventh of March, 1870, and was buried on top of Thaba Bosiu. Nearly a hundred years later, in 1966, Basutoland became independent as the Kingdom of Lesotho, a country completely surrounded by South Africa, but never part of it.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lesotho flag waving mountains",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Lesotho, 1966",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His descendants still reign. Lesotho is a constitutional monarchy, and its kings descend from Moshoeshoe.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lesotho royal palace Maseru",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A royal line",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Every year on the eleventh of March, Lesotho celebrates Moshoeshoe Day. And Basotho still wear the blanket and the conical hat, the mokorotlo, shaped, many say, like a mountain near Thaba Bosiu.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Basotho blanket and mokorotlo hat",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Moshoeshoe Day",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Moshoeshoe wasn't the strongest warrior of his age. He was the wisest builder. He turned enemies into followers and refugees into a nation, and he knew when to fight, when to write a letter, and when to ask for help.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "The wisest builder",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "sunrise over Lesotho mountains",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of the Lion Prince who founded the Mali Empire. Subscribe for more of Africa's history. And tell me in the comments: which African leader do you think deserves more attention?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "Sundiata lion prince illustration",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "He spared the cannibals",
+      "beats": [
+        {
+          "narration": "Tradition says that when cannibals ate his grandfather, the Basotho chief Moshoeshoe spared them. They had eaten his grandfather, he said, so their bodies were now his grave, and a grave must not be disturbed. The men became his loyal followers. Would you have done the same? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Basotho chief on mountain",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Moshoeshoe",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The mountain at night",
+      "beats": [
+        {
+          "narration": "In 1824, Moshoeshoe led his people to a flat-topped mountain called Thaba Bosiu, \"mountain at night.\" Tradition says they arrived in darkness and it seemed to grow by morning. Its cliffs made it a fortress that was never taken by force. Have you been to Lesotho? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Thaba Bosiu plateau",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Thaba Bosiu",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A nation of refugees",
+      "beats": [
+        {
+          "narration": "During years of war and famine in southern Africa, Moshoeshoe welcomed refugees from many groups, gave them land and cattle, and protected them. Step by step, they became one people: the Basotho. Today, their country is Lesotho. Which leader would you compare him to? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Lesotho highlands people blankets",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Basotho",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Moved from Butha-Buthe to Thaba Bosiu in 1824 during the Difaqane",
+    "Grandfather Peete captured and eaten by Rakotsoane's band; Moshoeshoe spared them as Peete's 'living grave'",
+    "Welcomed refugees and built the Basotho nation",
+    "French missionaries Casalis and Arbousset arrived June 1833",
+    "British protection agreed March 1868",
+    "Died 11 March 1870, buried on Thaba Bosiu; 11 March is Moshoeshoe Day",
+    "Born around 1786; name means 'the shaver'; mentor Mohlomi; Battle of Berea 1852 and peace letter; mafisa; independence 1966"
+  ]
+}

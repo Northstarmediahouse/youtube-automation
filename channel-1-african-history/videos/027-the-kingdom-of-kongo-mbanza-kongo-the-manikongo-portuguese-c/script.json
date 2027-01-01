@@ -1,0 +1,507 @@
+{
+  "title": "The King Who Begged Portugal to Stop the Slave Trade",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In 1526, a king in Central Africa sat down and wrote a letter to the king of Portugal. He wrote in Portuguese. He was a Christian. And he had a complaint. Portuguese merchants, he said, were seizing his people, even members of noble families, and shipping them away.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "African king in 16th-century robes writing a letter with a quill at a wooden table, candlelight",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kongo, 1526",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That king was Afonso the First of Kongo. His letters still survive. They are some of the earliest African voices we have about the Atlantic slave trade. This is the story of the Kingdom of Kongo: how it rose, how it embraced Europe, and how that embrace nearly destroyed it.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "old Portuguese manuscript letter 16th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Kingdom of Kongo",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "The Kingdom of Kongo grew up along the lower Congo River, in land that is now northern Angola and parts of the two Congos. Tradition says it was founded in the late 1300s by a conqueror named Lukeni lua Nimi.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Kingdom of Kongo lower Congo River northern Angola",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Founded in the 1300s, by tradition",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Its capital was Mbanza Kongo, a town on a hilltop. Its ruler was called the mwene Kongo, or manikongo: the lord of Kongo. Provinces were run by governors he appointed, and they sent tribute to the capital.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "hilltop African royal town with thatched buildings and a large enclosure, 15th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mbanza Kongo",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Its kings weren't simply the eldest son of the last king. A council chose the new ruler from among eligible royal descendants. That gave Kongo flexibility, but it also meant fierce rivalry whenever a king died.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "council of elders in a Central African royal court, 15th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Chosen by a council",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kongo was rich. Its people wove fine cloth from raffia palm, so soft and detailed that Europeans compared it to velvet and silk. And it had its own money: small nzimbu shells, collected on an island off the coast, which the king controlled.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Kongo raffia cloth textile museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Raffia cloth and nzimbu shells",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "In 1483, a Portuguese captain named Diogo Cão sailed into the mouth of the Congo River. It was the beginning of a relationship that would change both sides.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Portuguese caravel at the mouth of a great African river, 1480s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Diogo Cão, 1483",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The king of Kongo, Nzinga a Nkuwu, was curious. He sent young nobles to Portugal to learn, and asked for priests, masons and carpenters. In 1491, he was baptised, and took the name João, after the Portuguese king.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "baptism ceremony at an African royal court with Portuguese priests, 1491",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "João I",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Not everyone at court welcomed the new religion. Some nobles held to the old beliefs, and the old king himself is said to have turned away from Christianity later in life. The court split into two camps.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "divided royal court, two groups of nobles facing each other, Kongo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A divided court",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "His son, Mvemba a Nzinga, became an especially devoted Christian, and took the name Afonso. When the old king died, Afonso fought his brother for the throne, and won. He ruled from around 1509 until the early 1540s.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "engraving of Afonso I of Kongo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Afonso I",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Afonso wanted Kongo to be a Christian kingdom, equal to the kingdoms of Europe. He built churches and schools. He read the Bible and Portuguese law. He sent his son Henrique to study in Portugal, and Henrique was later made a bishop, one of the first Black African bishops of the Catholic Church.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "stone church in an African town, 16th century, people gathering",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A Christian kingdom",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But the Portuguese wanted something else, too. Sugar plantations on the island of São Tomé needed workers. And Portuguese traders saw Kongo as a source of captives.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "São Tomé island and Kongo coast",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "São Tomé",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Afonso needed the Portuguese, too. He wanted their books, teachers and craftsmen, and their guns. Trade with Portugal brought him wealth and power, and that made it hard to say no.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "old muskets and trade goods",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Hard to say no",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kongo already had slavery, mostly of people captured in war. Afonso himself sold war captives to the Portuguese. But by the 1520s, the trade was out of control. Traders and their agents were kidnapping free people, even relatives of nobles.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "dark coastal scene with ships waiting offshore, silhouettes, somber, not graphic",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Out of control",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So in 1526, Afonso wrote to King João the Third of Portugal. In one famous letter, he complained that merchants were taking his people every day, and that the country was being emptied. He asked that no more traders be sent, only priests and teachers.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "\"...our country is being completely depopulated\"",
+              "on_screen": ""
+            },
+            {
+              "kind": "archival",
+              "query": "translated letter of Afonso I to João III",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He set up officials to check that anyone sold had been lawfully enslaved. It slowed the trade for a while. But the Portuguese king did not stop it. And over the next century, the trade only grew.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "old ledger book with ink entries",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The trade grew",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "His letters matter for another reason. They show an African king who could read, write and argue in a European language, at a time when many Europeans claimed Africa had no written history at all.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "16th century Portuguese manuscript page",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Written in Africa",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kongo survived Afonso, and for a time stayed powerful. Its kings kept writing to Europe, and even sent ambassadors to the Pope in Rome.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Kongo ambassador to the Vatican 17th century painting",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ambassadors to Rome",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But relations with the Portuguese, now based in Luanda to the south, grew hostile. In 1665, a Kongo army met a Portuguese force at the Battle of Mbwila. The Kongo king, António the First, was killed.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "17th-century battlefield in Central African hills, smoke, distant figures",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mbwila, 1665",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Accounts say the king's head was carried back to Luanda. The battle is still remembered in Angola as a turning point.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Luanda Angola old fortress",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A turning point",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "What followed was decades of civil war between rival royal families. Mbanza Kongo was abandoned for a time. And the wars produced more captives, sold into the Atlantic trade.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "ruins in the Angolan countryside",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Civil war",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Out of that chaos came a young woman named Kimpa Vita, known as Dona Beatriz. She said she was possessed by Saint Anthony, and called for Kongo to be reunited and its capital rebuilt. Thousands followed her. In 1706, she was condemned as a heretic and burned at the stake.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young Kongo woman prophet speaking to a crowd, early 1700s, dignified",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kimpa Vita",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "The kingdom was later restored, but it never regained its old power, and in time it fell under Portuguese colonial rule. Yet Kongo never vanished. Millions of the people taken across the Atlantic came from this region. Kongo words, music, religious ideas and art shaped cultures in Brazil, Cuba, Haiti and the United States.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Atlantic routes from Central Africa to Brazil, Caribbean, North America",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kongo in the Americas",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And in 2017, the remains of the old capital, Mbanza Kongo, became a UNESCO World Heritage Site, Angola's first.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Mbanza Kongo Angola UNESCO site ruins of cathedral",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "UNESCO, 2017",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Afonso's story is not simple. He was a king who took part in the slave trade, and also one of the first to protest against it in writing. His letters remind us that Africans weren't silent about the trade. They saw what it was doing, and they said so.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "They said so",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old letters and quill",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch the story of Queen Nzinga, who outplayed Portugal for forty years, just to the south. Subscribe for more of Africa's history. And tell me in the comments: did you learn about the Kingdom of Kongo in school?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "Queen Nzinga portrait illustration",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The king who wrote to Portugal",
+      "beats": [
+        {
+          "narration": "In 1526, King Afonso the First of Kongo wrote to the king of Portugal. Portuguese merchants, he said, were seizing his people, even nobles, and shipping them away. He asked Portugal to send priests and teachers, not traders. His letters still survive. Did you know this? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "African king writing a letter with quill",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Afonso I, 1526",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kongo's own money",
+      "beats": [
+        {
+          "narration": "The Kingdom of Kongo had its own currency: small nzimbu shells, collected on an island off the coast and controlled by the king. Its people also wove raffia cloth so fine that Europeans compared it to velvet and silk. What would you have traded for? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Kongo raffia cloth",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nzimbu shells",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kimpa Vita",
+      "beats": [
+        {
+          "narration": "After Kongo fell into civil war, a young woman named Kimpa Vita said she was possessed by Saint Anthony. She called for the kingdom to be reunited, and thousands followed her. In 1706, she was condemned as a heretic and burned. Had you heard her name? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young Kongo woman prophet speaking to crowd",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kimpa Vita",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Afonso I wrote letters to João III in 1526 protesting the seizure of free people by Portuguese traders",
+    "Afonso himself sold war captives to the Portuguese",
+    "Mbanza Kongo inscribed as UNESCO World Heritage in 2017, Angola's first",
+    "Diogo Cão reached the Congo River in 1483; João I baptised 1491",
+    "Battle of Mbwila 1665, King António I killed; civil wars followed",
+    "Kimpa Vita (Dona Beatriz) burned as a heretic in 1706",
+    "Henrique made a bishop; nzimbu shells and raffia cloth; kings chosen by a council",
+    "Founded in the late 1300s by Lukeni lua Nimi"
+  ]
+}

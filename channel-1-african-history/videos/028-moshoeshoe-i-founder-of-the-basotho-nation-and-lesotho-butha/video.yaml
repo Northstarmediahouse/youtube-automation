@@ -1,0 +1,138 @@
+topic: 'Moshoeshoe I, founder of the Basotho nation and Lesotho: Butha-Buthe, the
+  move to Thaba Bosiu in 1824 during the Difaqane, welcoming refugees, Peete and the
+  cannibals, French missionaries in 1833, wars with the Free State, British protection
+  in 1868, his death in 1870'
+status: scripted
+created: '2026-12-27'
+title: 'Moshoeshoe: The King Who Built a Nation From Refugees'
+title_options:
+- 'Moshoeshoe: The King Who Built a Nation From Refugees'
+hook: When cannibals killed and ate his grandfather, Moshoeshoe didn't execute them.
+  What he did instead helped build a nation.
+publish_at: '2027-03-12T17:00:00Z'
+youtube_id: null
+sources:
+- https://sahistory.org.za/people/king-moshoeshoe-i
+- https://www.encyclopedia.com/people/history/african-history-biographies/moshweshwe
+- https://sahistory.org.za/dated-event/moshoeshoe-opens-missionaries
+- https://en.wikipedia.org/wiki/History_of_Lesotho
+- https://www.gov.ls/uncategorized/basotho-remember-moshoeshoe-i/
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A leader whose greatest weapon was diplomacy, and the reason Lesotho exists
+  as a country today
+pillar: heroes_and_rulers
+idea:
+  angle: A leader whose greatest weapon was diplomacy, and the reason Lesotho exists
+    as a country today
+  accuracy_notes: 'The Peete story is oral tradition recorded later; say ''tradition
+    says''. Protectorate date: March 1868 (some say April).'
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-13T22:00:00Z'
+- '2027-03-17T17:00:00Z'
+- '2027-03-18T17:00:00Z'
+planned_for: '2027-03-12'
+planned_title: 'Moshoeshoe: The King Who Built a Nation From Refugees'
+launch: false
+factcheck:
+  supported: 6
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 927
+est_minutes: 6.4
+thumbnail_texts:
+- text: HE SPARED THE CANNIBALS
+  accent_word: CANNIBALS
+- text: A NATION OF REFUGEES
+  accent_word: REFUGEES
+- text: THE MOUNTAIN AT NIGHT
+  accent_word: NIGHT
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HE SPARED THE CANNIBALS
+  B:
+    file: thumbnails/B.jpg
+    text: A NATION OF REFUGEES
+  C:
+    file: thumbnails/C.jpg
+    text: THE MOUNTAIN AT NIGHT
+youtube_text:
+  summary: 'When cannibals killed and ate his grandfather, Moshoeshoe spared them,
+    tradition says. This is the story of Moshoeshoe I, the king who turned refugees
+    into the Basotho nation: the Difaqane, the march to the mountain fortress of Thaba
+    Bosiu in 1824, welcoming the displaced, French missionaries, the Battle of Berea
+    and a peace letter, wars with the Orange Free State, British protection in 1868,
+    and how Lesotho came to exist.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The shaver
+    ACT 1: The mountain at night
+    ACT 2: A nation of refugees
+    ACT 3: Boers and British
+    PAYOFF: Lesotho today
+    TAKEAWAY: The wisest builder
+    OUTRO: Outro
+  tags:
+  - Moshoeshoe
+  - Moshoeshoe I
+  - King Moshoeshoe
+  - Lesotho history
+  - Basotho
+  - Thaba Bosiu
+  - Difaqane
+  - Mfecane
+  - Basutoland
+  - Moshoeshoe Day
+  - southern African history
+  - African kings
+  - African leaders
+  - Lesotho
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Moshoeshoe'
+  - '#Lesotho'
+  - '#AfricanHistory'
+  shorts:
+  - title: He spared the cannibals
+    description: '"Tradition says Moshoeshoe spared the men who ate his grandfather.
+      Would you have done the same?"'
+    hashtags:
+    - '#Moshoeshoe'
+    - '#Lesotho'
+    - '#AfricanHistory'
+  - title: The mountain at night
+    description: '"Thaba Bosiu, the mountain fortress that was never taken by force.
+      Have you been to Lesotho?"'
+    hashtags:
+    - '#ThabaBosiu'
+    - '#Lesotho'
+    - '#AfricanHistory'
+  - title: A nation of refugees
+    description: '"He welcomed the displaced, and they became the Basotho. Which leader
+      would you compare him to?"'
+    hashtags:
+    - '#Basotho'
+    - '#Lesotho'
+    - '#AfricanHistory'
+pinned_comment: 'The story of Moshoeshoe sparing the men who ate his grandfather comes
+  from oral tradition, recorded later, so we''ve told it as tradition rather than
+  proven fact. Sources differ on whether British protection began in March or April
+  1868. Sources are in the description.
+
+
+  Basotho viewers: what do you do on Moshoeshoe Day? And who''s a leader you''d compare
+  him to?'
+end_screen:
+  launch: african-history 12
+  later: []
+cards:
+- anchor: In the early 1800s, southern Africa was thrown into chaos
+  video: african-history 2
+  teaser: The stone city of Zimbabwe
+- anchor: So he made a final, difficult choice
+  video: african-history 8
+  teaser: A queen mother went to war

@@ -30,7 +30,7 @@ Where the details live:
     lines in `audio/vidiq_lines.json`; Claude makes them in vidIQ in one job (about 250 credits per video, quoted first),
     saves each MP3 at its `file` path, then runs the same command again to build the narration.
 - [ ] **Music:** put licensed tracks (for example, from the YouTube Audio Library) in `channel-1-african-history/music/` and `channel-2-business-money-docs/music/`. Without them, videos have no music bed.
-- [ ] **Optional:** the Google Cloud setup in `docs/YOUTUBE_API_SETUP.md`. The launch is uploaded by hand, so this can wait.
+- [x] **YouTube uploads:** Google Cloud setup and both channel sign-ins are done (Dec 26). The unlisted test passed.
 
 ## 2. Review and approve the 10 scripts (by Dec 31)
 
@@ -53,7 +53,21 @@ At the same time, review each video's thumbnails (`thumbnails/preview.jpg`), `up
 
 ## 3. Make the videos (Jan 1 to Jan 4)
 
-For each of the 10 videos, in order:
+**Dec 27 update: do not make or upload these again.** The 10 launch videos are already finished on the branch
+`claude/daily-stills-progress`, made by the "My ultimate Claude Code Agent" session. Its records show Chronicles 1 to 6
+on YouTube, private and scheduled. Making them again would put duplicates on the channels.
+
+**Dec 29 update: Quiet Wealth 1 to 5 are now on YouTube too**, private and scheduled, with the right dates (read back from the channel).
+5 of their 15 Shorts are up. The other 10 are queued to upload on Dec 30.
+What is left:
+
+- [x] Upload Quiet Wealth 1 to 5, private and scheduled
+- [ ] Dec 30: check that the last 10 Quiet Wealth Shorts arrived
+- [ ] Chol: then check in Studio that all 10 videos and their Shorts are there, private, with the right dates.
+- [ ] Remake **Kush** (Chronicles 6) from the approved script, in George, and remove the old scheduled copy before the new one is scheduled.
+- [ ] Fix the two **Newton** lines (Quiet Wealth 4): the investor deaths and "ten times higher".
+
+The steps below are for later videos (Kodak onwards):
 
 - [ ] `python -m pipeline voice <channel> <N>`, then listen to `audio/` for mispronounced names.
 - [ ] `python -m pipeline visuals <channel> <N>`, then fix what `assets/REVIEW.md` lists. Then make the clip cues in `clips/CLIPS_TODO.md` with HappyWan in vidIQ (at most about 3 per video).
@@ -63,13 +77,15 @@ For each of the 10 videos, in order:
 
 ## 4. Upload and schedule (Jan 5 to Jan 8)
 
-The API audit is still pending, so the launch is uploaded by hand.
+**For the 10 launch videos, only the Studio checks below still apply** (see the note in section 3). Don't upload them again.
 
-- [ ] For each video, run `python -m pipeline upload <channel> <N> --prepare-only`, then follow its `upload/STUDIO.md` exactly:
-  - long video: schedule, thumbnail A plus Test & compare with B and C, subtitles
-  - its 3 Shorts, scheduled, with the long video's link pasted where it says `{FULL_VIDEO}`
+The pipeline uploads the videos. Run it on the computer that has the channel sign-ins and the rendered videos.
 
-  A scheduled video already has its link, so you can paste it straight away.
+- [ ] **Jan 4, before the first upload:** run `python -m pipeline youtube-test business-money-docs` once more. If it says PASS, carry on. If it says LOCKED, upload by hand with each video's `upload/STUDIO.md`.
+- [ ] Upload **one video first** and check it in Studio: `python -m pipeline upload business-money-docs 1`. This sends the long video, thumbnail A, subtitles and its 3 Shorts, all private and scheduled for the dates in `docs/CALENDAR.md`.
+- [ ] Then the other 9, about 3 a day (YouTube can limit daily uploads on new channels). If a limit stops one, run the same command the next day and it carries on.
+- [ ] By hand in Studio, for each video (YouTube doesn't let the pipeline do these): thumbnail Test & compare with B and C, and each Short's "Related video" link.
+- [ ] Watch each scheduled video in Studio before its date. Nothing goes public until its scheduled time.
 - [ ] Schedule the 16 Community posts from `docs/COMMUNITY_POSTS.md`, if posts are available.
 - [ ] Studio → Content: check that 10 videos and 30 Shorts are scheduled, at the times in `docs/CALENDAR.md`.
 - [ ] Open one scheduled video on your phone to check how the title and thumbnail look.
@@ -169,7 +185,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be script approved today
+- [x] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be script approved today
 
 By hand:
 
@@ -194,7 +210,7 @@ Community posts are scheduled ahead; check they went out:
 
 Deadlines for the next videos:
 
-- [ ] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be script approved today
+- [x] Quiet Wealth: **How Aliko Dangote Built Africa's Biggest Fortune** (live Jan 21) must be script approved today
 
 By hand:
 
@@ -243,7 +259,7 @@ Community posts are scheduled ahead; check they went out:
 Deadlines for the next videos:
 
 - [ ] Chronicles: **When Kush Ruled Egypt** (live Jan 20) must be rendered today
-- [ ] Quiet Wealth: **How Enron Hid Billions in Plain Sight** (live Jan 23) must be script approved today
+- [x] Quiet Wealth: **How Enron Hid Billions in Plain Sight** (live Jan 23) must be script approved today
 
 By hand:
 

@@ -1,0 +1,136 @@
+topic: 'Kilwa Kisiwani on the Swahili coast: an island trading city, control of the
+  Sofala gold trade linked to Great Zimbabwe, its own copper coins, the Great Mosque
+  and the Husuni Kubwa palace, Ibn Battuta''s visit around 1331, the Portuguese attack
+  in 1505, and the UNESCO-listed ruins'
+status: scripted
+created: '2026-12-29'
+title: 'Kilwa: The Swahili City That Controlled Africa''s Gold'
+title_options:
+- 'Kilwa: The Swahili City That Controlled Africa''s Gold'
+hook: In the 1330s, one of the world's great travellers visited an island off East
+  Africa and called it one of the most beautiful cities in the world.
+publish_at: '2027-03-24T17:00:00Z'
+youtube_id: null
+sources:
+- https://www.worldhistory.org/Kilwa/
+- https://www.nationalgeographic.com/history/world-history-magazine/article/abandoned-east-african-city-kilwa-controlled-medieval-gold-trade
+- https://en.wikipedia.org/wiki/Kilwa_Kisiwani
+ai_imagery_realistic: false
+reviewed_by: null
+angle: An African city-state at the centre of an Indian Ocean world, from Zimbabwe's
+  gold to China's porcelain
+pillar: empires_and_kingdoms
+idea:
+  angle: An African city-state at the centre of an Indian Ocean world, from Zimbabwe's
+    gold to China's porcelain
+  accuracy_notes: Ibn Battuta's visit is dated 1330 or 1331; the 1505 Portuguese attack
+    is told differently by sources; Kilwa coin found at Great Zimbabwe is copper;
+    founding story (Shirazi) is tradition.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-25T22:00:00Z'
+- '2027-03-26T22:00:00Z'
+- '2027-03-30T17:00:00Z'
+planned_for: '2027-03-24'
+planned_title: 'Kilwa: The Swahili City That Controlled Africa''s Gold'
+launch: false
+factcheck:
+  supported: 6
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 974
+est_minutes: 6.7
+thumbnail_texts:
+- text: THE CITY OF AFRICA'S GOLD
+  accent_word: GOLD
+- text: THEY MINTED THEIR OWN COINS
+  accent_word: COINS
+- text: THE MOST BEAUTIFUL CITY?
+  accent_word: BEAUTIFUL
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: THE CITY OF AFRICA'S GOLD
+  B:
+    file: thumbnails/B.jpg
+    text: THEY MINTED THEIR OWN COINS
+  C:
+    file: thumbnails/C.jpg
+    text: THE MOST BEAUTIFUL CITY?
+youtube_text:
+  summary: 'Around 1331, the traveller Ibn Battuta called an island off Tanzania one
+    of the most beautiful cities in the world. This is the story of Kilwa Kisiwani:
+    the Swahili coast and its monsoon winds, the gold trade from Great Zimbabwe through
+    Sofala, Kilwa''s own copper coins, the Great Mosque and the Husuni Kubwa palace,
+    the Portuguese attack of 1505, and the UNESCO ruins you can still walk through
+    today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Swahili coast
+    ACT 1: Africa's gold
+    ACT 2: A sultan who built
+    ACT 3: The Portuguese arrive
+    PAYOFF: The ruins today
+    TAKEAWAY: A crossroads of the world
+    OUTRO: Outro
+  tags:
+  - Kilwa Kisiwani
+  - Kilwa
+  - Kilwa Sultanate
+  - Swahili coast
+  - Swahili history
+  - Ibn Battuta
+  - Husuni Kubwa
+  - Great Mosque of Kilwa
+  - Great Zimbabwe gold
+  - Sofala
+  - Tanzania history
+  - East African history
+  - Indian Ocean trade
+  - medieval Africa
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Kilwa'
+  - '#SwahiliCoast'
+  - '#AfricanHistory'
+  shorts:
+  - title: The most beautiful city in the world?
+    description: Ibn Battuta visited Kilwa around 1331 and was amazed. Had you heard
+      of this Swahili city?
+    hashtags:
+    - '#Kilwa'
+    - '#IbnBattuta'
+    - '#AfricanHistory'
+  - title: A Kilwa coin in Australia
+    description: Kilwa's sultans minted their own copper coins, and one turned up
+      in Australia. How did it get there?
+    hashtags:
+    - '#Kilwa'
+    - '#History'
+    - '#AfricanHistory'
+  - title: The palace on the cliff
+    description: Husuni Kubwa had more than a hundred rooms and an octagonal pool.
+      Would you visit?
+    hashtags:
+    - '#Kilwa'
+    - '#Tanzania'
+    - '#AfricanHistory'
+pinned_comment: 'Sources date Ibn Battuta''s visit to 1330 or 1331, and they tell
+  the Portuguese attack of 1505 in different ways, so we''ve said where they differ.
+  The story of a prince from Shiraz founding Kilwa is a legend; archaeology shows
+  Kilwa was an African town that grew over generations. Sources are in the description.
+
+
+  Have you visited the Swahili coast, or Kilwa itself? Where are you watching from?'
+end_screen:
+  launch: african-history 2
+  later: []
+cards:
+- anchor: Kilwa's rulers minted their own coins
+  video: african-history 1
+  teaser: The richest king in history
+- anchor: Then, in 1498, a new kind of ship
+  video: african-history 27
+  teaser: The king who begged Portugal

@@ -1,0 +1,139 @@
+topic: 'The kora of the Mande world: gourd body, cow-skin, 21 strings, griots (jalis)
+  as keepers of history, the Kaabu origin legend, Mungo Park''s 1799 mention, and
+  modern players like Toumani Diabaté'
+status: scripted
+created: '2026-12-27'
+title: 'The Kora: The 21-String Harp of the Griots'
+title_options:
+- 'The Kora: The 21-String Harp of the Griots'
+hook: In West Africa, there are families whose job, for centuries, has been to remember.
+  Their instrument has twenty-one strings.
+publish_at: '2027-03-22T17:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Kora_(instrument)
+- https://www.metmuseum.org/art/collection/search/501115
+- https://theconversation.com/kora-in-search-of-the-origins-of-west-africas-famed-stringed-musical-instrument-216287
+- https://en.wikipedia.org/wiki/Toumani_Diabat%C3%A9
+- https://artdaily.com/news/172553/Toumani-Diabat---Malian-master-of-the-kora--is-dead-at-58
+ai_imagery_realistic: false
+reviewed_by: null
+angle: An instrument that is also a library, played by families whose job is to remember
+pillar: music_and_instruments
+idea:
+  angle: An instrument that is also a library, played by families whose job is to
+    remember
+  accuracy_notes: Origin legends are tradition; historians place the kora's emergence
+    around the 1700s; earliest written mention is Mungo Park (1799). Some say only
+    jali families traditionally play it.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-26T17:00:00Z'
+- '2027-03-27T17:00:00Z'
+- '2027-03-28T17:00:00Z'
+planned_for: '2027-03-22'
+planned_title: 'The Kora: The 21-String Harp of the Griots'
+launch: false
+factcheck:
+  supported: 4
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 952
+est_minutes: 6.6
+thumbnail_texts:
+- text: 21 STRINGS OF HISTORY
+  accent_word: HISTORY
+- text: FAMILIES WHO REMEMBER
+  accent_word: REMEMBER
+- text: A GIFT FROM A SPIRIT
+  accent_word: SPIRIT
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: 21 STRINGS OF HISTORY
+  B:
+    file: thumbnails/B.jpg
+    text: FAMILIES WHO REMEMBER
+  C:
+    file: thumbnails/C.jpg
+    text: A GIFT FROM A SPIRIT
+youtube_text:
+  summary: 'In West Africa, some families have kept history alive for centuries by
+    singing it. Many sing to the kora, a 21-string harp made from a gourd and cow
+    skin. This is the story of the kora and the jalis, or griots, who play it: keepers
+    of the Mande world''s memory, the legend of a kora taken from a spirit, what historians
+    actually know, how the instrument is built and played, and how Toumani Diabaté
+    took it to the world.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The jalis
+    ACT 1: Legend and history
+    ACT 2: How the kora works
+    ACT 3: The kora goes global
+    PAYOFF: An instrument of memory
+    TAKEAWAY: Some libraries have 21 strings
+    OUTRO: Outro
+  tags:
+  - kora
+  - kora music
+  - kora instrument
+  - griots
+  - jali
+  - West African music
+  - Mande music
+  - Toumani Diabate
+  - Mali music
+  - Senegal music
+  - Gambia music
+  - African instruments
+  - African harp
+  - oral history Africa
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Kora'
+  - '#Griot'
+  - '#AfricanHistory'
+  shorts:
+  - title: The harp with 21 strings
+    description: '"Thumbs keep the rhythm, fingers play the melody, and the griot
+      sings. Have you heard the kora live?"'
+    hashtags:
+    - '#Kora'
+    - '#AfricanMusic'
+    - '#Mali'
+  - title: A gift from a spirit
+    description: '"Legend says the first kora came from a spirit. Historians say about
+      300 years ago. Which story do you prefer?"'
+    hashtags:
+    - '#Kora'
+    - '#Griot'
+    - '#AfricanHistory'
+  - title: Families who remember
+    description: '"Griots keep kings, battles and family histories alive in song.
+      Who keeps the stories in your family?"'
+    hashtags:
+    - '#Griot'
+    - '#Kora'
+    - '#AfricanCulture'
+pinned_comment: 'The legend of the kora coming from a spirit is tradition. Historians
+  think the kora is about 300 years old, and the first written account is Mungo Park''s,
+  from 1799. Toumani Diabaté''s two Grammys were for albums with Ali Farka Touré,
+  not for Kaira. Sources are in the description.
+
+
+  What''s your favourite kora song or player? Drop a name for others to discover.'
+end_screen:
+  launch: african-history 12
+  later: []
+cards:
+- anchor: For centuries, jalis were attached to kings
+  video: african-history 1
+  teaser: The richest king in history
+- anchor: The kora is built from the land around it.
+  video: african-history 7
+  teaser: The drum that could talk
+- anchor: Today, the kora is played in concert halls
+  video: african-history 26
+  teaser: Music that fought a government

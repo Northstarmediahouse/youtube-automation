@@ -1,0 +1,462 @@
+{
+  "title": "Mami Wata: The Water Spirit Who Crossed Oceans",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In the 1880s, a printing company in Hamburg, Germany, made a colourful poster of a woman with long black hair and a huge snake wrapped around her shoulders. She was a performer, a snake charmer, travelling with shows in Europe.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "1880s colourful circus poster of a snake charmer woman with long black hair, vintage print style",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Hamburg, 1880s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Within a few decades, copies of that picture had travelled to West and Central Africa. And there, people looked at it and recognised someone. Not a circus performer, but a powerful spirit of the water. Her name is Mami Wata. This is the story of how an African water spirit got a European face, and why that makes her story more African, not less.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "river at dusk in West Africa, glowing water, mysterious atmosphere",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mami Wata",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Long before any poster arrived, many African peoples believed spirits lived in rivers, lakes and the sea. Water gives life, through fishing, farming and trade. It can also take life, through floods and drowning. So the spirits of the water were honoured, and feared.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "fishermen canoe on West African river at dawn",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Spirits of the water",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "These spirits had many names in many languages. Some were male, some female. Some were linked to a single river or lake. Others were linked to the ocean. They were part of local religions, with priests, shrines and ceremonies of their own.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "river shrine with offerings West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Many names",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The name Mami Wata is usually understood as \"Mother Water\" in pidgin English, the trading language of the West African coast. That name itself tells us something. She belongs to the coast, to ports and markets, where Africans and foreigners met.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "West African coast trading ports",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "\"Mother Water\"",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Scholars trace part of her story to the first meetings between Africans and Europeans on the coast, in the 1400s. European sailors brought ships carved with mermaids on their prows, and stories of half-woman, half-fish creatures. Some scholars think these images blended with older African ideas of water spirits.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "old European sailing ship with carved mermaid figurehead, African coast, 15th century",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mermaids from the sea",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So for a long time, Mami Wata was often pictured as a mermaid: a beautiful woman, with the tail of a fish, sometimes holding a mirror and a comb.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "painted wooden carving of a mermaid holding a mirror and comb, West African style",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mirror and comb",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In Central Africa, a related water spirit is known as Mamba Muntu, and in Angola people speak of a figure called Dona Fish. Each region gave her its own name and its own stories, but the outline is similar: a beautiful being from the water, linked to wealth from far away.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Central Africa Congo River Angola",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mamba Muntu",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then came the snake charmer print. Art historian Henry Drewal spent years tracing it. The image was a chromolithograph, a colour print, made in Hamburg in the 1880s. It's linked to a performer who used the stage name Nala Damajanti.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "vintage printing press making colour posters, 19th century workshop",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A colour print",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Copies spread along trade routes. In the 1950s, a version was reprinted in India and circulated widely in West and Central Africa. Drewal found the image being used in at least fourteen countries, in dozens of different cultures.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "spread of the Mami Wata image across West and Central Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "14 countries",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Why did this picture catch on? Look at what it shows. A woman with long flowing hair. A snake, which in many African traditions is linked to water, wisdom and power. Jewellery and fine things from far away. To many viewers, this was exactly what a water spirit should look like: beautiful, powerful and foreign, connected to the wealth that came by sea.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "woman with snake around shoulders standing by the sea, painted portrait, respectful, mysterious",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Beautiful, powerful, foreign",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "People didn't just copy the picture. They made it their own. Artists carved her in wood, painted her on shrine walls and shop signs, and made her into figures for altars. In many places she began to appear with a snake, not a fish tail.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Mami Wata carved wooden figure museum",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Made their own",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Her symbols tell her story. The mirror and the comb stand for beauty, and some say vanity. The snake stands for power and for the water. And the foreign goods offered at her shrines, perfume, beads and fine cloth, link her to the sea trade that brought them.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "mirror, comb, beads and perfume bottle arranged on white cloth by the sea",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Her symbols",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In the beliefs of her followers, Mami Wata can give wealth, beauty and good fortune. But she asks for loyalty in return. In some accounts, she appears in dreams and makes a bargain, and breaking that bargain can bring illness or loss.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "person sleeping, dream of glowing water spirit in background, soft light",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A bargain",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "Her shrines are often near water: by the coast, by rivers or by lakes. Devotees offer her things she is said to love, like perfume, powder, soap, sweet drinks and jewellery. Mirrors are common in her shrines, a sign of her beauty, and a way to catch her attention.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Mami Wata shrine with mirrors and offerings Togo",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Shrines by the water",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In countries like Togo, Benin, Ghana and Nigeria, Mami Wata worship is part of living religious practice today. Her followers dance, sing and enter trance during ceremonies. For them, she is not a legend. She is real, and present.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "water spirit ceremony dancers white cloth Benin",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Living faith",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Not everyone welcomes her. Some Christian and Muslim preachers in West Africa condemn Mami Wata worship, and in popular films she's sometimes shown as a dangerous temptress. Her followers see things differently. For some of them, especially women, she offers healing, independence and a way to make sense of a fast-changing, money-driven world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nollywood film set West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Feared and loved",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "She also crossed the ocean. Enslaved Africans carried their spirits of the water with them to the Americas. In Haiti, there's a water spirit called La Sirène. In Brazil, Yemanjá, a sea goddess rooted in Yoruba tradition, is honoured with flowers and gifts sent out on the waves each year. These aren't all the same spirit as Mami Wata, but they're part of the same family of ideas.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Yemanja festival Brazil flowers offered to the sea",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Across the ocean",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "So is Mami Wata African, or European? The answer is that she is African, in the way that matters most. The idea of powerful water spirits was here first. A European print gave her one famous face. But it was Africans who looked at that face and gave it meaning, a story, a shrine and a faith.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "split image old European print and African carved figure side by side",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "African, where it matters",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Scholars still debate the details. How old is the idea of Mami Wata? Did it begin with the first European ships, or much earlier, with older water spirits? The honest answer is probably both: old African beliefs meeting new images, again and again, over centuries.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Old beliefs, new images",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "old map of West African coast",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today she appears in paintings, films, fashion and music, from Lagos to New York. Some see her as a symbol of African women's power. Some see her as a warning about the cost of greed. And for her devotees, she is still Mother Water.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "contemporary African art painting water goddess",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mother Water today",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Mami Wata shows how culture really works. It doesn't stay sealed in a box. People borrow, change and remake. What matters isn't where an image came from. It's what people do with it.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "What people make of it",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "ocean waves at sunset",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you liked this, watch how a spider became Africa's greatest trickster, the story of Anansi. Subscribe for more of Africa's history and folklore. And tell me in the comments: what stories about water spirits did you grow up with?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "Anansi spider illustration in West African style",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Her face came from a poster",
+      "beats": [
+        {
+          "narration": "In the 1880s, a company in Hamburg, Germany, printed a colour poster of a snake charmer. Copies travelled to West and Central Africa, and people saw in it a powerful water spirit: Mami Wata. Art historian Henry Drewal found the image being used in at least fourteen countries. The face was European. The meaning was African. Had you heard this story? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "vintage poster of snake charmer woman",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mami Wata",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mother Water",
+      "beats": [
+        {
+          "narration": "Mami Wata means \"Mother Water\" in the pidgin English of the West African coast. Her followers say she can bring wealth, beauty and good fortune, but she asks for loyalty in return. Her shrines are often by the sea or rivers, with mirrors, perfume and sweet drinks as offerings. Did you grow up hearing about her? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Mami Wata shrine with mirrors",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Mother Water",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "She crossed the ocean",
+      "beats": [
+        {
+          "narration": "Enslaved Africans carried their spirits of the water with them to the Americas. In Haiti, there's La Sirène. In Brazil, people honour Yemanjá, a sea goddess rooted in Yoruba tradition, by sending flowers out on the waves. Different names, but one family of ideas that began in Africa. Which water spirit do you know? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Yemanja festival Brazil flowers sea",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Across the ocean",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Snake-charmer chromolithograph printed in Hamburg in the 1880s (Adolph Friedlander), linked to performer Nala Damajanti",
+    "Drewal found the image used in 14 countries and dozens of cultures (41 cultural contexts)",
+    "Reprinted in the 1950s by an Indian company and circulated in West and Central Africa",
+    "Origins traced to 15th-century African-European encounters and mermaid imagery",
+    "Related Central African spirit Mamba Muntu; Dona Fish in Angola",
+    "Offerings: perfume, powder, soap, drinks, jewellery; mirrors in shrines; wealth in exchange for loyalty",
+    "La Sirene (Haiti) and Yemanja (Brazil) as related diaspora water spirits; Yemanja flowers on the waves",
+    "Preachers condemn Mami Wata; films portray her as temptress; for some she offers healing and independence"
+  ]
+}

@@ -1,0 +1,139 @@
+topic: 'Fela Anikulapo Kuti and Afrobeat: highlife, jazz and funk, Tony Allen, the
+  Kalakuta Republic, Zombie and the 1977 army raid, his mother''s death, prison, and
+  his legacy'
+status: scripted
+created: '2026-12-26'
+title: 'Fela Kuti: The Music That Fought a Government'
+title_options:
+- 'Fela Kuti: The Music That Fought a Government'
+hook: In February 1977, about a thousand soldiers stormed a musician's house in Lagos
+  and burned it to the ground.
+publish_at: '2027-03-08T17:00:00Z'
+youtube_id: null
+sources:
+- https://www.allaboutjazz.com/part-2-fela-anikulapo-kuti-and-the-sack-of-kalakuta-republic-by-chris-may
+- https://en.wikipedia.org/wiki/Fela_Kuti
+- https://en.wikipedia.org/wiki/Zombie_(album)
+- https://www.biography.com/musicians/fela-kuti
+- https://felakuti.com/story/1955
+- https://www.legacy.com/news/celebrity-deaths/fela-kuti-the-black-president/
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A bandleader who turned dance music into a weapon against military rule, and
+  paid for it
+pillar: music_and_instruments
+idea:
+  angle: A bandleader who turned dance music into a weapon against military rule,
+    and paid for it
+  accuracy_notes: Soldier numbers are reported (about 1,000); his mother died in 1978
+    of injuries from the raid; prison sentence details vary; death from AIDS-related
+    illness in 1997; funeral crowd about a million (reported).
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-12T17:00:00Z'
+- '2027-03-13T17:00:00Z'
+- '2027-03-14T17:00:00Z'
+planned_for: '2027-03-08'
+planned_title: 'Fela Kuti: The Music That Fought a Government'
+launch: false
+factcheck:
+  supported: 7
+  contested: 0
+  unsupported: 1
+  incorrect: 0
+words: 971
+est_minutes: 6.7
+thumbnail_texts:
+- text: MUSIC VS. THE ARMY
+  accent_word: ARMY
+- text: ONE SONG, ONE RAID
+  accent_word: RAID
+- text: THEY BURNED HIS HOUSE
+  accent_word: BURNED
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: MUSIC VS. THE ARMY
+  B:
+    file: thumbnails/B.jpg
+    text: ONE SONG, ONE RAID
+  C:
+    file: thumbnails/C.jpg
+    text: THEY BURNED HIS HOUSE
+youtube_text:
+  summary: 'In February 1977, about a thousand soldiers stormed a musician''s home
+    in Lagos and burned it down. This is the story of Fela Anikulapo Kuti and Afrobeat:
+    his family and his activist mother Funmilayo Ransome-Kuti, highlife, jazz and
+    James Brown''s funk, drummer Tony Allen, the Shrine and the Kalakuta Republic,
+    the song Zombie, the raid, Coffin for Head of State, prison, and the legacy he
+    left from Felabration to today''s Afrobeats.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A remarkable family
+    ACT 1: Afrobeat is born
+    ACT 2: The Shrine and Kalakuta
+    ACT 3: The raid
+    PAYOFF: His legacy
+    TAKEAWAY: Music can't be silenced
+    OUTRO: Outro
+  tags:
+  - Fela Kuti
+  - Fela Anikulapo Kuti
+  - Afrobeat
+  - Afrobeat history
+  - Tony Allen
+  - Kalakuta Republic
+  - Zombie Fela Kuti
+  - Funmilayo Ransome-Kuti
+  - Coffin for Head of State
+  - Nigerian music
+  - Nigeria history
+  - protest music
+  - Felabration
+  - African music history
+  - African history
+  - African history documentary
+  hashtags:
+  - '#FelaKuti'
+  - '#Afrobeat'
+  - '#AfricanHistory'
+  shorts:
+  - title: The song that started a raid
+    description: Zombie mocked Nigeria's soldiers. Then about a thousand soldiers
+      stormed Fela's home. Should a song be that dangerous?
+    hashtags:
+    - '#FelaKuti'
+    - '#Afrobeat'
+    - '#Nigeria'
+  - title: Coffin for Head of State
+    description: His mother died after the raid. Fela answered with a coffin and a
+      song. Have you heard it?
+    hashtags:
+    - '#FelaKuti'
+    - '#Afrobeat'
+    - '#AfricanHistory'
+  - title: How Afrobeat was born
+    description: Highlife, jazz, funk and Yoruba rhythms, with Tony Allen on drums.
+      Who's your favourite Afrobeat artist?
+    hashtags:
+    - '#Afrobeat'
+    - '#FelaKuti'
+    - '#TonyAllen'
+pinned_comment: 'About a thousand soldiers is the number most sources give for the
+  1977 raid, and the million at his funeral is a reported estimate. Accounts of his
+  1984 sentence differ, but most say he served about 20 months. Fela is admired and
+  also criticised, including for his views on women, and we''ve tried to show both.
+  Sources are in the description.
+
+
+  What''s your favourite Fela song, and who''s carrying his sound today?'
+end_screen:
+  launch: african-history 7
+  later: []
+cards:
+- anchor: who fought for women's rights and against colonial rule
+  video: african-history 8
+  teaser: A queen mother went to war
+- anchor: Fela opened his own club in Lagos
+  video: african-history 11
+  teaser: Who owns the Benin Bronzes?

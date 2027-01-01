@@ -1,0 +1,139 @@
+topic: 'The Great Mosque of Djenné in Mali: the world''s largest mud-brick building,
+  first built around the 13th century and rebuilt in 1907, the annual crépissage festival
+  where the town replasters it with banco before the rains, women fetching water and
+  men climbing the walls, and the threats from conflict'
+status: scripted
+created: '2026-12-29'
+title: The Mud Mosque a Whole Town Rebuilds Every Year
+title_options:
+- The Mud Mosque a Whole Town Rebuilds Every Year
+hook: Once a year, thousands of people in a town in Mali climb all over their mosque,
+  covering it in fresh mud. If they stopped, it would melt.
+publish_at: '2027-03-29T17:00:00Z'
+youtube_id: null
+sources:
+- https://www.ksat.com/news/world/2024/05/13/in-mali-thousands-replaster-the-great-mosque-of-djenne-under-threat-from-conflict/
+- https://www.arabnews.com/node/2604511/world
+- https://malaymail.com/news/life/2025/06/14/malians-gather-to-replaster-djennes-iconic-mud-mosque-in-annual-heritage-ritual/180287
+- https://archnet.org/sites/6395
+- https://whoseculture.hsites.harvard.edu/mosque-djenne
+- https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A building that survives only because a whole town keeps caring for it
+pillar: traditions
+idea:
+  angle: A building that survives only because a whole town keeps caring for it
+  accuracy_notes: Original date c.13th century per UNESCO; on UNESCO's danger list
+    since 2016; replastering was held in 2024 and 2025.
+  search_keywords: []
+shorts_publish_at:
+- '2027-04-02T17:00:00Z'
+- '2027-04-03T17:00:00Z'
+- '2027-04-04T17:00:00Z'
+planned_for: '2027-03-29'
+planned_title: The Mud Mosque a Whole Town Rebuilds Every Year
+launch: false
+factcheck:
+  supported: 5
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 1035
+est_minutes: 7.1
+thumbnail_texts:
+- text: REBUILT BY HAND EVERY YEAR
+  accent_word: EVERY
+- text: A MOSQUE MADE OF MUD
+  accent_word: MUD
+- text: IF THEY STOP, IT MELTS
+  accent_word: MELTS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: REBUILT BY HAND EVERY YEAR
+  B:
+    file: thumbnails/B.jpg
+    text: A MOSQUE MADE OF MUD
+  C:
+    file: thumbnails/C.jpg
+    text: IF THEY STOP, IT MELTS
+youtube_text:
+  summary: 'Once a year, the people of Djenné in Mali climb all over their mosque
+    and cover it in fresh mud. If they stopped, it would melt. This is the story of
+    the Great Mosque of Djenné, the world''s largest mud-brick building: the ancient
+    town on the Niger''s inland delta, the rebuilding of 1907, ferey bricks, banco
+    plaster and torons, the crépissage festival where everyone has a job, and the
+    conflict that puts it in danger today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Djenné
+    ACT 1: Built and rebuilt
+    ACT 2: Made of mud
+    ACT 3: The crépissage
+    PAYOFF: In danger
+    TAKEAWAY: It lasts because they show up
+    OUTRO: Outro
+  tags:
+  - Great Mosque of Djenné
+  - Djenné
+  - Djenne mosque
+  - crépissage
+  - mud mosque
+  - mud brick architecture
+  - earthen architecture
+  - Mali history
+  - Mali culture
+  - West African history
+  - Sahel
+  - UNESCO World Heritage
+  - African architecture
+  - African traditions
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Djenne'
+  - '#Mali'
+  - '#AfricanHistory'
+  shorts:
+  - title: A mosque made of mud
+    description: The world's largest mud-brick building gets a new coat of mud every
+      year. Would you join in?
+    hashtags:
+    - '#Djenne'
+    - '#Mali'
+    - '#AfricanHistory'
+  - title: Everyone has a job
+    description: Djenné's yearly replastering is part repair, part festival. What
+      tradition does your community keep together?
+    hashtags:
+    - '#Djenne'
+    - '#Mali'
+    - '#AfricanTraditions'
+  - title: Built-in scaffolding
+    description: Those wooden beams on the Djenné mosque aren't decoration. Clever,
+      right?
+    hashtags:
+    - '#Djenne'
+    - '#Architecture'
+    - '#AfricanHistory'
+pinned_comment: 'The first mosque at Djenné is dated by tradition to the 13th century;
+  the building you see today was rebuilt in 1907. The mosque has been on UNESCO''s
+  World Heritage in Danger list since 2016, and the replastering went ahead in 2024
+  and 2025. Sources are in the description.
+
+
+  What tradition does your community keep alive together? Where are you watching from?'
+end_screen:
+  launch: african-history 9
+  later: []
+cards:
+- anchor: Djenné became an important stop
+  video: african-history 31
+  teaser: The seed behind 'Cola'
+- anchor: Tradition says the first great mosque
+  video: african-history 1
+  teaser: The richest king in history
+- anchor: In 1988, the old towns of Djenné
+  video: african-history 10
+  teaser: Churches carved from rock

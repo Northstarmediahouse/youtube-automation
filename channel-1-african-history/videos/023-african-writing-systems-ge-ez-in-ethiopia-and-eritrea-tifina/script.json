@@ -1,0 +1,537 @@
+{
+  "title": "Africa's Own Alphabets",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "Around 1989, in Guinea, two teenage brothers sat down with a problem. Their language, Fulani, is spoken by tens of millions of people across West Africa. But it had no script of its own. So they decided to invent one.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "two teenage brothers writing letters by lamplight at a wooden table, West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Guinea, around 1989",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today their alphabet is on phones and computers around the world. But they were not the first Africans to write their own languages. For centuries, people were told that Africa had no writing. That was never true. This is the story of Africa's own scripts, from ancient stone to the smartphone.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "smartphone screen with keyboard",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Africa's own alphabets",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Egypt's hieroglyphs are the most famous African writing system, and one of the oldest anywhere. Further south, the kingdom of Kush developed its own script, called Meroitic. Scholars can read its sounds today, but they still can't fully understand the language.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Egyptian hieroglyphs carved temple wall",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Hieroglyphs and Meroitic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Kush's earlier kings had written in Egyptian hieroglyphs. Then, around the second century BC, they created Meroitic, with two forms: a decorative one for monuments, and a quicker, flowing one for everyday writing.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Meroitic inscription stone Sudan",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Meroitic",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Across the continent, Arabic script also arrived with Islam, and people adapted it to write languages like Hausa, Fulani and Swahili. That writing is called Ajami, and the manuscripts of Timbuktu include texts in it. But in this story, we'll look at scripts that Africans created for themselves.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Timbuktu manuscript Arabic script",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ajami",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "Start in the Horn of Africa. Ge'ez is the script of Ethiopia and Eritrea. It grew out of an older South Arabian script and developed in the kingdom of Aksum about two thousand years ago. Over time, it became a syllabary: each character stands for a consonant and a vowel together.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ge'ez script Ethiopian manuscript illuminated",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ge'ez",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Ge'ez carried a huge written tradition. Ethiopian monks copied books by hand on parchment for centuries. The Garima Gospels, kept at a monastery in Ethiopia, are among the oldest illustrated Christian gospel books in the world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Garima Gospels illuminated manuscript",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Garima Gospels",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The old Ge'ez language is now used mostly in church. But the script lives on. Amharic, Tigrinya and other languages are written in it, by tens of millions of people, every day. It's one of the oldest scripts still in daily use in the world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Amharic street sign Addis Ababa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Still in daily use",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Ge'ez also gave the region its own numerals. And Ethiopia still keeps its own calendar, which runs about seven to eight years behind the one used in much of the world.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ethiopian calendar Ge'ez numerals",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Its own calendar",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Now go north, to the Sahara. The Amazigh peoples, sometimes called Berbers, have an ancient script called Libyco-Berber, carved on rocks and monuments more than two thousand years ago. Its descendant, Tifinagh, is still used by the Tuareg, the desert people of the Sahara.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Tifinagh rock inscription Sahara",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Tifinagh",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Among the Tuareg, Tifinagh was traditionally used for short messages, names and inscriptions. By many accounts, it was often women who kept it alive, teaching children the letters.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Tuareg woman Sahara portrait",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kept alive by women",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "In recent decades, a modern form called Neo-Tifinagh has been revived. In Morocco, it now appears on public buildings and road signs, beside Arabic.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Tifinagh road sign Morocco",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Neo-Tifinagh",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "Now to southeastern Nigeria and western Cameroon. There, the Ejagham and neighbouring peoples used a system of signs called Nsibidi. Its symbols can stand for ideas, like love, conflict or a meeting, rather than sounds.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Nsibidi symbols painted on cloth and walls, southeastern Nigeria",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nsibidi",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nsibidi was closely linked with powerful secret societies, and some of its signs were known only to members. It was drawn on walls, cloth, and even performed with gestures. How old it is, is debated. Some scholars link it to carved stones from long ago, while others think it's much more recent.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Ekoi Ejagham carved stone monolith Cross River",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Age debated",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Nsibidi signs also appear on ukara cloth, a dyed fabric linked with the Ekpe society. To outsiders, the patterns looked like decoration. To members, they carried meaning.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "ukara cloth Nsibidi Ekpe",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ukara cloth",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Then go west, to Liberia. In the 1830s, a Vai man named Momolu Duwalu Bukele is credited with creating a script for the Vai language. It became a syllabary of more than two hundred characters.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Vai man writing on paper in 19th century Liberia village",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Vai script, 1830s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "By his own account, Bukele said the idea came to him in a dream, in which a stranger showed him the signs. Whatever its source, he and other Vai men worked out the characters together.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "man dreaming of glowing symbols, night, West African village",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A dream",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The remarkable part is how it spread. The Vai taught each other to write, outside any school, and used the script for letters, records and accounts. It's still used today, and it inspired other West African peoples to create scripts of their own.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Vai script handwritten letter",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Taught person to person",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "The Vai script was not alone. Around 1900, King Njoya of the Bamum kingdom in Cameroon created a script for his people. And in 1949, Solomana Kanté in Guinea created the N'Ko alphabet for Manding languages.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Bamum script King Njoya",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bamum and N'Ko",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Which brings us back to the two brothers. Ibrahima and Abdoulaye Barry grew up in Guinea, speaking Fulani, also called Pular or Fulfulde. Fulani people often wrote their language in Arabic letters, but Arabic doesn't have letters for some Fulani sounds.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "Fulani family in Guinea home, brothers as boys with notebooks",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Ibrahima and Abdoulaye Barry",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So around 1989, when they were teenagers, they created a new alphabet. Written right to left like Arabic, it has letters that fit every sound of their language. Its name, Adlam, comes from the first letters of a phrase in Fulani.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Adlam alphabet chart",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Adlam",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "At first, they taught it by hand, copying booklets and teaching people in markets. Learners taught others. But for years, the alphabet couldn't be typed. Then in 2016, Adlam was added to Unicode, the standard that lets text work on every computer and phone. Now it's built into major phones and computers.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "person typing on smartphone keyboard",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "In Unicode, 2016",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Today, there are Adlam books, schools and phone keyboards, and many Fulani speakers use it to message each other across many countries.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "person texting on phone West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Adlam today",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So the claim that Africa had no writing falls apart on contact with the evidence. Africans have written for thousands of years, and they've invented scripts again and again, from Aksum to the Sahara, from Cross River to Liberia.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Africa with Ge'ez, Tifinagh, Nsibidi, Vai, Adlam locations",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Writing, again and again",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And the work isn't finished. Scripts are still being created, taught and typed. When people write their own language in their own letters, they keep it alive.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "children learning to write in classroom Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Kept alive",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Two teenagers with notebooks gave tens of millions of people a way to write their mother tongue. You don't need permission to build something your people need. You need an idea, patience, and people willing to learn.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Build what your people need",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "notebook and pen on table",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "It's also a reminder to check what you were taught. The idea that Africa had no writing was repeated for generations. It took looking at the evidence to show it was wrong.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Check what you were taught",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "library shelves old books",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "If you enjoyed this, watch the story of the librarians who smuggled Timbuktu's manuscripts to safety. Subscribe for more of Africa's history. And tell me in the comments: can you read or write an African script?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Chronicles of MotherLand",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "Timbuktu manuscripts",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Two brothers invented an alphabet",
+      "beats": [
+        {
+          "narration": "Around 1989, two teenage brothers in Guinea, Ibrahima and Abdoulaye Barry, wanted to write their language, Fulani, in letters made for it. So they invented an alphabet called Adlam. They taught it by hand, in markets, person to person. In 2016, it was added to Unicode, and now it's on phones and computers worldwide. What would you build for your language? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "two teenage brothers writing by lamplight, West Africa",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Adlam",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Africa had no writing? Wrong.",
+      "beats": [
+        {
+          "narration": "People were once taught that Africa had no writing. In fact, Ethiopia and Eritrea have used the Ge'ez script for about two thousand years. The Tuareg of the Sahara write in Tifinagh. In southeastern Nigeria, there's Nsibidi. In Liberia, the Vai script, from the 1830s. Which of these had you heard of? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "map",
+              "query": "Africa with script locations",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Africa's own scripts",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The script taught person to person",
+      "beats": [
+        {
+          "narration": "In the 1830s in Liberia, a Vai man named Momolu Duwalu Bukele is credited with creating a script for his language. The Vai people taught it to each other, outside of schools, and used it for letters and records. It's still used today, and it inspired other West African peoples to create their own scripts. Had you heard of the Vai script? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Vai script handwritten",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The Vai script",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Adlam was created around 1989 by brothers Ibrahima and Abdoulaye Barry in Guinea (some sources say 1990).",
+    "Adlam was added to Unicode in version 9.0, June 2016.",
+    "Ge'ez developed in Aksum from a South Arabian script and is used for Amharic and Tigrinya; Ge'ez language is now liturgical.",
+    "Tifinagh descends from Libyco-Berber, is used by the Tuareg, and Neo-Tifinagh appears on signs in Morocco.",
+    "Nsibidi is a sign system of southeastern Nigeria/Cameroon (Ejagham and neighbours) linked to secret societies; its age is debated.",
+    "The Vai script was created in the 1830s, credited to Momolu Duwalu Bukele, and is still used.",
+    "Meroitic can be read phonetically but the language is not fully understood.",
+    "The Garima Gospels are among the oldest illustrated Christian gospel books; Njoya's Bamum script around 1900; N'Ko created by Solomana Kanté in 1949."
+  ]
+}

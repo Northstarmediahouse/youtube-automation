@@ -1,5 +1,5 @@
 topic: 'The Kingdom of Aksum: trade, giant stelae, gold coinage and early Christianity'
-status: idea
+status: scripted
 created: '2026-12-11'
 title: 'Aksum: The African Empire That Minted Its Own Gold'
 title_options:
@@ -8,7 +8,20 @@ hook: A Persian prophet once listed the four great powers of the world. One of t
   was in Africa.
 publish_at: '2027-02-12T17:00:00Z'
 youtube_id: null
-sources: []
+sources:
+- https://en.wikipedia.org/wiki/Kingdom_of_Aksum
+- https://whc.unesco.org/en/list/15/
+- https://en.wikipedia.org/wiki/Adulis
+- https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century
+- https://en.wikipedia.org/wiki/Aksumite_currency
+- https://en.wikipedia.org/wiki/Aksum_stelae
+- https://en.wikipedia.org/wiki/Obelisk_of_Axum
+- https://en.wikipedia.org/wiki/Ezana_of_Axum
+- https://en.wikipedia.org/wiki/Frumentius
+- https://en.wikipedia.org/wiki/Ge%CA%BDez_script
+- https://en.wikipedia.org/wiki/Kaleb_of_Axum
+- https://en.wikipedia.org/wiki/Kebra_Nagast
+- https://en.wikipedia.org/wiki/Migration_to_Abyssinia
 ai_imagery_realistic: false
 reviewed_by: null
 angle: An African trading superpower that a 3rd-century writer ranked among the four
@@ -26,3 +39,107 @@ shorts_publish_at:
 planned_for: '2027-02-12'
 planned_title: 'Aksum: The African Empire That Minted Its Own Gold'
 launch: false
+factcheck:
+  supported: 13
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1196
+est_minutes: 8.2
+thumbnail_texts:
+- text: IT MINTED ITS OWN GOLD
+  accent_word: GOLD
+- text: ONE OF THE BIG FOUR
+  accent_word: FOUR
+- text: THE FORGOTTEN EMPIRE
+  accent_word: FORGOTTEN
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: IT MINTED ITS OWN GOLD
+  B:
+    file: thumbnails/B.jpg
+    text: ONE OF THE BIG FOUR
+  C:
+    file: thumbnails/C.jpg
+    text: THE FORGOTTEN EMPIRE
+youtube_text:
+  summary: 'In the third century, the Persian prophet Mani listed the four great kingdoms
+    of his world, and one of them was in Africa: Aksum, in what is now northern Ethiopia
+    and Eritrea. This is the story of a kingdom that traded with Rome and India through
+    the Red Sea port of Adulis, minted its own coins in gold, wrote in its own Ge''ez
+    script, raised giant granite stelae, and under King Ezana became one of the first
+    states to adopt Christianity. Plus the stele taken to Rome in 1937 and returned
+    in 2005, and why Aksum faded.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Red Sea trade and Adulis
+    ACT 1: Gold coins and Ge'ez
+    ACT 2: The giant stelae
+    ACT 3: King Ezana and the cross
+    PAYOFF: Why Aksum faded
+    TAKEAWAY: Africa in the ancient world
+    OUTRO: Coming up next
+  tags:
+  - Aksum
+  - Axum
+  - Kingdom of Aksum
+  - Aksumite Empire
+  - Aksum stelae
+  - Obelisk of Axum
+  - King Ezana
+  - Aksumite coins
+  - Ge'ez
+  - Adulis
+  - ancient Ethiopia
+  - Ethiopia history
+  - Eritrea history
+  - ancient African kingdoms
+  - African history documentary
+  hashtags:
+  - '#Aksum'
+  - '#Ethiopia'
+  - '#AfricanHistory'
+  shorts:
+  - title: One of the four great kingdoms
+    description: Persia, Rome, probably China, and Aksum. In the third century, Mani
+      put an African kingdom among the world's great powers. Had you heard of Aksum?
+    hashtags:
+    - '#Aksum'
+    - '#AncientHistory'
+    - '#AfricanHistory'
+  - title: The coins that changed from moon to cross
+    description: When King Ezana became a Christian, Aksum's coins swapped the crescent
+      and disc for the cross. Did you know Aksum minted gold?
+    hashtags:
+    - '#Aksum'
+    - '#Ethiopia'
+    - '#AfricanHistory'
+  - title: The obelisk that went to Rome and came back
+    description: Taken to Rome in 1937, returned in 2005, raised again at Aksum in
+      2008. Should every looted monument go home?
+    hashtags:
+    - '#Aksum'
+    - '#Ethiopia'
+    - '#AfricanHistory'
+pinned_comment: 'In Mani''s list of the four great kingdoms, the third is usually
+  taken to be China, so we said "probably". The Ark of the Covenant at Aksum is a
+  matter of faith and tradition, and no outsider is allowed to see it. King Ezana''s
+  change to Christianity is dated to around the 330s or 340s. Sources are in the description.
+
+
+  Have you visited Aksum, or seen the stelae? Which ancient African kingdom should
+  we cover next?'
+end_screen:
+  launch: african-history 10
+  later:
+  - from: '2027-02-15'
+    video: african-history 17
+    why: the outro promises kente next
+cards:
+- anchor: To the east lay the Red Sea
+  video: african-history 13
+  teaser: Coffee crossed this sea too
+- anchor: the first kingdom in Africa south of Egypt to issue its own coinage
+  video: african-history 6
+  teaser: When Kush ruled Egypt

@@ -1,0 +1,140 @@
+topic: 'The Grand Ethiopian Renaissance Dam: launched in April 2011, financed mostly
+  at home through bonds sold to citizens and the diaspora, salary contributions and
+  donations, 5,150 megawatts, inaugurated September 2025, and the dispute with Egypt
+  and Sudan'
+status: scripted
+created: '2026-12-27'
+title: Ethiopia Built Africa's Biggest Dam With Its People's Money
+title_options:
+- Ethiopia Built Africa's Biggest Dam With Its People's Money
+hook: Africa's biggest dam wasn't paid for mainly by foreign banks. It was paid for
+  largely by teachers, farmers, taxi drivers and Ethiopians living abroad.
+publish_at: '2027-03-20T15:00:00Z'
+youtube_id: null
+sources:
+- https://aa.com.tr/en/africa/timeline-how-ethiopia-s-grand-renaissance-dam-project-unfolded/3682220
+- https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam
+- https://www.aljazeera.com/features/2025/9/9/from-haile-selassie-to-crowdfunding-how-ethiopias-gerd-dam-was-born
+- https://www.enr.com/articles/61317-ethiopia-inaugurates-5b-renaissance-dam-africas-largest-hydropower-project
+- https://www.powermag.com/gerd-how-ethiopias-blue-nile-vision-became-africas-largest-hydropower-plant/
+- https://allafrica.com/stories/202509090450.html
+- https://www.ntu.edu.sg/cas/news-events/news/details/ethiopia-wraps-up-construction-of-africa-s-largest-hydro-project
+ai_imagery_realistic: false
+reviewed_by: null
+angle: What happens when a nation's teachers, farmers and diaspora become the investors
+pillar: diaspora_money
+idea:
+  angle: What happens when a nation's teachers, farmers and diaspora become the investors
+  accuracy_notes: Cost estimates range about $4.2-5 billion; the government says about
+    91% was financed domestically; some Chinese loans paid for turbines and power
+    lines. Treat the Egypt-Sudan dispute neutrally.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-21T20:00:00Z'
+- '2027-03-25T15:00:00Z'
+- '2027-03-26T15:00:00Z'
+planned_for: '2027-03-20'
+planned_title: Ethiopia Built Africa's Biggest Dam With Its People's Money
+launch: false
+factcheck:
+  supported: 5
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 893
+est_minutes: 6.2
+thumbnail_texts:
+- text: BUILT WITH PEOPLE'S MONEY
+  accent_word: PEOPLE'S
+- text: AFRICA'S BIGGEST DAM
+  accent_word: BIGGEST
+- text: A NATION OF INVESTORS
+  accent_word: INVESTORS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BUILT WITH PEOPLE'S MONEY
+  B:
+    file: thumbnails/B.jpg
+    text: AFRICA'S BIGGEST DAM
+  C:
+    file: thumbnails/C.jpg
+    text: A NATION OF INVESTORS
+youtube_text:
+  summary: 'Africa''s biggest dam wasn''t paid for mainly by foreign banks. It was
+    paid for largely by Ethiopians themselves. This is the story of how the Grand
+    Ethiopian Renaissance Dam was financed: bonds sold to citizens and the diaspora,
+    wage contributions and donations, a long dispute with Egypt and Sudan, 14 years
+    of construction, a 5,150-megawatt power plant inaugurated in September 2025, and
+    what it teaches about a nation''s own savings.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Blue Nile
+    ACT 1: A disputed river
+    ACT 2: Dam bonds
+    ACT 3: 14 years to build
+    PAYOFF: Africa's biggest power plant
+    TAKEAWAY: Small savings
+    big projects: null
+    OUTRO: Outro
+  tags:
+  - Grand Ethiopian Renaissance Dam
+  - GERD
+  - Ethiopia dam
+  - GERD bonds
+  - Ethiopia economy
+  - Blue Nile dam
+  - Africa's biggest dam
+  - Ethiopian diaspora
+  - diaspora bonds
+  - hydroelectric power Africa
+  - Nile dispute
+  - infrastructure financing
+  - African development
+  - business documentary
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#GERD'
+  - '#Ethiopia'
+  - '#QuietWealth'
+  shorts:
+  - title: A dam paid for by its people
+    description: '"Bonds, wage contributions and donations built Africa''s biggest
+      dam. Would you buy a bond like that?"'
+    hashtags:
+    - '#GERD'
+    - '#Ethiopia'
+    - '#Diaspora'
+  - title: 14 years to build
+    description: '"Started in 2011, aiming for six years, opened in 2025. Worth the
+      wait?"'
+    hashtags:
+    - '#GERD'
+    - '#Ethiopia'
+    - '#Infrastructure'
+  - title: Africa's biggest power plant
+    description: '"About 5,150 megawatts from the Blue Nile. Should Africa build more
+      like it?"'
+    hashtags:
+    - '#GERD'
+    - '#Africa'
+    - '#Energy'
+pinned_comment: 'Cost estimates for the dam range from about $4.2 billion to $5 billion.
+  The government says about 91% was financed at home, but some Chinese loans paid
+  for turbines and power lines. Egypt and Sudan have serious concerns about the Nile''s
+  water, and we''ve tried to treat that dispute fairly. Sources are in the description.
+
+
+  Would you buy a bond to help build something in your home country? (Not financial
+  advice.)'
+end_screen:
+  launch: business-money-docs 20
+  later: []
+cards:
+- anchor: The government sold dam bonds
+  video: business-money-docs 14
+  teaser: 'Susu: the savings circle'
+- anchor: Ethiopians abroad joined in too.
+  video: business-money-docs 26
+  teaser: Keep the dollar at home

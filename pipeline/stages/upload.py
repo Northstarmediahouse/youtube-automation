@@ -5,7 +5,7 @@ Writes into the video folder:
                         Made on the first run; edit it freely, later runs keep your edits
                         (--refresh-text writes it again).
   upload/STUDIO.md      the same, as a copy-paste checklist for uploading by hand in
-                        YouTube Studio (the launch fallback until the API audit passes).
+                        YouTube Studio (the fallback if API uploads stop working).
 
 The upload is resumable: every finished step (video, thumbnail, captions, each Short) is
 recorded in video.yaml under `upload`, so a run stopped by the daily quota or the network
@@ -38,7 +38,8 @@ FULL_VIDEO = "{FULL_VIDEO}"          # replaced with the long video's link when 
 DESC_LIMIT = 5000                    # YouTube's description limit, in bytes
 TAGS_LIMIT = 500
 MIN_CHAPTER = 10                     # seconds; YouTube ignores chapters shorter than this
-QUOTA = {"insert": 1600, "thumbnail": 50, "captions": 400, "check": 1}
+# Uploads have their own daily bucket (100 a day), so they cost nothing from the shared 10,000 units.
+QUOTA = {"insert": 0, "thumbnail": 50, "captions": 400, "check": 1}
 RETRY_STATUS = {500, 502, 503, 504}
 
 
@@ -441,10 +442,10 @@ def _call(fn, what: str):
 
 
 def insert_video(yt, ch: Channel, path: Path, title: str, description: str, tags: list,
-                 publish_at: str | None, synthetic: bool) -> str:
+                 publish_at: str | None, synthetic: bool, privacy: str = "private") -> str:
     from googleapiclient.http import MediaFileUpload
     lang = ch.cfg.get("language", "en")
-    status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": bool(synthetic)}
     if publish_at:
         status["publishAt"] = publish_at
@@ -471,6 +472,30 @@ def add_captions(yt, video_id: str, path: Path, lang: str) -> None:
     body = {"snippet": {"videoId": video_id, "language": lang, "name": "", "isDraft": False}}
     _call(lambda: yt.captions().insert(part="snippet", body=body, media_body=MediaFileUpload(
         str(path), mimetype="application/octet-stream")).execute(), "Adding captions")
+
+
+# ---------- unlisted test ----------
+
+def video_status(yt, video_id: str) -> dict:
+    """Privacy and upload state as YouTube has them now ({} if the video is gone)."""
+    items = _call(lambda: yt.videos().list(part="status", id=video_id).execute(),
+                  "Checking the video").get("items") or []
+    return items[0]["status"] if items else {}
+
+
+def test_upload(ch: Channel, yt=None, tries: int = 6, wait: float = 10) -> tuple[str, dict]:
+    """Upload a 10-second clip as unlisted: does YouTube still lock API uploads to private?"""
+    yt = yt or service(credentials(ch))
+    check_channel(yt, ch)
+    vid = insert_video(yt, ch, ROOT / "pipeline" / "upload_test.mp4", "Upload test (safe to delete)",
+                       "Testing uploads. Not for viewers.", [], None, False, privacy="unlisted")
+    status = {}
+    for _ in range(tries):
+        time.sleep(wait)
+        status = video_status(yt, vid)
+        if status.get("uploadStatus") not in (None, "uploaded"):     # uploaded = still processing
+            break
+    return vid, status
 
 
 # ---------- stage ----------
@@ -524,11 +549,11 @@ def run(channel: Channel, video_dir: Path, when: str | None = None, private: boo
 
     if not channel.cfg.get("upload", {}).get("api_audited") and not private:
         raise SystemExit(
-            "This Google Cloud project has not passed YouTube's API audit, so YouTube locks every "
-            "API upload to private for good, and the schedule would never go public.\n"
-            f"  - Launch videos: upload by hand with {video_dir.name}/upload/STUDIO.md\n"
-            "  - Test the API upload: add --private\n"
-            f"  - Once the audit passes: set upload.api_audited: true in {channel.dir.name}/channel.yaml")
+            f"{channel.dir.name}/channel.yaml says YouTube locks this project's API uploads to private, "
+            "so the schedule would never go public.\n"
+            f"  - Upload by hand with {video_dir.name}/upload/STUDIO.md\n"
+            f"  - Check whether the lock is still on: python -m pipeline youtube-test {channel.id}\n"
+            f"  - If that says PASS: set upload.api_audited: true in {channel.dir.name}/channel.yaml")
 
     thumb_file = video_dir / "thumbnails" / f"{data['video'].get('thumbnail', 'A')}.jpg"
     if not thumb_file.exists():

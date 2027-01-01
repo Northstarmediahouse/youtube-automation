@@ -1,0 +1,138 @@
+topic: 'Madam C.J. Walker: born Sarah Breedlove in 1867 to formerly enslaved parents,
+  a washerwoman, Annie Malone, her hair care company, Walker agents, Indianapolis,
+  and her philanthropy'
+status: scripted
+created: '2026-12-26'
+title: 'Madam C.J. Walker: From Washerwoman to Millionaire'
+title_options:
+- 'Madam C.J. Walker: From Washerwoman to Millionaire'
+hook: She was born on a Louisiana plantation two years after slavery ended. She died
+  one of the richest Black women in America.
+publish_at: '2027-03-02T15:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Madam_C._J._Walker
+- https://www.history.com/news/madam-cj-walker-business-millionaire
+- https://www.philanthropyroundtable.org/hall-of-fame/madam-c-j-walker/
+- https://en.wikipedia.org/wiki/Madam_Walker_Legacy_Center
+ai_imagery_realistic: false
+reviewed_by: null
+angle: She didn't just sell products; she built a sales army of Black women who earned
+  their own money
+pillar: billionaire_origins
+idea:
+  angle: She didn't just sell products; she built a sales army of Black women who
+    earned their own money
+  accuracy_notes: '''First self-made female millionaire'' is Guinness''s listing but
+    her personal estate was about $600,000; the company may have pushed it over $1M
+    (Bundles). Agent numbers vary (20,000 to 40,000).'
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-03T20:00:00Z'
+- '2027-03-07T15:00:00Z'
+- '2027-03-08T15:00:00Z'
+planned_for: '2027-03-02'
+planned_title: 'Madam C.J. Walker: From Washerwoman to Millionaire'
+launch: false
+factcheck:
+  supported: 6
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 1018
+est_minutes: 7.0
+thumbnail_texts:
+- text: SHE BUILT AN EMPIRE
+  accent_word: EMPIRE
+- text: BORN AFTER SLAVERY
+  accent_word: SLAVERY
+- text: HER SALES ARMY
+  accent_word: ARMY
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: SHE BUILT AN EMPIRE
+  B:
+    file: thumbnails/B.jpg
+    text: BORN AFTER SLAVERY
+  C:
+    file: thumbnails/C.jpg
+    text: HER SALES ARMY
+youtube_text:
+  summary: 'Sarah Breedlove was born in Louisiana in 1867, two years after slavery
+    ended, and washed clothes for about a dollar and a half a day. As Madam C.J. Walker,
+    she built a hair care company, a factory in Indianapolis and a sales force of
+    thousands of Black women. This is how she did it: Annie Turnbo Malone, door-to-door
+    demonstrations, Walker agents, her philanthropy and fight against lynching, Villa
+    Lewaro, and the honest answer to whether she was really a millionaire.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Sarah Breedlove
+    ACT 1: Her own product
+    ACT 2: The Walker agents
+    ACT 3: Fame and giving
+    PAYOFF: Was she a millionaire?
+    TAKEAWAY: Build with others
+    OUTRO: Outro
+  tags:
+  - Madam CJ Walker
+  - Madam C.J. Walker
+  - Sarah Breedlove
+  - first self-made female millionaire
+  - Black business history
+  - Black entrepreneurs
+  - Annie Turnbo Malone
+  - hair care business
+  - Walker agents
+  - A'Lelia Walker
+  - women entrepreneurs
+  - business history
+  - business documentary
+  - money lessons
+  - entrepreneurship
+  - Quiet Wealth
+  hashtags:
+  - '#MadamCJWalker'
+  - '#BlackHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: From washerwoman to millionaire
+    description: Born two years after slavery ended, she washed clothes for $1.50
+      a day. Then she built a fortune. What would you build?
+    hashtags:
+    - '#MadamCJWalker'
+    - '#BlackHistory'
+    - '#Entrepreneur'
+  - title: Her sales army
+    description: She trained thousands of women to earn their own money. Would you
+      rather sell your own product, or build a team?
+    hashtags:
+    - '#MadamCJWalker'
+    - '#Business'
+    - '#WomenInBusiness'
+  - title: Was she really a millionaire?
+    description: Her personal estate was about $600,000. Her company may have been
+      worth more. Does the title matter?
+    hashtags:
+    - '#MadamCJWalker'
+    - '#BlackHistory'
+    - '#MoneyLessons'
+pinned_comment: 'Guinness lists Madam C.J. Walker as America''s first self-made female
+  millionaire, but most estimates put her personal estate at about $600,000. Her biographer,
+  A''Lelia Bundles, says the company itself may have been worth $1 to $2 million.
+  Estimates of how many agents she trained also vary, from about 20,000 to 40,000.
+  Sources are in the description.
+
+
+  Who''s a business owner in your family or community who inspires you? (Not financial
+  advice.)'
+end_screen:
+  launch: business-money-docs 13
+  later: []
+cards:
+- anchor: Then she trained other women to do the same
+  video: business-money-docs 14
+  teaser: 'Susu: the savings circle'
+- anchor: Walker didn't get rich alone
+  video: business-money-docs 7
+  teaser: Africa's biggest fortune

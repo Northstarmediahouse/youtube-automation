@@ -1,0 +1,140 @@
+topic: 'The Kingdom of Kongo: Mbanza Kongo, the manikongo, Portuguese contact in 1483,
+  Afonso I and his 1526 letters to João III about the slave trade, the Battle of Mbwila
+  in 1665, Kimpa Vita, and the UNESCO-listed capital'
+status: scripted
+created: '2026-12-27'
+title: The King Who Begged Portugal to Stop the Slave Trade
+title_options:
+- The King Who Begged Portugal to Stop the Slave Trade
+hook: In 1526, an African king wrote to the king of Portugal asking him to stop his
+  merchants taking Kongo's people.
+publish_at: '2027-03-10T17:00:00Z'
+youtube_id: null
+sources:
+- https://www.americanyawp.com/reader/making-an-atlantic-world/nzinga-mbemba-calls-for-an-end-to-the-slave-trade-1526/
+- https://en.wikipedia.org/wiki/Afonso_I_of_Kongo
+- https://whc.unesco.org/en/list/1511
+- https://whc.unesco.org/en/news/1687
+- https://www.worldheritagesite.org/list/id/1511
+ai_imagery_realistic: false
+reviewed_by: null
+angle: An African king who adopted Christianity and wrote letters to Europe, and watched
+  the slave trade eat his kingdom anyway
+pillar: empires_and_kingdoms
+idea:
+  angle: An African king who adopted Christianity and wrote letters to Europe, and
+    watched the slave trade eat his kingdom anyway
+  accuracy_notes: Afonso's letters are real and translated; he also took part in the
+    trade in war captives, so don't present him as a pure abolitionist. Reign dates
+    vary slightly by source.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-11T22:00:00Z'
+- '2027-03-12T22:00:00Z'
+- '2027-03-16T17:00:00Z'
+planned_for: '2027-03-10'
+planned_title: The King Who Begged Portugal to Stop the Slave Trade
+launch: false
+factcheck:
+  supported: 7
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 987
+est_minutes: 6.8
+thumbnail_texts:
+- text: HE BEGGED PORTUGAL
+  accent_word: BEGGED
+- text: STOP TAKING MY PEOPLE
+  accent_word: STOP
+- text: THE KING'S LETTERS
+  accent_word: LETTERS
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: HE BEGGED PORTUGAL
+  B:
+    file: thumbnails/B.jpg
+    text: STOP TAKING MY PEOPLE
+  C:
+    file: thumbnails/C.jpg
+    text: THE KING'S LETTERS
+youtube_text:
+  summary: 'In 1526, King Afonso I of Kongo wrote to the king of Portugal, complaining
+    that Portuguese merchants were seizing his people and shipping them away. This
+    is the story of the Kingdom of Kongo: Mbanza Kongo and the manikongo, raffia cloth
+    and nzimbu shell money, Diogo Cão''s arrival in 1483, a Christian king and his
+    letters, the slave trade he took part in and protested against, the Battle of
+    Mbwila, Kimpa Vita, and Kongo''s legacy in the Americas.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The Kingdom of Kongo
+    ACT 1: The Portuguese arrive
+    ACT 2: Afonso's letters
+    ACT 3: Mbwila and civil war
+    PAYOFF: Kongo's legacy
+    TAKEAWAY: They said so
+    OUTRO: Outro
+  tags:
+  - Kingdom of Kongo
+  - Afonso I of Kongo
+  - Nzinga Mbemba
+  - Mbanza Kongo
+  - Kongo history
+  - Kongo and Portugal
+  - Atlantic slave trade history
+  - Battle of Mbwila
+  - Kimpa Vita
+  - Angola history
+  - Central African history
+  - African kingdoms
+  - African Christianity history
+  - precolonial Africa
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Kongo'
+  - '#Angola'
+  - '#AfricanHistory'
+  shorts:
+  - title: The king who wrote to Portugal
+    description: '"In 1526, King Afonso of Kongo asked Portugal to send teachers,
+      not traders. Did you know about his letters?"'
+    hashtags:
+    - '#Kongo'
+    - '#AfricanHistory'
+    - '#Angola'
+  - title: Kongo's own money
+    description: '"Nzimbu shells and raffia cloth finer than velvet. What would you
+      have traded for?"'
+    hashtags:
+    - '#Kongo'
+    - '#AfricanHistory'
+    - '#Money'
+  - title: Kimpa Vita
+    description: '"A young prophet who tried to reunite Kongo, and was burned in 1706.
+      Had you heard her name?"'
+    hashtags:
+    - '#KimpaVita'
+    - '#Kongo'
+    - '#AfricanHistory'
+pinned_comment: 'Afonso''s 1526 letters protested the seizure of free people, including
+  nobles and their relatives, but he also sold war captives himself, as most rulers
+  in the trade did. We''ve tried to show both sides. The founding by Lukeni lua Nimi
+  comes from tradition, and its date varies. Sources are in the description.
+
+
+  Did you learn about the Kingdom of Kongo in school? Where are you watching from?'
+end_screen:
+  launch: african-history 3
+  later: []
+cards:
+- anchor: Its people wove fine cloth from raffia palm
+  video: african-history 17
+  teaser: Cloth woven for kings
+- anchor: Kongo already had slavery
+  video: african-history 20
+  teaser: Rice that crossed the Atlantic
+- anchor: His letters matter for another reason
+  video: african-history 23
+  teaser: Africa's own alphabets

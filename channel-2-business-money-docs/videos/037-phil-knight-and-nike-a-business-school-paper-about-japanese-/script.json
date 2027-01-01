@@ -1,0 +1,475 @@
+{
+  "title": "Nike Started by Selling Shoes at Track Meets",
+  "sections": [
+    {
+      "name": "HOOK",
+      "beats": [
+        {
+          "narration": "In the 1960s, at running races across the American Northwest, a young man would park his green car, open it up, and sell running shoes to athletes. He was an accountant by training. The shoes came from Japan. And his company had a name almost nobody remembers: Blue Ribbon Sports.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young man selling running shoes from an old green car at a 1960s track meet",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Blue Ribbon Sports",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "That young man was Phil Knight. And Blue Ribbon Sports became Nike, one of the most famous brands on Earth. Its logo, the swoosh, cost thirty-five dollars. This is how Nike started.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "running shoes on a track",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The $35 logo",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "beats": [
+        {
+          "narration": "Phil Knight grew up in Portland, Oregon. At the University of Oregon, he ran middle-distance races for the track team. His coach was a man named Bill Bowerman, a legendary and demanding coach who was obsessed with making his runners faster.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "university running track Oregon",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Portland, Oregon",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Bowerman believed that shoes mattered. A lighter shoe, he thought, could save a runner energy over a race. He even made shoes for his athletes himself, cutting and stitching them by hand.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "coach stitching a running shoe at a workbench, 1950s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Coach Bowerman",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Knight went on to study business at Stanford. There, he wrote a paper with a bold idea. At the time, German brands dominated athletic shoes. But Japan had made big progress in manufacturing cameras. Knight argued that Japanese running shoes could do the same: be good and cheaper.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "1960s Japanese factory",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A business school idea",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 1",
+      "beats": [
+        {
+          "narration": "After graduating, Knight travelled to Japan. In Kobe, he visited a company called Onitsuka, which made a running shoe called the Tiger. He liked the shoes and asked to sell them in America.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "young American businessman meeting Japanese executives in a 1960s office",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Onitsuka Tiger",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He had no real company at that point. When they asked him what his company was called, he invented a name on the spot: Blue Ribbon Sports.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A name made up on the spot",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "blue ribbon award",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "He sent some samples to his old coach, Bowerman. The coach liked them so much that he wanted to become a partner. On the twenty-fifth of January 1964, according to Nike, Knight and Bowerman shook hands. Blue Ribbon Sports was born.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "two men shaking hands, a coach and a young businessman, 1964",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "25 January 1964",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Knight kept his day job as an accountant. In his spare time, he drove to track meets across the Pacific Northwest, selling Tiger shoes out of his green Plymouth Valiant.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "vintage green car 1960s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sold from a car",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Bowerman helped the whole running market grow. In 1966, he co-wrote a short book called Jogging, which helped make running for fitness popular across America. More runners meant more people who needed good running shoes.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "people jogging in a park 1970s",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Jogging, 1966",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 2",
+      "beats": [
+        {
+          "narration": "The business grew. Blue Ribbon hired its first full-time employee, an enthusiastic runner named Jeff Johnson. He wrote letters to customers, collected their feedback, and opened the company's first shop, in Santa Monica, California.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "small 1960s sporting goods shop",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The first employee",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "But there was a problem. Blue Ribbon depended entirely on one supplier, Onitsuka, in Japan. By the early 1970s, the relationship was going badly. Knight feared that Onitsuka would cut him off and find another distributor.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "One supplier",
+              "on_screen": ""
+            },
+            {
+              "kind": "ai",
+              "query": "tense phone call between America and Japan, 1970s",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "This was a huge risk. Blue Ribbon was a small company with little cash, and banks were nervous about lending to it. If the new shoes failed, the company could go under.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A huge risk",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "empty bank account statement",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "So Blue Ribbon began making its own shoes, with its own brand. It needed a name and a logo.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "A brand of their own",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "shoe factory production line",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Knight had been teaching accounting at Portland State University. There, he met a graphic design student named Carolyn Davidson. He asked her to design a logo that suggested movement. She came up with a simple curved mark. Knight wasn't sure he loved it. But they were short of time, and he went with it. She billed the company thirty-five dollars.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "design student sketching a curved logo at a drafting table, 1971",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Carolyn Davidson, $35",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The name came from Jeff Johnson, who said it came to him in a dream: Nike, the Greek goddess of victory. In June 1971, the swoosh appeared on a shoe for the first time.",
+          "visuals": [
+            {
+              "kind": "archival",
+              "query": "Greek statue of Nike winged victory",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Nike, goddess of victory",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACT 3",
+      "beats": [
+        {
+          "narration": "In 1972, Onitsuka ended the partnership. Knight now had his own brand, but no supplier to fall back on. He later said he considers that moment Nike's real founding.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "1972: on their own",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "runner at the starting line",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Meanwhile, Bowerman kept experimenting. One morning, the story goes, he looked at his wife's waffle iron and wondered if a sole with that pattern would grip better. He poured rubber into the waffle iron, and ruined it. But the idea worked. The waffle sole became one of Nike's early hit designs.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "waffle iron close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The waffle sole",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "The company kept growing through the running boom of the 1970s. In 1980, Nike went public on the stock market. In 1984, it signed a young basketball player named Michael Jordan. And in 1988, it launched the slogan Just Do It.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "basketball player dunking silhouette",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "1980, 1984, 1988",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAYOFF",
+      "beats": [
+        {
+          "narration": "Bill Bowerman stayed involved with the company, and with coaching, for years. Many of Nike's early designs came from his workbench, tested on his own runners at the University of Oregon.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "University of Oregon track",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Bowerman's workbench",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "Today, Nike is one of the biggest sportswear companies in the world, and Phil Knight became one of the richest people in America. His memoir, Shoe Dog, tells how close the company came to failing many times, especially when it ran short of cash.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "Nike store exterior generic city",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Shoe Dog",
+              "on_screen": ""
+            }
+          ]
+        },
+        {
+          "narration": "And Carolyn Davidson? In 1983, Phil Knight gave her a gold swoosh ring set with a diamond, and five hundred shares of Nike stock, as thanks.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "gold ring shaped like a curved swoosh with a small diamond, close-up",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "A thank you",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TAKEAWAY",
+      "beats": [
+        {
+          "narration": "Here's the lesson. Nike didn't start with a big factory or a famous logo. It started with an idea from a school paper, a coach who cared about shoes, and a young man willing to sell from his car on weekends. And when its one supplier pulled away, that crisis forced it to build its own brand. Sometimes the worst moment pushes you to the best decision. This is not financial advice.",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Crisis can build a brand",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "runner crossing a finish line",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTRO",
+      "beats": [
+        {
+          "narration": "If you enjoyed this, watch how Sara Blakely turned five thousand dollars and an idea into Spanx. Subscribe for more stories about money and business. And tell me in the comments: what side hustle could you start this weekend?",
+          "visuals": [
+            {
+              "kind": "text",
+              "query": "Quiet Wealth",
+              "on_screen": ""
+            },
+            {
+              "kind": "stock",
+              "query": "entrepreneur working at kitchen table",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The $35 logo",
+      "beats": [
+        {
+          "narration": "Nike's swoosh was designed by a student, Carolyn Davidson, who billed the company thirty-five dollars. Phil Knight wasn't even sure he liked it. In 1983, Nike thanked her with a gold swoosh ring and 500 shares. Fair deal? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "ai",
+              "query": "curved logo sketch",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "$35",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Selling shoes from a car",
+      "beats": [
+        {
+          "narration": "Before Nike, Phil Knight sold Japanese running shoes from his green Plymouth Valiant at track meets in the Pacific Northwest, while keeping his day job as an accountant. What side hustle are you running? Not financial advice. The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "vintage green car",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "Sold from a car",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The waffle iron sole",
+      "beats": [
+        {
+          "narration": "Nike co-founder Bill Bowerman wanted a sole with more grip. The story goes that he poured rubber into his wife's waffle iron, and ruined it. But the waffle sole became an early Nike hit. Would you sacrifice your waffle iron? The full story is on the channel.",
+          "visuals": [
+            {
+              "kind": "stock",
+              "query": "waffle iron",
+              "on_screen": ""
+            },
+            {
+              "kind": "text",
+              "query": "The waffle sole",
+              "on_screen": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims_to_check": [
+    "Blue Ribbon Sports founded by handshake 25 Jan 1964; imported Onitsuka Tiger",
+    "Sold from green Plymouth Valiant at track meets",
+    "Swoosh by Carolyn Davidson, $35; first used June 1971; 1983 ring and 500 shares",
+    "Jeff Johnson first full-time employee; named Nike after a dream",
+    "Knight counts 1972 Onitsuka split as real founding",
+    "Waffle-iron sole; Jogging book 1966; IPO 1980; Jordan 1984; Just Do It 1988; Stanford paper; first shop Santa Monica"
+  ]
+}

@@ -1,0 +1,133 @@
+topic: 'WeWork: Adam Neumann, renting offices long and subletting short, SoftBank''s
+  money, the $47 billion valuation, the 2019 IPO filing that fell apart, Neumann''s
+  exit, the SPAC, the 2023 bankruptcy and the 2024 restructuring'
+status: scripted
+created: '2026-12-27'
+title: 'WeWork: From $47 Billion to Bankruptcy'
+title_options:
+- 'WeWork: From $47 Billion to Bankruptcy'
+hook: In January 2019, WeWork was valued at forty-seven billion dollars. Less than
+  five years later, it filed for bankruptcy.
+publish_at: '2027-03-09T15:00:00Z'
+youtube_id: null
+sources:
+- https://techcrunch.com/2023/11/06/wework-once-worth-47-billion-files-for-bankruptcy/
+- https://en.wikipedia.org/wiki/WeWork
+- https://fortune.com/2024/05/28/wework-flow-adam-neumann-bankruptcy-judge-chapter-11-flow/
+- https://www.bloomberg.com/news/articles/2023-11-08/wework-is-bankrupt-but-adam-neumann-is-still-a-billionaire
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A landlord that convinced investors it was a tech company
+pillar: company_collapses
+idea:
+  angle: A landlord that convinced investors it was a tech company
+  accuracy_notes: Neumann left with a large payout but wasn't charged with any crime;
+    don't imply fraud. Exit valuation estimates vary.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-10T20:00:00Z'
+- '2027-03-14T15:00:00Z'
+- '2027-03-15T15:00:00Z'
+planned_for: '2027-03-09'
+planned_title: 'WeWork: From $47 Billion to Bankruptcy'
+launch: false
+factcheck:
+  supported: 6
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 897
+est_minutes: 6.2
+thumbnail_texts:
+- text: $47 BILLION TO BANKRUPT
+  accent_word: BANKRUPT
+- text: A LANDLORD, NOT TECH
+  accent_word: LANDLORD
+- text: THE IPO THAT FAILED
+  accent_word: FAILED
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $47 BILLION TO BANKRUPT
+  B:
+    file: thumbnails/B.jpg
+    text: A LANDLORD, NOT TECH
+  C:
+    file: thumbnails/C.jpg
+    text: THE IPO THAT FAILED
+youtube_text:
+  summary: 'In January 2019, WeWork was valued at $47 billion. In November 2023, it
+    filed for bankruptcy. This is how a company that rented office space convinced
+    investors it was a tech company: Adam Neumann, long leases and monthly rentals,
+    SoftBank''s billions, the 2019 IPO filing that showed huge losses and unusual
+    founder deals, Neumann''s exit, the pandemic, the SPAC, and the lesson about the
+    difference between a story and a business.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Desks by the month
+    ACT 1: The great salesman
+    ACT 2: The IPO filing
+    ACT 3: The fall
+    PAYOFF: The price was crazy
+    TAKEAWAY: What does it really do?
+    OUTRO: Outro
+  tags:
+  - WeWork
+  - WeWork collapse
+  - WeWork bankruptcy
+  - Adam Neumann
+  - WeWork IPO
+  - SoftBank
+  - Masayoshi Son
+  - startup valuation
+  - company collapses
+  - coworking
+  - business failure explained
+  - investing red flags
+  - business documentary
+  - money lessons
+  - investing lessons
+  - Quiet Wealth
+  hashtags:
+  - '#WeWork'
+  - '#Startups'
+  - '#QuietWealth'
+  shorts:
+  - title: $47 billion for desks
+    description: '"Long leases, monthly rentals and tech-company prices. Would you
+      have invested?"'
+    hashtags:
+    - '#WeWork'
+    - '#Startups'
+    - '#Investing'
+  - title: Long leases, short rentals
+    description: '"WeWork owed the rent even when customers left. Can you spot the
+      risk in a business you know?"'
+    hashtags:
+    - '#WeWork'
+    - '#Business'
+    - '#MoneyLessons'
+  - title: The IPO that fell apart
+    description: '"Investors read the filing, and the IPO was pulled within weeks.
+      Always read the numbers, not just the pitch."'
+    hashtags:
+    - '#WeWork'
+    - '#IPO'
+    - '#Investing'
+pinned_comment: 'Adam Neumann was never charged with a crime. Reported figures for
+  his 2019 exit package vary, and parts of it were later cut back. WeWork''s value
+  after bankruptcy was reported differently by different outlets, so we kept it general.
+  Sources are in the description.
+
+
+  Would you have invested in WeWork in 2019? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 8
+  later: []
+cards:
+- anchor: That mattered, because investors pay much more for tech companies
+  video: business-money-docs 23
+  teaser: 'Theranos: the $9B blood test'
+- anchor: In November 2023, WeWork filed for bankruptcy
+  video: business-money-docs 21
+  teaser: The biggest bankruptcy ever

@@ -1,0 +1,135 @@
+topic: 'The Yoruba legend of Moremi Ajasoro of Ile-Ife: raiders in grass costumes,
+  her vow to the river spirit Esinmirin, letting herself be captured, learning the
+  raiders'' secret, the price of her only son Oluorogbo, and the Edi festival'
+status: scripted
+created: '2026-12-27'
+title: 'Moremi: The Queen Who Let Herself Be Captured'
+title_options:
+- 'Moremi: The Queen Who Let Herself Be Captured'
+hook: 'When raiders kept attacking the city of Ife, one woman made a plan: she would
+  let them capture her.'
+publish_at: '2027-03-17T17:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Moremi_Ajasoro
+- https://en.wikipedia.org/wiki/Moremi_Statue_of_Liberty
+- https://www.channelstv.com/2016/11/22/unveiled-moremi-statue-dedicated-economic-liberation-african-youths
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A legend about courage and the cost of a promise, still honoured in Ife and
+  across Nigeria today
+pillar: folklore_and_myth
+idea:
+  angle: A legend about courage and the cost of a promise, still honoured in Ife and
+    across Nigeria today
+  accuracy_notes: This is a legend; tell it as tradition. Sources disagree on whether
+    the raiders were Igbo or Ugbo, on her home town, and on her end; spelling of her
+    son's name varies.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-18T22:00:00Z'
+- '2027-03-19T22:00:00Z'
+- '2027-03-23T17:00:00Z'
+planned_for: '2027-03-17'
+planned_title: 'Moremi: The Queen Who Let Herself Be Captured'
+launch: false
+factcheck:
+  supported: 3
+  contested: 3
+  unsupported: 0
+  incorrect: 0
+words: 932
+est_minutes: 6.4
+thumbnail_texts:
+- text: SHE LET THEM CAPTURE HER
+  accent_word: CAPTURE
+- text: THE RAIDERS' SECRET
+  accent_word: SECRET
+- text: THE PRICE OF A PROMISE
+  accent_word: PROMISE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: SHE LET THEM CAPTURE HER
+  B:
+    file: thumbnails/B.jpg
+    text: THE RAIDERS' SECRET
+  C:
+    file: thumbnails/C.jpg
+    text: THE PRICE OF A PROMISE
+youtube_text:
+  summary: 'When raiders kept attacking the Yoruba city of Ile-Ife, the legend says
+    one woman let herself be captured on purpose. This is the legend of Moremi Ajasoro:
+    raiders disguised in grass and raffia, a vow to the river spirit Esinmirin, living
+    among the enemy, the secret that freed Ife, the painful price of her only son
+    Oluorogbo, the Edi festival, and why Nigeria still honours her today.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Ile-Ife
+    ACT 1: The raiders
+    ACT 2: Captured on purpose
+    ACT 3: The price
+    PAYOFF: Remembered today
+    TAKEAWAY: Courage has a price
+    OUTRO: Outro
+  tags:
+  - Moremi Ajasoro
+  - Queen Moremi
+  - Moremi legend
+  - Ile-Ife
+  - Yoruba history
+  - Yoruba mythology
+  - Yoruba legends
+  - Edi festival
+  - Oluorogbo
+  - Nigerian history
+  - African legends
+  - African folklore
+  - African women in history
+  - Ooni of Ife
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Moremi'
+  - '#Yoruba'
+  - '#AfricanHistory'
+  shorts:
+  - title: She let the raiders capture her
+    description: '"The legend of Moremi of Ife, who was captured on purpose to save
+      her city. Which version did you hear?"'
+    hashtags:
+    - '#Moremi'
+    - '#Yoruba'
+    - '#AfricanHistory'
+  - title: The raiders' secret
+    description: '"They looked like spirits. They were men in grass costumes, and
+      grass burns. Had you heard this legend?"'
+    hashtags:
+    - '#Moremi'
+    - '#Ife'
+    - '#AfricanFolklore'
+  - title: The price of a promise
+    description: '"Moremi''s vow to a river spirit cost her more than she imagined.
+      Would you have kept that promise?"'
+    hashtags:
+    - '#Moremi'
+    - '#Yoruba'
+    - '#AfricanLegends'
+pinned_comment: 'Moremi''s story is a legend, and it''s told in many versions. Sources
+  disagree on whether the raiders were Igbo or Ugbo, on where Moremi came from, and
+  on how her story ends, and her son''s name is spelled several ways. We''ve told
+  the version most people know and pointed out where the versions differ. Sources
+  are in the description.
+
+
+  Which version of Moremi''s story did you grow up with? Where are you watching from?'
+end_screen:
+  launch: african-history 22
+  later: []
+cards:
+- anchor: Ife was also famous for its art.
+  video: african-history 11
+  teaser: Who owns the Benin Bronzes?
+- anchor: First, she went to the river.
+  video: african-history 24
+  teaser: The water spirit Mami Wata

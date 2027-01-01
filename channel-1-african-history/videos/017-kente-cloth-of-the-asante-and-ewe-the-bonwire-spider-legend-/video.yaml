@@ -1,0 +1,143 @@
+topic: 'Kente cloth of the Asante and Ewe: the Bonwire spider legend, royal patterns,
+  colours and names, and kente today'
+status: scripted
+created: '2026-12-24'
+title: 'Kente: The Cloth Woven for Kings'
+title_options:
+- 'Kente: The Cloth Woven for Kings'
+hook: Two young weavers, the story goes, learned their craft by watching a spider
+  spin its web.
+publish_at: '2027-02-15T17:00:00Z'
+youtube_id: null
+sources:
+- https://en.wikipedia.org/wiki/Kente_cloth
+- https://smarthistory.org/?p=20488
+- https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana/content-section-5.1
+- https://en.wikipedia.org/wiki/Bonwire
+- https://visitghana.com/bonwire-kente/
+- https://fashionhistory.fitnyc.edu/kente/
+- https://new.artsmia.org/programs/teachers-and-students/teaching-the-arts/artwork-in-focus/asante-kente-cloth
+- https://www.bowers.org/collections-blog/weaving-history-kente-cloth-and-naming-conventions-in-ghana
+- https://omeka.ischool.utoronto.ca/items/show/143
+- https://www.adinkrasymbols.org/pages/kente-cloth/
+- https://theculturetrip.com/africa/ghana/articles/how-kente-cloth-has-been-unifying-two-ghanaian-tribes
+- https://www.graphic.com.gh/features/features/agotime-land-of-rich-kente.html
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A cloth where every pattern has a name and every name has a meaning
+pillar: traditions
+idea:
+  angle: A cloth where every pattern has a name and every name has a meaning
+  accuracy_notes: The spider story is legend; Asante and Ewe both have kente traditions
+    and both claim a role in its origins. Pattern dates and name origins vary by source.
+  search_keywords: []
+shorts_publish_at:
+- '2027-02-16T17:00:00Z'
+- '2027-02-17T17:00:00Z'
+- '2027-02-18T17:00:00Z'
+planned_for: '2027-02-15'
+planned_title: 'Kente: The Cloth Woven for Kings'
+launch: false
+factcheck:
+  supported: 12
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1205
+est_minutes: 8.3
+thumbnail_texts:
+- text: EVERY PATTERN SPEAKS
+  accent_word: SPEAKS
+- text: WOVEN FOR KINGS
+  accent_word: KINGS
+- text: LEARNED FROM A SPIDER?
+  accent_word: SPIDER
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: EVERY PATTERN SPEAKS
+  B:
+    file: thumbnails/B.jpg
+    text: WOVEN FOR KINGS
+  C:
+    file: thumbnails/C.jpg
+    text: LEARNED FROM A SPIDER?
+youtube_text:
+  summary: 'Kente is woven in narrow strips, a few inches wide, then sewn together
+    into cloth fit for a king. In Bonwire, weavers tell how two men learned the craft
+    by watching a spider spin its web. This is the story of kente: the much older
+    West African tradition of strip weaving, the Asante and Ewe weavers, the narrow
+    strip loom, the patterns once reserved for the Asantehene, names like Adwinasa
+    and Oyokoman, what the colours are said to mean, and how kente went from the royal
+    court to Ghana''s independence and to graduation stoles around the world.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Woven in narrow strips
+    ACT 1: The spider of Bonwire
+    ACT 2: Cloth for the Asantehene
+    ACT 3: Every pattern has a name
+    PAYOFF: From the palace to the world
+    TAKEAWAY: Cloth that speaks
+    OUTRO: Outro
+  tags:
+  - kente
+  - kente cloth
+  - history of kente
+  - Bonwire
+  - Asante
+  - Ashanti
+  - Ewe kente
+  - Asantehene
+  - Ghana history
+  - Ghanaian culture
+  - West African textiles
+  - strip weaving
+  - African fabric
+  - adinkra
+  - African traditions
+  - African history documentary
+  hashtags:
+  - '#Kente'
+  - '#Ghana'
+  - '#AfricanHistory'
+  shorts:
+  - title: Learned from a spider?
+    description: In Bonwire, weavers say two men learned to weave kente by watching
+      a spider spin its web. Had you heard this legend?
+    hashtags:
+    - '#Kente'
+    - '#Ghana'
+    - '#AfricanHistory'
+  - title: Every pattern has a name
+    description: Adwinasa, Oyokoman... every kente pattern has a name, and some were
+      once for the king alone. Which is your favourite?
+    hashtags:
+    - '#Kente'
+    - '#Ghana'
+    - '#AfricanCulture'
+  - title: Woven in narrow strips
+    description: A full kente cloth starts as narrow strips, woven one at a time and
+      sewn together. A large cloth can take weeks.
+    hashtags:
+    - '#Kente'
+    - '#Weaving'
+    - '#Ghana'
+pinned_comment: 'The Bonwire spider story is a legend, and kente grew out of much
+  older West African strip weaving. Where the word "kente" comes from is debated,
+  and the Asante and Ewe each have their own proud weaving traditions, so we told
+  both. What each colour means also varies from weaver to weaver. Sources are in the
+  description.
+
+
+  Does your family keep a kente cloth, or another special cloth, for big occasions?
+  What is it called where you are from?'
+end_screen:
+  launch: african-history 5
+  later: []
+cards:
+- anchor: European traders brought silk cloth to the West African coast
+  video: african-history 11
+  teaser: Benin's bronze and brass art
+- anchor: The Asantehene, the Asante king, was the great patron
+  video: african-history 8
+  teaser: The war for the Golden Stool

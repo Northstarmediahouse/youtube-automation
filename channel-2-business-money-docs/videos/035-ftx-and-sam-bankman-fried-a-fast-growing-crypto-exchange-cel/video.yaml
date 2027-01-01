@@ -1,0 +1,141 @@
+topic: 'FTX and Sam Bankman-Fried: a fast-growing crypto exchange, celebrity ads,
+  the sister trading firm Alameda Research, customer deposits secretly used, the November
+  2022 run and bankruptcy, conviction in November 2023, a 25-year sentence in March
+  2024, and the bankruptcy plan that repaid most customers'
+status: scripted
+created: '2026-12-29'
+title: 'FTX: How $8 Billion of Customer Money Disappeared'
+title_options:
+- 'FTX: How $8 Billion of Customer Money Disappeared'
+hook: In early 2022, FTX was valued at thirty-two billion dollars. By November, customers
+  couldn't get their money out.
+publish_at: '2027-03-27T15:00:00Z'
+youtube_id: null
+sources:
+- https://www.pymnts.com/?p=1430819
+- https://www.cnbc.com/2024/03/28/live-updates-ftx-founder-sam-bankman-fried-sentencing.html
+- https://law.com/delbizcourt/2022/11/17/ceo-hired-for-ftx-restructuring-sees-complete-failure-of-corporate-controls
+- https://www.axios.com/2024/03/28/sam-bankman-fried-ftx-prison-sentence
+- https://news.bloomberglaw.com/crypto/bankman-fried-is-sentenced-to-25-years-in-prison
+- https://www.financemagnates.com/cryptocurrency/ftx-bankruptcy-plan-approved-promising-119-return-to-creditors/
+- https://en.wikipedia.org/wiki/Bankruptcy_of_FTX
+ai_imagery_realistic: false
+reviewed_by: null
+angle: When an exchange quietly lends out your money, the trust is the product
+pillar: scams_and_bubbles
+idea:
+  angle: When an exchange quietly lends out your money, the trust is the product
+  accuracy_notes: Convicted on all seven counts Nov 2023; 25 years on 28 Mar 2024;
+    judge cited over $8bn taken from customers; plan approved Oct 2024 repays most
+    creditors about 119% of claims valued at Nov 2022 prices (customers missed later
+    crypto gains).
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-28T20:00:00Z'
+- '2027-04-01T15:00:00Z'
+- '2027-04-02T15:00:00Z'
+planned_for: '2027-03-27'
+planned_title: 'FTX: How $8 Billion of Customer Money Disappeared'
+launch: false
+factcheck:
+  supported: 6
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 992
+est_minutes: 6.8
+thumbnail_texts:
+- text: $8 BILLION VANISHED
+  accent_word: VANISHED
+- text: $32B TO BANKRUPT
+  accent_word: BANKRUPT
+- text: WHO HELD YOUR MONEY?
+  accent_word: MONEY?
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $8 BILLION VANISHED
+  B:
+    file: thumbnails/B.jpg
+    text: $32B TO BANKRUPT
+  C:
+    file: thumbnails/C.jpg
+    text: WHO HELD YOUR MONEY?
+youtube_text:
+  summary: 'In early 2022, FTX was valued at $32 billion, with celebrity ads and its
+    name on an arena. By November, customers couldn''t get their money out. This is
+    the story of FTX and Sam Bankman-Fried: the sister trading firm Alameda Research,
+    a hidden back door to customer deposits, the CoinDesk report and the run that
+    followed, bankruptcy, a 25-year sentence, and why the 119% repayment wasn''t as
+    generous as it sounds.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Two companies, one man
+    ACT 1: The rise of FTX
+    ACT 2: The run
+    ACT 3: The back door
+    PAYOFF: Getting money back
+    TAKEAWAY: Who holds your money?
+    OUTRO: Outro
+  tags:
+  - FTX
+  - FTX collapse
+  - Sam Bankman-Fried
+  - SBF
+  - Alameda Research
+  - FTX explained
+  - FTX bankruptcy
+  - crypto fraud
+  - crypto scandal
+  - cryptocurrency exchange
+  - Caroline Ellison
+  - John J. Ray
+  - financial fraud
+  - scams and bubbles
+  - business documentary
+  - finance documentary
+  hashtags:
+  - '#FTX'
+  - '#Crypto'
+  - '#BusinessHistory'
+  shorts:
+  - title: $32 billion to bankrupt in months
+    description: FTX went from celebrity ads to bankruptcy in a single year. What
+      makes you trust a company with your money?
+    hashtags:
+    - '#FTX'
+    - '#Crypto'
+    - '#BusinessHistory'
+  - title: The hidden back door
+    description: Prosecutors said customer deposits were secretly used by FTX's sister
+      firm. Who holds your money?
+    hashtags:
+    - '#FTX'
+    - '#Crypto'
+    - '#Fraud'
+  - title: Repaid 119%? Not quite
+    description: Claims were valued at November 2022 prices, so many FTX customers
+      missed the later rise. Is that fair?
+    hashtags:
+    - '#FTX'
+    - '#Crypto'
+    - '#Finance'
+pinned_comment: 'The more than $8 billion figure is what the judge said at sentencing
+  in March 2024. The roughly 119% repayment is based on account values in November
+  2022, before crypto prices rose again. Sources are in the description.
+
+
+  What makes you trust a company with your money? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 29
+  later: []
+cards:
+- anchor: SBF built an image
+  video: business-money-docs 23
+  teaser: The Theranos blood test lie
+- anchor: On the second of November 2022
+  video: business-money-docs 21
+  teaser: The fall of Lehman Brothers
+- anchor: After the collapse, FTX got a new chief executive
+  video: business-money-docs 8
+  teaser: Inside Enron's fraud

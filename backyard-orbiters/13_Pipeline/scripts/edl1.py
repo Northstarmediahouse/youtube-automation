@@ -1,6 +1,9 @@
 import json,subprocess,os
-plan=json.load(open('audio_plan.json')); L=json.load(open('lines.json')); T=json.load(open('tight1_report.json'))
-C='/home/user/adiang/episode1_clips/'; LT='/home/user/adiang/episode1_audio/lines_tight/'
+# Run in a folder that holds audio_plan.json, lines.json and tight1_report.json; ep1_edl.json is written there.
+E1=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../06_Video_Production/Ep01_The_Great_Backyard_Orbit'))
+C=E1+'/clips/'; LT=E1+'/audio/lines_tight/'
+plan=json.load(open('audio_plan.json')); T=json.load(open('tight1_report.json'))
+L=json.loads(open('lines.json').read().replace('/home/user/adiang/episode1_audio/',E1+'/audio/'))   # lines.json still holds the old folder
 def dur(p): return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout)
 def ts(x):m,s=x.split(':');return int(m)*60+int(s)
 shots=[]

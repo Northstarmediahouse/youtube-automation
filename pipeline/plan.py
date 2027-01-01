@@ -192,7 +192,7 @@ def render_md(channels: list[Channel]) -> str:
             "  - Monday: run `research` for both channels and swap in any stronger ideas for weeks 3-4.",
             "  - Monday and Thursday: Claude writes the next scripts; you review and `approve` them the same day.",
             "  - Tuesday and Friday: voice, visuals, render, thumbnails; you spot-check `render/REPORT.md`.",
-            "  - Wednesday and Saturday: upload and schedule (by hand with `upload/STUDIO.md` until the API audit passes).",
+            "  - Wednesday and Saturday: upload and schedule with `python -m pipeline upload`, then finish the Studio-only steps.",
             "- **Shorts** go out on the days after their long video and link to it, so each long video "
             "gets three more chances to be found.",
             "- **Black History Month** starts Feb 1: Chronicles leads with the Benin Bronzes that day.",

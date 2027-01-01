@@ -1,0 +1,138 @@
+topic: 'Facebook''s 2012 purchase of Instagram: Systrom and Krieger, 13 employees,
+  about 30 million users, $1 billion in cash and stock, and why it became one of the
+  best deals in tech'
+status: scripted
+created: '2026-12-26'
+title: Facebook Paid $1 Billion for an App With 13 Employees
+title_options:
+- Facebook Paid $1 Billion for an App With 13 Employees
+hook: In April 2012, Facebook paid a billion dollars for a photo app that had thirteen
+  employees and no revenue.
+publish_at: '2027-03-04T15:00:00Z'
+youtube_id: null
+sources:
+- https://techcrunch.com/2012/04/09/instagram-story-facebook-acquisition/
+- https://fortune.com/2016/04/19/facebook-instagram-acquisitionheres-proof-that-instagram-was-one-of-the-smartest-acquisitions-ever/
+- https://www.entrepreneur.com/science-technology/how-instagram-went-from-idea-to-1-billion-in-less-than-two/223310
+- https://www.cnbc.com/2019/09/24/facebook-bought-instagram-because-it-was-scared-of-twitter-and-google.html
+- https://fortune.com/2025/11/18/meta-ftc-instagram-whatsapp-business-legal-federal-trade-comission-monopoly/
+ai_imagery_realistic: false
+reviewed_by: null
+angle: Everyone said it was crazy money for a photo app; the real story is what Facebook
+  was afraid of
+pillar: wild_deals
+idea:
+  angle: Everyone said it was crazy money for a photo app; the real story is what
+    Facebook was afraid of
+  accuracy_notes: The headline was $1B, but the stock part fell, so the final value
+    was lower (reports say about $715M to $750M). The FTC case ended in Meta's favour
+    in November 2025.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-05T20:00:00Z'
+- '2027-03-09T15:00:00Z'
+- '2027-03-10T15:00:00Z'
+planned_for: '2027-03-04'
+planned_title: Facebook Paid $1 Billion for an App With 13 Employees
+launch: false
+factcheck:
+  supported: 7
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 999
+est_minutes: 6.9
+thumbnail_texts:
+- text: $1 BILLION, 13 EMPLOYEES
+  accent_word: '13'
+- text: IT WASN'T $1 BILLION
+  accent_word: WASN'T
+- text: BUYING A RIVAL
+  accent_word: RIVAL
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: $1 BILLION, 13 EMPLOYEES
+  B:
+    file: thumbnails/B.jpg
+    text: IT WASN'T $1 BILLION
+  C:
+    file: thumbnails/C.jpg
+    text: BUYING A RIVAL
+youtube_text:
+  summary: 'In April 2012, Facebook agreed to pay about a billion dollars for Instagram,
+    an 18-month-old photo app with around 13 employees and no advertising revenue.
+    This is the story of the deal: Kevin Systrom and Mike Krieger, Burbn, filters
+    and square photos, why Facebook was worried about phones, the cash-and-stock price
+    that ended up lower, Zuckerberg''s own words about a potential competitor, Instagram''s
+    growth to a billion users, and the FTC case.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Systrom and Krieger
+    ACT 1: Facebook's weak spot
+    ACT 2: The billion-dollar deal
+    ACT 3: What happened next
+    PAYOFF: Crazy or genius?
+    TAKEAWAY: Price isn't value
+    OUTRO: Outro
+  tags:
+  - Facebook buys Instagram
+  - Instagram acquisition
+  - Instagram history
+  - Kevin Systrom
+  - Mike Krieger
+  - Mark Zuckerberg
+  - Meta
+  - FTC vs Meta
+  - best acquisitions ever
+  - tech deals
+  - startup acquisition
+  - price vs value
+  - business documentary
+  - money lessons
+  - investing lessons
+  - Quiet Wealth
+  hashtags:
+  - '#Instagram'
+  - '#Facebook'
+  - '#QuietWealth'
+  shorts:
+  - title: $1 billion for 13 employees
+    description: An 18-month-old app, around 13 employees, no ad revenue, and a billion-dollar
+      price tag. Crazy, or genius?
+    hashtags:
+    - '#Instagram'
+    - '#Facebook'
+    - '#Startups'
+  - title: It wasn't really $1 billion
+    description: Cash plus Facebook shares, and then the shares fell. Always check
+      what a price is paid in.
+    hashtags:
+    - '#Instagram'
+    - '#Facebook'
+    - '#MoneyLessons'
+  - title: Why Facebook really bought Instagram
+    description: Zuckerberg described it as a way to neutralise a potential competitor.
+      Smart business, or unfair?
+    hashtags:
+    - '#Instagram'
+    - '#Zuckerberg'
+    - '#Business'
+pinned_comment: 'The headline price was $1 billion, but most of it was paid in Facebook
+  shares, which fell after the IPO. Reports put the final value at about $715 million.
+  Most sources say Instagram had 13 employees; a few say "about a dozen." Meta doesn''t
+  report Instagram''s revenue separately, so any revenue figure is an estimate. Sources
+  are in the description.
+
+
+  Would you have taken the deal, or held out for more? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 3
+  later: []
+cards:
+- anchor: People were moving from computers to phones
+  video: business-money-docs 1
+  teaser: How Nokia lost its lead
+- anchor: The price of something and its value
+  video: business-money-docs 12
+  teaser: Buffett's $200B mistake

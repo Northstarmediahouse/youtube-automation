@@ -148,8 +148,9 @@ def test_edits_in_yaml_are_kept(ready):
     assert yaml.safe_load(p.read_text())["video"]["title"] == "My own title"
 
 
-def test_refuses_public_schedule_before_audit(ready):
+def test_refuses_public_schedule_when_locked(ready):
     ch, d = ready
+    ch.cfg["upload"]["api_audited"] = False
     with pytest.raises(SystemExit, match="STUDIO.md"):
         up.run(ch, d, when=future(), yt=FakeYT("@quietwealthnsmh"))
 
@@ -296,3 +297,24 @@ def test_tidy_artist_keeps_the_name_only():
     assert t("Dam by Anonymous Unknown author Formerly attributed to H (1627 date QS:P,+1664/9 ) Alternative names B, C, Public domain") == "Dam by unknown artist, Public domain"
     assert t("Shop 1966 by , Public domain") == "Shop 1966 by unknown artist, Public domain"
     assert t("Toys (26) by Ann Lee, CC BY 2.0") == "Toys (26) by Ann Lee, CC BY 2.0"
+
+
+@pytest.mark.parametrize("kept, verdict", [("unlisted", "PASS"), ("private", "LOCKED")])
+def test_unlisted_test_reports_what_youtube_did(monkeypatch, capsys, kept, verdict):
+    from types import SimpleNamespace
+    from pipeline import cli
+
+    class YT(FakeYT):
+        def list(self, part, **k):
+            if part == "status":
+                return Req(lambda: {"items": [{"status": {"privacyStatus": kept, "uploadStatus": "processed"}}]})
+            return super().list(part=part, **k)
+
+    yt = YT("@QuietWealthNSMH")
+    monkeypatch.setattr(up, "credentials", lambda ch: None)
+    monkeypatch.setattr(up, "service", lambda creds: yt)
+    monkeypatch.setattr(up.time, "sleep", lambda s: None)
+    cli.cmd_youtube_test(SimpleNamespace(channel="business-money-docs", check=None))
+    assert yt.calls[0][2]["status"]["privacyStatus"] == "unlisted"
+    assert "publishAt" not in yt.calls[0][2]["status"]
+    assert verdict in capsys.readouterr().out

@@ -1,0 +1,137 @@
+topic: 'Domino''s 2009 Pizza Turnaround: customers calling the pizza cardboard, a
+  rebuilt recipe, ads in which the company admitted its pizza disappointed people,
+  Patrick Doyle becoming CEO in 2010, the Show Us Your Pizza campaign, and the long
+  rise of the share price'
+status: scripted
+created: '2026-12-29'
+title: Domino's Admitted Its Pizza Was Bad. It Worked.
+title_options:
+- Domino's Admitted Its Pizza Was Bad. It Worked.
+hook: In December 2009, a pizza company ran ads quoting customers who said its pizza
+  tasted like cardboard.
+publish_at: '2027-03-25T15:00:00Z'
+youtube_id: null
+sources:
+- https://www.annarbor.com/business-review/patrick-doyle-pizza-relaunch-could-have-been-the-end-of-dominos/
+- https://www.nrn.com/people/patrick-doyle-leaves-legacy-success-domino-s
+- https://www.cbsnews.com/news/dominos-pizza-success-marketing-strategy-behind-the-scenes
+- https://media.dominos.com/assets/files/media-kit.pdf
+- https://prod.cm.bloomberg.com/features/2017-dominos-pizza-empire/
+- https://blogs.lib.unc.edu/ncm/?p=31777
+- https://www.success.com/?p=21394
+ai_imagery_realistic: false
+reviewed_by: null
+angle: The comeback began with saying the thing companies never say
+pillar: comeback_stories
+idea:
+  angle: The comeback began with saying the thing companies never say
+  accuracy_notes: Stock 'from about $9 to over $180 over seven years' per CBS; don't
+    use other price claims. Campaign reported as $75 million. Doyle became CEO March
+    2010.
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-26T20:00:00Z'
+- '2027-03-30T15:00:00Z'
+- '2027-03-31T15:00:00Z'
+planned_for: '2027-03-25'
+planned_title: Domino's Admitted Its Pizza Was Bad. It Worked.
+launch: false
+factcheck:
+  supported: 6
+  contested: 0
+  unsupported: 0
+  incorrect: 0
+words: 970
+est_minutes: 6.7
+thumbnail_texts:
+- text: '''IT TASTES LIKE CARDBOARD'''
+  accent_word: CARDBOARD
+- text: THEY ADMITTED IT. IT WORKED.
+  accent_word: WORKED
+- text: $9 TO $180 A SHARE
+  accent_word: $180
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: '''IT TASTES LIKE CARDBOARD'''
+  B:
+    file: thumbnails/B.jpg
+    text: THEY ADMITTED IT. IT WORKED.
+  C:
+    file: thumbnails/C.jpg
+    text: $9 TO $180 A SHARE
+youtube_text:
+  summary: 'In December 2009, Domino''s ran national TV ads quoting customers who
+    said its pizza tasted like cardboard. It became one of the great comebacks in
+    business. This is the story of the Pizza Turnaround: a chain built on fast delivery,
+    flat sales and a viral disaster, a recipe rebuilt from scratch, a reported $75
+    million gamble on honesty, Patrick Doyle, Show Us Your Pizza, the push into ordering
+    technology, and a share price that went from about $9 to over $180.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Built on speed
+    ACT 1: In trouble
+    ACT 2: The Pizza Turnaround
+    ACT 3: It worked
+    PAYOFF: $9 to $180
+    TAKEAWAY: Fix it, then tell the truth
+    OUTRO: Outro
+  tags:
+  - Domino's
+  - Domino's Pizza
+  - Domino's turnaround
+  - Pizza Turnaround
+  - Domino's pizza tastes like cardboard
+  - Patrick Doyle
+  - business comeback
+  - brand turnaround
+  - marketing case study
+  - honest advertising
+  - Domino's stock
+  - restaurant business
+  - business documentary
+  - comeback story
+  - business lessons
+  - business case study
+  hashtags:
+  - '#Dominos'
+  - '#BusinessHistory'
+  - '#Marketing'
+  shorts:
+  - title: '"Tastes like cardboard"'
+    description: Domino's told the whole country its pizza disappointed people. Would
+      you trust a company more if it admitted a mistake?
+    hashtags:
+    - '#Dominos'
+    - '#Marketing'
+    - '#BusinessHistory'
+  - title: A $75 million gamble
+    description: Its boss later said the campaign could have been the end of Domino's.
+      Brave or reckless?
+    hashtags:
+    - '#Dominos'
+    - '#BusinessLessons'
+    - '#Marketing'
+  - title: Show us your pizza
+    description: Domino's promised to use real customer photos in its ads. Would you
+      send in yours?
+    hashtags:
+    - '#Dominos'
+    - '#Marketing'
+    - '#BusinessHistory'
+pinned_comment: 'The share price figure, from about $9 to over $180 in seven years,
+  comes from CBS News. The $75 million campaign cost is as reported at the time. Domino''s
+  is a company we talk about, not a sponsor of this video. Sources are in the description.
+
+
+  Would you trust a company more if it admitted a mistake? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 2
+  later: []
+cards:
+- anchor: In the late 1990s, Tom Monaghan
+  video: business-money-docs 10
+  teaser: The buyout that sank Toys R Us
+- anchor: In March 2010, Patrick Doyle became
+  video: business-money-docs 28
+  teaser: Starbucks closed 7,000 stores

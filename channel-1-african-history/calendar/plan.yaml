@@ -10,8 +10,8 @@ videos:
     pillar: heroes_and_rulers
     title: "The King Whose Gold Shook Cairo"
     topic: "Mansa Musa's 1324 pilgrimage to Mecca and the gold that depressed prices in Cairo"
-    angle: "One journey, so much gold that Cairo's gold market was still down years later"
-    hook: "In 1324, a king walked into Cairo with so much gold that the city's money stopped making sense."
+    angle: "One journey, so much gold that prices dipped in Cairo, and a king who borrowed to get home"
+    hook: "Mansa Musa did not crash Egypt's economy. Here's what your history book left out."
     accuracy: "'Richest ever' cannot be measured: say 'often called'. Cairo gold effect is from al-Umari; give his account as the source."
   - date: 2027-01-10
     launch: true
@@ -19,7 +19,7 @@ videos:
     title: "The Stone City They Said Africans Couldn't Build"
     topic: "Great Zimbabwe, who built it, and how colonial Rhodesia denied its African origins"
     angle: "A medieval African city, and a century-long cover-up of who built it"
-    hook: "For decades, a government made it a crime of silence to say who built this city."
+    hook: "A government did not want you to know who built this city. Here's what they hid."
     accuracy: "Check the Rhodesian censorship claims and Caton-Thompson's 1929 findings; avoid overstating 'crime'."
   - date: 2027-01-13
     launch: true
@@ -27,7 +27,7 @@ videos:
     title: "The Queen Who Outplayed Portugal for 40 Years"
     topic: "Queen Nzinga of Ndongo and Matamba and her diplomacy and wars against Portugal"
     angle: "A ruler who used diplomacy, alliances and war to hold off an empire for decades"
-    hook: "When the Portuguese offered her no chair, she sat on a servant's back, and the talks began on her terms."
+    hook: "Never offer a queen the floor. In 1622, Portugal did, and paid for it for 40 years."
     accuracy: "The chair story is from later accounts; present it as the famous story. Check reign dates."
   - date: 2027-01-15
     launch: true
@@ -35,7 +35,7 @@ videos:
     title: "The Lost Empire Behind Jollof Rice"
     topic: "The origins of jollof rice in the Wolof (Jolof) Empire of Senegal and how it spread across West Africa"
     angle: "Everyone argues over whose jollof is best; almost nobody knows the empire it is named after"
-    hook: "Nigeria and Ghana argue about it every year. But jollof's real home is an empire most people have never heard of."
+    hook: "Stop fighting about jollof. The name doesn't belong to Nigeria or Ghana."
     accuracy: "Link to thieboudienne and the Jolof Empire; rice and tomato arrived at different times, check dates."
   - date: 2027-01-18
     launch: true
@@ -43,21 +43,21 @@ videos:
     title: "How a Spider Became Africa's Greatest Trickster"
     topic: "Anansi the spider in Akan folklore and how his stories crossed the Atlantic to the Caribbean and the Americas"
     angle: "A trickster who carried a people's stories through slavery and survived"
-    hook: "He owns every story in the world. He stole them from the sky god himself."
+    hook: "You don't own your stories. A spider does. Here's how he got them."
     accuracy: "Name the Akan/Asante origin; Caribbean names (Anansi, Nancy, Aunt Nancy) need sources."
   - date: 2027-01-20
     pillar: empires_and_kingdoms
     title: "When Kush Ruled Egypt"
     topic: "The Kingdom of Kush and the 25th Dynasty 'Black Pharaohs' (Piye, Taharqa)"
     angle: "The African kingdom south of Egypt that conquered it and ruled as pharaohs"
-    hook: "Around 730 BC, an army from the south marched up the Nile and took the throne of Egypt."
+    hook: "Stop picturing every pharaoh as Egyptian. Around 730 BC, a king from Sudan took the throne."
     accuracy: "Dates for Piye's conquest vary by source; give a range."
   - date: 2027-01-22
     pillar: music_and_instruments
     title: "The Drum That Could Talk"
     topic: "The West African talking drum and how it imitates tonal languages to carry messages"
     angle: "Not rhythm: speech. How a drum copies the tones of Yoruba and Akan"
-    hook: "Long before telephones, a village could hear a message from miles away, spoken by a drum."
+    hook: "You've heard this drum. You didn't know it was talking."
     accuracy: "Explain tonal languages simply; check distance claims."
   - date: 2027-01-25
     pillar: folklore_and_myth
@@ -74,28 +74,28 @@ videos:
     title: "The Queen Mother Who Went to War for the Golden Stool"
     topic: "Yaa Asantewaa and the 1900 War of the Golden Stool against the British"
     angle: "When the British governor demanded to sit on the Golden Stool, a queen mother raised an army"
-    hook: "In 1900, a British governor asked to sit on a stool. It started a war."
+    hook: "Never sit on this stool. In 1900, a British governor asked to, and it started a war."
     accuracy: "Quote of her speech is from oral tradition; say so."
   - date: 2027-02-01
     pillar: traditions
     title: "The Librarians Who Smuggled Timbuktu's Manuscripts to Safety"
     topic: "Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts from occupied Timbuktu"
     angle: "Centuries of African scholarship, saved by librarians with footlockers and courage"
-    hook: "In 2012, armed men took Timbuktu. Librarians began moving hundreds of thousands of manuscripts out, in secret."
+    hook: "Never trust a rice sack in Timbuktu. In 2012, some of them were full of books."
     accuracy: "Counts of manuscripts vary (about 350,000+ claimed); give the source of any number."
   - date: 2027-02-03
     pillar: traditions
     title: "The Churches Carved Down Into Solid Rock"
     topic: "The rock-hewn churches of Lalibela, Ethiopia, and King Lalibela's 'New Jerusalem'"
     angle: "Eleven churches cut downward out of a single rock, still in use 800 years later"
-    hook: "These churches weren't built. They were carved, downward, out of the ground."
+    hook: "Stop looking for the bricks. These churches don't have any."
     accuracy: "Construction dates and 'built by angels' legend: present legend as legend."
   - date: 2027-02-05
     pillar: empires_and_kingdoms
     title: "The Benin Bronzes: Taken in 1897, Fought Over Today"
     topic: "The Kingdom of Benin's bronze and brass art, the 1897 British punitive expedition, and the return debate"
     angle: "Masterpieces of a royal court, their removal, and the slow fight to bring them home (Black History Month opener)"
-    hook: "In 1897, British soldiers carried away thousands of works of art. Some are only now going home."
+    hook: "Stop calling these museum treasures. In 1897, British soldiers took them from a king's palace."
     accuracy: "Benin City is in Nigeria, not the Republic of Benin; returns status changes often, check latest."
   - date: 2027-02-08
     pillar: folklore_and_myth
@@ -118,3 +118,158 @@ videos:
     angle: "An African trading superpower that a 3rd-century writer ranked among the four great kingdoms of the world"
     hook: "A Persian prophet once listed the four great powers of the world. One of them was in Africa."
     accuracy: "The 'four kingdoms' list is attributed to Mani; cite carefully."
+  # Wed Feb 10 and Fri Feb 12 are left open for 015 (Dinka and Nuer) and 016 (independence), which have no date yet.
+  - date: 2027-02-15
+    pillar: traditions
+    title: "Kente: The Cloth Woven for Kings"
+    topic: "Kente cloth of the Asante and Ewe: the Bonwire spider legend, royal patterns, colours and names, and kente today"
+    angle: "A cloth where every pattern has a name and every name has a meaning"
+    hook: "Two young weavers, the story goes, learned their craft by watching a spider spin its web."
+    accuracy: "The spider story is legend; Asante and Ewe both have kente traditions and both claim a role in its origins. Pattern dates and name origins vary by source."
+  - date: 2027-02-17
+    pillar: music_and_instruments
+    title: "The Mbira: The Instrument That Calls the Ancestors"
+    topic: "The Shona mbira dzavadzimu of Zimbabwe: how it is made and played, the bira ceremony, chimurenga music, and its UNESCO listing"
+    angle: "A small instrument of metal keys that carries a people's memory and helped carry a liberation struggle"
+    hook: "On some nights in Zimbabwe, families gather until dawn and play music to call their ancestors home."
+    accuracy: "The instrument's age is uncertain (estimates vary); describe the bira respectfully as living religious practice; Mapfumo's band first imitated mbira on guitar."
+  - date: 2027-02-19
+    pillar: folklore_and_myth
+    title: "The Queen of Sheba, Solomon, and the Kings of Ethiopia"
+    topic: "The Kebra Nagast: Makeda, Solomon, Menelik I and the Ark, and how the story legitimised Ethiopia's Solomonic dynasty from 1270 to 1974"
+    angle: "A story that kings ruled by for seven hundred years"
+    hook: "For seven hundred years, the emperors of Ethiopia said they descended from a queen and a king who met three thousand years ago."
+    accuracy: "Kebra Nagast is 14th-century; the descent is tradition, not evidence; Sheba's location (Ethiopia or Yemen) is debated; the Ark claim is faith."
+  - date: 2027-02-22
+    pillar: food_origins
+    title: "African Rice: The Grain That Crossed the Atlantic"
+    topic: "Oryza glaberrima, West African rice farming, enslaved Africans' knowledge in Carolina rice, and the Black Rice debate"
+    angle: "Africa domesticated its own rice, and its farmers' skill helped build a colony's wealth"
+    hook: "Long before Asian rice reached West Africa, farmers there had domesticated a rice of their own."
+    accuracy: "How much planters depended on African expertise is debated (Carney vs critics); keep the claim proportionate."
+  - date: 2027-02-24
+    pillar: empires_and_kingdoms
+    title: "Songhai: The Biggest Empire in West Africa's History"
+    topic: "The Songhai Empire: Sunni Ali's conquests, Askia Muhammad and the pilgrimage to Mecca, Timbuktu and Gao, and the Moroccan invasion and the Battle of Tondibi in 1591"
+    angle: "An empire built by horsemen and scholars, brought down in a single afternoon by guns that had crossed the Sahara"
+    hook: "In 1591, an army marched across the Sahara for months to attack the largest empire West Africa had ever known."
+    accuracy: "Army sizes at Tondibi vary widely by source; give ranges. The battle date is usually 13 March 1591 (some sources differ). Askia's hajj is dated 1496 to 1498."
+  - date: 2027-02-26
+    pillar: heroes_and_rulers
+    title: "Queen Amina: The Warrior Queen of Zazzau"
+    topic: "Amina of Zazzau (Zaria): what the sources say, the walls called ganuwar Amina, Hausa city-states and trade, and how legend and history mix"
+    angle: "A warrior queen remembered for five hundred years, and the honest question of how much we really know"
+    hook: "In northern Nigeria, old earth walls around towns are still called by one woman's name: Amina."
+    accuracy: "Her dates are debated (15th or 16th century); key chronicles do not list her; not all 'Amina's walls' were built in her reign; the husbands legend is oral tradition, not history."
+  - date: 2027-03-01
+    pillar: traditions
+    title: "Africa's Own Alphabets"
+    topic: "African writing systems: Ge'ez in Ethiopia and Eritrea, Tifinagh of the Amazigh and Tuareg, Nsibidi of southeastern Nigeria, the Vai script of Liberia, and Adlam, created by two teenage brothers"
+    angle: "The myth that Africa had no writing, answered script by script"
+    hook: "Around 1989, two teenage brothers in Guinea sat down to invent an alphabet for their mother tongue."
+    accuracy: "Nsibidi's age is debated; Ge'ez dates vary by source; Vai is usually dated to the 1830s; Adlam is usually dated to 1989 (some say 1990)."
+  - date: 2027-03-03
+    pillar: folklore_and_myth
+    title: "Mami Wata: The Water Spirit Who Crossed Oceans"
+    topic: "Mami Wata, the water spirit of West and Central Africa and the diaspora: older African water spirits, the mermaid and the 1880s Hamburg snake-charmer print, her shrines and offerings, and her spread to the Americas"
+    angle: "An African spirit whose most famous portrait came from a German circus poster, and why that makes her more African, not less"
+    hook: "Her most famous picture was printed in Germany in the 1880s, as a poster for a snake charmer. Across Africa, it became the face of a goddess."
+    accuracy: "Treat Mami Wata as living religious practice, respectfully. Scholars debate how old the concept is (older water spirits, 15th-century encounters, 19th-century image). Practices vary by region."
+  - date: 2027-03-05
+    pillar: food_origins
+    title: "Teff: Ethiopia's Tiny Grain and the Bread Called Injera"
+    topic: "Teff, domesticated in the Ethiopian highlands, how injera is made and eaten, why teff is valued abroad as gluten-free, and Ethiopia's 2006 export ban"
+    angle: "One of the world's tiniest grains, and the reason Ethiopia once refused to sell it"
+    hook: "In 2006, Ethiopia banned the export of one of its own crops. Foreigners wanted too much of it."
+    accuracy: "Domestication dates are a wide range (4000 to 1000 BC); the 2006 ban covered raw teff and was partly lifted in 2015; don't claim 'the smallest grain' outright."
+  - date: 2027-03-08
+    pillar: music_and_instruments
+    title: "Fela Kuti: The Music That Fought a Government"
+    topic: "Fela Anikulapo Kuti and Afrobeat: highlife, jazz and funk, Tony Allen, the Kalakuta Republic, Zombie and the 1977 army raid, his mother's death, prison, and his legacy"
+    angle: "A bandleader who turned dance music into a weapon against military rule, and paid for it"
+    hook: "In February 1977, about a thousand soldiers stormed a musician's house in Lagos and burned it to the ground."
+    accuracy: "Soldier numbers are reported (about 1,000); his mother died in 1978 of injuries from the raid; prison sentence details vary; death from AIDS-related illness in 1997; funeral crowd about a million (reported)."
+  - date: 2027-03-10
+    pillar: empires_and_kingdoms
+    title: "The King Who Begged Portugal to Stop the Slave Trade"
+    topic: "The Kingdom of Kongo: Mbanza Kongo, the manikongo, Portuguese contact in 1483, Afonso I and his 1526 letters to João III about the slave trade, the Battle of Mbwila in 1665, Kimpa Vita, and the UNESCO-listed capital"
+    angle: "An African king who adopted Christianity and wrote letters to Europe, and watched the slave trade eat his kingdom anyway"
+    hook: "In 1526, an African king wrote to the king of Portugal asking him to stop his merchants taking Kongo's people."
+    accuracy: "Afonso's letters are real and translated; he also took part in the trade in war captives, so don't present him as a pure abolitionist. Reign dates vary slightly by source."
+  - date: 2027-03-12
+    pillar: heroes_and_rulers
+    title: "Moshoeshoe: The King Who Built a Nation From Refugees"
+    topic: "Moshoeshoe I, founder of the Basotho nation and Lesotho: Butha-Buthe, the move to Thaba Bosiu in 1824 during the Difaqane, welcoming refugees, Peete and the cannibals, French missionaries in 1833, wars with the Free State, British protection in 1868, his death in 1870"
+    angle: "A leader whose greatest weapon was diplomacy, and the reason Lesotho exists as a country today"
+    hook: "When cannibals killed and ate his grandfather, Moshoeshoe didn't execute them. What he did instead helped build a nation."
+    accuracy: "The Peete story is oral tradition recorded later; say 'tradition says'. Protectorate date: March 1868 (some say April)."
+  - date: 2027-03-15
+    pillar: traditions
+    title: "The Painted Houses of the Ndebele"
+    topic: "Ndebele house painting in South Africa: women's geometric wall art, natural pigments repainted after the rains, the 1883 war with the Boers, identity and resistance, Esther Mahlangu and the 1991 BMW Art Car"
+    angle: "Walls that say who you are, painted by women, after a people lost almost everything"
+    hook: "In 1991, BMW handed a luxury car to a Ndebele grandmother and asked her to paint it."
+    accuracy: "How old house painting is is uncertain (18th century claimed with weak sourcing); the link to resistance after 1883 is an interpretation; Mahlangu's birth year is 1935 or 1936."
+  - date: 2027-03-17
+    pillar: folklore_and_myth
+    title: "Moremi: The Queen Who Let Herself Be Captured"
+    topic: "The Yoruba legend of Moremi Ajasoro of Ile-Ife: raiders in grass costumes, her vow to the river spirit Esinmirin, letting herself be captured, learning the raiders' secret, the price of her only son Oluorogbo, and the Edi festival"
+    angle: "A legend about courage and the cost of a promise, still honoured in Ife and across Nigeria today"
+    hook: "When raiders kept attacking the city of Ife, one woman made a plan: she would let them capture her."
+    accuracy: "This is a legend; tell it as tradition. Sources disagree on whether the raiders were Igbo or Ugbo, on her home town, and on her end; spelling of her son's name varies."
+  - date: 2027-03-19
+    pillar: food_origins
+    title: "The Kola Nut: The African Seed Behind the Word 'Cola'"
+    topic: "The kola nut: native to West African forests, traded north across the Sahara for centuries, its role in hospitality and ceremony, caffeine and theobromine, and its place in the original 1880s Coca-Cola recipe"
+    angle: "A small bitter seed that carried welcome, trade and faith across West Africa, and gave its name to the world's best-known drink"
+    hook: "In much of West Africa, a guest is welcomed with a bitter little nut. The same nut gave its name to the world's most famous drink."
+    accuracy: "Coca-Cola's current formula is secret; say only that the original used kola extract and that the company no longer lists it. Dates of trade are approximate."
+  - date: 2027-03-22
+    pillar: music_and_instruments
+    title: "The Kora: The 21-String Harp of the Griots"
+    topic: "The kora of the Mande world: gourd body, cow-skin, 21 strings, griots (jalis) as keepers of history, the Kaabu origin legend, Mungo Park's 1799 mention, and modern players like Toumani Diabaté"
+    angle: "An instrument that is also a library, played by families whose job is to remember"
+    hook: "In West Africa, there are families whose job, for centuries, has been to remember. Their instrument has twenty-one strings."
+    accuracy: "Origin legends are tradition; historians place the kora's emergence around the 1700s; earliest written mention is Mungo Park (1799). Some say only jali families traditionally play it."
+  - date: 2027-03-24
+    pillar: empires_and_kingdoms
+    title: "Kilwa: The Swahili City That Controlled Africa's Gold"
+    topic: "Kilwa Kisiwani on the Swahili coast: an island trading city, control of the Sofala gold trade linked to Great Zimbabwe, its own copper coins, the Great Mosque and the Husuni Kubwa palace, Ibn Battuta's visit around 1331, the Portuguese attack in 1505, and the UNESCO-listed ruins"
+    angle: "An African city-state at the centre of an Indian Ocean world, from Zimbabwe's gold to China's porcelain"
+    hook: "In the 1330s, one of the world's great travellers visited an island off East Africa and called it one of the most beautiful cities in the world."
+    accuracy: "Ibn Battuta's visit is dated 1330 or 1331; the 1505 Portuguese attack is told differently by sources; Kilwa coin found at Great Zimbabwe is copper; founding story (Shirazi) is tradition."
+  - date: 2027-03-26
+    pillar: heroes_and_rulers
+    title: "Wangari Maathai: The Woman Who Planted Millions of Trees"
+    topic: "Wangari Maathai of Kenya: born 1940, first woman in East and Central Africa to earn a PhD, the Green Belt Movement from 1977, women paid to plant trees, the 1989 Uhuru Park skyscraper fight, the Karura Forest protests, the 2004 Nobel Peace Prize, and her death in 2011"
+    angle: "Planting a tree as an act of courage, and how it changed a country"
+    hook: "In 1989, Kenya's government planned a sixty-storey tower in Nairobi's biggest park. One woman decided to stop it."
+    accuracy: "Tree totals vary: Nobel site says over 30 million; the movement now says over 51 million. PhD awarded 1971 (completed 1970). Treat political history fairly."
+  - date: 2027-03-29
+    pillar: traditions
+    title: "The Mud Mosque a Whole Town Rebuilds Every Year"
+    topic: "The Great Mosque of Djenné in Mali: the world's largest mud-brick building, first built around the 13th century and rebuilt in 1907, the annual crépissage festival where the town replasters it with banco before the rains, women fetching water and men climbing the walls, and the threats from conflict"
+    angle: "A building that survives only because a whole town keeps caring for it"
+    hook: "Once a year, thousands of people in a town in Mali climb all over their mosque, covering it in fresh mud. If they stopped, it would melt."
+    accuracy: "Original date c.13th century per UNESCO; on UNESCO's danger list since 2016; replastering was held in 2024 and 2025."
+  - date: 2027-03-31
+    pillar: folklore_and_myth
+    title: "Shango: The King Who Became the God of Thunder"
+    topic: "Shango (Sango) of the Yoruba: remembered as an early Alaafin (king) of Oyo with a fiery temper, the legend of lightning destroying his palace, his death at Koso and the cry 'Oba ko so', becoming the orisha of thunder and justice, the double axe (oshe) and thunderstones, his wives Oya, Oshun and Oba, and his worship in Nigeria, Brazil, Cuba and Trinidad"
+    angle: "How a king's story turned into a god's, and travelled across the Atlantic"
+    hook: "The Yoruba say there was once a king whose voice was like thunder and who breathed fire when he spoke."
+    accuracy: "Listed as the third or fourth Alaafin depending on the king list; the lightning and Koso stories vary between tellings; present legend as legend; treat living religion respectfully."
+  - date: 2027-04-02
+    pillar: food_origins
+    title: "Okra: The African Pod That Gave Gumbo Its Name"
+    topic: "Okra: likely domesticated in north-east Africa (Ethiopia, Sudan), grown across West Africa in soups and stews, carried to the Americas through the slave trade, the word gumbo from Kimbundu or Umbundu ki-ngombo, the word okra possibly from Igbo, Louisiana gumbo, and okra today from Lagos to Houston"
+    angle: "A humble pod that carried African words and cooking across an ocean"
+    hook: "When people in Louisiana sit down to a bowl of gumbo, they're saying an African word."
+    accuracy: "Origin region likely north-east Africa but debated; word origins for okra and gumbo are debated (Kimbundu/Umbundu for gumbo; Igbo or Twi for okra); dates of arrival in Americas uncertain (Brazil 1658 is an early report)."
+  - date: 2027-04-05
+    pillar: music_and_instruments
+    title: "The Balafon: The Sacred Xylophone One Family Has Guarded for Centuries"
+    topic: "The balafon of the Mande world: wooden keys, gourd resonators and buzzing membranes, the legend of the Sosso Bala owned by Sumanguru Kanté and passed to Bala Faseke Kouyaté after Sundiata's victory, the original kept at Niagassola in Guinea by the Kouyaté family, UNESCO recognition in 2001, and the balafon today"
+    angle: "An instrument that is also a family's 800-year inheritance"
+    hook: "In a small village in Guinea, inside a round mud hut, there's a wooden instrument that people say is about eight hundred years old."
+    accuracy: "Age of the Sosso Bala is tradition, not tested; the legend varies (made by the king or given by a jinn); UNESCO proclaimed 2001, inscribed 2008; only the guardian (balatigui) plays it on special occasions."

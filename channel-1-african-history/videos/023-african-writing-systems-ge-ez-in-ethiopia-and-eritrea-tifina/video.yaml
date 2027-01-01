@@ -1,0 +1,139 @@
+topic: 'African writing systems: Ge''ez in Ethiopia and Eritrea, Tifinagh of the Amazigh
+  and Tuareg, Nsibidi of southeastern Nigeria, the Vai script of Liberia, and Adlam,
+  created by two teenage brothers'
+status: scripted
+created: '2026-12-25'
+title: Africa's Own Alphabets
+title_options:
+- Africa's Own Alphabets
+hook: Around 1989, two teenage brothers in Guinea sat down to invent an alphabet for
+  their mother tongue.
+publish_at: '2027-03-01T17:00:00Z'
+youtube_id: null
+sources:
+- https://www.unicode.org/versions/Unicode9.0.0
+- https://www.unicode.org/versions/latest/core-spec/chapter-19
+- https://en.wikipedia.org/wiki/Ge%CA%BDez_script
+- https://en.wikipedia.org/wiki/Tifinagh
+- https://en.wikipedia.org/wiki/Vai_syllabary
+- https://en.wikipedia.org/wiki/Meroitic_script
+- https://www.historyofinformation.com/detail.php?id=2614
+- https://en.wikipedia.org/wiki/N%27Ko_script
+- https://en.wikipedia.org/wiki/Bamum_script
+ai_imagery_realistic: false
+reviewed_by: null
+angle: The myth that Africa had no writing, answered script by script
+pillar: traditions
+idea:
+  angle: The myth that Africa had no writing, answered script by script
+  accuracy_notes: Nsibidi's age is debated; Ge'ez dates vary by source; Vai is usually
+    dated to the 1830s; Adlam is usually dated to 1989 (some say 1990).
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-05T17:00:00Z'
+- '2027-03-06T17:00:00Z'
+- '2027-03-07T17:00:00Z'
+planned_for: '2027-03-01'
+planned_title: Africa's Own Alphabets
+launch: false
+factcheck:
+  supported: 6
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 1062
+est_minutes: 7.3
+thumbnail_texts:
+- text: AFRICA'S OWN ALPHABETS
+  accent_word: ALPHABETS
+- text: NO WRITING? WRONG.
+  accent_word: WRONG.
+- text: TWO BOYS, ONE ALPHABET
+  accent_word: ONE
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: AFRICA'S OWN ALPHABETS
+  B:
+    file: thumbnails/B.jpg
+    text: NO WRITING? WRONG.
+  C:
+    file: thumbnails/C.jpg
+    text: TWO BOYS, ONE ALPHABET
+youtube_text:
+  summary: 'Around 1989, two teenage brothers in Guinea invented an alphabet for their
+    language. Today it is on phones around the world. But Africans have been writing
+    for thousands of years. This is the story of Africa''s own scripts: hieroglyphs
+    and Meroitic, Ge''ez in Ethiopia and Eritrea and the Garima Gospels, Tifinagh
+    of the Amazigh and Tuareg, Nsibidi of southeastern Nigeria, the Vai script of
+    Liberia, Bamum and N''Ko, and Adlam, created by Ibrahima and Abdoulaye Barry.
+    The myth that Africa had no writing, answered script by script.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: Hieroglyphs, Meroitic and Ajami
+    ACT 1: Ge'ez and Tifinagh
+    ACT 2: Nsibidi and the Vai script
+    ACT 3: Adlam and the Barry brothers
+    PAYOFF: Writing, again and again
+    TAKEAWAY: Build what your people need
+    OUTRO: Outro
+  tags:
+  - African writing systems
+  - African alphabets
+  - Adlam
+  - Adlam alphabet
+  - Ge'ez script
+  - Tifinagh
+  - Nsibidi
+  - Vai script
+  - N'Ko
+  - Fulani language
+  - Amharic alphabet
+  - Africa had writing
+  - history of writing
+  - African languages
+  - African culture
+  - African history documentary
+  hashtags:
+  - '#AfricanHistory'
+  - '#Adlam'
+  - '#AfricanLanguages'
+  shorts:
+  - title: Two brothers invented an alphabet
+    description: Two teenage brothers in Guinea created Adlam for Fulani. Now it's
+      on phones worldwide. What would you build for your language?
+    hashtags:
+    - '#Adlam'
+    - '#AfricanLanguages'
+    - '#AfricanHistory'
+  - title: Africa had no writing? Wrong.
+    description: Ge'ez, Tifinagh, Nsibidi, Vai. Which of Africa's own scripts had
+      you heard of?
+    hashtags:
+    - '#AfricanHistory'
+    - '#AfricanLanguages'
+    - '#Writing'
+  - title: The script taught person to person
+    description: In 1830s Liberia, the Vai taught each other a script of their own,
+      outside any school. Had you heard of it?
+    hashtags:
+    - '#VaiScript'
+    - '#Liberia'
+    - '#AfricanHistory'
+pinned_comment: 'Dates for some of these scripts are debated. Nsibidi''s age is uncertain,
+  Ge''ez is dated differently by different sources, and Adlam is usually dated to
+  1989, though some say 1990. Sources are in the description.
+
+
+  Can you read or write an African script, like Ge''ez, Tifinagh, Vai, N''Ko or Adlam?
+  Tell us which one, and where you learned it.'
+end_screen:
+  launch: african-history 1
+  later: []
+cards:
+- anchor: the kingdom of Kush developed its own script
+  video: african-history 6
+  teaser: When Kush ruled Egypt
+- anchor: developed in the kingdom of Aksum about two thousand years ago
+  video: african-history 14
+  teaser: Aksum minted its own gold

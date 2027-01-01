@@ -1,0 +1,137 @@
+topic: 'Wangari Maathai of Kenya: born 1940, first woman in East and Central Africa
+  to earn a PhD, the Green Belt Movement from 1977, women paid to plant trees, the
+  1989 Uhuru Park skyscraper fight, the Karura Forest protests, the 2004 Nobel Peace
+  Prize, and her death in 2011'
+status: scripted
+created: '2026-12-29'
+title: 'Wangari Maathai: The Woman Who Planted Millions of Trees'
+title_options:
+- 'Wangari Maathai: The Woman Who Planted Millions of Trees'
+hook: In 1989, Kenya's government planned a sixty-storey tower in Nairobi's biggest
+  park. One woman decided to stop it.
+publish_at: '2027-03-26T17:00:00Z'
+youtube_id: null
+sources:
+- https://www.standardmedia.co.ke/amp/entertainment/article/2001251707/prof-wangari-maathai-the-one-woman-warrior
+- https://wmi.uonbi.ac.ke/node/242
+- https://www.nobelprize.org/prizes/peace/2004/maathai/facts/
+- https://en.wikipedia.org/wiki/Green_Belt_Movement
+- https://nation.africa/kenya/news/gender/prof-maathai-relentlessly-fought-state-to-save-uhuru-park-karura-forest-248616
+- https://www.biography.com/activist/wangari-maathai
+- https://nation.africa/kenya/news/unbowed-maathai-stood-against-moi-and-won-249494
+- https://en.wikipedia.org/wiki/Wangari_Maathai
+ai_imagery_realistic: false
+reviewed_by: null
+angle: Planting a tree as an act of courage, and how it changed a country
+pillar: heroes_and_rulers
+idea:
+  angle: Planting a tree as an act of courage, and how it changed a country
+  accuracy_notes: 'Tree totals vary: Nobel site says over 30 million; the movement
+    now says over 51 million. PhD awarded 1971 (completed 1970). Treat political history
+    fairly.'
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-27T22:00:00Z'
+- '2027-03-31T17:00:00Z'
+- '2027-04-01T17:00:00Z'
+planned_for: '2027-03-26'
+planned_title: 'Wangari Maathai: The Woman Who Planted Millions of Trees'
+launch: false
+factcheck:
+  supported: 7
+  contested: 1
+  unsupported: 0
+  incorrect: 0
+words: 973
+est_minutes: 6.7
+thumbnail_texts:
+- text: SHE PLANTED 50 MILLION TREES
+  accent_word: TREES
+- text: SHE STOPPED A SKYSCRAPER
+  accent_word: STOPPED
+- text: THEY CALLED HER MAD
+  accent_word: MAD
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: SHE PLANTED 50 MILLION TREES
+  B:
+    file: thumbnails/B.jpg
+    text: SHE STOPPED A SKYSCRAPER
+  C:
+    file: thumbnails/C.jpg
+    text: THEY CALLED HER MAD
+youtube_text:
+  summary: 'In 1989, Kenya''s government planned a sixty-storey tower in Nairobi''s
+    Uhuru Park. One woman stood in the way. This is the story of Wangari Maathai:
+    a girl from the Kenyan highlands who became the first woman in East and Central
+    Africa to earn a PhD, founded the Green Belt Movement, paid rural women to plant
+    trees, stood up to a one-party state, helped save Uhuru Park and Karura Forest,
+    and in 2004 became the first African woman to win the Nobel Peace Prize.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A girl from the highlands
+    ACT 1: The land was changing
+    ACT 2: The Green Belt Movement
+    ACT 3: Standing up
+    PAYOFF: The Nobel Peace Prize
+    TAKEAWAY: The hummingbird
+    OUTRO: Outro
+  tags:
+  - Wangari Maathai
+  - Green Belt Movement
+  - Nobel Peace Prize 2004
+  - Wangari Maathai biography
+  - Kenyan history
+  - Uhuru Park
+  - Karura Forest
+  - Unbowed
+  - African women in history
+  - women who changed history
+  - environmental activist
+  - tree planting
+  - Kenya
+  - African heroes
+  - African history
+  - African history documentary
+  hashtags:
+  - '#WangariMaathai'
+  - '#Kenya'
+  - '#AfricanHistory'
+  shorts:
+  - title: She stopped a skyscraper
+    description: Wangari Maathai took on a sixty-storey tower in Nairobi's biggest
+      park, and won. Would you have spoken up?
+    hashtags:
+    - '#WangariMaathai'
+    - '#Kenya'
+    - '#AfricanHistory'
+  - title: Seven trees, then millions
+    description: It started with seven trees in 1977. Have you ever planted a tree?
+    hashtags:
+    - '#WangariMaathai'
+    - '#GreenBeltMovement'
+    - '#AfricanHistory'
+  - title: The hummingbird
+    description: Wangari Maathai's favourite story about doing the best you can. What's
+      your drop of water?
+    hashtags:
+    - '#WangariMaathai'
+    - '#Inspiration'
+    - '#AfricanHistory'
+pinned_comment: 'Tree counts differ: the Nobel Prize site says the Green Belt Movement
+  planted over 30 million trees, and the movement itself now says more than 51 million.
+  Her PhD was completed in 1970 and awarded in 1971. Sources are in the description.
+
+
+  Have you ever planted a tree? Tell us where, and what kind.'
+end_screen:
+  launch: african-history 8
+  later: []
+cards:
+- anchor: The idea was to put the power in women's hands.
+  video: african-history 3
+  teaser: Queen Nzinga's long fight
+- anchor: In 2004, she was awarded the Nobel
+  video: african-history 28
+  teaser: A king who built a nation

@@ -1,0 +1,138 @@
+topic: 'Greenwood in Tulsa: O.W. Gurley and J.B. Stradford, the dollar that circulated
+  inside the community, the 1921 massacre, rebuilding, urban renewal, and lessons
+  on community wealth'
+status: scripted
+created: '2026-12-26'
+title: 'Black Wall Street: The Neighbourhood That Built Its Own Wealth'
+title_options:
+- 'Black Wall Street: The Neighbourhood That Built Its Own Wealth'
+hook: In 1921, a mob burned 35 blocks of a Black neighbourhood in Tulsa. Within a
+  few years, its people had rebuilt much of it.
+publish_at: '2027-03-06T15:00:00Z'
+youtube_id: null
+sources:
+- https://www.tulsahistory.org/wp-content/uploads/2018/11/trm.pdf
+- https://www.okhistory.org/publications/enc/entry.php?entry=TU013
+- https://www.history.com/articles/tulsa-race-massacre
+- https://www.pbs.org/newshour/nation/oklahomas-supreme-court-dismisses-lawsuit-from-last-2-survivors-of-tulsa-race-massacre-seeking-reparations
+- https://okhistory.org/learn/tulsaracemassacre
+ai_imagery_realistic: false
+reviewed_by: null
+angle: A neighbourhood built wealth by keeping money circulating, rebuilt after a
+  massacre, and lost it again to a highway
+pillar: diaspora_money
+idea:
+  angle: A neighbourhood built wealth by keeping money circulating, rebuilt after
+    a massacre, and lost it again to a highway
+  accuracy_notes: 'Death toll: 36 to 39 confirmed, estimates up to about 300; never
+    claim an exact number. Insurance claims were denied. ''Black Wall Street'' name
+    origin is uncertain.'
+  search_keywords: []
+shorts_publish_at:
+- '2027-03-07T20:00:00Z'
+- '2027-03-11T15:00:00Z'
+- '2027-03-12T15:00:00Z'
+planned_for: '2027-03-06'
+planned_title: 'Black Wall Street: The Neighbourhood That Built Its Own Wealth'
+launch: false
+factcheck:
+  supported: 5
+  contested: 2
+  unsupported: 0
+  incorrect: 0
+words: 968
+est_minutes: 6.7
+thumbnail_texts:
+- text: BLACK WALL STREET
+  accent_word: WALL STREET
+- text: BURNED, THEN REBUILT
+  accent_word: REBUILT
+- text: KEEP THE DOLLAR HOME
+  accent_word: HOME
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BLACK WALL STREET
+  B:
+    file: thumbnails/B.jpg
+    text: BURNED, THEN REBUILT
+  C:
+    file: thumbnails/C.jpg
+    text: KEEP THE DOLLAR HOME
+youtube_text:
+  summary: 'In the early 1900s, Greenwood in Tulsa, Oklahoma, built an economy of
+    its own, with hotels, newspapers, doctors, lawyers and shops. It became known
+    as Black Wall Street. This is its story: O.W. Gurley and J.B. Stradford, money
+    that circulated inside the community, the 1921 Tulsa Race Massacre, insurance
+    claims that were refused, rebuilding, the highway that cut through it, and what
+    Greenwood teaches about building and protecting community wealth.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The oil boom
+    ACT 1: An economy of its own
+    ACT 2: May 31, 1921
+    ACT 3: Rebuilding and decline
+    PAYOFF: Greenwood today
+    TAKEAWAY: Build and protect it
+    OUTRO: Outro
+  tags:
+  - Black Wall Street
+  - Greenwood Tulsa
+  - Tulsa Race Massacre
+  - Greenwood District
+  - 1921 Tulsa
+  - O.W. Gurley
+  - J.B. Stradford
+  - Black business history
+  - community wealth
+  - buy Black
+  - Black economic history
+  - generational wealth
+  - Black history
+  - business documentary
+  - money lessons
+  - Quiet Wealth
+  hashtags:
+  - '#BlackWallStreet'
+  - '#BlackHistory'
+  - '#QuietWealth'
+  shorts:
+  - title: Black Wall Street
+    description: Hotels, newspapers, doctors, lawyers and shops, all in one Black
+      neighbourhood in Tulsa. Had you heard of Greenwood?
+    hashtags:
+    - '#BlackWallStreet'
+    - '#Greenwood'
+    - '#BlackHistory'
+  - title: They refused to pay
+    description: After the 1921 massacre, insurers refused to pay. Greenwood's people
+      rebuilt anyway. What would you have done?
+    hashtags:
+    - '#BlackWallStreet'
+    - '#Tulsa'
+    - '#BlackHistory'
+  - title: Keep your dollar at home
+    description: Money that circulates locally builds local wealth. Where do you spend
+      yours?
+    hashtags:
+    - '#BlackWallStreet'
+    - '#MoneyLessons'
+    - '#SupportLocal'
+pinned_comment: 'No one knows exactly how many people died in 1921. The official count
+  was 36, and historians estimate it could have been as many as 300. Popular claims
+  about exactly how long a dollar stayed in Greenwood can''t be proven, so we didn''t
+  repeat them. Who first called it "Black Wall Street" is also uncertain. Sources
+  are in the description.
+
+
+  Which local business in your community do you always support? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 24
+  later: []
+cards:
+- anchor: a dollar earned there was often spent there again
+  video: business-money-docs 14
+  teaser: 'Susu: the savings circle'
+- anchor: Supporting local businesses
+  video: business-money-docs 20
+  teaser: Money sent home beats aid
