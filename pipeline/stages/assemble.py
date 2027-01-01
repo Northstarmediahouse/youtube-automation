@@ -383,6 +383,8 @@ def run(channel: Channel, video_dir: Path, shorts: bool = True, **_):
                       [b["text"] for b in sh["timeline"]], music, True, assets, render, f"short_{n}")
             r["title"] = sh["title"]
             report["shorts"].append(r)
+    else:  # long video only: keep the Shorts already rendered on record, or the upload would skip them
+        report["shorts"] = [r for r in (meta.get("render") or {}).get("shorts", []) if (render / r["file"]).exists()]
 
     lines = [f"# Render report: {video_dir.name}", "",
              f"- Long video: {report['long']['file']}, {report['long']['seconds'] / 60:.1f} min, "

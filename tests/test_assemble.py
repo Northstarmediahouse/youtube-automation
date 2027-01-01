@@ -86,6 +86,7 @@ def test_full_render(ready):
     ch_ = json.loads((d / "render" / "chapters.json").read_text())
     assert [c["start"] for c in ch_] == [0.0, 2.3]
     assert video.read_meta(d)["status"] == "rendered"
+    assert asm.run(ch, d, shorts=False)["shorts"] == r["shorts"]  # a long-only rebuild keeps the Shorts on record
 
 
 def test_refuses_before_visuals(ready):
