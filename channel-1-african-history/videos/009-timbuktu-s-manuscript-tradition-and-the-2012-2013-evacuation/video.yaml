@@ -1,6 +1,6 @@
 topic: Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts
   from occupied Timbuktu
-status: voiced
+status: visuals
 created: '2026-12-11'
 title: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 title_options:
@@ -19,7 +19,7 @@ sources:
 - https://en.wikipedia.org/wiki/Ahmad_al-Faqi_al-Mahdi
 - https://www.csmc.uni-hamburg.de/timbuktu/manuscripts.html
 - https://en.wikipedia.org/wiki/Djinguereber_Mosque
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: Chol
 angle: Centuries of African scholarship, saved by librarians with footlockers and
   courage
@@ -46,3 +46,92 @@ words: 1239
 est_minutes: 8.5
 duration_seconds: 543.9
 voice_provider: vidiq
+thumbnail_texts:
+- text: SAVE THE BOOKS
+  accent_word: SAVE
+- text: SMUGGLED TO SAFETY
+  accent_word: SMUGGLED
+- text: 350,000 BOOKS?
+  accent_word: 350,000
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: SAVE THE BOOKS
+  B:
+    file: thumbnails/B.jpg
+    text: SMUGGLED TO SAFETY
+  C:
+    file: thumbnails/C.jpg
+    text: 350,000 BOOKS?
+youtube_text:
+  summary: In 2012, armed militants took Timbuktu. Within months, librarians, scholars
+    and young couriers began moving the city's old manuscripts out in metal trunks
+    and rice sacks, past checkpoints and down the Niger River. This is the story of
+    Timbuktu's books, how families kept them for centuries, and how they were carried
+    to safety. How many were moved is disputed, and we say so.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: A city of books
+    ACT 1: What the manuscripts say
+    ACT 2: War comes to Timbuktu
+    ACT 3: The secret evacuation
+    PAYOFF: What was saved, and what came home
+    TAKEAWAY: Worth carrying
+    OUTRO: Coming up next
+  tags:
+  - Timbuktu manuscripts
+  - Timbuktu
+  - Timbuktu librarians
+  - Ahmad Baba
+  - Abdel Kader Haidara
+  - Mali history
+  - Songhai Empire
+  - Mali Empire
+  - African scholars
+  - African libraries
+  - written African history
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Timbuktu'
+  - '#AfricanHistory'
+  - '#Mali'
+  shorts:
+  - title: Books hidden in rice sacks
+    description: In 2012, librarians packed centuries-old manuscripts into trunks
+      and rice sacks. What would you have saved first?
+    hashtags:
+    - '#Timbuktu'
+    - '#AfricanHistory'
+    - '#Mali'
+  - title: What's in Timbuktu's manuscripts?
+    description: Astronomy, medicine, law, poetry, even business letters. Which page
+      would you read first?
+    hashtags:
+    - '#Timbuktu'
+    - '#AfricanHistory'
+    - '#Mali'
+  - title: The scholar who lost 1,600 books
+    description: Ahmad Baba was taken from Timbuktu to Morocco. Had you heard of him
+      before?
+    hashtags:
+    - '#Timbuktu'
+    - '#AfricanHistory'
+    - '#Mali'
+pinned_comment: 'The organisers say hundreds of thousands of manuscripts were moved.
+  Other researchers question that number, so we gave both sides. Sources are in the
+  description.
+
+
+  Does your family keep anything old and written down? What would you save first?'
+end_screen:
+  launch: african-history 1
+  later:
+  - from: '2027-02-03'
+    video: african-history 10
+    why: the outro promises the Lalibela churches next
+cards:
+- anchor: a link to a story we've told on this channel
+  video: african-history 1
+  teaser: Mansa Musa's gold
+  from: '2027-01-10'

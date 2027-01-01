@@ -53,6 +53,10 @@ The five documentaries have their custom thumbnail and English captions.
 | Most innovative company, six years running | irnndZPPQQI | Jan 24, noon |
 | Enron insured itself with its own shares | uploads Jan 2, 1:00 AM | Jan 25, noon |
 | The question nobody wanted to ask | uploads Jan 2, 1:05 AM | Jan 29, 7 AM |
+| From Bankruptcy to $4 Billion: The Marvel Comeback | uploads Jan 2, 1:10 AM | Jan 26, 7 AM |
+| Marvel was bankrupt in 1996 | after the full video | Jan 27, noon |
+| Marvel used its own heroes as loan security | after the full video | Jan 31, 7 AM |
+| Spider-Man made $800 million. Marvel kept little. | after the full video | Feb 1, 7 AM |
 
 ## Lessons
 

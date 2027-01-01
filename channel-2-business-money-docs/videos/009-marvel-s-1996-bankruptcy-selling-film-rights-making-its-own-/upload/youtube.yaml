@@ -1,0 +1,115 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: 'From Bankruptcy to $4 Billion: The Marvel Comeback'
+  description: |-
+    In December 1996, Marvel filed for bankruptcy. Thirteen years later, Disney paid around four billion dollars for it. This documentary explains what broke the company, why its hit films mostly paid other studios, and how a 2005 loan secured by its own heroes let Marvel own its movies. It is a story about debt, ownership and risk. One widely reported claim, that Sony was offered most of Marvel's heroes for about $25 million, can't be fully confirmed, and we say so.
+
+    Not financial advice.
+
+    Chapters
+    0:00 Intro
+    0:35 From comics to Ronald Perelman
+    1:44 The boom, the debt and the crash
+    3:14 Toy Biz and the licensed films
+    5:34 The loan that bet the heroes
+    8:00 Disney pays $4 billion
+    8:58 Lessons for your money
+    9:49 Outro
+
+    Sources
+    - https://en.wikipedia.org/wiki/Marvel_Entertainment
+    - https://en.wikipedia.org/wiki/Heroes_World_Distribution
+    - https://www.boxofficemojo.com/title/tt0145487/
+    - https://en.wikipedia.org/wiki/Marvel_Studios
+    - https://en.wikipedia.org/wiki/Iron_Man_(2008_film)
+    - https://en.wikipedia.org/wiki/Acquisition_of_Marvel_Entertainment_by_the_Walt_Disney_Company
+    - https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney
+
+    Some scenes are AI-generated illustrations, not historical photographs.
+
+    Image and footage credits:
+    Diagram drawn for this channel
+    Photos via Wikimedia Commons, some cropped:
+    Avi Arad by Gage Skidmore (cropped) by Gage Skidmore, CC BY-SA 3.0
+    Cinema Seats I (51830912465) by Eden, Janine and Jim from New York City, CC BY 2.0
+    Clapboard (191836749) by Thomas Marlowe, CC0
+    Comic Book Stand Oak Ridge 1945 (10422233756) by doe-oakridge, Public domain
+    Comic Relief Berkeley by Allan Ferguson, CC BY 2.0
+    Disney studios burbank entrance gate buena v… by Junkyardsparkle, Public domain
+    Empty Cinema (51189700235) by Eden, Janine and Jim from New York City, CC BY 2.0
+    Fantomcomicsunionstation by Slugokramer, Public domain
+    Film projector at Plaza Theatre (1) by Kiran Jonnalagadda from Bangalore, India, CC BY-SA 2.0
+    Former Site of Greenwood ACG Store 20190615 by Solomon203, CC BY-SA 4.0
+    Hermanos Panini en la fabrica de modena by unknown author, Public domain
+    Iron Man 3 Panel SDCC by William Tung, CC BY-SA 2.0
+    Jack Kirby (1982) by Alan Light, CC BY 2.0
+    Jack Kirby, the king of comics. Barcelona, 2… by Ferran Cornellà, CC BY-SA 4.0
+    Jon Favreau (51180184768) by Eva Rinaldi from Abbotsford, Australia, CC BY-SA 2.0
+    Kevin Feige (28017872994) by Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0
+    Kevin Feige (36078790552) by Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0
+    Kevin Feige (48462887397) by Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0
+    Merrill Lynch by w:ru:jenix89 (talk | contribs), Public domain
+    Panavision movie camera by Bubba73 (Jud McCranie), CC BY-SA 4.0
+    Productions Operations Center Disney Studios by Myrna Litt, CC BY 2.0
+    Robert Downey Jr-2008 by Edgar Meritano, CC BY-SA 3.0
+    Ron Perelman Shankbone 2009 Vanity Fair by David Shankbone, CC BY 3.0
+    Ronald Perelman at the 2009 Tribeca Film Fes… by David Shankbone, CC BY 3.0
+    Source Comics and Games 01 by Runner1928, CC BY-SA 4.0
+    Stan Lee 1975 by Alan Light, CC BY 2.0
+    Steve Ditko 1959 by unknown author, Public domain
+    Walt Disney Studios Alameda Entrance by Coolcaesar, CC BY-SA 4.0
+    Stock video from Pexels by ArtHouse Studio, Artem Podrez, Burak Bahadır Büyükkılınç, Caleb Minear, Charlie Mounsey, CityXcape, Eclipse Chasers, Kampus Production, Kindel Media, Max Medyk, Oleg Gamulinskii, Polina ⠀, RDNE Stock project, Sora Shimazaki, Thanapat Waewsri, Tima Miroshnichenko, Werner Pfennig, cottonbro studio, kaboompics, olia danilevich, pickarick
+
+    #Marvel #BusinessHistory #MoneyLessons
+  tags:
+  - Marvel bankruptcy
+  - Marvel 1996 bankruptcy
+  - how Marvel went bankrupt
+  - Marvel comeback
+  - Disney buys Marvel
+  - Marvel film rights
+  - Marvel Merrill Lynch loan
+  - Ronald Perelman Marvel
+  - Toy Biz
+  - Kevin Feige
+  - Iron Man 2008
+  - business documentary
+  - business history
+  - debt and ownership
+  thumbnail: A
+  pinned_comment: |-
+    Marvel put up the film rights to about ten of its own heroes to borrow the money for its films. If the films had failed, the bank could have taken them.
+
+    Would you have signed that loan? And who owns the thing you're building right now? (Not financial advice.)
+shorts:
+- file: short_1.mp4
+  title: Marvel was bankrupt in 1996
+  description: |-
+    Thirteen years later, Disney paid about $4 billion for it. What would you have done with the heroes?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #Marvel #BusinessHistory #MoneyLessons
+- file: short_2.mp4
+  title: Marvel used its own heroes as loan security
+  description: |-
+    If the films had failed, the bank could have taken the film rights. Would you have signed that loan?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #Marvel #BusinessHistory #Investing
+- file: short_3.mp4
+  title: Spider-Man made $800 million. Marvel kept little.
+  description: |-
+    That is the trade-off of licensing. Do you own the thing you're building?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #Marvel #BusinessHistory #MoneyLessons

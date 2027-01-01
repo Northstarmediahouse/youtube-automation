@@ -5,6 +5,8 @@ against `vidiq_credit_usage_list` and `vidiq_balance` (both free). Dates are UTC
 
 | Date | Project | What it bought | Credits | Balance after |
 |---|---|---|---|---|
+| 2027-01-01 | Chronicles, Timbuktu | Six painted scenes where no photo exists (12 each) | 72 | 1,429 |
+| 2027-01-01 | Quiet Wealth, Marvel | Thumbnail picture: a red cape over an empty office chair | 12 | 1,501 |
 | 2027-01-01 | Chronicles, Talking Drum | Second drummer clip, animated from the corrected picture | 70 | 1,513 |
 | 2027-01-01 | Chronicles, Talking Drum | Two still pictures (12 each) to get the drum and the hands right | 24 | 1,583 |
 | 2027-01-01 | Chronicles, Talking Drum | 5-second clip of a drummer at dusk (not used: it drew the wrong kind of drum) | 70 | 1,607 |

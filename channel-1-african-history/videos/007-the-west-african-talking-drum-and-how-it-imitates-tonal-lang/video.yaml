@@ -1,6 +1,6 @@
 topic: The West African talking drum and how it imitates tonal languages to carry
   messages
-status: rendered
+status: visuals
 created: '2026-12-11'
 title: The Drum That Could Talk
 title_options:
@@ -20,7 +20,7 @@ sources:
 - https://en.wikipedia.org/wiki/Negro_Act_of_1740
 - https://en.wikipedia.org/wiki/Stono_Rebellion
 - https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9
-ai_imagery_realistic: false
+ai_imagery_realistic: true
 reviewed_by: Chol
 angle: 'Not rhythm: speech. How a drum copies the tones of Yoruba and Akan'
 pillar: music_and_instruments
@@ -139,7 +139,7 @@ cards:
   video: african-history 5
   teaser: Anansi crossed the ocean too
   from: '2027-01-18'
-duration_seconds: 489.9
+duration_seconds: 493.5
 voice_provider: vidiq
 render:
   long:
