@@ -57,6 +57,10 @@ The five documentaries have their custom thumbnail and English captions.
 | Marvel was bankrupt in 1996 | after the full video | Jan 27, noon |
 | Marvel used its own heroes as loan security | after the full video | Jan 31, 7 AM |
 | Spider-Man made $800 million. Marvel kept little. | after the full video | Feb 1, 7 AM |
+| It Wasn't Just Amazon That Killed Toys R Us | uploads Jan 2, 1:15 AM | Jan 28, 7 AM |
+| It wasn't just Amazon | after the full video | Jan 29, noon |
+| The deal Toys R Us made with Amazon | after the full video | Jan 30, noon |
+| What is a leveraged buyout? | after the full video | Feb 3, 7 AM |
 
 ## Lessons
 

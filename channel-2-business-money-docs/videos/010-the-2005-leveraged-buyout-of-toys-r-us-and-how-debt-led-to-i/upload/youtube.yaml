@@ -1,0 +1,111 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: It Wasn't Just Amazon That Killed Toys R Us
+  description: |-
+    In 2018, Toys R Us closed its American stores, and almost everyone blamed Amazon. The bigger problem was a loan. This documentary follows the company from a Washington baby furniture shop to the biggest toy seller in America, through the Amazon deal, the 2005 buyout, and the debt that left it with no room to adapt. Interest and fee figures come from news reports, and we say where estimates differ.
+
+    Not financial advice.
+
+    Chapters
+    0:00 Intro
+    0:33 The toy supermarket
+    1:52 Walmart, then the Amazon deal
+    3:34 The 2005 leveraged buyout
+    5:36 Years of paying lenders first
+    7:55 Did Amazon kill Toys R Us?
+    8:57 Lessons for your money
+    9:43 Outro
+
+    Sources
+    - https://en.wikipedia.org/wiki/Charles_Lazarus_(businessman)
+    - https://en.wikipedia.org/wiki/Toys_%22R%22_Us
+    - https://money.cnn.com/2006/03/02/news/companies/toysrus/
+    - https://abcnews.go.com/Technology/story?id=7830608
+    - https://www.bloomberg.com/news/articles/2017-09-19/bain-kkr-vornado-suffer-wipeout-in-toys-r-us-bankruptcy
+    - https://en.wikipedia.org/wiki/Babies_%22R%22_Us
+
+    Image and footage credits:
+    Diagram drawn for this channel
+    Photos via Wikimedia Commons, some cropped:
+    1980's Vintage Walmart by Patgrichardson, CC BY-SA 3.0
+    200 Clarendon Street by Gareth123458, CC BY-SA 4.0
+    20190603 140857 Babies R Us and Toys R Us by Gayest Frogs, CC BY-SA 4.0
+    Action alley in Walmart Supercenter in Bedfo… by Ben Schumin, CC BY-SA 3.0
+    Closing Toys R Us Express at Springfield Tow… by Ser_Amantio_di_Nicolao, CC BY-SA 3.0
+    Early Toys R Us in 1966 at 1466 Rockville Pike by unknown author, Public domain
+    Shopping store in Oldbury, West Midlands, UK… by newkemall, CC BY 2.0
+    Target exterior by Jerome C. Skeene ( talk ) ( Uploads ), CC BY-SA 3.0
+    Toys "R" Us Store Closing 01 by Talor Berthelson, CC BY 2.0
+    Toys "R" Us Store Closing 03 by Talor Berthelson, CC BY 2.0
+    Toys "R" Us Store Closing 04 by Talor Berthelson, CC BY 2.0
+    Toys "R" Us Store Closing 05 by Talor Berthelson, CC BY 2.0
+    Toys "R" Us Store Closing 06 by Talor Berthelson, CC BY 2.0
+    Toys "R" Us Store Closing 07 by Talor Berthelson, CC BY 2.0
+    Toys "R" Us store at Denver Premium Outlets… by Xnatedawgx, CC BY-SA 4.0
+    Toys R Us (13140654405) by Mike Mozart from Funny YouTube, USA, CC BY 2.0
+    Toys R Us (3 26 18) (27205921978) by Michael Ocampo from United States, CC BY 2.0
+    Toys R Us Bridgeport, WV (8296524352) by Mike Kalasnik from Fort Mill, USA, CC BY-SA 2.0
+    Toys R Us Hagerstown, MD (6872696162) by Mike Kalasnik from Fort Mill, USA, CC BY-SA 2.0
+    Toys R Us Hialeah Florida Closing Sale (2658… by Phillip Pessar from Miami, USA, CC BY 2.0
+    Toys R Us Modesto Closing by TaurusEmerald, CC BY-SA 4.0
+    Toys R Us Rows of carts 2009 by U.S. Air Force Photo/ Staff Sgt. Joshua Garcia, Public domain
+    Toys R Us Tupelo, MS (16996849650) by Mike Kalasnik from Unionville, CT, USA, CC BY-SA 2.0
+    Toys R Us Vienna, WV 1 (11540573303) by Mike Kalasnik from Unionville, CT, USA, CC BY-SA 2.0
+    VINTAGE Toys “R” Us; Boardman Ohio by Larry Hachucka, CC BY-SA 4.0
+    Walmart (4850013689) by Joe Goldberg from Seattle, WA, USA, CC BY 2.0
+    Stock video from Pexels by ArtHouse Studio, Glimpses Into Reality, HTJ Media Advertising, Insoo chang, Jakub Zerdzicki, Kampus Production, Kindel Media, Kurt Von, Pixabay, RDNE Stock project, Saif Abdulraheem, Thanh Văn, TimePRO TV, WeStarMoney Rec, kaboompics
+    Thumbnail: "Toys "R" Us Store Closing 01" by Talor Berthelson, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_Store_Closing_01.jpg); cropped, recoloured
+
+    #ToysRUs #BusinessHistory #MoneyLessons
+  tags:
+  - Toys R Us
+  - Toys R Us bankruptcy
+  - why Toys R Us failed
+  - what happened to Toys R Us
+  - leveraged buyout
+  - leveraged buyout explained
+  - Bain Capital Toys R Us
+  - KKR
+  - private equity
+  - Charles Lazarus
+  - Toys R Us Amazon deal
+  - retail bankruptcy
+  - business documentary
+  - business history
+  thumbnail: A
+  pinned_comment: |-
+    After the 2005 buyout, Toys R Us reportedly paid around $400 million a year in interest. Some estimates are higher, so we said so.
+
+    What do you remember most about Toys R Us? And do you think it could have survived without the debt? (Not financial advice.)
+shorts:
+- file: short_1.mp4
+  title: It wasn't just Amazon
+  description: |-
+    Toys R Us carried about $5 billion of debt after its buyout. Did you blame Amazon too?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #ToysRUs #BusinessHistory #MoneyLessons
+- file: short_2.mp4
+  title: The deal Toys R Us made with Amazon
+  description: |-
+    It paid to sell toys inside someone else's website. Smart shortcut, or a mistake from day one?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #ToysRUs #BusinessHistory #Amazon
+- file: short_3.mp4
+  title: What is a leveraged buyout?
+  description: |-
+    Picture a house that has to pay its own mortgage. Should this kind of deal have limits?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #BusinessHistory #MoneyLessons #Investing

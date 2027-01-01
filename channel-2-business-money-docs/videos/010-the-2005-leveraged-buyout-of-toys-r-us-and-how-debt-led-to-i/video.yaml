@@ -1,5 +1,5 @@
 topic: The 2005 leveraged buyout of Toys R Us and how debt led to its 2017-2018 bankruptcy
-status: visuals
+status: thumbnail
 created: '2026-12-11'
 title: It Wasn't Just Amazon That Killed Toys R Us
 title_options:
@@ -132,3 +132,22 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: $5 BILLION IN DEBT
+render:
+  long:
+    file: final.mp4
+    seconds: 615.8
+    captions: 302
+  shorts:
+  - file: short_1.mp4
+    seconds: 47.1
+    captions: 32
+    title: It wasn't just Amazon
+  - file: short_2.mp4
+    seconds: 45.7
+    captions: 31
+    title: The deal with Amazon
+  - file: short_3.mp4
+    seconds: 46.9
+    captions: 34
+    title: What is a leveraged buyout?
+  music: 02-warm-optimistic-piano.mp3
