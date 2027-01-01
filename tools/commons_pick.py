@@ -10,12 +10,13 @@ for a in sys.argv[2:]:
         h=curl(page).decode('utf8','ignore').replace('&#95;','_')
         if 'licensetpl' in h or 'noarticletext' in h: break
         time.sleep(8)
-    lic=re.search(r'class="licensetpl_short"[^>]*>(.*?)<',h); au=re.search(r'id="fileinfotpl_aut".*?</td>\s*<td[^>]*>(.*?)</td>',h,re.S); size=re.search(r'([\d,]+) × ([\d,]+) pixels',h)
+    lic=re.search(r'class="licensetpl_short"[^>]*>(.*?)<',h); au=re.search(r'id="fileinfotpl_aut".*?</td>\s*<td[^>]*>(.*?)</td>',h,re.S); size=[int(x.replace(',','')) for x in re.findall(r'([\d,]+) × [\d,]+ pixels',h)]
     txt=clean(h); i=txt.find('Description'); lic=clean(lic[1]) if lic else ''; au=clean(au[1]) if au else ''
     if re.search(r'^CC BY[^N]*$|^CC0|public domain',lic,re.I) is None or re.search(r'N[CD]',lic): print('## SKIP',k,f,'licence:',lic or 'not read'); continue
-    d=hashlib.md5(f.encode()).hexdigest(); w=int(size[1].replace(',','')) if size else 0; q=U.quote(f)
-    url=f'https://upload.wikimedia.org/wikipedia/commons/{d[0]}/{d[:2]}/{q}'; z=1920 if w>=1920 else 1280; get=url if w<1280 else f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{d[0]}/{d[:2]}/{q}/{z}px-{q}'  # full-size server refuses often
-    for t in range(6):
+    d=hashlib.md5(f.encode()).hexdigest(); w=max(size,default=0); q=U.quote(f)
+    url=f'https://upload.wikimedia.org/wikipedia/commons/{d[0]}/{d[:2]}/{q}'; thumb=f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{d[0]}/{d[:2]}/{q}/'
+    tries=[f'{thumb}{z}px-{q}' for z in (1920,1280) if w>=z]*3 or [url]*3  # full-size server refuses often
+    for get in tries:
         b=curl(get)
         if b[:3]==b'\xff\xd8\xff' or b[:4]==b'\x89PNG': open(f'{M}/pics/{k}.jpg','wb').write(b); break
         time.sleep(10)
