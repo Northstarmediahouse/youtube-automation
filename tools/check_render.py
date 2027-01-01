@@ -1,9 +1,9 @@
 """Run from the repo root with PYTHONPATH=$PWD and WORK=<folder for its working files>.
-check_render.py <002> <0|1|2|3|long|shorts>: 0-3 decode, loudness, black and silence of the long video or a Short; long, shorts = one frame per shot on a sheet"""
+check_render.py <002, or 2-006 for channel 2> <0|1|2|3|long|shorts>: 0-3 decode, loudness, black and silence of the long video or a Short; long, shorts = one frame per shot on a sheet"""
 import json,glob,os,sys,subprocess,io,re
 from concurrent.futures import ThreadPoolExecutor as T
 from PIL import Image,ImageDraw
-S=os.environ["WORK"]+"/"; n=sys.argv[1]; d=glob.glob(f"channel-1*/videos/{n}-*")[0]; J=json.load(open(d+"/assets/shots.json"))
+S=os.environ["WORK"]+"/"; n=sys.argv[1]; ch,num=n.split("-") if "-" in n else ("1",n); d=glob.glob(f"channel-{ch}*/videos/{num}-*")[0]; J=json.load(open(d+"/assets/shots.json"))
 def run(*a): return subprocess.run(a,capture_output=True)
 def grab(f,t): return Image.open(io.BytesIO(run("ffmpeg","-v","error","-ss",str(t),"-i",f,"-frames:v","1","-vf","scale=480:-2","-f","mjpeg","-").stdout))
 vids=[(d+"/render/final.mp4",J["long"])]+[(sorted(glob.glob(d+f"/render/*short*{i+1}*.mp4"))[0],s) for i,s in enumerate(J["shorts"])]
