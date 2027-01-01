@@ -2,7 +2,7 @@ CLIPS = dict(gas1=12043107, gas2=12043091, tower=4979265, sun=9790239, calc=6780
              cap1=29188237, cap2=29188235, sign=7841671, hand=8426052, cards=14925749, type1=6037663, type2=6980918, paper=7054942, archive=8869990, docs=8257210, tread=9777592, keys=8888432)
 PHOTOS = dict(code="December_2017__Enron_Code_of_Ethics", night="Enron_Complex", street="Enron_Downtown_Houston_TX___panoramio")
 DRAWN = dict(dia_spe_v="Debt moved off Enron's books", dia_raptors_v="Insured with its own shares", dia_spe="Debt moved off Enron's books", dia_raptors="Insured with its own shares", dia_mtm="Mark-to-market, a simple example")
-OWN = dict(oldpc=("003", "65752655898c.mp4"), rental=("003", "005fdd3b5090.mp4"), dvd=("003", "55823a992cc9.mp4"), boardroom=("001", "0edbf3e1c506.mp4"), notebook=("001", "9e1ff8c121d7.mp4"), coffee=("003", "d17de6c62199.mp4"),
+OWN = dict(oldpc=("003", "65752655898c.mp4"), rental=("003", "005fdd3b5090.mp4"), boardroom=("001", "0edbf3e1c506.mp4"), notebook=("001", "9e1ff8c121d7.mp4"), coffee=("003", "d17de6c62199.mp4"),
            thinking=("003", "c5a1beee6bd1.mp4"), clock=("003", "e091aa739f98.mp4"), ticker=("004", "e8899f16d7ae.mp4"), fall=("002", "58bd403501b7.mp4"))
 LONG = [
  (0, "night", "Enron's headquarters, Houston"), (4.6, "paper"), (7, ("Up almost 90 percent", "Enron shares in 2000")), (11.7, "street", "Enron's headquarters, Houston"), (15, "houston2"),
@@ -14,7 +14,7 @@ LONG = [
  (130.4, "ticker"), (138.4, "clock"), (144.1, "docs"), (147.2, "dia_mtm"),
  (154.4, "tread"), (162.3, "paper"), (167.6, ("Profit on paper, cash later",)),
  (173.6, "tower"), (177, ("Electricity, water, weather, bandwidth",)), (181.3, "oldpc"), (188.9, "keys"), (192.7, ("August 2000", "About $90 a share")),
- (197.6, "archive"), (201.7, "rental"), (207.3, "dvd"), (213, ("Over $100 million booked", "From a service that barely started")),
+ (197.6, "archive"), (201.7, "rental"), (207.3, "empty"), (213, ("Over $100 million booked", "From a service that barely started")),
  (222, "calc"), (224.5, ("Hiding the debt",)), (227, "gas2"), (233, "docs"), (239, "boardroom"),
  (243.9, ("Special purpose entity",)), (247.9, "sign"), (252.9, "hand"), (256.5, ("3 percent from outside", "And real risk")), (262, "archive"),
  (267.9, "dia_spe"), (275.9, "paper"), (280.4, "calc"),

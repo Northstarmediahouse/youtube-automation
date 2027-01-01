@@ -184,7 +184,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
     kind = a.get("media_type") if a.get("file") else ("text" if shot["kind"] == "text" else "missing")
     caption = (shot.get("on_screen") or "").strip()
     move = MOVES[idx % len(MOVES)]
-    low_map = shot["kind"] == "map" and not sty.vertical      # keep the bottom clear for captions
+    low_map = shot["kind"] == "map"                           # keep the bottom clear for captions, and never pan the words off screen
     if low_map:
         move = ("1+0.03*on/{n}", "iw/2-(iw/zoom/2)", "0")
     elif not sty.vertical:                                    # zoom towards the top: heads stay in frame
@@ -202,7 +202,7 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
         st = (assets / backdrop).stat()
         src_stamp = [st.st_size, int(st.st_mtime)]
     key = hashlib.sha256(json.dumps(["v3", kind, a.get("file"), src_stamp, backdrop, caption,
-                                     card_lines(shot) + ("w3",) if kind == "text" else "", "c2" if shot.get("close") else "m1" if low_map else False, n_frames, idx % 4, shot.get("label"), "u1" if upright else "", "t1" if kind == "image" and not sty.vertical and not low_map else "", sty.w, sty.h,
+                                     card_lines(shot) + ("w3",) if kind == "text" else "", "c2" if shot.get("close") else ("m2" if sty.vertical else "m1") if low_map else False, n_frames, idx % 4, shot.get("label"), "u1" if upright else "", "t1" if kind == "image" and not sty.vertical and not low_map else "", sty.w, sty.h,
                                      sty.bg, sty.accent, str(sty.title_font)] + ([shot["seek"]] if shot.get("seek") else [])
                                     + ([f"focus{shot['focus']}"] if sty.vertical and "focus" in shot else [])).encode()).hexdigest()[:16]
     seg = out / f"{key}.mp4"
@@ -269,8 +269,8 @@ def render_shot(shot: dict, n_frames: int, idx: int, sty: Style, assets: Path, o
                  f"crop={W2}:{H2}:(iw-ow)/2:(ih-oh)*0.02,setsar=1,")
     elif low_map:                                   # margin takes the map's own corner colour
         frame = (f"[0:v]crop=iw/50:ih/50:0:0,scale={W2}:{H2},boxblur=40:4[bg];"
-                 f"[0:v]scale={W2}:{int(H2 * 0.84)}:force_original_aspect_ratio=decrease[fg];"
-                 f"[bg][fg]overlay=(W-w)/2:{int(H2 * 0.01)},setsar=1,")
+                 f"[0:v]scale={int(W2 * (0.96 if sty.vertical else 1))}:{int(H2 * 0.84)}:force_original_aspect_ratio=decrease[fg];"
+                 f"[bg][fg]overlay=(W-w)/2:{int(H2 * (0.1 if sty.vertical else 0.01))},setsar=1,")
     else:
         frame = (f"[0:v]scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},"
                  f"boxblur=40:4,eq=brightness=-0.10[bg];"
@@ -302,6 +302,9 @@ def pick_music(ch: Channel, number: int) -> Path | None:
     return tracks[(number - 1) % len(tracks)] if tracks else None
 
 
+PEAK = "aresample=48000,alimiter=limit=0.8:level=0"   # the resample and AAC overshoot loudnorm's own ceiling
+
+
 def final_mix(silent: Path, voice: Path, music: Path | None, ass: Path, total: float,
               sty: Style, out: Path) -> None:
     inputs = ["-i", str(silent), "-i", str(voice)]
@@ -313,9 +316,9 @@ def final_mix(silent: Path, voice: Path, music: Path | None, ass: Path, total: f
               f"[2:a]atrim=0:{T},volume={sty.music_volume},afade=t=in:d=2,"
               f"afade=t=out:st={max(total - 3, 0):.3f}:d=3[m];"
               f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=350[md];"
-              f"[vo][md]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+              f"[vo][md]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,{PEAK}[a]")
     else:
-        af = f"[1:a]apad,atrim=0:{T},loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        af = f"[1:a]apad,atrim=0:{T},loudnorm=I=-14:TP=-1.5:LRA=11,{PEAK}[a]"
     vf = f"[0:v]subtitles=filename={ass}:fontsdir={FONTS}[v]"
     audio.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", f"{vf};{af}",
                "-map", "[v]", "-map", "[a]", "-t", T, "-c:v", "libx264", "-preset", sty.preset,
@@ -366,7 +369,9 @@ def run(channel: Channel, video_dir: Path, shorts: bool = True, **_):
     assets, render = video_dir / "assets", video_dir / "render"
     render.mkdir(exist_ok=True)
     number = int(video_dir.name.split("-")[0])
-    music = pick_music(channel, number)
+    music = channel.dir / "music" / meta["music"] if meta.get("music") else pick_music(channel, number)  # music: in video.yaml wins
+    if music and not music.exists():
+        raise SystemExit(f"{video_dir.name}: music file {music} is missing")
 
     report = {"long": build(channel, shots["long"], video_dir / "audio" / "narration.wav",
                             [b["text"] for b in tl["beats"]], music, False, assets, render, "final"),
