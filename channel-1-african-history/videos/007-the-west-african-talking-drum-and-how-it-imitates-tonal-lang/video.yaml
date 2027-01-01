@@ -1,6 +1,6 @@
 topic: The West African talking drum and how it imitates tonal languages to carry
   messages
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: The Drum That Could Talk
 title_options:
@@ -141,3 +141,22 @@ cards:
   from: '2027-01-18'
 duration_seconds: 489.9
 voice_provider: vidiq
+render:
+  long:
+    file: final.mp4
+    seconds: 511.4
+    captions: 252
+  shorts:
+  - file: short_1.mp4
+    seconds: 44.9
+    captions: 34
+    title: Why the drum can talk
+  - file: short_2.mp4
+    seconds: 42.3
+    captions: 31
+    title: How drummers avoid confusion
+  - file: short_3.mp4
+    seconds: 39.8
+    captions: 28
+    title: The law that banned drums
+  music: 01-warm-documentary.mp3
