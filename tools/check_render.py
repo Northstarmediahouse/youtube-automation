@@ -19,10 +19,10 @@ M=sys.argv[2]
 if M in '0123': print(*info(vids[int(M)])); sys.exit()
 if M=='long': sheet(*vids[0],S+f"fr{n}.jpg",7,320,180); sys.exit()
 al=[(f,s) for f,L in vids[1:] for s in L]; fr=[grab(f,s["start"]+min(2.2,(s["end"]-s["start"])/2)) for f,s in al]
-im=Image.new("RGB",(9*216,384*3)); y=0
+im=Image.new("RGB",(14*216,384*3)); y=0
 i=0
 for r,(f,L) in enumerate(vids[1:]):
     for c,s in enumerate(L):
-        if c<9: im.paste(fr[i].resize((216,384)),(c*216,r*384))
+        if c<14: im.paste(fr[i].resize((216,384)),(c*216,r*384))
         i+=1
 im.save(S+f"fs{n}.jpg",quality=85)

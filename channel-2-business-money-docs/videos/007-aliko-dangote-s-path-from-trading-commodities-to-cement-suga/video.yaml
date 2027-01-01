@@ -1,5 +1,5 @@
 topic: Aliko Dangote's path from trading commodities to cement, sugar and a refinery
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: How Aliko Dangote Built Africa's Biggest Fortune
 title_options:
@@ -141,3 +141,22 @@ cards:
   from: '2027-01-16'
 duration_seconds: 652.5
 voice_provider: kokoro
+render:
+  long:
+    file: final.mp4
+    seconds: 674.0
+    captions: 323
+  shorts:
+  - file: short_1.mp4
+    seconds: 48.8
+    captions: 32
+    title: From importer to maker
+  - file: short_2.mp4
+    seconds: 50.0
+    captions: 32
+    title: The giant refinery in Lagos
+  - file: short_3.mp4
+    seconds: 49.4
+    captions: 36
+    title: Why his fortune goes up and down
+  music: 01-calm-piano-pads.mp3

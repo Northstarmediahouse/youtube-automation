@@ -46,7 +46,8 @@ def main(ch, n, mat, tx=None):
         else:
             key = c["PHOTOS"][name]; a = dict(pics[key]); a.setdefault("licence_url", cc(a["licence"])); src = M / f"pics/{key}.jpg"
         a["file"] = hashlib.sha256(f"{n}|{name}".encode()).hexdigest()[:12] + src.suffix; a["fell_back_to_ai"] = False
-        shutil.copy(src, A / a["file"])
+        dst = A / a["file"]  # the renderer redraws any file whose date changed, so copy only what changed
+        if not dst.exists() or dst.stat().st_size != src.stat().st_size or dst.stat().st_mtime < src.stat().st_mtime: shutil.copy(src, dst)
         return kind, a
     def shots(rows, total, beats):
         for i, (t, what, *label) in enumerate(rows):
