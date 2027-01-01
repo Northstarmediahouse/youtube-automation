@@ -152,3 +152,4 @@ One line per finished piece: date, what, the lesson.
 - Marvel (Jan 1): no photo with identifiable children, and never put a word like "bankrupt" over a real shop that wasn't. Final file isn't finished until the join ends: check that it opens, not that the status says "rendered".
 - Talking Drum opener (Jan 1): for an AI clip of a specific object, make and correct a still picture first, then animate that still. A clip made from words alone drew the wrong drum and cost 70 credits.
 - Timbuktu pictures (Jan 1): AI adds famous buildings in windows and behind walls. Look at every background for a landmark that doesn't belong in that city.
+- Talking Drum (re-check): a photo that passed by its subject still showed children's faces beside him. Look at the whole frame at full size, and at every use in the Shorts. Crop first, soften faces second, drop the photo if the blur becomes the thing you see.
