@@ -2,7 +2,7 @@
 
 Chol, 2026-12-31: use the YouTube agent to run these four channels. It is the `yt-*` skill pack
 (Jakeschincariol/youtube-agent-skill, MIT). There is no `/YouTube-agent` command: call the `/yt-*` ones.
-The pack writes and scores. It cannot post. Posting goes through the tools below, after Chol approves.
+The pack writes and scores. It cannot post. Posting goes through the tools below, under the standing approval in step 4.
 
 | | Quiet Wealth | Chronicles of MotherLand | Big Chocolate Papi | Star Explorers |
 |---|---|---|---|---|
@@ -22,7 +22,15 @@ The pack reads `~/.claude/youtube/voice.md`, which is Chronicles only. For the o
 1. Sunday review: `/yt-audit` with one fix per channel, then `/yt-plan` for the week.
 2. Ideas `/yt-viral`; script `/yt-script`; Chol approves the script before any voice is made.
 3. Video built, then `docs/QUALITY_BAR.md`. `/yt-package`, `/yt-seo`, `/yt-chapters`, `/yt-shorts`.
-4. Chol approves the exact video, title, thumbnail and time. Then upload private with a publish date and read it back.
+4. Standing approval (Chol, Dec 31, 2026): a finished video that meets every requirement may be uploaded without asking. Upload private with a publish date, read it back, and send Chol the video and link. It is ready only if ALL of these are true; if one is not, hold it and say which:
+   - Chol approved the script, and any name or voice sample sent for Chol's ear has an answer.
+   - The finished file passed the docs/QUALITY_BAR.md watch-through, with all four questions at 4 or higher.
+   - Every word matches the approved script; on-screen names, dates and money figures match it too.
+   - Every picture, clip and sound is free to use, credited, and not a made-up picture of a real person.
+   - Title, thumbnail, description, captions, AI label and kids setting are right, on the right channel (list_users), on a free calendar date.
+   - Star Explorers only: Chol has signed the episode's rights checklist before it goes public.
+   - After upload: no copyright claim, or it comes off the schedule.
+   Spending credits, new scripts, and anything Chol said to hold still need a yes.
 5. After it is live: `/yt-comment` drafts replies (Star Explorers has no comments, it is made for kids).
    `/yt-retention` once a video has enough views and Chol exports the file from YouTube Studio.
 
