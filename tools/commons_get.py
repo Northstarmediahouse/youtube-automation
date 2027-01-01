@@ -2,18 +2,18 @@
 import json,os,sys,time,re,requests
 L=json.load(open(sys.argv[1])); out=sys.argv[2]
 UA={'User-Agent':'faceless-doc-pipeline/0.1 (python-requests; open-source video pipeline)'}
-def url(u):
+def url(u,w):
     u=u.split('?')[0]
     m=re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/(\w/\w\w)/([^/]+)$',u)
-    return f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/960px-{m[2]}' if m else u
+    return f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/{w}px-{m[2]}' if m else u
 todo=[n for n in L if not os.path.exists(f'{out}/{n}.jpg')]; tries={}
 while todo:
-    n=todo.pop(0); r=requests.get(url(L[n]['download_url']),headers=UA,timeout=60)
+    n=todo.pop(0); r=requests.get(url(L[n]['download_url'],(1920,1280,960)[min(tries.get(n,0),2)]),headers=UA,timeout=60)
     print(n,r.status_code,len(r.content),flush=True)
     if r.ok and r.headers.get('content-type','').startswith('image'): open(f'{out}/{n}.jpg','wb').write(r.content)
     else:
-        tries[n]=tries.get(n,0)+1
-        if tries[n]<3: todo.append(n)
+        tries[n]=tries.get(n,0)+(r.status_code!=429)
+        if tries[n]<4: todo.append(n)
         if r.status_code==429: time.sleep(int(r.headers.get('retry-after',600)))
     time.sleep(20)
 print('done')
