@@ -20,5 +20,5 @@ Cost through vidIQ: 5 credits a video (60 in all). Free by hand in YouTube Studi
 | [x] | its Short 3 | or_K5iUsRRY | Jan 31 17:00 | Feb 4 17:00 |
 
 Also to do:
-- [ ] The Talking Drum: record the new outro with George (14 credits), new end pictures, rebuild, recheck, upload for Jan 22.
+- [x] The Talking Drum: new outro, new end pictures, rebuilt, rechecked, uploaded. tJkIuu5PltA, public Jan 22 17:00 UTC. Shorts: b1k904Uzik8 (Jan 23 22:00), lv9bz286cu0 (Jan 24 22:00), XTuVYOpXW9E (Jan 28 17:00).
 - [ ] Any playlist made by hand in YouTube Studio: put it in the order above (our tools can't see Chronicles playlists).

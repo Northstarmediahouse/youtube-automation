@@ -75,7 +75,7 @@ Full story: {FULL_VIDEO}
 Post from the channel once the video is live, then pin it.
 
 ```
-How far a talking drum could be heard depends on the drum, the land and the weather. We found no measured figure, so we kept to "a few kilometres in good conditions", with longer distances by relay from village to village.
+How far a talking drum could be heard depends on the drum, the land and the weather. John Carrington put it at three to seven miles for a large slit drum. Longer distances were covered by relay, from village to village.
 
 Do you speak a tonal language like Yoruba, Twi, Igbo or Ewe? Have you ever heard a drum "say" something you understood?
 ```

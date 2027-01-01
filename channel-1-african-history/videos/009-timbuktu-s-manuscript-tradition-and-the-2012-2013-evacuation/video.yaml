@@ -1,6 +1,6 @@
 topic: Timbuktu's manuscript tradition and the 2012-2013 evacuation of manuscripts
   from occupied Timbuktu
-status: visuals
+status: thumbnail
 created: '2026-12-11'
 title: The Librarians Who Smuggled Timbuktu's Manuscripts to Safety
 title_options:
@@ -135,3 +135,22 @@ cards:
   video: african-history 1
   teaser: Mansa Musa's gold
   from: '2027-01-10'
+render:
+  long:
+    file: final.mp4
+    seconds: 565.4
+    captions: 261
+  shorts:
+  - file: short_1.mp4
+    seconds: 48.7
+    captions: 33
+    title: Books hidden in rice sacks
+  - file: short_2.mp4
+    seconds: 49.0
+    captions: 32
+    title: What's in Timbuktu's manuscripts?
+  - file: short_3.mp4
+    seconds: 48.5
+    captions: 32
+    title: The scholar who lost 1,600 books
+  music: 03-hopeful-percussive.mp3
