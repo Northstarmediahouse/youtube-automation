@@ -1,0 +1,108 @@
+# Edit anything here, then run the upload again. Your edits are kept.
+# {FULL_VIDEO} becomes the long video's link when the Shorts go up.
+video:
+  title: How Aliko Dangote Built Africa's Biggest Fortune
+  description: |-
+    Aliko Dangote started out trading cement, sugar and rice in Nigeria. Then he decided to make them instead. This documentary follows the path that made him, by Forbes's estimate, Africa's richest person for more than a decade: from Kano and Lagos to the Obajana cement plant, Dangote Cement across Africa, and the giant Lekki refinery, with a calm look at why his fortune swings with the naira. Net worth figures are dated estimates.
+
+    Not financial advice.
+
+    Chapters
+    0:00 Intro
+    0:33 A trader from Kano
+    1:32 From importing to making
+    3:38 Building a cement giant
+    5:53 The Lekki refinery
+    8:34 How big is the fortune?
+    9:58 Lessons for your money
+    10:42 Outro
+
+    Sources
+    - https://en.wikipedia.org/wiki/Aliko_Dangote
+    - https://www.bloomberg.com/billionaires/id/15411413
+    - https://en.wikipedia.org/wiki/Dangote_Cement
+    - https://en.wikipedia.org/wiki/Dangote_Refinery
+    - https://moneyweek.com/people/aliko-dangote-nigerian-billionaire-industrialising-africa
+    - https://www.pulse.ng/lifestyle/richest-man-in-nigeria/stwptnm
+    - https://africa.com/business/how-africas-richest-man-just-crossed-32-billion
+    - https://en.wikipedia.org/wiki/Wealth_of_Aliko_Dangote
+    - https://en.wikipedia.org/wiki/Dangote_Group
+    - https://en.wikipedia.org/wiki/Structural_Adjustment_Program_(Nigeria)
+
+    Image and footage credits:
+    Al Shabani at the acquisition of Dangote Cement by ICD in 2014.jpg by Saba Dubai, CC BY 3.0, via Wikimedia Commons
+    Aliko Dangote.jpg by World Economic Forum, CC BY-SA 2.0, via Wikimedia Commons
+    Column-Dangote-refinery.jpg by FrankvEck, CC BY-SA 4.0, via Wikimedia Commons
+    Dangote cement plant Obajana Kogi state Nigeria.jpg by Abelidoko49, CC BY-SA 4.0, via Wikimedia Commons
+    Dawanau Market.jpg by Gwanki, CC BY-SA 4.0, via Wikimedia Commons
+    Four Northern Nigerian governors, Aliko Dangote, Bill Gates, and U.S. Ambassador James Entwistle.jpg by Employee of the US embassy in Nigeria, Public domain, via Wikimedia Commons
+    Kano Grains Market (Dawanau Market).jpg by Stefcray, CC BY-SA 4.0, via Wikimedia Commons
+    Kano-market.jpg by User: (WT-shared) Jriddell at  wts wikivoyage, CC BY-SA 4.0, via Wikimedia Commons
+    Lagos Lekki-Ikoyi Link Bridge.jpg by AbrahamHaruna, CC BY-SA 4.0, via Wikimedia Commons
+    Lekki free trade zone.jpg by e23xclusive, CC BY-SA 4.0, via Wikimedia Commons
+    Lekki link bridge at night.jpg by Olasunkanmiariyo, CC BY-SA 4.0, via Wikimedia Commons
+    Map drawn from Natural Earth data (public domain)
+    Palm trees beside Dangote Refinery at leki village Lagos Nigeria.jpg by GodwinPaya, CC BY-SA 4.0, via Wikimedia Commons
+    Photo View of the market square in the city of Kano 1954 - Touring Club Italiano BBH 162.jpg by unknown author, CC BY-SA 4.0, via Wikimedia Commons
+    Photo Wooden bowl vendors at Kano market 1954 - Touring Club Italiano BBH 165.jpg by unknown author, CC BY-SA 4.0, via Wikimedia Commons
+    Sandalwood and incense materials at Kurmi Market Kano.jpg by Fatima Bukar, CC BY-SA 4.0, via Wikimedia Commons
+    Sultan of Sokoto, Shehu of Borno, Emir of Kano with Aliko Dangote, Bill Gates, and U.S. Ambassador James Entwistle.jpg by Employee of the US embassy in Nigeria, Public domain, via Wikimedia Commons
+    The Al-Azhar Mosque in Cairo from 2010s 12.jpg by CumaliOnal, CC BY-SA 4.0, via Wikimedia Commons
+    Vessel at Dangote refinery site, Lagos.jpg by GodwinPaya, CC BY-SA 4.0, via Wikimedia Commons
+    Water Way at Leki village by Dangote Refinery.jpg by GodwinPaya, CC BY-SA 4.0, via Wikimedia Commons
+    Worlds largest crude destillation column Dangote.jpg by FrankvEck, CC BY-SA 4.0, via Wikimedia Commons
+    Stock video from Pexels by African Creator, Alexander Fritz, Kelly, Kenny the Drone, Kiwi and Camera, Luke Nomad, Oleg Gamulinskii, Polina ⠀, RDNE Stock project, Sergei Starostin, Shedrack Salami, Suraphat Nuea-on, This Viktọ, Tima Miroshnichenko, Tom Fisk, Toàn BDS, Vitalis Nwenyi, Wolfgang Weiser, Xavier Messina, olia danilevich, willy one
+    Thumbnail: "Aliko Dangote" by World Economic Forum, CC BY-SA 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Aliko_Dangote.jpg)
+
+    #Dangote #Nigeria #BusinessHistory
+  tags:
+  - Aliko Dangote
+  - Dangote
+  - richest man in Africa
+  - Dangote refinery
+  - Dangote Cement
+  - how Dangote made his money
+  - Aliko Dangote story
+  - Lekki refinery
+  - Nigeria business
+  - African billionaires
+  - business documentary
+  - Obajana cement
+  - Nigerian economy
+  - wealth building lessons
+  thumbnail: A
+  pinned_comment: |-
+    Dangote's net worth changes with share prices and the naira, so we used dated estimates: Forbes in March 2026 and Bloomberg in December 2026. Accounts of his first loan differ on who lent it and how much, so we said that too.
+
+    What's something your country imports that you think could be made at home? (Not financial advice, just a question worth asking.)
+shorts:
+- file: short_1.mp4
+  title: Dangote stopped importing and started making
+  description: |-
+    One shift, from trading goods to making them, built Africa's biggest fortune. What would you make at home?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #Dangote #Nigeria #BusinessLessons
+- file: short_2.mp4
+  title: The giant refinery near Lagos
+  description: |-
+    About 650,000 barrels a day, on swampy coastal land at Lekki. Did you know Nigeria imported most of its fuel?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #Dangote #Nigeria #Oil
+- file: short_3.mp4
+  title: Why Dangote's fortune goes up and down
+  description: |-
+    Most of his wealth is shares, not cash, and much of it earns in naira. Is your money concentrated in one place?
+
+    Full story: {FULL_VIDEO}
+
+    Not financial advice.
+
+    #shorts #Dangote #MoneyLessons #Investing

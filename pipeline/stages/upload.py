@@ -131,6 +131,15 @@ def fit_tags(tags: list[str]) -> list[str]:
     return out
 
 
+def short_credits(credits: str) -> str:
+    """One line for all Pexels clips (their credit is optional), so the description fits YouTube's 5000 bytes."""
+    pex = re.compile(r"^Video by (.+?) on Pexels\b.*$")
+    lines = credits.strip().splitlines()
+    names = sorted({" ".join(m[1].split()) for l in lines if (m := pex.match(l.strip()))})
+    keep = [l for l in lines if not pex.match(l.strip())]
+    return "\n".join(keep + (["Stock video from Pexels by " + ", ".join(names)] if names else []))
+
+
 def long_description(ch: Channel, meta: dict, text: dict, chapters: list[dict], credits: str) -> str:
     parts = [text["summary"].strip()]
     disclaimer = (ch.cfg.get("monetization") or {}).get("disclaimer")
@@ -199,7 +208,7 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
     if raw and not chapters:
         errors.append("Fewer than 3 chapters of 10 s or more: no chapters in the description")
     cr = video_dir / "assets" / "credits.txt"
-    credits = cr.read_text() if cr.exists() else ""
+    credits = short_credits(cr.read_text()) if cr.exists() else ""
     if meta.get("thumbnail_credit"):
         credits = (credits.rstrip() + "\nThumbnail: " + meta["thumbnail_credit"]).strip()
     desc = long_description(ch, meta, dict(text, chapter_titles=[c["title"] for c in chapters]),

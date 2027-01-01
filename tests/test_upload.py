@@ -276,3 +276,9 @@ def test_short_uses_its_own_hashtags(ready):
     data = yaml.safe_load((d / "upload" / "youtube.yaml").read_text())
     assert data["shorts"][0]["description"].rstrip().endswith("#shorts #Nokia #Finland #BusinessHistory")
     assert data["shorts"][1]["description"].rstrip().endswith("#shorts #Nokia #A #B")
+
+
+def test_pexels_credits_become_one_line():
+    got = up.short_credits("Credits:\nA.jpg by B, CC BY 2.0\nVideo by Kelly on Pexels (x)\nVideo by Kelly on Pexels (y)\nVideo by Al on Pexels (z)")
+    assert got == "Credits:\nA.jpg by B, CC BY 2.0\nStock video from Pexels by Al, Kelly"
+    assert up.short_credits("") == ""

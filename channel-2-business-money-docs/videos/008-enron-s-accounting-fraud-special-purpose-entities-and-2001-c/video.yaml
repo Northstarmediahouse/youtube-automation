@@ -1,5 +1,5 @@
 topic: Enron's accounting fraud, special purpose entities and 2001 collapse
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: How Enron Hid Billions in Plain Sight
 title_options:
@@ -141,3 +141,22 @@ cards:
   from: '2027-01-14'
 duration_seconds: 616.1
 voice_provider: kokoro
+render:
+  long:
+    file: final.mp4
+    seconds: 637.6
+    captions: 301
+  shorts:
+  - file: short_1.mp4
+    seconds: 48.8
+    captions: 34
+    title: The company that was "most innovative" six years running
+  - file: short_2.mp4
+    seconds: 43.9
+    captions: 33
+    title: Insuring yourself with your own shares
+  - file: short_3.mp4
+    seconds: 47.5
+    captions: 33
+    title: The question nobody wanted to ask
+  music: 01-calm-piano-pads.mp3
