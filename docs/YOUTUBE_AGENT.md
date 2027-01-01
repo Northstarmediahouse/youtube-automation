@@ -30,6 +30,8 @@ The pack reads `~/.claude/youtube/voice.md`, which is Chronicles only. For the o
    - Title, thumbnail, description, captions, AI label and kids setting are right, on the right channel (list_users), on a free calendar date.
    - Star Explorers only: Chol has signed the episode's rights checklist before it goes public.
    - After upload: no copyright claim, or it comes off the schedule.
+     Star Explorers, checked by Chol in YouTube Studio on 2026-12-31 (Pacific): Episodes 2 and 3 and all six
+     Shorts show no claim. Episode 4 is checked after its upload, before 2027-01-19.
    Spending credits, new scripts, and anything Chol said to hold still need a yes.
 5. After it is live: `/yt-comment` drafts replies (Star Explorers has no comments, it is made for kids).
    `/yt-retention` once a video has enough views and Chol exports the file from YouTube Studio.

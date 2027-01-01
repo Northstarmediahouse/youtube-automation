@@ -122,8 +122,8 @@ credits to remake, a drifted keyframe only 20.
       All four uploaded 2026-12-30 and read back from YouTube: private, right dates, made for kids; the
       episode has its thumbnail and English captions. IDs: episode LQntFIubGYw, Shorts w_kQ8HgXd4Y,
       dn6HDdP-oDg, maepSNF9B0g.
-      Still open: 9 YouTube's copyright check (Restrictions column in YouTube Studio, which only the
-      user can see), before 2027-01-05 9 AM Pacific; then the user's sign-off.
+      9 YouTube's copyright check: done 2026-12-31 (Pacific). Chol checked YouTube Studio: "Episode 3 and
+      its three Shorts show no copyright claim". Every checklist item now has an answer.
       Episode approved for 2027-01-05, Shorts for 2027-01-12, -14 and -16, all 9 AM Pacific.
 - [ ] AI disclosure on YouTube.
 - [ ] Mark the video **Made for Kids**.
