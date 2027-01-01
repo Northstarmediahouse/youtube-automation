@@ -1,5 +1,5 @@
 topic: The 2005 leveraged buyout of Toys R Us and how debt led to its 2017-2018 bankruptcy
-status: voiced
+status: visuals
 created: '2026-12-11'
 title: It Wasn't Just Amazon That Killed Toys R Us
 title_options:
@@ -39,3 +39,96 @@ words: 1459
 est_minutes: 10.1
 duration_seconds: 594.3
 voice_provider: kokoro
+thumbnail_texts:
+- text: BLAME THE LOAN
+  accent_word: LOAN
+- text: NOT JUST AMAZON
+  accent_word: AMAZON
+- text: $5 BILLION IN DEBT
+  accent_word: $5 BILLION
+thumbnail_credit: '"Toys "R" Us Store Closing 01" by Talor Berthelson, CC BY 2.0,
+  via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_Store_Closing_01.jpg);
+  cropped, recoloured'
+youtube_text:
+  summary: In 2018, Toys R Us closed its American stores, and almost everyone blamed
+    Amazon. The bigger problem was a loan. This documentary follows the company from
+    a Washington baby furniture shop to the biggest toy seller in America, through
+    the Amazon deal, the 2005 buyout, and the debt that left it with no room to adapt.
+    Interest and fee figures come from news reports, and we say where estimates differ.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: The toy supermarket
+    ACT 1: Walmart, then the Amazon deal
+    ACT 2: The 2005 leveraged buyout
+    ACT 3: Years of paying lenders first
+    PAYOFF: Did Amazon kill Toys R Us?
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - Toys R Us
+  - Toys R Us bankruptcy
+  - why Toys R Us failed
+  - what happened to Toys R Us
+  - leveraged buyout
+  - leveraged buyout explained
+  - Bain Capital Toys R Us
+  - KKR
+  - private equity
+  - Charles Lazarus
+  - Toys R Us Amazon deal
+  - retail bankruptcy
+  - business documentary
+  - business history
+  hashtags:
+  - '#ToysRUs'
+  - '#BusinessHistory'
+  - '#MoneyLessons'
+  shorts:
+  - title: It wasn't just Amazon
+    description: Toys R Us carried about $5 billion of debt after its buyout. Did
+      you blame Amazon too?
+    hashtags:
+    - '#ToysRUs'
+    - '#BusinessHistory'
+    - '#MoneyLessons'
+  - title: The deal Toys R Us made with Amazon
+    description: It paid to sell toys inside someone else's website. Smart shortcut,
+      or a mistake from day one?
+    hashtags:
+    - '#ToysRUs'
+    - '#BusinessHistory'
+    - '#Amazon'
+  - title: What is a leveraged buyout?
+    description: Picture a house that has to pay its own mortgage. Should this kind
+      of deal have limits?
+    hashtags:
+    - '#BusinessHistory'
+    - '#MoneyLessons'
+    - '#Investing'
+pinned_comment: 'After the 2005 buyout, Toys R Us reportedly paid around $400 million
+  a year in interest. Some estimates are higher, so we said so.
+
+
+  What do you remember most about Toys R Us? And do you think it could have survived
+  without the debt? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 2
+  later:
+  - from: '2027-01-30'
+    video: business-money-docs 11
+    why: the next Quiet Wealth story
+cards:
+- anchor: Online shopping, the story went, had killed another store
+  video: business-money-docs 3
+  teaser: The other one everyone blamed
+  from: '2027-01-12'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: BLAME THE LOAN
+  B:
+    file: thumbnails/B.jpg
+    text: NOT JUST AMAZON
+  C:
+    file: thumbnails/C.jpg
+    text: $5 BILLION IN DEBT

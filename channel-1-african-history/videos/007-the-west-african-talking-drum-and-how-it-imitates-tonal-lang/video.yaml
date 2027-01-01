@@ -144,8 +144,8 @@ voice_provider: vidiq
 render:
   long:
     file: final.mp4
-    seconds: 511.4
-    captions: 252
+    seconds: 515.0
+    captions: 255
   shorts:
   - file: short_1.mp4
     seconds: 44.9

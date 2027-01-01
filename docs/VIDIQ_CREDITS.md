@@ -5,6 +5,7 @@ against `vidiq_credit_usage_list` and `vidiq_balance` (both free). Dates are UTC
 
 | Date | Project | What it bought | Credits | Balance after |
 |---|---|---|---|---|
+| 2027-01-01 | Quiet Wealth, Toys R Us | 12 stock-clip searches (1 each) | 12 | 1,417 |
 | 2027-01-01 | Chronicles, Timbuktu | Six painted scenes where no photo exists (12 each) | 72 | 1,429 |
 | 2027-01-01 | Quiet Wealth, Marvel | Thumbnail picture: a red cape over an empty office chair | 12 | 1,501 |
 | 2027-01-01 | Chronicles, Talking Drum | Second drummer clip, animated from the corrected picture | 70 | 1,513 |

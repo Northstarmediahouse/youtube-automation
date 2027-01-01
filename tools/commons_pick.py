@@ -15,7 +15,7 @@ for a in sys.argv[2:]:
     if re.search(r'^CC BY[^N]*$|^CC0|public domain',lic,re.I) is None or re.search(r'N[CD]',lic): print('## SKIP',k,f,'licence:',lic or 'not read'); continue
     d=hashlib.md5(f.encode()).hexdigest(); w=max(size,default=0); q=U.quote(f)
     url=f'https://upload.wikimedia.org/wikipedia/commons/{d[0]}/{d[:2]}/{q}'; thumb=f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{d[0]}/{d[:2]}/{q}/'
-    tries=[f'{thumb}{z}px-{q}' for z in (1920,1280) if w>=z]*3 or [url]*3  # full-size server refuses often
+    tries=[f'{thumb}{z}px-{q}' for z in (1920,1280,960,500) if w>z or (w==z and z>960)][:2]*3 or [url]*3  # full-size server refuses often
     for get in tries:
         b=curl(get)
         if b[:3]==b'\xff\xd8\xff' or b[:4]==b'\x89PNG': open(f'{M}/pics/{k}.jpg','wb').write(b); break
