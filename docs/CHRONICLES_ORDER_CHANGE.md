@@ -22,3 +22,5 @@ Cost through vidIQ: 5 credits a video (60 in all). Free by hand in YouTube Studi
 Also to do:
 - [x] The Talking Drum: new outro, new end pictures, rebuilt, rechecked, uploaded. tJkIuu5PltA, public Jan 22 17:00 UTC. Shorts: b1k904Uzik8 (Jan 23 22:00), lv9bz286cu0 (Jan 24 22:00), XTuVYOpXW9E (Jan 28 17:00).
 - [ ] Any playlist made by hand in YouTube Studio: put it in the order above (our tools can't see Chronicles playlists).
+- [x] Timbuktu: uploaded, 90fHAoO3e6Y, public Feb 1 17:00 UTC. Short 1 nTypGWsPONs (Feb 2 22:00).
+- [ ] Timbuktu Shorts 2 (Feb 6 17:00) and 3 (Feb 7 17:00): held by YouTube's daily limit, vidIQ sends them after Jan 2 18:43 UTC (posts c4829f68-3dd3-4a83-97e4-3b246feff744, a9281efa-c77b-49d9-bf1e-b7e68dab66b8).
