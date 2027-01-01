@@ -131,6 +131,14 @@ def fit_tags(tags: list[str]) -> list[str]:
     return out
 
 
+def tidy_artist(line: str) -> str:
+    """Museum artist fields on Commons carry life dates, other spellings and raw data codes. Keep the name."""
+    line = re.sub(r" Alternative names .*(?=, )", "", line)
+    line = re.sub(r" \([^()]*(?:\d{4}|date QS)[^()]*\)(?=, )", "", line)
+    line = re.sub(r"\b(?:Anonymous )?(unknown (?:author|artist))\b(?: ?\1| Formerly attributed.*(?=, ))*", "unknown artist", line, flags=re.I)
+    return re.sub(r" by , ", " by unknown artist, ", line)
+
+
 def short_credits(credits: str) -> str:
     """One line for all Pexels clips (their credit is optional), so the description fits YouTube's 5000 bytes."""
     pex = re.compile(r"^Video by (.+?) on Pexels\b.*$")
@@ -140,7 +148,7 @@ def short_credits(credits: str) -> str:
     wm = ", via Wikimedia Commons"
     if sum(wm in l for l in keep) > 15:          # photo-heavy video: say the source once, trim long file titles
         def trim(line: str) -> str:
-            line = re.sub(r"[Uu]nknown author ?[Uu]nknown author", "unknown author", line).replace(wm, "")
+            line = tidy_artist(line.replace(wm, ""))
             title, by, rest = line.rpartition(" by ")
             return title[:44].rstrip(" ,-(") + "…" + by + rest if len(title) > 46 else line
         photos = [trim(l) for l in keep if wm in l]

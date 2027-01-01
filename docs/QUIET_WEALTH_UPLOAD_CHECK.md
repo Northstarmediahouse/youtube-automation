@@ -61,6 +61,10 @@ The five documentaries have their custom thumbnail and English captions.
 | It wasn't just Amazon | after the full video | Jan 29, noon |
 | The deal Toys R Us made with Amazon | after the full video | Jan 30, noon |
 | What is a leveraged buyout? | after the full video | Feb 3, 7 AM |
+| Tulip Mania: The Bubble That Wasn't What You Heard | uploads Jan 3, 2:00 AM | Jan 30, 7 AM |
+| Tulip mania didn't ruin anyone? | uploads Jan 3, 2:05 AM | Jan 31, noon |
+| The sailor who ate a fortune | uploads Jan 3, 2:10 AM | Feb 1, noon |
+| The most prized tulips were sick | uploads Jan 3, 2:15 AM | Feb 5, 7 AM |
 
 ## Lessons
 

@@ -288,3 +288,11 @@ def test_many_commons_credits_name_the_source_once():
     got = up.short_credits("Credits:\n" + "\n".join(f"Photo {i} {'x' * 60} by Ann {i}, CC BY 2.0, via Wikimedia Commons" for i in range(16)))
     assert got.count("Wikimedia Commons") == 1
     assert all(f"by Ann {i}, CC BY 2.0" in got for i in range(16)) and "x" * 50 not in got
+
+
+def test_tidy_artist_keeps_the_name_only():
+    t = up.tidy_artist
+    assert t("Feast by Adriaen van Ostade (1610–1685), Public domain") == "Feast by Adriaen van Ostade, Public domain"
+    assert t("Dam by Anonymous Unknown author Formerly attributed to H (1627 date QS:P,+1664/9 ) Alternative names B, C, Public domain") == "Dam by unknown artist, Public domain"
+    assert t("Shop 1966 by , Public domain") == "Shop 1966 by unknown artist, Public domain"
+    assert t("Toys (26) by Ann Lee, CC BY 2.0") == "Toys (26) by Ann Lee, CC BY 2.0"

@@ -154,3 +154,4 @@ One line per finished piece: date, what, the lesson.
 - Timbuktu pictures (Jan 1): AI adds famous buildings in windows and behind walls. Look at every background for a landmark that doesn't belong in that city.
 - Talking Drum (re-check): a photo that passed by its subject still showed children's faces beside him. Look at the whole frame at full size, and at every use in the Shorts. Crop first, soften faces second, drop the photo if the blur becomes the thing you see.
 - Toys R Us (Jan 1): the first render died because the disk was full. Once a video is uploaded, delete its render/_segments folder (1 to 2 GB each); the finished video stays.
+- Tulip Mania (Jan 1): museum artist names from Commons came with dates and spellings attached and pushed the description past YouTube's 5,000 bytes. `tidy_artist` in pipeline/stages/upload.py now trims them.
