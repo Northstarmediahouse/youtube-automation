@@ -1,6 +1,6 @@
 """usage: PYTHONPATH=$PWD python3 tools/cutlist.py <channel folder number> <video number> <materials folder> [transcript folder]
 Turns <video>/cuts.py into assets/shots.json. cuts.py holds CLIPS {name: pexels id}, PHOTOS {name: key in picked.json},
-DRAWN {name: title}, OWN {name: (episode, file)}, FOCUS, LONG and SHORTS: rows of (seconds, name[, label]) or (seconds, (big line[, small line])).
+DRAWN {name: title}, OWN {name: (episode, file)}, AI {name: (file in clips/, title)}, FOCUS, LONG and SHORTS: rows of (seconds, name[, label]) or (seconds, (big line[, small line])).
 Materials: picked.json, pics/<key>.jpg, clips/<id>.mp4, clips.json, drawn/<name>.png. A cut within 1.5 s of a spoken line in the transcript moves onto it."""
 import glob, hashlib, json, shutil, sys
 from pathlib import Path
@@ -26,7 +26,7 @@ def cc(name):
 
 def main(ch, n, mat, tx=None):
     V = Path(glob.glob(f"channel-{ch}*/videos/{n}*")[0]); A = V / "assets"; A.mkdir(exist_ok=True); M = Path(mat)
-    c = dict(CLIPS={}, PHOTOS={}, DRAWN={}, OWN={}, FOCUS={}); exec((V / "cuts.py").read_text(), c)
+    c = dict(CLIPS={}, PHOTOS={}, DRAWN={}, OWN={}, AI={}, FOCUS={}); exec((V / "cuts.py").read_text(), c)
     tl, clips, pics = json.load(open(V / "audio/timeline.json")), json.load(open(M / "clips.json")), json.load(open(M / "picked.json"))
     lines = lambda f: [float(x.split("\t")[0]) for x in open(f"{tx}/{f}.txt")] if tx else []
     used = set()
@@ -39,6 +39,9 @@ def main(ch, n, mat, tx=None):
         elif name in c["OWN"]:
             ep, f = c["OWN"][name]; d = Path(glob.glob(f"channel-{ch}*/videos/{ep}*/assets")[0]); J = json.load(open(d / "shots.json")); kind = "stock"
             a = dict(next(s["asset"] for s in J["long"] + sum(J["shorts"], []) if (s.get("asset") or {}).get("file") == f)); src = d / f
+        elif name in c["AI"]:
+            f, title = c["AI"][name]; src = M / "clips" / f; kind = "stock"
+            a = dict(source="ai", media_type="video" if f.endswith(".mp4") else "image", id=f"ai-{name}", title=title, download_url="", page_url="", author="AI (vidIQ)", licence="AI-generated", licence_url="", attribution="")
         elif name in c["DRAWN"]:
             kind = "map"; src = M / f"drawn/{name}.png"; isMap = name.startswith("map")
             a = dict(source="natural_earth" if isMap else "drawn", media_type="image", id=name, title=c["DRAWN"][name], download_url="", page_url="https://www.naturalearthdata.com/" if isMap else "",
@@ -65,7 +68,7 @@ def main(ch, n, mat, tx=None):
     json.dump(dict(long=long, shorts=shorts), open(A / "shots.json", "w"), indent=1, ensure_ascii=False)
     write_reports(A, long, shorts, SimpleNamespace(ai_count=0, clips_used=[], errors=[]))
     print(len(long), "long shots;", [len(x) for x in shorts], "in Shorts; longest", round(max(s["end"] - s["start"] for s in long), 1),
-          "; not used:", sorted({*c["CLIPS"], *c["PHOTOS"], *c["DRAWN"], *c["OWN"]} - used))
+          "; not used:", sorted({*c["CLIPS"], *c["PHOTOS"], *c["DRAWN"], *c["OWN"], *c["AI"]} - used))
 
 if __name__ == "__main__":
     assert [r[0] for r in snap([(0, "a"), (5, "b"), (9, "c")], [0, 5.8, 20], 12)] == [0, 5.8, 9]

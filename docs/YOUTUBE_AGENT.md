@@ -32,7 +32,8 @@ The pack reads `~/.claude/youtube/voice.md`, which is Chronicles only. For the o
    - After upload: no copyright claim, or it comes off the schedule.
      Star Explorers, checked by Chol in YouTube Studio on 2026-12-31 (Pacific): Episodes 2 and 3 and all six
      Shorts show no claim. Episode 4 is checked after its upload, before 2027-01-19.
-   Spending credits, new scripts, and anything Chol said to hold still need a yes.
+   vidIQ credits need no yes: spend, then log in docs/VIDIQ_CREDITS.md (Chol, 2027-01-01). Other paid services, new
+   scripts, and anything Chol said to hold still need one.
 5. After it is live: `/yt-comment` drafts replies (Star Explorers has no comments, it is made for kids).
    `/yt-retention` once a video has enough views and Chol exports the file from YouTube Studio.
 

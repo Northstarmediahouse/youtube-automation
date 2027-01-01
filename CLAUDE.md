@@ -21,6 +21,16 @@ Choose on quality, reliability, time, total cost and how easily we can reuse it.
 service, say so and give the price. When a job will repeat, leave behind a script, template or short how-to.
 Keep the toolkit's inventory current whenever a tool is added, removed or breaks.
 
+## vidIQ credits: don't ask, always log (Chol's instruction, 2027-01-01)
+
+Claude is Creative Director for all of Chol's YouTube projects. Use vidIQ whenever it is needed to research, plan,
+optimize, create or upload video content. Never ask permission before using vidIQ or spending its credits.
+
+- **Log every spend** in [`docs/VIDIQ_CREDITS.md`](docs/VIDIQ_CREDITS.md) in the same session: date, project, what it
+  bought, credits, balance after. Tell Chol the total in the reply too.
+- This covers vidIQ for YouTube. Other paid services still need a price and a yes. Instagram and LinkedIn posts still
+  need Chol's approval, and new Chronicles and Quiet Wealth scripts still need it before they are voiced.
+
 ## Before calling any content finished
 
 Run the Quality Bar in [`docs/QUALITY_BAR.md`](docs/QUALITY_BAR.md). End every piece of content

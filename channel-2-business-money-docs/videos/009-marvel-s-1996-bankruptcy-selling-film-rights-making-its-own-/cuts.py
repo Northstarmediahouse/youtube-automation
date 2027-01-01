@@ -15,7 +15,7 @@ LONG = [
  (65.1, "toys"), (71.5, "theatre_w"), (76.3, "projector_w"), (82.2, ("Valuable on paper", "Not yet on screen")), (87.3, "perelman", "Ronald Perelman, 2009"), (91.4, ("1989", "He buys Marvel for about $82 million")), (94.3, "nyse"), (98.1, "perelman2"),
  (104.6, "shop_w"), (108.5, "cash"), (114, "shop4_w"), (120, ("Millions of copies", "Of some single issues")), (123.5, "shop2_w"), (128, "ticker"),
  (132.9, "dia_buy"), (138.9, "panini_w", "The Panini brothers, Modena"), (142, "dia_buy"), (145.3, "docs"), (148.2, "nyse"), (153.8, "cardhouse"), (158.1, "glass"),
- (161.8, ("Printed in the millions", "Never going to be rare")), (166.2, "fall"), (167.9, "shutter_w"), (170.3, "cards", "Collector cards"), (173, "office"), (179.3, "fall"), (182.1, "calc"),
+ (161.8, ("Printed in the millions", "Never going to be rare")), (166.2, "fall"), (167.9, "shutter_w"), (170.3, "shop4_w"), (173, "office"), (179.3, "fall"), (182.1, "calc"),
  (186.2, "paper"), (188.9, ("December 27, 1996", "Marvel files for Chapter 11")), (193.8, "scales"), (197.8, "perelman", "Ronald Perelman, 2009"), (199.9, "docs"), (201.6, ("Carl Icahn", "He held much of the debt")), (205.5, "boardroom"), (208.4, "gavel"), (212.9, "sign"),
  (215, "toys"), (219.2, ("Toy Biz", "A maker of Marvel toys")), (224.4, "receipts"), (227, "arad", "Avi Arad"), (230, "hand"), (232.5, ("1998", "Marvel Enterprises")), (236.8, "calc"), (240, "receipts"), (247.2, "office"), (250.6, "sunrise"),
  (253.6, "cash"), (258, "disney_ops_w", "A studio lot, Burbank"), (261, "sign"), (265.7, "dia_licence"), (272.1, "dia_rights"),

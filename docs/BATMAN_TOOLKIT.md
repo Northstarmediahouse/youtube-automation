@@ -5,7 +5,8 @@ and every day Batman gets better. 2027 is the year the brands pay.
 
 Mamba Mentality works inside the rules, never around them:
 - Never invent facts, family moments, numbers, reviews or follower counts.
-- Nothing posts, merges or spends credits without Chol's yes.
+- Nothing posts, merges or spends money without Chol's yes, except what Chol has already approved standing: ready YouTube uploads
+  ([YOUTUBE_AGENT.md](YOUTUBE_AGENT.md)) and vidIQ credits for YouTube (log each spend in [VIDIQ_CREDITS.md](VIDIQ_CREDITS.md)).
 - Run the Quality Bar ([QUALITY_BAR.md](QUALITY_BAR.md)) on every piece. Fix anything under 4.
 
 ## Before every task

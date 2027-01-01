@@ -1,8 +1,10 @@
 PHOTOS = {k: k for k in "performer group gangan ayangalu wedding maker atumpan atumpan2 atu_f atu_m asantehene_w fontom fontom2 berlin lokele kasai slit slit2 dagbon2 damba crowd crowd2 ojude rider stono statue performer_w performer_d maker_w maker_d atu_f_w atu_m_w rider_w statue_w kasai_w calamaker yaa sc_title sc_coast sc_coast_v".split()}
 DRAWN = dict(map_west="West Africa", dia_tones="Three tones", dia_pitch="The drum follows the voice", dia_squeeze="Squeeze to raise the pitch", dia_relay="Village to village",
              map_west_v="West Africa", dia_tones_v="Three tones", dia_pitch_v="The drum follows the voice", dia_squeeze_v="Squeeze to raise the pitch", dia_relay_v="Village to village")
+OWN = dict(calf1=("015", "df1d8602d499.jpg"), calf2=("015", "7d7b65f449b0.jpg"))
+AI = dict(dusk=("dusk_ai2.mp4", "A drummer at dusk"))
 LONG = [
- (0, "performer_d"), (3.3, "performer_w"), (6.3, ("A drum that speaks words",)), (10, "ayangalu"), (16.6, "group", "Yoruba drummers, Nigeria"), (23, "map_west"),
+ (0, "dusk"), (4.6, "performer_w"), (6.3, ("A drum that speaks words",)), (10, "ayangalu"), (16.6, "group", "Yoruba drummers, Nigeria"), (23, "map_west"),
  (30.2, "crowd"), (34.5, ("Tonal language", "The pitch is part of the word")), (39, "dia_tones"),
  (46.8, ("“Really?” goes up", "A question")), (55, ("“Really.” goes down", "A statement")), (59.5, "dia_tones"),
  (66.5, "ojude", "Ojude Oba festival, Nigeria"), (71.5, "dia_tones"), (77, ("igba", "Time, two hundred, calabash, garden egg")), (82, "calamaker", "Calabash carvers, Nigeria"), (88.5, "dia_tones"),
@@ -26,7 +28,7 @@ LONG = [
  (427.2, "ojude"), (431, "damba"), (434.5, "wedding"), (440, "group"),
  (444.6, "maker_w"), (450, "dia_pitch"), (455, "gangan"),
  (460.3, "fontom2", "Fontomfrom drums, Ghana"), (466, "performer_w"), (471, ("Meaning can live in melody",)),
- (476.3, "yaa", "Yaa Asantewaa monument, Ejisu"), (482.4, ("The Golden Stool", "Next time")), (486.5, "yaa"),
+ (476.3, "calf1"), (482.6, "calf2"), (485.9, ("Two Brothers, One Stolen Calf", "Watch next")), (490.6, "calf1"),
 ]
 SHORTS = [
  [(0, "performer"), (4, "dia_tones_v"), (9, ("igba", "Time, 200, calabash, garden egg")), (13, "calamaker"), (16.4, "group"), (18.9, "gangan"), (24.3, "dia_squeeze_v"), (30.4, "dia_pitch_v"), (36.2, "ayangalu"), (41.2, "group")],
