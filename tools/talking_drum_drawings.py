@@ -1,18 +1,6 @@
 """Chronicles 007 map and diagrams, drawn here (Natural Earth outlines, public domain). usage: python3 tools/talking_drum_drawings.py <countries.geojson> <out dir>
 Each comes twice: wide, and "_v" (tall, for Shorts; the bottom is left empty for captions)."""
-import json,sys,numpy as np,matplotlib; matplotlib.use('Agg')
-import matplotlib.pyplot as plt
-from matplotlib.patches import Polygon,FancyArrowPatch,Ellipse
-from matplotlib import patheffects as pe
-C=json.load(open(sys.argv[1]))['features']; OUT=sys.argv[2]
-BG,SEA,LAND,GOLD,INK,LINE,BLUE,SKIN='#2E1C10','#24160c','#5a4229','#E0A43A','#FFF4E0','#a8845a','#7fb0c0','#e9d3ab'
-halo=[pe.withStroke(linewidth=5,foreground=BG)]
-def txt(a,x,y,s,size=30,ha='center',c=INK): a.text(x,y,s,fontsize=size,ha=ha,va='center',family='DejaVu Serif',color=c,weight='bold',path_effects=halo,zorder=9)
-def page(t,v,x,y):
-    f=plt.figure(figsize=(10.8,13.5) if v else (19.2,10.8),dpi=100,facecolor=BG); a=f.add_axes([.03,.3,.94,.54] if v else [.04,.03,.92,.82]); a.set_facecolor(SEA); a.set_xticks([]); a.set_yticks([])
-    [s.set_visible(False) for s in a.spines.values()]; a.set_xlim(*x); a.set_ylim(*y); f.text(.5,.93,t,ha='center',va='center',fontsize=44,family='DejaVu Serif',color=INK,weight='bold'); return f,a
-def save(f,n,v): n+='_v'*v; f.savefig(f'{OUT}/{n}.png',facecolor=BG); plt.close(f); print(n)
-def curve(a,x,y,c,lw=9,**k): a.plot(x,y,c=c,lw=lw,solid_capstyle='round',zorder=6,**k)
+from chronicles_draw import *
 def drum(a,x,y,w,h,waist):   # hourglass drum on its side: two skins, cords between them, waist = how far the cords are pressed in
     t=np.linspace(-1,1,60); e=.5*h*(waist+(1-waist)*np.abs(t)**1.6)
     a.fill_between(x+t*w/2,y-e*.62,y+e*.62,color='#7a4a22',zorder=3)
@@ -20,9 +8,7 @@ def drum(a,x,y,w,h,waist):   # hourglass drum on its side: two skins, cords betw
     for s in (-1,1): a.add_patch(Ellipse((x+s*w/2,y),w*.16,h*1.04,fc=SKIN,ec=GOLD,lw=4,zorder=7))
 for v in (False,True):
     f,a=page('West Africa',v,(-19,17) if v else (-26,24),(-4,28) if v else (0,24.5)); a.set_aspect('equal')
-    for c in C:
-        g=c['geometry']; n=c['properties']['ADMIN']
-        for p in (g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']]): a.add_patch(Polygon(p[0],fc={'Nigeria':'#a5762a','Ghana':'#a5762a'}.get(n,LAND),ec=LINE,lw=1.2,zorder=1))
+    land(a,{'Nigeria':'#a5762a','Ghana':'#a5762a'})
     for n,x,y in (('Nigeria',8.2,10.3),('Ghana',-1.2,8.3)): txt(a,x,y,n,28 if v else 34)
     for n,la,lo,X,Y in (('Yoruba\n(Nigeria and Benin)',7.9,4.0,5.5,2.2),('Akan',6.5,-1.9,-9 if v else -6,2.2)):
         a.plot(lo,la,'o',ms=20,mfc=GOLD,mec=INK,mew=2,zorder=8); a.plot([lo,X],[la,Y+(1.7 if 'Y' in n else .9)],c=GOLD,lw=3,zorder=7); txt(a,X,Y,n,28 if v else 34,c=GOLD)
