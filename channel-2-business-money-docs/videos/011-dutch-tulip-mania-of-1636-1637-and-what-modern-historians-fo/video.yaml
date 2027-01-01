@@ -1,5 +1,5 @@
 topic: Dutch tulip mania of 1636-1637 and what modern historians found about it
-status: voiced
+status: visuals
 created: '2026-12-11'
 title: 'Tulip Mania: The Bubble That Wasn''t What You Heard'
 title_options:
@@ -41,3 +41,98 @@ words: 1456
 est_minutes: 10.0
 duration_seconds: 584.9
 voice_provider: kokoro
+thumbnail_texts:
+- text: A HOUSE FOR A TULIP?
+  accent_word: TULIP?
+- text: THE MYTH OF 1637
+  accent_word: MYTH
+- text: NO ONE WENT BROKE?
+  accent_word: BROKE?
+thumbnail_credit: '"Tulip (Dover, Ohio, USA) 1" by James St. John, CC BY 2.0, via
+  Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_1_(27161384625).jpg);
+  cropped, recoloured'
+youtube_text:
+  summary: Everyone knows the story of tulip mania. In 1637, the Dutch sold everything
+    for flowers, and the crash ruined the country. But when a historian went back
+    to the Dutch archives, she found something quite different. This documentary follows
+    the tulip from the Ottoman Empire to the taverns of Haarlem, and shows how a small,
+    short bubble became a legend. Historians don't agree on every detail, and we say
+    so.
+  chapter_titles:
+    HOOK: Intro
+    SETUP: How tulips became treasure
+    ACT 1: The price boom of 1636
+    ACT 2: Where the legend came from
+    ACT 3: What the archives show
+    PAYOFF: What the crash really damaged
+    TAKEAWAY: Lessons for your money
+    OUTRO: Outro
+  tags:
+  - tulip mania
+  - tulip mania explained
+  - tulip mania myth
+  - Dutch tulip bubble
+  - first financial bubble
+  - Semper Augustus
+  - Anne Goldgar
+  - Charles Mackay
+  - Extraordinary Popular Delusions
+  - Dutch Golden Age
+  - economic bubbles
+  - financial history
+  - business documentary
+  - money history
+  hashtags:
+  - '#TulipMania'
+  - '#FinancialHistory'
+  - '#MoneyLessons'
+  shorts:
+  - title: Tulip mania didn't ruin anyone?
+    description: A historian searched the Dutch archives for people ruined by tulips.
+      What did you learn about tulip mania in school?
+    hashtags:
+    - '#TulipMania'
+    - '#FinancialHistory'
+    - '#MoneyLessons'
+  - title: The sailor who ate a fortune
+    description: It's the best story in tulip mania, and there's no evidence it happened.
+      Had you heard it before?
+    hashtags:
+    - '#TulipMania'
+    - '#FinancialHistory'
+    - '#History'
+  - title: The most prized tulips were sick
+    description: A virus painted the petals and weakened the bulb. Would you still
+      have bought one?
+    hashtags:
+    - '#TulipMania'
+    - '#Tulips'
+    - '#History'
+pinned_comment: 'Anne Goldgar looked for people ruined by tulips in the Dutch archives
+  and couldn''t find one. Some historians think individual traders were still hurt,
+  so we said that too. Sources are in the description.
+
+
+  Which version did you grow up hearing? And what money story do you think we should
+  check next? (Not financial advice.)'
+end_screen:
+  launch: business-money-docs 4
+  later:
+  - from: '2027-02-02'
+    video: business-money-docs 12
+    why: the next Quiet Wealth story
+cards:
+- anchor: the crowd can be wrong
+  video: business-money-docs 4
+  teaser: Newton lost money in a bubble
+  from: '2027-01-14'
+thumbnails:
+  A:
+    file: thumbnails/A.jpg
+    text: A HOUSE FOR A TULIP?
+  B:
+    file: thumbnails/B.jpg
+    text: THE MYTH OF 1637
+  C:
+    file: thumbnails/C.jpg
+    text: NO ONE WENT BROKE?
