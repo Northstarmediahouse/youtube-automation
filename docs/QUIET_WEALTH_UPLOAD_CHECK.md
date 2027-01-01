@@ -37,6 +37,23 @@ The five documentaries have their custom thumbnail and English captions.
 | A company nobody knew the purpose of | Pwkt8qtKXn8 | Jan 20, 7 AM |
 | Shops became bank branches | sou4BTVtKXo | Jan 22, 7 AM |
 
+## Uploaded January 1, 2027 (Pacific), read back from YouTube
+
+| Video | ID | Goes public (Pacific) |
+|---|---|---|
+| Kodak Invented the Digital Camera. Then It Went Bankrupt. | 82drlPzVvVI | Jan 19, 7 AM |
+| The first digital camera was huge | Gaj8jHKluYg | Jan 20, noon |
+| "Don't tell anyone about it" | L8H-yfBF9r0 | Jan 24, 7 AM |
+| Kodak's rival found a way out | 7vJ9MLzxZjE | Jan 25, 7 AM |
+| How Aliko Dangote Built Africa's Biggest Fortune | be4ph2NM5lI | Jan 21, 7 AM |
+| Dangote stopped importing and started making | 15r6I0XBehc | Jan 22, noon |
+| The giant refinery near Lagos | NfwmJIMMUCE | Jan 23, noon |
+| Why Dangote's fortune goes up and down | Km15qtPfxHo | Jan 27, 7 AM |
+| How Enron Hid Billions in Plain Sight | _kLsxFx5f3o | Jan 23, 7 AM |
+| Most innovative company, six years running | irnndZPPQQI | Jan 24, noon |
+| Enron insured itself with its own shares | uploads Jan 2, 1:00 AM | Jan 25, noon |
+| The question nobody wanted to ask | uploads Jan 2, 1:05 AM | Jan 29, 7 AM |
+
 ## Lessons
 
 - YouTube stopped this channel at 10 uploads in about 24 hours. Plan 10 a night, documentaries first.
