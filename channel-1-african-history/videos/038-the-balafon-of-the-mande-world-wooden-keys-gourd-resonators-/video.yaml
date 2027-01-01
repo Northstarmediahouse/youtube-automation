@@ -57,3 +57,61 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: A KING'S SECRET XYLOPHONE
+youtube_text:
+  summary: 'In a village in northern Guinea, a wooden xylophone is kept in a round
+    mud hut, and only one man may play it. This is the story of the balafon and the
+    Sosso Bala: wooden keys, gourd resonators and a buzzing membrane, the legend of
+    the sorcerer king Sumanguru and the griot Bala Faseke Kouyaté, Sundiata''s victory,
+    the family that has guarded the instrument ever since, and UNESCO''s recognition.'
+  chapter_titles:
+    HOOK: Intro
+    SETUP: What is a balafon?
+    ACT 1: The king of Sosso
+    ACT 2: The griot who couldn't resist
+    ACT 3: The guardians
+    PAYOFF: UNESCO and the world
+    TAKEAWAY: Music as history
+    OUTRO: Outro
+  tags:
+  - balafon
+  - Sosso Bala
+  - balafon history
+  - African xylophone
+  - Kouyate
+  - griot
+  - griots
+  - Sundiata Keita
+  - Sumanguru Kante
+  - Mali Empire
+  - Guinea
+  - Mande music
+  - West African music
+  - African instruments
+  - African history
+  - African history documentary
+  hashtags:
+  - '#Balafon'
+  - '#Griot'
+  - '#AfricanHistory'
+  shorts:
+  - title: An instrument only one man may play
+    description: Tradition says the Sosso Bala is about 800 years old, and only the
+      family elder may play it. Would you want to hear it?
+    hashtags:
+    - '#Balafon'
+    - '#Guinea'
+    - '#AfricanHistory'
+  - title: The griot who couldn't resist
+    description: The legend of how a griot found a king's secret balafon. Have you
+      heard this story?
+    hashtags:
+    - '#Balafon'
+    - '#Sundiata'
+    - '#AfricanHistory'
+  - title: The spider silk buzz
+    description: The buzz in a balafon traditionally comes from spider egg sac silk.
+      Clever, right?
+    hashtags:
+    - '#Balafon'
+    - '#AfricanMusic'
+    - '#AfricanHistory'
