@@ -1,5 +1,5 @@
 topic: Kodak's 1975 digital camera prototype, its film business, and its 2012 bankruptcy
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: Kodak Invented the Digital Camera. Then It Went Bankrupt.
 title_options:
@@ -141,3 +141,22 @@ cards:
   from: '2027-01-10'
 duration_seconds: 615.4
 voice_provider: kokoro
+render:
+  long:
+    file: final.mp4
+    seconds: 636.9
+    captions: 321
+  shorts:
+  - file: short_1.mp4
+    seconds: 43.3
+    captions: 32
+    title: The first digital camera was huge
+  - file: short_2.mp4
+    seconds: 50.3
+    captions: 36
+    title: '"Don''t tell anyone about it"'
+  - file: short_3.mp4
+    seconds: 48.5
+    captions: 32
+    title: Kodak's rival found a way out
+  music: 02-warm-optimistic-piano.mp3

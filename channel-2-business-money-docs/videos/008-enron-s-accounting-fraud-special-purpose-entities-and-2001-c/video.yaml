@@ -1,5 +1,5 @@
 topic: Enron's accounting fraud, special purpose entities and 2001 collapse
-status: approved
+status: voiced
 created: '2026-12-11'
 title: How Enron Hid Billions in Plain Sight
 title_options:
@@ -139,3 +139,5 @@ cards:
   video: business-money-docs 4
   teaser: Even Newton got burned
   from: '2027-01-14'
+duration_seconds: 616.1
+voice_provider: kokoro
