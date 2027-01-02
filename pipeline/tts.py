@@ -126,12 +126,21 @@ def kokoro_voices() -> list[str]:
     return sorted(_kokoro_engine().get_voices())
 
 
+# Words Kokoro stresses wrongly whatever the spelling: its own sounds -> the right ones.
+KOKORO_SOUNDS = {"ɛnɹˈɑːn": "ˈɛnɹɑːn"}   # Enron: EN-rahn, not en-RAHN
+
+
 def kokoro(text: str, voice: str = "am_michael", speed: float = 1.0, lang: str = "en-us") -> bytes:
     """Speak text with Kokoro on this computer. Returns WAV bytes. Free: nothing is billed."""
     engine = _kokoro_engine()
     if voice not in engine.get_voices():
         raise TTSError(f"Unknown Kokoro voice '{voice}'. Try: python -m pipeline voices --provider kokoro")
-    samples, rate = engine.create(text, voice=voice, speed=speed, lang=lang)
+    sounds = engine.tokenizer.phonemize(text, lang)
+    fixed = sounds
+    for wrong, right in KOKORO_SOUNDS.items():
+        fixed = fixed.replace(wrong, right)
+    samples, rate = engine.create(fixed if fixed != sounds else text, voice=voice, speed=speed, lang=lang,
+                                  is_phonemes=fixed != sounds)
     pcm = (samples.clip(-1, 1) * 32767).astype("<i2").tobytes()
     buf = io.BytesIO()
     with wave.open(buf, "wb") as w:

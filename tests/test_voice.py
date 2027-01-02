@@ -152,3 +152,17 @@ def test_vidiq_lists_missing_lines_then_uses_saved_mp3s(setup):
     tl = json.loads((d / "audio" / "timeline.json").read_text())
     assert tl["voice"] == {"provider": "vidiq", "voice": "test-voice"}
     assert audio.duration(d / "audio" / "narration.wav") == pytest.approx(tl["beats"][-1]["end"], abs=0.1)
+
+
+def test_kokoro_says_enron_with_the_weight_first(monkeypatch):
+    import numpy as np
+    from types import SimpleNamespace
+    from pipeline import tts
+    made = []
+    monkeypatch.setattr(tts, "_kokoro", SimpleNamespace(
+        get_voices=lambda: ["am_michael"],
+        tokenizer=SimpleNamespace(phonemize=lambda t, lang: t.replace("Enron", "ɛnɹˈɑːn")),
+        create=lambda t, is_phonemes, **k: (made.append((t, is_phonemes)), (np.zeros(10), 24000))[1]))
+    tts.kokoro("Enron's shares")
+    tts.kokoro("Nokia")
+    assert made == [("ˈɛnɹɑːn's shares", True), ("Nokia", False)]
