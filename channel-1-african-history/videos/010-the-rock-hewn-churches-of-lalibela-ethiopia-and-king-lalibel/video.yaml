@@ -1,5 +1,5 @@
 topic: The rock-hewn churches of Lalibela, Ethiopia, and King Lalibela's 'New Jerusalem'
-status: voiced
+status: visuals
 created: '2026-12-11'
 title: The Churches Carved Down Into Solid Rock
 title_options:
@@ -53,8 +53,9 @@ thumbnail_texts:
   accent_word: BRICK
 - text: ONE SOLID ROCK
   accent_word: SOLID
-thumbnail_credit: '"Bete Giyorgis 01" by Bernard Gagnon, CC BY-SA 3.0, via Wikimedia
-  Commons (https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg)'
+thumbnail_credit: '"Biet Giyorgis Church, Lalibela (6194421282)" by Rod Waddington
+  from Kergunyah, Australia, CC BY-SA 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Biet_Giyorgis_Church%2C_Lalibela_%286194421282%29.jpg);
+  cropped'
 thumbnails:
   A:
     file: thumbnails/A.jpg
