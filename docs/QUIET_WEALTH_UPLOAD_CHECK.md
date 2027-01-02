@@ -51,16 +51,16 @@ The five documentaries have their custom thumbnail and English captions.
 | Why Dangote's fortune goes up and down | Km15qtPfxHo | Jan 27, 7 AM |
 | How Enron Hid Billions in Plain Sight | _kLsxFx5f3o | Jan 23, 7 AM |
 | Most innovative company, six years running | irnndZPPQQI | Jan 24, noon |
-| Enron insured itself with its own shares | uploads Jan 2, 1:00 AM | Jan 25, noon |
-| The question nobody wanted to ask | uploads Jan 2, 1:05 AM | Jan 29, 7 AM |
-| From Bankruptcy to $4 Billion: The Marvel Comeback | uploads Jan 2, 1:10 AM | Jan 26, 7 AM |
-| Marvel was bankrupt in 1996 | after the full video | Jan 27, noon |
-| Marvel used its own heroes as loan security | after the full video | Jan 31, 7 AM |
-| Spider-Man made $800 million. Marvel kept little. | after the full video | Feb 1, 7 AM |
-| It Wasn't Just Amazon That Killed Toys R Us | uploads Jan 2, 1:15 AM | Jan 28, 7 AM |
-| It wasn't just Amazon | after the full video | Jan 29, noon |
-| The deal Toys R Us made with Amazon | after the full video | Jan 30, noon |
-| What is a leveraged buyout? | after the full video | Feb 3, 7 AM |
+| Enron insured itself with its own shares | RhZtiYSJs7o | Jan 25, noon |
+| The question nobody wanted to ask | G4F6w38FNgA | Jan 29, 7 AM |
+| From Bankruptcy to $4 Billion: The Marvel Comeback | qktW44q70sI | Jan 26, 7 AM |
+| Marvel was bankrupt in 1996 | yqPKFMWdsUU | Jan 27, noon |
+| Marvel used its own heroes as loan security | j0ZOBTjPqv0 | Jan 31, 7 AM |
+| Spider-Man made $800 million. Marvel kept little. | snuFEqqCPCA | Feb 1, 7 AM |
+| It Wasn't Just Amazon That Killed Toys R Us | zvYcLMuTarQ | Jan 28, 7 AM |
+| It wasn't just Amazon | bFRz0cbASXc | Jan 29, noon |
+| The deal Toys R Us made with Amazon | o7cFxGbgvfU | Jan 30, noon |
+| What is a leveraged buyout? | SFhdQz0omV0 | Feb 3, 7 AM |
 | Tulip Mania: The Bubble That Wasn't What You Heard | uploads Jan 3, 2:00 AM | Jan 30, 7 AM |
 | Tulip mania didn't ruin anyone? | uploads Jan 3, 2:05 AM | Jan 31, noon |
 | The sailor who ate a fortune | uploads Jan 3, 2:10 AM | Feb 1, noon |
