@@ -10,11 +10,11 @@ def step(a,x,y,n,t):
     c={1:WAX,2:WAX,3:BG,4:BRASS,5:BRASS}[n]
     if n<5: head(a,x,y,1.15,c,5); head(a,x,y,.85,CLAY,6)
     if n==3: a.add_patch(FancyArrowPatch((x+.9,y-3.0),(x+1.9,y-3.9),arrowstyle='-|>',mutation_scale=32,lw=6,color=WAX,zorder=8)); [a.add_patch(Polygon([(x+d-.3,y-4.1),(x+d+.3,y-4.1),(x+d,y-3.2)],fc=FIRE,zorder=7)) for d in (-1,-.4,.2)]
-    txt(a,x,y-5.0,t,25)
+    txt(a,x,y-5.3,t,25)
 T=('1. Wax over\na clay core','2. Cover it\nwith clay','3. Heat it:\nwax runs out','4. Pour in\nthe metal')
 for v in (False,True):
     if v:
-        f=plt.figure(figsize=(10.8,19.2),dpi=100,facecolor=BG); a=f.add_axes([.05,.35,.9,.54]); a.axis('off'); a.set_xlim(-4,11.2); a.set_ylim(-17.5,4.6); a.set_aspect('equal'); f.text(.5,.91,'Lost-wax casting',ha='center',fontsize=46,family='DejaVu Serif',color=INK,weight='bold'); [step(a,7.2*(i%2),-11.2*(i//2),i+1,t) for i,t in enumerate(T)]
+        f=plt.figure(figsize=(10.8,19.2),dpi=100,facecolor=BG); a=f.add_axes([.05,.42,.9,.51]); a.axis('off'); a.set_xlim(-4,11.2); a.set_ylim(-17.9,4.6); a.set_aspect('equal'); f.text(.5,.95,'Lost-wax casting',ha='center',fontsize=46,family='DejaVu Serif',color=INK,weight='bold'); [step(a,7.2*(i%2),-11.2*(i//2),i+1,t) for i,t in enumerate(T)]
     else: f,a=page('Lost-wax casting',v,(-4,25),(-6.3,4.8)); a.set_facecolor(BG); a.set_aspect('equal'); [step(a,7*i,0,i+1,t) for i,t in enumerate(T)]
     save(f,'dia_wax',v)
     X,Y=((-1.5,15.5),(2.5,20.5)) if v else ((-9,23),(1.8,15.9))

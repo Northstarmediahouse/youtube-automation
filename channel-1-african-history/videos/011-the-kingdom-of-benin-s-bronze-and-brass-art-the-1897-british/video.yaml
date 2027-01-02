@@ -1,6 +1,6 @@
 topic: The Kingdom of Benin's bronze and brass art, the 1897 British punitive expedition,
   and the return debate
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: 'The Benin Bronzes: Taken in 1897, Fought Over Today'
 title_options:
@@ -61,7 +61,9 @@ thumbnail_texts:
   accent_word: OWNS
 - text: 119 WENT HOME
   accent_word: '119'
-thumbnail_credit: '"Detail of a Benin bronze plaque (28248276668)" by Peter D. Tillman, CC BY-SA 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Detail_of_a_Benin_bronze_plaque_(28248276668).jpg), cropped and darkened'
+thumbnail_credit: '"Detail of a Benin bronze plaque (28248276668)" by Peter D. Tillman,
+  CC BY-SA 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Detail_of_a_Benin_bronze_plaque_(28248276668).jpg),
+  cropped and darkened'
 thumbnails:
   A:
     file: thumbnails/A.jpg
@@ -151,3 +153,22 @@ cards:
   teaser: Asante's war with Britain
 voice_provider: vidiq
 duration_seconds: 590.4
+render:
+  long:
+    file: final.mp4
+    seconds: 611.9
+    captions: 300
+  shorts:
+  - file: short_1.mp4
+    seconds: 47.3
+    captions: 33
+    title: Most Benin Bronzes aren't bronze
+  - file: short_2.mp4
+    seconds: 48.5
+    captions: 32
+    title: The mask a museum wouldn't lend
+  - file: short_3.mp4
+    seconds: 44.4
+    captions: 31
+    title: Benin City is in Nigeria
+  music: 02-nile-valley-ancient.mp3

@@ -1,5 +1,5 @@
 CLIPS = dict(pour=33938968, pour2=5121754, forest=29636628, palms=35454090, lagos=29103994, lagos2=28925673)
-PHOTOS = {k: k for k in """bm236_w bm242_w bm246_w headmaa_w horn1_w horn2_w plaqber_w plaqcam_w detail_w hunters_w drums_w igunhead_w warchief_w bmask_w room25_w idiamet_w idiamethead_w berl29_w idiahead_w tusk_w port4_w portpike_w portmus_w altar_w saltc_w salt2_w wall19_w port2_w port3_w manilla2_w manilla3_w bmext2_w bmcourt_w leiden_w humb_w smith_w horniext_w camb_w palace_w gate_w market_w obacourt_w ovon3_w bmsouth_w coral38_w
+PHOTOS = {k: k for k in """bm236_w bm242_w bm246_w headmaa_w horn1_w horn2_w plaqber_w plaqcam_w detail_w hunters_w drums_w igunhead_w warchief_w bmask_w room25_w idiamet_w idiamethead_w berl29_w idiahead_w tusk_w port4_w portpike_w portmus_w altar_w saltc_w salt2_w wall19_w port2_w port3_w manilla2_w manilla3_w bmext2_w bmcourt_w leiden_w humb_w smith_w horniext_w camb_w palace_w gate_w market_w obacourt_w bmsouth_w
  plaqber_f portmet_f horn1_f hunters_f drums_f bmask_f headmaa_f ovon2_f eweka_f loot3_f burnt_f compound_f shrine_f altar36_f dapper_f king1600_f draw97_f iya54_f rooster_f plates_f roofpl_f benair_f lagosm_f headback_f peabody_f wall19_f track_f camp_f march_f iyanow_f
  burnt_v loot2_v portmet_v manilla_v manilla2_v palace_v market_v wall19_v berl29 idiahead horn1 detail bmask room25 drums hunters plaqcam headmaa peabody port4 portpike bm236 idiamet igunhead""".split()}
 OWN = dict(niger=("009", "c780a75e1630.jpg"))
@@ -21,18 +21,18 @@ LONG = [
  (289, "forest"), (298.8, "altar_w", "Brass altar piece from Benin"), (303.2, "track_f"), (305.4, ("January 4, 1897", "The party is attacked on the road")), (312.6, "forest"), (317, "track_f"),
  (322.4, "march_f", "On the British expedition, 1897"), (326, "track_f"), (328, ("Admiral Harry Rawson", "Led about 1,200 soldiers and marines")), (333, "camp_f", "In camp, on the return from Benin"), (337.3, "compound_f", "The Oba's compound during the attack"), (341, "burnt_f", "Inside the burned compound, February 1897"), (344, "draw97_f"), (349.5, "headmaa_f"), (354.3, "march_f"),
  (358.6, "horn1_f"), (362.5, "peabody_f"), (364.8, "tusk_w"), (367.8, "loot3_f", "British officers with looted art, 1897"), (372.8, "burnt_f", "Plaques on the ground, 1897"),
- (378.6, "ovon3_w", "Ovonramwen taken into exile, a modern sculpture"), (382.5, "ovon2_f", "Oba Ovonramwen"), (387.5, "plates_f"), (391.4, "bm242_w", "British Museum"), (393.5, "humb_w", "Humboldt Forum, Berlin"), (395.5, "warchief_w", "Metropolitan Museum, New York"),
+ (378.6, "ovon2_f", "Oba Ovonramwen"), (387.5, "plates_f"), (391.4, "bm242_w", "British Museum"), (393.5, "humb_w", "Humboldt Forum, Berlin"), (395.5, "warchief_w", "Metropolitan Museum, New York"),
  (399.2, "detail_w"), (403.8, "plaqcam_w"), (409, "idiahead_w"), (412, "headmaa_w"),
- (415.9, "gate_w", "Near the Oba's palace, Benin City"), (420, "eweka_f", "Oba Eweka the Second"), (425.8, "palace_w", "The Oba's palace today"), (430, "pour"), (434, "coral38_w", "A modern Benin brass by Phil Omodamwen"),
+ (415.9, "gate_w", "Near the Oba's palace, Benin City"), (420, "eweka_f", "Oba Eweka the Second"), (425.8, "palace_w", "The Oba's palace today"), (430, "pour"), (434, "benair_f", "Benin City today"),
  (438.8, "lagosm_f", "National Museum, Lagos"), (444.5, "horn2_w"), (450.8, "humb_w", "Humboldt Forum, Berlin"), (456.5, "berl29_w"), (460, "smith_w", "National Museum of African Art, Washington"), (463.6, "horniext_w", "Horniman Museum, London"),
  (466.9, "plaqber_w"), (469.2, "leiden_w", "Wereldmuseum, Leiden"), (473.5, "peabody_f"), (478.2, "camb_w", "Benin heads on show in Cambridge"), (484, "drums_f"), (487.3, "lagos2", "Lagos, Nigeria"),
  (492.9, "gate_w"), (497.5, "palace_w"), (501.5, "hunters_f"), (504.8, "benair_f", "Benin City"), (511.5, "obacourt_w"), (515.2, "palace_w"), (520, "market_w"), (524.5, ("The opening was called off", "November 2025")), (528.2, "gate_w"),
  (530.9, "bmext2_w", "The British Museum from the air"), (535.5, "bmsouth_w"), (540, "bm242_w"), (543.5, "bm246_w"),
  (547.3, "shrine_f"), (551.5, "drums_w"), (555, "loot3_f"), (559, "room25_w"),
- (564.4, "market_w", "Benin City"), (567, "pour"), (571.5, "coral38_w"), (574.5, "berl29_w"), (578.7, "niger", "The Niger River, Mali"), (583.6, "map_mali"),
+ (564.4, "market_w", "Benin City"), (567, "pour"), (571.5, "igunhead_w", "Probably the casters' ancestor, in clay"), (574.5, "berl29_w"), (578.7, "niger", "The Niger River, Mali"), (583.6, "map_mali"),
 ]
 SHORTS = [
  [(0, "horn1"), (3.2, "detail"), (6.7, "drums"), (10, "manilla2_v", "A brass manilla"), (13.3, "portpike", "A Portuguese man, cast in Benin"), (16.8, "port4", "Holding two manillas"), (20, "manilla_v"), (26.1, "dia_wax_v"), (34.5, "berl29"), (39.2, "loot2_v", "British officers with looted art, 1897"), (43.3, "peabody")],
  [(0, "room25", "Ivory mask of Idia"), (7.3, "bmask"), (11, "berl29", "Head of a queen mother"), (14.5, "bmask", "British Museum"), (18, "burnt_v", "Benin City, 1897"), (22.1, "room25"), (25.4, "lagos", "Lagos, Nigeria"), (28.9, "idiamet", "Its twin, in New York"), (33.1, "wall19_v"), (37.3, "hunters"), (40, "bm236", "British Museum"), (43.6, "bmask")],
- [(0, "detail"), (2.6, "map_benin_v"), (12.2, "market_v", "Benin City, Nigeria"), (16.4, "headmaa", "Head of an Oba"), (19.3, "drums"), (22.5, "pour"), (26.5, "igunhead"), (29.5, "dia_wax_v"), (34.3, "loot2_v", "British officers with looted art, 1897"), (38.5, "palace_v", "The Oba's palace today")],
+ [(0, "detail"), (2.6, "map_benin_v"), (12.2, "market_v", "Benin City, Nigeria"), (16.4, "headmaa", "Head of an Oba"), (19.3, "drums"), (22.5, "pour"), (26.5, "igunhead", "Probably the casters' ancestor, in clay"), (29.5, "dia_wax_v"), (34.3, "loot2_v", "British officers with looted art, 1897"), (38.5, "palace_v", "The Oba's palace today")],
 ]

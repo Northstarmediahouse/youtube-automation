@@ -157,6 +157,21 @@ def short_credits(credits: str) -> str:
     return "\n".join(keep + (["Stock video from Pexels by " + ", ".join(names)] if names else []))
 
 
+def group_by_artist(credits: str) -> str:
+    """Name each photographer once, with their photos after the name: same credits, far fewer bytes."""
+    head, mark, photos = credits.partition("Photos via Wikimedia Commons, some cropped:\n")
+    if not mark:
+        return credits
+    groups, rest = {}, []
+    for line in photos.splitlines():
+        title, by, who = line.rpartition(" by ")
+        if by and not line.startswith(("Stock video", "Thumbnail:")):
+            groups.setdefault(who, []).append(title[:26].rstrip(" ,-(…") + "…" if len(title) > 28 else title)
+        else:
+            rest.append(line)
+    return head + mark + "\n".join([f"{who}: {'; '.join(t)}" for who, t in groups.items()] + rest)
+
+
 def long_description(ch: Channel, meta: dict, text: dict, chapters: list[dict], credits: str) -> str:
     parts = [text["summary"].strip()]
     disclaimer = (ch.cfg.get("monetization") or {}).get("disclaimer")
@@ -230,6 +245,8 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
         credits = (credits.rstrip() + "\nThumbnail: " + meta["thumbnail_credit"]).strip()
     desc = long_description(ch, meta, dict(text, chapter_titles=[c["title"] for c in chapters]),
                             chapters, credits)
+    if len(desc.encode()) > DESC_LIMIT:
+        desc = desc.replace(credits, group_by_artist(credits))
     out = {"video": {"title": clean(meta.get("title") or meta["topic"])[:100],
                      "description": _lit(desc), "tags": fit_tags(text["tags"]), "thumbnail": "A",
                      "pinned_comment": _lit((meta.get("pinned_comment") or "").strip())},

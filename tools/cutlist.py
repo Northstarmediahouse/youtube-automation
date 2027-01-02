@@ -47,7 +47,9 @@ def main(ch, n, mat, tx=None):
             a = dict(source="natural_earth" if isMap else "drawn", media_type="image", id=name, title=c["DRAWN"][name], download_url="", page_url="https://www.naturalearthdata.com/" if isMap else "",
                      author="Drawn for this channel", licence="Public domain" if isMap else "Own work", licence_url="", attribution="Map drawn from Natural Earth data (public domain)" if isMap else "Diagram drawn for this channel")
         else:
-            key = c["PHOTOS"][name]; a = dict(pics[key]); a.setdefault("licence_url", cc(a["licence"])); src = M / f"pics/{key}.jpg"
+            key = c["PHOTOS"][name]; a = dict(pics[key])
+            if a["licence"].startswith("CC BY") and (not a["author"].strip() or "nknown" in a["author"]): print("WHO TOOK THIS? this licence needs the photographer:", name, a["page_url"])
+            a.setdefault("licence_url", cc(a["licence"])); src = M / f"pics/{key}.jpg"
         a["file"] = hashlib.sha256(f"{n}|{name}".encode()).hexdigest()[:12] + src.suffix; a["fell_back_to_ai"] = False
         dst = A / a["file"]  # the renderer redraws any file whose date changed, so copy only what changed
         if not dst.exists() or dst.stat().st_size != src.stat().st_size or dst.stat().st_mtime < src.stat().st_mtime: shutil.copy(src, dst)

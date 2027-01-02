@@ -291,6 +291,13 @@ def test_many_commons_credits_name_the_source_once():
     assert all(f"by Ann {i}, CC BY 2.0" in got for i in range(16)) and "x" * 50 not in got
 
 
+def test_group_by_artist_keeps_every_photo_and_licence():
+    h = "Photos via Wikimedia Commons, some cropped:\n"
+    got = up.group_by_artist("Map\n" + h + "Gate by Ann, CC BY 2.0\nDoor by Bo, CC0\nRoof by Ann, CC BY 2.0\nThumbnail: \"Gate\" by Ann")
+    assert got == "Map\n" + h + "Ann, CC BY 2.0: Gate; Roof\nBo, CC0: Door\nThumbnail: \"Gate\" by Ann"
+    assert up.group_by_artist("Map only") == "Map only"
+
+
 def test_tidy_artist_keeps_the_name_only():
     t = up.tidy_artist
     assert t("Feast by Adriaen van Ostade (1610–1685), Public domain") == "Feast by Adriaen van Ostade, Public domain"
