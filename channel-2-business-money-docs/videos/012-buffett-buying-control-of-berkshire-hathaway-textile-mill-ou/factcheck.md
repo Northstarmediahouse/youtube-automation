@@ -34,4 +34,5 @@ Read against full-text copies of the 1985 and 2014 letters on GitHub (pzponge/Ye
 
 - **OK** monumentally stupid decision; childish behavior; $7.50; $11.50; $11.375; 225,000 shares; 7%; nine plants; $55M to $22M; more than 25%; $8.6M; 61/39; $100 billion; collection of strangers; 48 years; leaking boat (paraphrased, so no quote marks on screen); $163,122; no blame for the workers.
 - **FIXED Jan 1, approved by Chol** Script had: "it often used some of the cash to buy back its own shares". Letter: "sometimes using the liquidation proceeds to repurchase shares". Now says "sometimes".
-- **SEARCH ONLY** CNBC 2010 "dumbest stock" and "another $200 billion": confirmed in search summaries, page not opened.
+- **SEARCH ONLY, checked again Jan 2** CNBC 2010: CNBC's own pages are blocked here. Search summaries of the transcript give "The dumbest stock I ever bought... Berkshire Hathaway", Berkshire "worth twice as much as it is now", and the $200 billion figure tied to Buffett himself.
+- **OK, Jan 2** "A monumentally stupid decision", $11.50 agreed and $11.375 offered, 225,000 shares, May 6, 1964: matched again in search summaries of the 2014 letter.

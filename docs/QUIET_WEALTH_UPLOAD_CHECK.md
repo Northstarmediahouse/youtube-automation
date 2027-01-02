@@ -65,6 +65,10 @@ The five documentaries have their custom thumbnail and English captions.
 | Tulip mania didn't ruin anyone? | uploads Jan 3, 2:05 AM | Jan 31, noon |
 | The sailor who ate a fortune | uploads Jan 3, 2:10 AM | Feb 1, noon |
 | The most prized tulips were sick | uploads Jan 3, 2:15 AM | Feb 5, 7 AM |
+| Warren Buffett's $200 Billion Mistake | uploads Jan 3, 2:20 AM | Feb 2, 7 AM |
+| The 12.5 cents that cost Buffett a fortune | uploads Jan 3, 2:25 AM | Feb 3, noon |
+| Why new machines couldn't save Buffett's mill | uploads Jan 3, 2:30 AM | Feb 7, 7 AM |
+| The $100 billion Buffett gave to strangers | uploads Jan 3, 2:35 AM | Feb 8, 7 AM |
 
 ## Lessons
 

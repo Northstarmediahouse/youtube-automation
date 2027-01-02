@@ -226,7 +226,7 @@ def cmd_assemble(a):
     from .stages import assemble
     ch = load_channel(a.channel)
     d = video.find_video(ch, a.number)
-    r = assemble.run(ch, d, shorts=not a.no_shorts)
+    r = assemble.run(ch, d, shorts=not a.no_shorts, long=not a.shorts_only)
     print(f"{d.name}: final.mp4 {r['long']['seconds'] / 60:.1f} min, {len(r['shorts'])} Shorts, "
           f"music: {r['music'] or 'none'} -> see render/REPORT.md")
 
@@ -368,7 +368,9 @@ def main():
     th.add_argument("--draft", action="store_true", help="preview before the script is approved")
     th.set_defaults(fn=cmd_thumbnail)
     asm = sub.add_parser("assemble"); asm.add_argument("channel"); asm.add_argument("number")
-    asm.add_argument("--no-shorts", action="store_true")
+    only = asm.add_mutually_exclusive_group()
+    only.add_argument("--no-shorts", action="store_true")
+    only.add_argument("--shorts-only", action="store_true", help="keep the finished long video, render the Shorts again")
     asm.set_defaults(fn=cmd_assemble)
     vi = sub.add_parser("visuals"); vi.add_argument("channel"); vi.add_argument("number")
     vi.set_defaults(fn=cmd_visuals)

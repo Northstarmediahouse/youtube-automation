@@ -74,3 +74,13 @@ Read from search results, not the full source pages.
 - **OK** Phillips's dispatch is dated November 16, 1896 and includes the ivory footnote. London's reply is dated January 9, 1897.
   - https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/fall-of-benin-a-reassessment1/CBC806FEFB0F171B2EC28F3991A599A0
   - https://digitalbenin.org/archive/documents/350_3529_18_23
+
+## Check before upload (Jan 2, 2027)
+
+Read from search results, not the full source pages.
+
+- **OK** The British Museum holds just over 900 Benin objects, about 100 on show, and cites the British Museum Act 1963. The script says "around nine hundred".
+  - https://www.history.com/articles/british-museum-stolen-artifacts-nigeria
+- **OK** The Horniman Museum transferred ownership of 72 objects in November 2022.
+  - https://news.artnet.com/art-world/in-a-first-for-the-u-k-a-public-museum-has-repatriated-its-collection-of-benin-bronzes-to-nigeria-2219136
+- Recheck January 29 to February 5.

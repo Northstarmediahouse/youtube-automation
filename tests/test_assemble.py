@@ -89,6 +89,18 @@ def test_full_render(ready):
     assert asm.run(ch, d, shorts=False)["shorts"] == r["shorts"]  # a long-only rebuild keeps the Shorts on record
 
 
+def test_shorts_only_keeps_the_long_video(ready, monkeypatch):
+    ch, d = ready
+    with pytest.raises(SystemExit):
+        asm.run(ch, d, long=False)
+    monkeypatch.setattr(asm, "build", lambda *a: (a[7] / f"{a[8]}.mp4").write_text(a[8]) and {"file": f"{a[8]}.mp4", "seconds": 4, "captions": 1})
+    asm.run(ch, d)
+    (d / "render" / "final.mp4").write_text("untouched")
+    r = asm.run(ch, d, long=False)
+    assert (d / "render" / "final.mp4").read_text() == "untouched"
+    assert r["long"]["file"] == "final.mp4" and len(r["shorts"]) == 1
+
+
 def test_refuses_before_visuals(ready):
     ch, d = ready
     m = video.read_meta(d); m["status"] = "voiced"; video.write_meta(d, m)

@@ -1,6 +1,6 @@
 topic: Buffett buying control of Berkshire Hathaway textile mill out of spite in the
   1960s, and his own estimate of the cost
-status: visuals
+status: thumbnail
 created: '2026-12-11'
 title: Warren Buffett's $200 Billion Mistake
 title_options:
@@ -52,17 +52,17 @@ thumbnail_credit: '"Warren Buffett at the 2015 SelectUSA Investment Summit" by U
 youtube_text:
   summary: In 1964, Warren Buffett was offered twelve and a half cents a share less
     than he said he'd been promised. So instead of selling his stock in a failing
-    New England textile mill, he bought the whole company. Its name was Berkshire
-    Hathaway. Buffett, who died in December 2026 at 96, later estimated that the decision
-    cost about two hundred billion dollars. This documentary follows the mill, the
-    grudge, the insurance company that changed everything, and what he did with a
-    mistake he never hid. The estimates and the verbal deal are Buffett's own account,
-    and we say so.
+    New England textile mill, he bought control of it. Its name was Berkshire Hathaway.
+    Buffett, who died in December 2026 at 96, later estimated that the decision cost
+    about two hundred billion dollars. This documentary follows the mill, the grudge,
+    the insurance company that changed everything, and what he did with a mistake
+    he never hid. The estimates and the verbal deal are Buffett's own account, and
+    we say so.
   chapter_titles:
     HOOK: Intro
     SETUP: A dying textile mill
     ACT 1: The $11.50 deal
-    ACT 2: He bought the company
+    ACT 2: He took control
     ACT 3: Twenty years of patching leaks
     PAYOFF: Where $200 billion comes from
     TAKEAWAY: Three lessons for your money
@@ -143,3 +143,22 @@ thumbnails:
   C:
     file: thumbnails/C.jpg
     text: HE KEPT THE NAME
+render:
+  long:
+    file: final.mp4
+    seconds: 552.6
+    captions: 292
+  shorts:
+  - file: short_1.mp4
+    seconds: 42.9
+    captions: 35
+    title: The 12.5 cents that cost a fortune
+  - file: short_2.mp4
+    seconds: 43.8
+    captions: 30
+    title: Why new machines couldn't save the mill
+  - file: short_3.mp4
+    seconds: 41.6
+    captions: 30
+    title: The $100 billion he gave to strangers
+  music: 02-warm-optimistic-piano.mp3

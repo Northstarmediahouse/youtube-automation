@@ -68,3 +68,11 @@ Read from search results, not the full source pages.
   - https://csmonitor.com/1998/0514/051498.intl.intl.5.html
 - **OK** Four shelters, 2008, temporary. UNESCO's 2018 mission reported vibration and noise from wind and wanted them removed once repairs are done.
   - https://whc.unesco.org/en/soc/4350
+
+## Fourth check (Jan 2, 2027, while making the pictures)
+
+Read from search results, not the full source pages.
+
+- **OK** Late 2026: fighting around the town and suspended flights still match. A tracker lists the town as army-held since September 30, 2026; an unverified late-December claim describes an ambush on the Lalibela-Gashena road. Recheck January 27 to February 3.
+  - https://frontlines.et/en/amhara-fano-conflict/
+  - https://mereja.com/index/839910

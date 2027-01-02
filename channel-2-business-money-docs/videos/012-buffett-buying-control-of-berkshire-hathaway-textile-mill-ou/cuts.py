@@ -34,7 +34,7 @@ LONG = [
  (519.7, "hath_w", "Hathaway Mills, torn down in 2014"), (525, "brick"),
 ]
 SHORTS = [
- [(0, "ku", "Warren Buffett"), (2.9, "spinning_v", "A Berkshire mill, 1944"), (6.2, "stanton_v", "Seabury Stanton, 1957"), (10.5, "letter"), (13.4, "dia_offer_v"), (17.5, ("He refused to sell", "He bought more")), (20.6, "cert"), (24.2, "loomA"), (26, ('"A monumentally stupid decision"', "His 2014 letter")), (30, "sel"), (32.9, "hath", "Hathaway Mills"), (35.5, "river"), (39.4, "hathside")],
+ [(0, "ku", "Warren Buffett"), (2.9, "spinning_v", "A Berkshire mill, 1944"), (6.2, "stanton_v", "Seabury Stanton, 1957"), (10.5, "letter"), (13.4, "dia_offer_v"), (17.5, ("He refused to sell", "He bought more")), (20.6, "cert", "An old stock certificate"), (24.2, "loomA"), (26, ('"A monumentally stupid decision"', "His 2014 letter")), (30, "sel"), (32.9, "hath", "Hathaway Mills"), (35.5, "river"), (39.4, "hathside")],
  [(0, "prem_v", "Warren Buffett"), (3, "spinning_v", "A Berkshire mill, 1944"), (5.5, "loomA"), (10.1, "bobbin"), (12.6, "dia_machines_v"), (21.3, "empty"), (24, ("Cost: about $13 million", "Sold for about $163,000")), (29, "fair2"), (31.6, "rowing"), (36, "boats"), (39.9, "sel")],
- [(0, "ni", "National Indemnity, Omaha"), (3, "sel", "Warren Buffett"), (6.7, "omaha"), (9.1, "ledger"), (11.5, "hath", "Hathaway Mills"), (13.7, "dia_split_v"), (24.6, "cert"), (27.3, ("About $100 billion", "His own estimate")), (31.9, "meeting", "Berkshire Hathaway's 2025 meeting"), (34.1, "ku"), (38, "hathside")],
+ [(0, "ni", "National Indemnity, Omaha"), (3, "sel", "Warren Buffett"), (6.7, "omaha"), (9.1, "ledger"), (11.5, "hath", "Hathaway Mills"), (13.7, "dia_split_v"), (24.6, "cert", "An old stock certificate"), (27.3, ("About $100 billion", "His own estimate")), (31.9, "meeting", "Berkshire Hathaway's 2025 meeting"), (34.1, "ku"), (38, "hathside")],
 ]

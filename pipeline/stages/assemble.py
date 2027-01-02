@@ -358,7 +358,7 @@ def chapters(beats: list[dict]) -> list[dict]:
     return out
 
 
-def run(channel: Channel, video_dir: Path, shorts: bool = True, **_):
+def run(channel: Channel, video_dir: Path, shorts: bool = True, long: bool = True, **_):
     meta = video.read_meta(video_dir)
     shots_path = video_dir / "assets" / "shots.json"
     if meta["status"] not in ("visuals", "rendered", "thumbnail", "scheduled") or not shots_path.exists():
@@ -373,7 +373,10 @@ def run(channel: Channel, video_dir: Path, shorts: bool = True, **_):
     if music and not music.exists():
         raise SystemExit(f"{video_dir.name}: music file {music} is missing")
 
-    report = {"long": build(channel, shots["long"], video_dir / "audio" / "narration.wav",
+    kept = (meta.get("render") or {}).get("long")
+    if not long and not (kept and (render / kept["file"]).exists()):
+        raise SystemExit(f"{video_dir.name}: --shorts-only needs the long video rendered first")
+    report = {"long": kept if not long else build(channel, shots["long"], video_dir / "audio" / "narration.wav",
                             [b["text"] for b in tl["beats"]], music, False, assets, render, "final"),
               "shorts": [], "music": music.name if music else None}
     (render / "chapters.json").write_text(json.dumps(chapters(tl["beats"]), indent=2, ensure_ascii=False))
