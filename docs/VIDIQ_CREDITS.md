@@ -5,6 +5,9 @@ against `vidiq_credit_usage_list` and `vidiq_balance` (both free). Dates are UTC
 
 | Date | Project | What it bought | Credits | Balance after |
 |---|---|---|---|---|
+| 2027-01-02 | Chronicles, Benin Bronzes | One paragraph re-recorded: "home" was clipped | 14 | 1,257 |
+| 2027-01-02 | Chronicles, Benin Bronzes | 11 changed paragraphs of the Dec 30 script in George's voice | 70 | 1,271 |
+| 2027-01-02 | Chronicles, Lalibela | 11 changed paragraphs of the Dec 30 script in George's voice | 70 | 1,341 |
 | 2027-01-01 | Quiet Wealth, Tulip Mania | 6 stock clip searches (1 each) | 6 | 1,411 |
 | 2027-01-01 | Quiet Wealth, Toys R Us | 12 stock-clip searches (1 each) | 12 | 1,417 |
 | 2027-01-01 | Chronicles, Timbuktu | Six painted scenes where no photo exists (12 each) | 72 | 1,429 |

@@ -28,6 +28,26 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** Genna (7 January) and Timket draw large numbers of pilgrims to Lalibela
   - https://en.wikipedia.org/wiki/Lalibela
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages.
+
+- **UPDATED** The script stopped at 2021. Fighting also reached the town in 2023, and there was fighting around it from September 2026, with flights suspended again on December 12. A map updated December 17 shows the army holding the town. **Recheck before recording; people's safety comes first in how we word it.**
+  - https://www.timeslive.co.za/news/africa/2026-09-25-flights-suspended-to-ethiopian-holy-town-of-lalibela-as-fighting-expands/
+  - https://acleddata.com/ethiopia-alerts-archive
+  - https://www.aljazeera.com/news/2023/11/9/ethiopia-troops-force-armed-group-out-of-orthodox-holy-site-of-lalibela
+- **CONTESTED** Damage: a committee said the churches were not hit by weapons after the earlier fighting. A deacon said in 2023 that shelling shook them. Nothing found on their condition after the 2026 fighting, so the script makes no claim about it.
+  - https://haqcheck.org/explainer-potential-impact-of-explosive-weapons-on-the-lalibela-rock-hewn-churches/
+- **OK** Dating: scholars generally agree on four or five phases between the seventh and thirteenth centuries (Met Museum).
+  - https://www.metmuseum.org/en/essays/the-rock-hewn-churches-of-lalibela
+  - https://news.cnrs.fr/node/1425
+- **OK** Francisco Alvares, 1520s: weary of writing more, feared he would not be believed, swore by God it was the truth, and went twice. Wording varies by translation, so the narration paraphrases him.
+  - https://en.wikipedia.org/wiki/Lalibela
+  - https://www.csmonitor.com/1998/0514/051498.intl.intl.5.html
+- **OK** Four shelters put up in 2008, meant to be temporary; UNESCO's 2018 mission raised concerns about them.
+  - https://whc.unesco.org/document/169702
+- **CHANGED** "Priests still pray in them every day" was removed, because it could not be confirmed during the fighting. Pilgrim numbers vary widely, so none is given as fact.
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela](https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela)
@@ -38,14 +58,13 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://en.wikipedia.org/wiki/Ezana_of_Axum](https://en.wikipedia.org/wiki/Ezana_of_Axum)
 - [https://en.wikipedia.org/wiki/Tigray_War](https://en.wikipedia.org/wiki/Tigray_War)
 
-## Second read, Dec 31, 2026 (web search summaries)
+## Third check (Jan 1, 2027, before recording)
 
-- **FIXED, OUT OF DATE** Fighting reached Lalibela again in November 2023; a deacon reported "no direct damage" but feared cracks from artillery. Recheck the week of Jan 22-29.
-  - https://www.aljazeera.com/news/2023/11/9/ethiopia-troops-force-armed-group-out-of-orthodox-holy-site-of-lalibela
-  - https://africanarguments.org/2024/02/rocks-in-a-hard-place-lalibela-priests-raise-fears-amid-war-and-weather/
-- **MADE PRECISE** Dating: four or five phases, seventh to thirteenth centuries, still unsettled
-  - https://www.metmuseum.org/en/essays/the-rock-hewn-churches-of-lalibela
-- **SOFTENED** The churches' age; "single mass of rock" for all eleven (some are cut into the cliff); Christianity in Europe
-- **NOT CONFIRMED THIS TIME** Exact reign 1181-1221 (script says "thought to"); the 12 metre depth of Bete Giyorgis (passed the Dec 12 check)
+Read from search results, not the full source pages.
 
-Script, title and up to 280 vidIQ credits approved by Chol, Dec 31, 2026.
+- **OK** September 2026: Reuters reported fighting around the town, not inside it, and flights suspended. Nothing newer than early October was found here, so recheck in publish week.
+  - https://sightmagazine.com.au/news/flights-suspended-to-ethiopian-holy-town-of-lalibela-as-fighting-expands/
+- **OK** Alvares: tired of writing because he expected disbelief, swore by God it was the truth.
+  - https://csmonitor.com/1998/0514/051498.intl.intl.5.html
+- **OK** Four shelters, 2008, temporary. UNESCO's 2018 mission reported vibration and noise from wind and wanted them removed once repairs are done.
+  - https://whc.unesco.org/en/soc/4350

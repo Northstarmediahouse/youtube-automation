@@ -28,4 +28,4 @@ Also to do:
 
 ## Two approved versions of the same scripts (merged Jan 1, 2027)
 
-Two sessions reworked the scripts in parallel. The versions approved Dec 31 to Jan 1 are the ones recorded and uploaded, so they are the ones in the folders. Main's earlier versions (approved Dec 26 to 30) are in git at commit d8ad1ca. For Lalibela, Benin and Buffett, which aren't edited yet, they are also saved beside the script as `script-dec30-version.md` and `factcheck-dec30-version.md`.
+Two sessions reworked the scripts in parallel. The versions approved Dec 31 to Jan 1 are the ones recorded and uploaded, so they are the ones in the folders. Main's earlier versions (approved Dec 26 to 30) are in git at commit d8ad1ca. Chol chose the Dec 30 versions for Lalibela and Benin (Jan 1); their earlier recordings' scripts are in git at f2bd516. Buffett keeps the recorded version, with the other one saved beside it as `script-dec30-version.md`.

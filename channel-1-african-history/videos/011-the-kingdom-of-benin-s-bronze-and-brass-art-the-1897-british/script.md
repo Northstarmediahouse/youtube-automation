@@ -1,17 +1,17 @@
 # The Benin Bronzes: Taken in 1897, Fought Over Today
 
-<!-- Topic: The Kingdom of Benin's bronze and brass art, the 1897 British punitive expedition, and the return debate | about 1251 words, about 8.6 min at 145 wpm.
+<!-- Topic: The Kingdom of Benin's bronze and brass art, the 1897 British punitive expedition, and the return debate | about 1455 words, about 10.0 min at 145 wpm.
      Edit freely: narration paragraphs are spoken; '> VISUAL:' lines are not.
      Visual format: kind | search query or prompt | optional on-screen text -->
 
 ## HOOK
 
-In 1897, British soldiers carried away thousands of works of art from a royal palace in West Africa. Heads of kings cast in brass. Carved ivory tusks. Hundreds of metal plaques that once decorated the palace. They were shipped to London, sold at auction, and spread across museums around the world.
+Stop calling these museum treasures. In 1897, British soldiers took them from a king's palace. Heads of kings cast in brass. Carved ivory tusks. Hundreds of metal plaques that once covered the palace pillars. Thousands of pieces were shipped to London, sold, and spread across the world.
 
 > VISUAL: clip | slow cinematic shot along a dark museum display case lit from above, brass relief plaques and a cast brass royal head behind glass, dust in the light, no people | 1897
 > VISUAL: archival | Benin Bronze plaque British Museum
 
-They became known as the Benin Bronzes. For generations, the people they were taken from have asked for them back. Some are only now going home. This is the story of a royal art, a violent raid, and a debate that is still going on.
+They became known as the Benin Bronzes. For more than a century, the people they were taken from have asked for them back. Some are only now going home. In 2025, a hundred and nineteen of them went back in a single return. This is the story of a royal art, a violent raid, and a debate that is still going on.
 
 > VISUAL: archival | Benin Bronze head
 > VISUAL: text | The Benin Bronzes
@@ -82,14 +82,19 @@ By the late 1800s, Britain wanted control of the trade in palm oil and rubber in
 > VISUAL: archival | Oba Ovonramwen
 > VISUAL: map | Niger Coast Protectorate Benin 1890s | British pressure grows
 
-In January 1897, a British official, James Phillips, set out for Benin City with a small party of British officers and a large group of African carriers. Weeks earlier, he had written to London asking permission to remove the Oba from power, and suggested that the palace's ivory might pay for it. He left without waiting for the answer. On the way, he was told that the Oba could not receive visitors because of a sacred festival. He kept going. On the road, the party was attacked, and nearly all of them were killed.
+In November 1896, a British official named James Phillips wrote to London. He asked for permission to remove the Oba from power. He added that he hoped to find enough ivory in the king's house to pay for it.
+
+> VISUAL: ai | a colonial official's desk in 1896, a handwritten letter, ink pen, oil lamp, a small carved ivory tusk beside it, painterly, historically grounded, no readable text
+> VISUAL: text | November 1896 | A plan to remove the king
+
+He didn't wait for the answer. He set out for Benin City with a small party of British officials and more than two hundred African carriers. He had been told that the Oba could not receive visitors because of a sacred festival. He went anyway. On the fourth of January, 1897, the party was attacked on the road. Only two of the British men escaped. How many of the carriers died was never clearly recorded. London's reply, telling Phillips to wait, was sent days after his death.
 
 > VISUAL: ai | a column of colonial officials and carriers walking on a narrow forest path in West Africa in 1897, tense mood, dim light, painterly, historically grounded
-> VISUAL: text | January 1897
+> VISUAL: text | 4 January 1897
 
 ## ACT 3
 
-Britain's answer came fast. In February 1897, a force of about twelve hundred soldiers and marines, under Admiral Harry Rawson, marched on Benin City. They had rifles, rockets and machine guns. On the eighteenth of February, they captured the city. Much of it, including the palace, was burned.
+Britain's answer came fast. In February 1897, a force of about twelve hundred soldiers and marines, under Admiral Harry Rawson, marched on Benin City. They had rifles, rockets and machine guns. On the eighteenth of February, they captured the city. Much of it, including the palace, was burned. British newspapers justified the attack with reports of human sacrifice in the city. Historians still debate how far those reports can be trusted. They came from the men who had attacked it, and Britain also wanted the trade.
 
 > VISUAL: archival | Benin punitive expedition 1897 soldiers
 > VISUAL: text | 18 February 1897 | Benin City falls
@@ -104,7 +109,7 @@ The Oba, Ovonramwen, was captured and sent into exile in Calabar, in the south-e
 > VISUAL: map | Benin Bronzes museums worldwide London Berlin | Spread across the world
 > VISUAL: archival | Oba Ovonramwen exile
 
-Many Europeans were stunned by the art. Some refused to believe Africans had made it, and looked for outside sources. They were wrong. The Benin Bronzes were made in Benin, by Edo artists, for the Oba.
+Europeans who had called Africa "primitive" were stunned by the art. Some refused to believe Africans had made it, and looked for outside sources. They were wrong. The Benin Bronzes were made in Benin, by Edo artists, for the Oba.
 
 > VISUAL: archival | Benin Bronze museum display Berlin
 > VISUAL: text | Made by Edo artists
@@ -116,17 +121,22 @@ Benin did not end in 1897. In 1914, the same year Ovonramwen died, his son was c
 
 ## PAYOFF
 
-For decades, Nigeria asked for the objects back. In the 2020s, things finally began to move. In 2021, a Cambridge college and a Scottish university returned single pieces. In 2022, Germany agreed to transfer ownership of more than a thousand Benin objects to Nigeria, and began handing some over. The Smithsonian in Washington and the Horniman Museum in London also agreed returns. In 2025, the Netherlands handed back 119 pieces. And in 2026, the University of Cambridge signed over ownership of 116 more, while three Swiss museums sent eighteen pieces home.
+For decades, Nigeria asked for the objects back. In the 2020s, things finally began to move. In 2021, a Cambridge college and a Scottish university returned single pieces. In 2022, Germany agreed to transfer ownership of more than a thousand Benin objects to Nigeria, and began handing some over. The Smithsonian in Washington and the Horniman Museum in London also agreed returns.
 
 > VISUAL: archival | Benin Bronzes return ceremony 2022
 > VISUAL: text | 2021–2022 | Returns begin
 
-In 2023, Nigeria's president issued a decree naming the Oba of Benin as the owner of the returned bronzes. That raised new questions about where they should be kept and shown. In 2025, a new museum in Benin City was due to open, but protesters said it should answer to the Oba, and the opening was put off.
+Then the numbers grew. In June 2025, the Netherlands handed back a hundred and nineteen pieces, described as the largest return since 1897. In 2026, the University of Cambridge transferred ownership of a hundred and sixteen. Swiss museums sent eighteen home in June. And in November, at a ceremony in Lagos, Sweden signed over thirty-nine more.
+
+> VISUAL: archival | Benin Bronzes Netherlands Nigeria return 2025
+> VISUAL: text | 2025–2026 | 119 from the Netherlands, 18 from Switzerland, 39 from Sweden
+
+In 2023, Nigeria's president issued a decree naming the Oba of Benin as the owner of the returned bronzes. But where should they be kept, and who should show them? In November 2025, a new museum of West African art was about to open in Benin City. At a preview for guests, protesters forced their way in. They wanted a Benin royal museum, under the Oba's authority. The museum said it held no Benin Bronzes, and had never claimed to own any. The opening was called off. The story is still moving, so check the latest news.
 
 > VISUAL: archival | Oba of Benin Ewuare II
-> VISUAL: text | The situation keeps changing
+> VISUAL: text | November 2025 | A museum opening called off
 
-The British Museum still holds around nine hundred Benin objects. It says a 1963 law stops it from permanently giving away items in its collection. For now, one of the largest collections of Benin art in the world remains in London.
+The British Museum still holds around nine hundred Benin objects. It says a 1963 law stops it from permanently giving away items in its collection. For now, the largest single group of Benin Bronzes remains in London.
 
 > VISUAL: archival | British Museum Benin gallery
 > VISUAL: text | About 900 still in London
@@ -161,7 +171,7 @@ The Benin Bronzes are some of the most famous works of African art. But most of 
 
 ## The mask a museum wouldn't lend
 
-In 1977, Nigeria hosted FESTAC, a huge festival of Black and African culture. Its emblem was a small ivory mask of Idia, a sixteenth-century queen mother of the Kingdom of Benin. Nigeria asked the British Museum to lend the original, which British soldiers had taken from Benin in 1897. The museum said no, citing its fragility. So Nigeria used a copy for its own festival, and the copy became one of the best known images in African art. Today the debate over Benin's art is bigger than one mask. Some pieces have finally gone home, but the British Museum still holds around nine hundred. Watch the full story of the Benin Bronzes on the channel.
+In 1977, Nigeria hosted FESTAC, a huge festival of Black and African culture. Its emblem was a small ivory mask of Idia, a sixteenth-century queen mother of the Kingdom of Benin. Nigeria asked the British Museum to lend the original, which British soldiers had taken from Benin in 1897. The museum said no, citing its fragility. So Nigeria used a copy for its own festival, and the copy became one of the best known images in African art. Today the debate over Benin's art is bigger than one mask. Hundreds of pieces are finally going home, but the British Museum still holds around nine hundred. Watch the full story of the Benin Bronzes on the channel.
 
 > VISUAL: archival | Queen Mother Idia ivory mask British Museum
 > VISUAL: text | FESTAC '77

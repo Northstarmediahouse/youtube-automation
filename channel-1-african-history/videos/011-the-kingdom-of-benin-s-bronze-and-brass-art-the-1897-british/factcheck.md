@@ -25,6 +25,31 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - **OK** The British Museum holds around 900 Benin objects and says the British Museum Act 1963 prevents permanent disposal.
   - https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes
 
+## Second check (Dec 29, before Chol's review)
+
+Read from search results, not the full source pages.
+
+- **CORRECTED** The first draft said a new museum opened in Benin City in 2025. It did not. Protesters disrupted the preview on November 9, 2025, and the opening was postponed indefinitely. No later opening was found.
+  - https://www.pbs.org/newshour/arts/protesters-disrupt-opening-of-major-west-african-art-museum-in-nigeria
+  - https://apollo-magazine.com/museum-west-african-art-mowaa-protests-benin-city-oba/
+  - https://guardian.ng/news/mowaa-clarifies-operations-denies-owning-benin-artefacts/
+- **ADDED** Netherlands, 119 pieces, June 2025, described by the palace as the largest return since 1897.
+  - https://www.aljazeera.com/news/2025/6/21/the-netherlands-returns-119-stolen-sculptures-to-nigeria
+  - https://allafrica.com/stories/202506230097.html
+- **ADDED** Switzerland, 18 pieces, June 2026. Sweden, 39 pieces, signed over in Lagos in November 2026; one report says six stay in Stockholm on a ten-year loan, so the script says "signed over".
+  - https://www.euronews.com/culture/2026/06/30/switzerland-returns-18-looted-benin-bronzes-to-nigeria
+  - https://www.theartnewspaper.com/2026/11/09/swedish-museums-restitute-objects-to-nigeria-and-bolivia
+- **CONTESTED** Cambridge transferred ownership of 116 pieces in February 2026. The number comes from a secondary source, and the pieces may not have travelled yet, so the script says "transferred ownership". Recheck before recording.
+  - https://sevics.africa/benin-bronzes-restitution-timeline/
+- **CONTESTED** Phillips's November 1896 letter asking to remove the Oba is cited in the Journal of African History. The ivory line is widely quoted, but Wikipedia marks it "citation needed".
+  - https://en.wikipedia.org/wiki/James_Robert_Phillips
+- **OK** Two of the British party escaped the attack of January 4, 1897. Party size and carrier deaths vary by source, so the script says the deaths were never clearly recorded. London's reply telling Phillips to wait is dated January 9.
+  - https://en.wikipedia.org/wiki/Benin_Expedition_of_1897
+  - https://en.wikipedia.org/wiki/James_Robert_Phillips
+- **CONTESTED** British reports of human sacrifice were used to justify the attack. The script says historians debate them.
+  - https://collections.vam.ac.uk/item/O43989
+- **FIXED** The plaques covered the palace pillars, not the walls.
+
 ## All pages the search found
 
 - [https://en.wikipedia.org/wiki/Kingdom_of_Benin](https://en.wikipedia.org/wiki/Kingdom_of_Benin)
@@ -37,18 +62,15 @@ Checked by web search while writing (Dec 12). The script already hedges every CO
 - [https://www.theartnewspaper.com/keywords/benin-bronzes](https://www.theartnewspaper.com/keywords/benin-bronzes)
 - [https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes](https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes)
 
-## Second read, Dec 31, 2026 (web search summaries)
+## Third check (Jan 1, 2027, before recording)
 
-- **FIXED, WRONG** The new Benin City museum (MOWAA) did not open in November 2025; protests led to a postponement until further notice. No 2026 opening found. Recheck the week of Jan 25 - Feb 1.
-  - https://wearemowaa.org/news-and-ideas/press-statement-10november
-  - https://www.domusweb.it/en/architecture/gallery/2026/01/21/museum-nigeria-david-adjaye-modernism-west-africa.html
-- **ADDED** Netherlands, 119 pieces, June 2025; Cambridge, title to 116, February 2026 (physical return not confirmed); three Swiss museums, 18 pieces, June 2026
-  - https://www.aljazeera.com/news/2025/6/21/the-netherlands-returns-119-stolen-sculptures-to-nigeria
-  - https://www.cam.ac.uk/stories/benin-artefacts-return
-  - https://www.euronews.com/culture/2026/06/30/switzerland-returns-18-looted-benin-bronzes-to-nigeria
-- **ADDED** Phillips's November 1896 request to remove the Oba and pay with palace ivory; he left before the reply
-  - https://en.wikipedia.org/wiki/James_Robert_Phillips
-- **SOFTENED** "More than a century" of requests; London as the single largest group
-- **NOT CONFIRMED THIS TIME** British Museum count of about 900 (passed the Dec 12 check)
+Read from search results, not the full source pages.
 
-Script, title and up to 280 vidIQ credits approved by Chol, Dec 31, 2026.
+- **OK** Cambridge transferred ownership of 116 objects, announced February 8, 2026. About 16 stay in Cambridge on loan.
+  - https://www.museumsassociation.org/museums-journal/news/2026/02/cambridge-university-transfers-ownership-of-116-benin-bronzes-to-nigeria/
+  - https://www.theartnewspaper.com/2026/02/09/cambridge-university-return-100-benin-bronzes-nigeria
+- **OK** Sweden restituted 39 objects at a ceremony in Lagos; six stay on a ten-year loan. One source.
+  - https://www.theartnewspaper.com/2026/11/09/swedish-museums-restitute-objects-to-nigeria-and-bolivia
+- **OK** Phillips's dispatch is dated November 16, 1896 and includes the ivory footnote. London's reply is dated January 9, 1897.
+  - https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/fall-of-benin-a-reassessment1/CBC806FEFB0F171B2EC28F3991A599A0
+  - https://digitalbenin.org/archive/documents/350_3529_18_23
