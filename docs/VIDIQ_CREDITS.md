@@ -5,6 +5,7 @@ against `vidiq_credit_usage_list` and `vidiq_balance` (both free). Dates are UTC
 
 | Date | Project | What it bought | Credits | Balance after |
 |---|---|---|---|---|
+| 2027-01-02 | Chronicles, Benin Bronzes | 8 stock clip searches (1 each) | 8 | 1,216 |
 | 2027-01-02 | Chronicles, Lalibela | 8 stock clip searches (1 each) | 8 | 1,224 |
 | 2027-01-02 | Quiet Wealth, Warren Buffett | 25 stock clip searches (1 each) | 25 | 1,232 |
 | 2027-01-02 | Chronicles, Benin Bronzes | One paragraph re-recorded: "home" was clipped | 14 | 1,257 |
