@@ -14,7 +14,7 @@ def step(a,x,y,n,t):
 T=('1. Wax over\na clay core','2. Cover it\nwith clay','3. Heat it:\nwax runs out','4. Pour in\nthe metal')
 for v in (False,True):
     if v:
-        f=plt.figure(figsize=(10.8,19.2),dpi=100,facecolor=BG); a=f.add_axes([.05,.2,.9,.66]); a.axis('off'); a.set_xlim(-4,11.2); a.set_ylim(-17.5,4.6); a.set_aspect('equal'); f.text(.5,.9,'Lost-wax casting',ha='center',fontsize=46,family='DejaVu Serif',color=INK,weight='bold'); [step(a,7.2*(i%2),-11.2*(i//2),i+1,t) for i,t in enumerate(T)]
+        f=plt.figure(figsize=(10.8,19.2),dpi=100,facecolor=BG); a=f.add_axes([.05,.35,.9,.54]); a.axis('off'); a.set_xlim(-4,11.2); a.set_ylim(-17.5,4.6); a.set_aspect('equal'); f.text(.5,.91,'Lost-wax casting',ha='center',fontsize=46,family='DejaVu Serif',color=INK,weight='bold'); [step(a,7.2*(i%2),-11.2*(i//2),i+1,t) for i,t in enumerate(T)]
     else: f,a=page('Lost-wax casting',v,(-4,25),(-6.3,4.8)); a.set_facecolor(BG); a.set_aspect('equal'); [step(a,7*i,0,i+1,t) for i,t in enumerate(T)]
     save(f,'dia_wax',v)
     X,Y=((-1.5,15.5),(2.5,20.5)) if v else ((-9,23),(1.8,15.9))

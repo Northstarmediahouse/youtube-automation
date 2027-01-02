@@ -1,8 +1,8 @@
 CLIPS = dict(chisel=4457895, rain=14213658, rain2=7401029, jeru=4166630, jeru2=4166659, bees=10575291, candles=31799466, candles2=31799465)
 PHOTOS = {k: k for k in """amawin_w crosses_w debre_w doorlight_w dragon_w drum_w em25_w em26_w george_w george2_w giobase giobase_w gioc gioc_w giohew1 giohew1_w giohew3 giohew3_f giohew3_w giosky giosky_w golg golg_w golg2_w land land_w libcrowd_w libdoor_w libfar_w libin_w libshade_w
  manus_f manus_w mar2_w marms_w mary mary_w mary2_w med1_w med2_w med3 med3_w med4_w medplan_f medplan_v medplan_w meskel meskel_w pillar_w priestgab_w riders_w roof_w timp_w tomb_w tree_w tunnel tunnel2 tunnels vigil vigil_w land2_w gioc2_w monkread_w simonmed_f gioplan_f plan_v
- medin1_w medin4_w medsim_w ezstone_w ortel_w steps_w scoria_w font_w stele_f stelae_f salcoin_f coin_v alv_f alv_d george em26 tomb""".split()}
-DRAWN = dict(map_lali="Lalibela, Ethiopia", map_jer="From Jerusalem to Lalibela", dia_steps="Carved from the top down", dia_site="Eleven churches", dia_steps_v="Carved from the top down", dia_site_v="Eleven churches", map_lali_v="Lalibela, Ethiopia", map_jer_v="From Jerusalem to Lalibela")
+ medin1_w medin4_w medsim_w ezstone_w ortel_w steps_w scoria_w font_w stele_f stelae_f salcoin_f coin_v alv_f alv_d george em26 tomb wall19_w loot3_f""".split()}
+DRAWN = dict(map_benin="Benin City, Nigeria", map_lali="Lalibela, Ethiopia", map_jer="From Jerusalem to Lalibela", dia_steps="Carved from the top down", dia_site="Eleven churches", dia_steps_v="Carved from the top down", dia_site_v="Eleven churches", map_lali_v="Lalibela, Ethiopia", map_jer_v="From Jerusalem to Lalibela")
 FOCUS = dict(giosky=.5, giohew1=.5, gioc=.5, golg=.5, george=.3, vigil=.45, meskel=.5, land=.4, em26=.5, mary=.5)
 LONG = [
  (0, "giosky_w"), (3, "gioc_w"), (5.5, "giohew1_w"), (9, "amawin_w"), (13.6, "land_w", "Lalibela, Ethiopia"), (17.6, "gioc2_w", "Bete Giyorgis, seen from the hillside"), (23.9, "giohew3_w"), (27.5, "priestgab_w", "Inside Bete Gabriel-Rufael"), (31.1, "alv_d", "From Francisco Álvares's book, 1540"), (36.4, "giosky_w"),
@@ -30,7 +30,7 @@ LONG = [
  (452.5, ("1978", "One of the first World Heritage sites")), (457.2, "rain2"), (461.5, "debre_w"), (465, "roof_w", "A protective roof at Lalibela"), (470.9, "libshade_w"), (474, "mar2_w", "Bete Maryam under its roof"), (477.5, "marms_w"),
  (480.8, "land2_w"), (484.3, "land_w"), (488.5, ("War in 2021 and 2023", "Fighting around the town again in late 2026")), (494, "gioc2_w"), (499, "libfar_w"), (503.3, "candles"),
  (508.4, "giohew1_w"), (513, "giosky_w"), (518.4, "golg_w"), (522, "libcrowd_w"), (526, "alv_f"), (530, "giohew3_w"),
- (534.1, "map_lali"), (539.5, "gioc_w"), (545, "giosky_w"),
+ (534.1, "map_benin"), (538.9, "wall19_w", "Brass plaques from the Kingdom of Benin"), (544.2, "loot3_f", "British officers with looted art, 1897"), (547.4, "giosky_w"),
 ]
 SHORTS = [
  [(0, "giosky", "Lalibela, Ethiopia"), (3.5, "meskel"), (6, "giohew1"), (11.1, "dia_steps_v"), (22.2, "med3", "Bete Medhane Alem"), (25.3, "tunnel"), (28.4, "golg"), (31.5, "vigil", "Christmas vigil at Lalibela"), (36.5, "giohew3")],

@@ -24,7 +24,7 @@ for v in (False,True):
     f,a=page('From Jerusalem to Lalibela',v,X,Y); a.set_aspect('equal'); land(a,{'Ethiopia':'#a5762a'}); a.plot(*zip(J,L),c=GOLD,lw=6,ls=(0,(2,2)),zorder=6); dot(a,J,'Jerusalem',0,1.8,34); dot(a,L,'Lalibela',0,-1.9,34); txt(a,46 if not v else 44.5,23.5,'over 2,000 km\nin a straight line',26); save(f,'map_jer',v)
     T=('1. Cut trenches','2. Shape the outside','3. Hollow the inside')
     if v:
-        f=plt.figure(figsize=(10.8,19.2),dpi=100,facecolor=BG); a=f.add_axes([.06,.16,.88,.72]); a.axis('off'); a.set_xlim(0,10); a.set_ylim(-1.8,28.2); f.text(.5,.92,'Carved from the top down',ha='center',fontsize=42,family='DejaVu Serif',color=INK,weight='bold'); [step(a,0,20.4-10*i,i+1,t) for i,t in enumerate(T)]
+        f=plt.figure(figsize=(10.8,19.2),dpi=100,facecolor=BG); a=f.add_axes([.06,.35,.88,.54]); a.axis('off'); a.set_xlim(0,10); a.set_ylim(-1.8,28.2); f.text(.5,.92,'Carved from the top down',ha='center',fontsize=42,family='DejaVu Serif',color=INK,weight='bold'); [step(a,0,20.4-10*i,i+1,t) for i,t in enumerate(T)]
     else: f,a=page('Carved from the top down',v,(-.5,33.5),(-3.5,10.5)); a.set_facecolor(BG); a.set_aspect('equal'); [step(a,11.5*i,1,i+1,t) for i,t in enumerate(T)]
     save(f,'dia_steps',v)
     f,a=page('Eleven churches',v,(0,10) if v else (0,16),(0,9)); k=10/16 if v else 1; a.set_facecolor('#3a2616'); t=np.linspace(0,1,80)

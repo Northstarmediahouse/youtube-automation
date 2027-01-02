@@ -1,5 +1,5 @@
 topic: The rock-hewn churches of Lalibela, Ethiopia, and King Lalibela's 'New Jerusalem'
-status: visuals
+status: rendered
 created: '2026-12-11'
 title: The Churches Carved Down Into Solid Rock
 title_options:
@@ -146,3 +146,22 @@ cards:
   teaser: Another African stone city
 voice_provider: vidiq
 duration_seconds: 550.0
+render:
+  long:
+    file: final.mp4
+    seconds: 571.5
+    captions: 281
+  shorts:
+  - file: short_1.mp4
+    seconds: 40.6
+    captions: 30
+    title: Carved down, not built up
+  - file: short_2.mp4
+    seconds: 42.7
+    captions: 31
+    title: The church shaped like a cross
+  - file: short_3.mp4
+    seconds: 46.1
+    captions: 35
+    title: Ethiopia's New Jerusalem
+  music: 01-warm-documentary.mp3
