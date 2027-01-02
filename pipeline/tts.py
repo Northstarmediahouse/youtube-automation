@@ -127,7 +127,8 @@ def kokoro_voices() -> list[str]:
 
 
 # Words Kokoro stresses wrongly whatever the spelling: its own sounds -> the right ones.
-KOKORO_SOUNDS = {"ɛnɹˈɑːn": "ˈɛnɹɑːn"}   # Enron: EN-rahn, not en-RAHN
+KOKORO_SOUNDS = {"ɛnɹˈɑːn": "ˈɛnɹɑːn",        # Enron: EN-rahn, not en-RAHN
+                 "ˈɔːɡʌstəs": "ɔːɡˈʌstəs"}    # Augustus: aw-GUS-tus
 
 
 def kokoro(text: str, voice: str = "am_michael", speed: float = 1.0, lang: str = "en-us") -> bytes:
