@@ -157,8 +157,9 @@ def short_credits(credits: str) -> str:
     return "\n".join(keep + (["Stock video from Pexels by " + ", ".join(names)] if names else []))
 
 
-def group_by_artist(credits: str) -> str:
-    """Name each photographer once, with their photos after the name: same credits, far fewer bytes."""
+def group_by_artist(credits: str, sum_up_free: bool = False) -> str:
+    """Name each photographer once, with their photos after the name: same credits, far fewer bytes.
+    sum_up_free: public domain and CC0 pictures, which need no credit, become one line."""
     head, mark, photos = credits.partition("Photos via Wikimedia Commons, some cropped:\n")
     if not mark:
         return credits
@@ -169,6 +170,10 @@ def group_by_artist(credits: str) -> str:
             groups.setdefault(who, []).append(title[:26].rstrip(" ,-(…") + "…" if len(title) > 28 else title)
         else:
             rest.append(line)
+    if sum_up_free:
+        free = [who for who in groups if who.endswith((", Public domain", ", CC0"))]
+        n = sum(len(groups.pop(who)) for who in free)
+        rest = ([f"Public domain and CC0 pictures: {n}, from Wikimedia Commons"] if n else []) + rest
     return head + mark + "\n".join([f"{who}: {'; '.join(t)}" for who, t in groups.items()] + rest)
 
 
@@ -245,8 +250,10 @@ def build_text(ch: Channel, meta: dict, video_dir: Path, errors: list) -> dict:
         credits = (credits.rstrip() + "\nThumbnail: " + meta["thumbnail_credit"]).strip()
     desc = long_description(ch, meta, dict(text, chapter_titles=[c["title"] for c in chapters]),
                             chapters, credits)
-    if len(desc.encode()) > DESC_LIMIT:
-        desc = desc.replace(credits, group_by_artist(credits))
+    for sum_up_free in (False, True):
+        if len(desc.encode()) > DESC_LIMIT:
+            shorter = group_by_artist(credits, sum_up_free)
+            desc = long_description(ch, meta, dict(text, chapter_titles=[c["title"] for c in chapters]), chapters, shorter)
     out = {"video": {"title": clean(meta.get("title") or meta["topic"])[:100],
                      "description": _lit(desc), "tags": fit_tags(text["tags"]), "thumbnail": "A",
                      "pinned_comment": _lit((meta.get("pinned_comment") or "").strip())},

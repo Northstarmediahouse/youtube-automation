@@ -296,6 +296,8 @@ def test_group_by_artist_keeps_every_photo_and_licence():
     got = up.group_by_artist("Map\n" + h + "Gate by Ann, CC BY 2.0\nDoor by Bo, CC0\nRoof by Ann, CC BY 2.0\nThumbnail: \"Gate\" by Ann")
     assert got == "Map\n" + h + "Ann, CC BY 2.0: Gate; Roof\nBo, CC0: Door\nThumbnail: \"Gate\" by Ann"
     assert up.group_by_artist("Map only") == "Map only"
+    got = up.group_by_artist(h + "Gate by Ann, CC BY 2.0\nDoor by Bo, CC0\nArch by Cy, Public domain", True)
+    assert got == h + "Ann, CC BY 2.0: Gate\nPublic domain and CC0 pictures: 2, from Wikimedia Commons"
 
 
 def test_tidy_artist_keeps_the_name_only():
